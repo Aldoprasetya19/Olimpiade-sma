@@ -18,7 +18,7 @@ LIRIK = [(12.3, 15.5, "Kupasang ponsel di atas buku"), (15.6, 18.6, "Kucari nada
  (56.8, 58.7, "Tak langsung hilang rasa maluku"), (58.8, 60.3, "Kutaruh ponsel, kuambil gitarku"), (60.4, 62.1, "Baru satu bait, berhenti dulu"),
  (62.2, 63.5, "Besok malam kucoba lagi"), (63.6, 65.2, "Kucingku bangun, mendekat perlahan"), (65.3, 67.5, "Lagu yang putus akhirnya kuselesaikan"),
  (67.6, 69.7, "Aku bernyanyi di kamar sendiri"), (69.8, 71.1, "Masih gemetar, tetap kumulai"),
- (71.5, 74.6, "Kucingku tidur dekat kaki"), (74.7, 77.6, "Petikan terakhir pelan berhenti"), (77.7, 81.2, "Kubuka pesan, kutulis untukmu"), (81.3, 84.2, "\u201cTadi lagunya sampai habis, kan?\u201d")]
+ (71.5, 74.6, "Kucingku tidur dekat kaki"), (74.7, 77.6, "Petikan terakhir pelan berhenti"), (77.7, 81.2, "Kubuka pesan, kutulis untukmu"), (81.3, 84.2, "\u201cTadi lagunya sampai habis, kan?\u201d"), (84.4, 88.6, "Tapi malam ini aku bersuara")]
 # lirik resmi "Di Kamar Sendiri"
 SFX = [('jepret', 27.95, 0.5), ('ding', 30.3, 0.25), ('ding', 30.8, 0.25), ('ding', 31.2, 0.25), ('ding', 31.6, 0.25), ('ding', 31.9, 0.25),
        ('getar', 32.4, 0.3), ('getar', 37.7, 0.3), ('ding', 73.0, 0.25), ('ding', 79.0, 0.25)]

@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lirik,Oswald,32,&H00FFFFFF,&H0030C2F2,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,2,0,2,40,40,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.30,0:00:15.50,Lirik,,0,0,0,,{\fad(250,250)}Kupasang ponsel di atas buku
+Dialogue: 0,0:00:15.60,0:00:18.60,Lirik,,0,0,0,,{\fad(250,250)}Kucari nada, kuulang dulu
+Dialogue: 0,0:00:18.70,0:00:22.10,Lirik,,0,0,0,,{\fad(250,250)}Seekor kucing tertidur dekat kaki
+Dialogue: 0,0:00:22.20,0:00:25.30,Lirik,,0,0,0,,{\fad(250,250)}Malam itu aku senang bernyanyi
+Dialogue: 0,0:00:25.60,0:00:28.70,Lirik,,0,0,0,,{\fad(250,250)}Lalu kuunggah sebelum tidur
+Dialogue: 0,0:00:28.80,0:00:32.20,Lirik,,0,0,0,,{\fad(250,250)}Paginya ingin kuhapus suaraku
+Dialogue: 0,0:00:32.70,0:00:36.20,Lirik,,0,0,0,,{\fad(250,250)}Aku bernyanyi di kamar sendiri
+Dialogue: 0,0:00:36.30,0:00:38.90,Lirik,,0,0,0,,{\fad(250,250)}Kenapa malu sampai ke sini?
+Dialogue: 0,0:00:39.00,0:00:42.80,Lirik,,0,0,0,,{\fad(250,250)}Kututup pintu, kumatikan layar
+Dialogue: 0,0:00:42.90,0:00:46.00,Lirik,,0,0,0,,{\fad(250,250)}Tawa kalian masih terdengar
+Dialogue: 0,0:00:46.10,0:00:48.70,Lirik,,0,0,0,,{\fad(250,250)}Kau bilang hanya bercanda
+Dialogue: 0,0:01:07.60,0:01:09.90,Lirik,,0,0,0,,{\fad(250,250)}Aku bernyanyi di kamar sendiri
+Dialogue: 0,0:01:10.00,0:01:11.40,Lirik,,0,0,0,,{\fad(250,250)}Malam ini aku bersuara
+Dialogue: 0,0:01:11.50,0:01:14.60,Lirik,,0,0,0,,{\fad(250,250)}Kucingku tidur dekat kaki
+Dialogue: 0,0:01:14.70,0:01:17.60,Lirik,,0,0,0,,{\fad(250,250)}Petikan terakhir pelan berhenti
+Dialogue: 0,0:01:17.70,0:01:21.20,Lirik,,0,0,0,,{\fad(250,250)}Kubuka pesan, kutulis untukmu
+Dialogue: 0,0:01:21.30,0:01:24.20,Lirik,,0,0,0,,{\fad(250,250)}“Tadi lagunya sampai habis, kan?”

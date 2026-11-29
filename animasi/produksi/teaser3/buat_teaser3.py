@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Teaser "SATU TANGKAPAN LAYAR" (episode tz3 + tz3k untuk layar terbelah), lagu "Malam Ini Aku Bersuara" (indie folk)
+"""Teaser "SATU TANGKAPAN LAYAR" (episode tz3 + tz3k untuk layar terbelah), lagu "Di Kamar Sendiri" (indie folk)
 disunting jadi 90 dtk: intro+verse 1 sebagian, chorus 1, bridge, outro. Landscape 1280x720.
 Pemakaian (dari folder animasi/produksi): python3 teaser3/buat_teaser3.py [--render]"""
 import os, sys, subprocess, numpy as np
@@ -13,9 +13,13 @@ SPLIT = (22.2, 32.3)  # layar terbelah: kiri tz3 (Nikita), kanan tz3k (Kharan)
 LIRIK = [(12.3, 15.5, "Kupasang ponsel di atas buku"), (15.6, 18.6, "Kucari nada, kuulang dulu"), (18.7, 22.1, "Seekor kucing tertidur dekat kaki"),
  (22.2, 25.3, "Malam itu aku senang bernyanyi"), (25.6, 28.7, "Lalu kuunggah sebelum tidur"), (28.8, 32.2, "Paginya ingin kuhapus suaraku"),
  (32.7, 36.2, "Aku bernyanyi di kamar sendiri"), (36.3, 38.9, "Kenapa malu sampai ke sini?"), (39.0, 42.8, "Kututup pintu, kumatikan layar"),
- (42.9, 46.0, "Tawa kalian masih terdengar"), (46.1, 48.7, "Kau bilang hanya bercanda"),
- (67.6, 69.9, "Aku bernyanyi di kamar sendiri"), (70.0, 71.4, "Malam ini aku bersuara"),
- (71.5, 74.6, "Kucingku tidur dekat kaki"), (74.7, 77.6, "Petikan terakhir pelan berhenti"), (77.7, 81.2, "Kubuka pesan, kutulis untukmu"), (81.3, 84.2, "“Tadi lagunya sampai habis, kan?”")]
+ (42.9, 46.0, "Tawa kalian masih terdengar"), (46.1, 48.7, "Kau bilang hanya bercanda"), (48.8, 50.7, "Aku menghapus semua lagunya"),
+ (50.8, 52.1, "Sekarang saat ingin bersuara"), (52.2, 55.8, "Aku teringat kalian tertawa"),
+ (56.8, 58.7, "Tak langsung hilang rasa maluku"), (58.8, 60.3, "Kutaruh ponsel, kuambil gitarku"), (60.4, 62.1, "Baru satu bait, berhenti dulu"),
+ (62.2, 63.5, "Besok malam kucoba lagi"), (63.6, 65.2, "Kucingku bangun, mendekat perlahan"), (65.3, 67.5, "Lagu yang putus akhirnya kuselesaikan"),
+ (67.6, 69.7, "Aku bernyanyi di kamar sendiri"), (69.8, 71.1, "Masih gemetar, tetap kumulai"),
+ (71.5, 74.6, "Kucingku tidur dekat kaki"), (74.7, 77.6, "Petikan terakhir pelan berhenti"), (77.7, 81.2, "Kubuka pesan, kutulis untukmu"), (81.3, 84.2, "\u201cTadi lagunya sampai habis, kan?\u201d")]
+# lirik resmi "Di Kamar Sendiri"
 SFX = [('jepret', 27.95, 0.5), ('ding', 30.3, 0.25), ('ding', 30.8, 0.25), ('ding', 31.2, 0.25), ('ding', 31.6, 0.25), ('ding', 31.9, 0.25),
        ('getar', 32.4, 0.3), ('getar', 37.7, 0.3), ('ding', 73.0, 0.25), ('ding', 79.0, 0.25)]
 
@@ -65,5 +69,5 @@ vf = (f"[0:v]split[m][m2];[m2]crop=640:720:320:0[l];[1:v]crop=640:720:320:0,setp
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'tmp/tz3_video.mp4', '-i', 'tmp/tz3k.mp4', '-i', 'tmp/tz3_audio.wav', '-filter_complex',
     vf + f';[2:a]aresample=48000,afade=t=out:st={DUR - 2.5}:d=2.4,loudnorm=I=-14:TP=-1.5:LRA=11[a]',
     '-map', '[v]', '-map', '[a]', '-t', str(DUR), '-c:v', 'libx264', '-preset', 'slow', '-crf', '23', '-maxrate', '5M', '-bufsize', '10M', '-pix_fmt', 'yuv420p',
-    '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '../output/Teaser Satu Tangkapan Layar - Malam Ini Aku Bersuara.mp4'], check=True)
-print('Selesai: output/Teaser Satu Tangkapan Layar - Malam Ini Aku Bersuara.mp4')
+    '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '../output/Teaser Satu Tangkapan Layar - Di Kamar Sendiri.mp4'], check=True)
+print('Selesai: output/Teaser Satu Tangkapan Layar - Di Kamar Sendiri.mp4')

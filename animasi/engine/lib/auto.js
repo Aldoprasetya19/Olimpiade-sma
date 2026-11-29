@@ -8,6 +8,7 @@ import { POSES, combine, addPose, idle, mixPose, walkPose } from './char.js';
 import { ease, lerp, GRADES as GRADES_REF } from './core.js';
 import { drawChat, drawLock, drawBanner, avatar, statusBar } from './phoneui.js';
 import { phoneInsert } from './shots.js';
+import { drawIG } from './igui.js';
 
 // ---------- lokasi: slot tokoh [x, z, rotY, duduk?], batas kamera, grade bawaan
 const MOTOR_SLOT = { motor1Depan: { motor: 'motor1', lx: 0.05, ly: 0.5, pose: 'naik' }, motor1Belakang: { motor: 'motor1', lx: -0.5, ly: 0.55, pose: 'bonceng' },
@@ -16,7 +17,7 @@ export const LOKASI = {
   rumah: { set: 'rumah', grade: 'malam', bounds: [-5.6, 5.6, -5.1, 5.1],
     slot: { meja: [0, 1.0, Math.PI, true], dudukKiri: [0, 1.0, Math.PI, true], kiriMeja: [-1.25, 0, Math.PI / 2, true], kananMeja: [1.25, 0, -Math.PI / 2, true], seberang: [0, -1.0, 0, true], dapur: [2.0, -4.1, Math.PI * 0.1, false], dekatMeja: [1.6, 0.2, -Math.PI / 2, false] } },
   kelas: { set: 'kelas', grade: 'pagi', bounds: [-6.1, 6.1, -5.6, 5.6], center: [0, -4.4], seats: [[-0.47, -1.45], [0.47, -1.45], [-0.47, 0.85], [0.47, 0.85], [2.73, -1.45], [3.67, -1.45], [-3.67, -1.45], [-2.73, -1.45], [2.73, 0.85], [3.67, 0.85], [-3.67, 0.85], [-2.73, 0.85], [-0.47, 3.15], [0.47, 3.15], [2.73, 3.15], [3.67, 3.15], [-3.67, 3.15], [-2.73, 3.15]],
-    slot: { dudukKiri: [-0.47, -1.45, Math.PI, true], dudukKanan: [0.47, -1.45, Math.PI, true], depanMeja: [-0.2, -3.4, 0, false], guruDepan: [1.7, -4.3, -0.35, false], lorong: [1.6, -1.45, -Math.PI / 2, false] } },
+    slot: { dudukKiri: [-0.47, -1.45, Math.PI, true], dudukKanan: [0.47, -1.45, Math.PI, true], depanMeja: [-0.2, -3.4, 0, false], depanMejaKiri: [-0.47, -2.75, 0, false], guruDepan: [1.7, -4.3, -0.35, false], lorong: [1.6, -1.45, -Math.PI / 2, false] } },
   kamar: { set: 'kamar', grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { mejaBelajar: [-1.5, -2.45, Math.PI, true], kasur: [2.4, -0.2, Math.PI, false], pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
   jalanAspal: { set: 'jalan', setOpts: { speed: 9, motors: [[0, 1.2, '#c0392b', 'motor1'], [0, -1.2, '#2980b9', 'motor2']] }, grade: 'pagi', bounds: [-30, 30, -20, 20], slot: MOTOR_SLOT },
   jalanTanah: { set: 'jalan', setOpts: { speed: 5, tanah: true, kelapa: true, motors: [[0, 1.2, '#c0392b', 'motor1'], [0, -1.2, '#2980b9', 'motor2']] }, grade: 'pagi', bounds: [-30, 30, -20, 20], slot: MOTOR_SLOT },
@@ -59,6 +60,13 @@ export const LOKASI = {
   lapangan: { set: 'lapangan', setOpts: { spanduk: true }, grade: 'pagi', bounds: [-12, 12, -6, 12], center: [0, -1.5], kerumunan: true, slot: { kiri: [-0.9, 1.2, Math.PI / 2, false], kanan: [0.9, 1.2, -Math.PI / 2, false] } },
   koridor: { set: 'sekolahTangga', grade: 'pagi', bounds: [-7.6, 7.6, -5.6, 5.6],
     slot: { kiri: [-0.2, 1.6, Math.PI / 2, false], kanan: [1.6, 1.6, -Math.PI / 2, false], belakang1: [0.2, 0.1, 0.15, false], belakang2: [1.3, 0.0, -0.15, false] } },
+  // seri Satu Tangkapan Layar: lorong kelas 10 (pengeras suara di dinding kanan), tangga belakang, ruang BK
+  lorong10: { set: 'sekolahTangga', setOpts: { signText: 'X IPA 1' }, grade: 'pagi', bounds: [-7.6, 7.6, -5.6, 5.6],
+    slot: { kiri: [-0.15, 1.5, 1.15, false], kanan: [1.45, 1.5, -1.15, false], samping: [2.5, 1.15, -1.0, false], dinding: [1.0, -5.2, 0.15, false] }, lebarCam: { pos: [1.1, 2.4, 6.8], look: [1.1, 1.5, 1.2], fov: 46 } },
+  tangga: { set: 'sekolahTangga', setOpts: { signText: 'X IPA 1', buku: true }, grade: 'sore', bounds: [-7.6, 7.6, -5.6, 5.6], lebarCam: { pos: [-1.6, 2.6, 2.6], look: [-4.6, 1.1, -2.6], fov: 46 },
+    slot: { bawah: [-4.0, -1.45, 0, true, 0, 'pelukLutut'], tengah: [-5.0, -3.5, 0, false, 1.5], atasDua: [-5.05, -2.5, 0, true, 0.6, 'dudukTangga'], lorong: [-3.0, -0.2, -Math.PI / 2, false] } },
+  ruangBK: { set: 'ruangGuru', setOpts: { bk: true }, grade: 'pagi', bounds: [-5.6, 5.6, -5.1, 5.1], lebarCam: { pos: [3.2, 2.9, 2.6], look: [0, 1.2, -1.3], fov: 50 },
+    slot: { guru: [0, -2.6, 0, true], siswaDuduk: [0, 0.1, Math.PI, true] } },
   studio: { set: 'studio', grade: 'hangat', bounds: [-4.6, 4.6, -4.6, 4.6], center: [0, -1.0],
     lebarCam: { pos: [0.6, 2.7, 4.5], look: [-0.2, 1.3, -1.6], fov: 64 }, masukCam: { pos: [-1.2, 2.3, 4.3], look: [3.2, 1.5, 0.6], fov: 54 },
     slot: { vokal: [0, -0.35, 0, false], gitaris: [-1.7, -1.2, 0.3, false], bassis: [1.3, -1.4, -0.25, false], keyboardis: [2.85, -2.78, -0.25, false], drummer: [0, -3.75, 0, true],
@@ -81,7 +89,7 @@ LOKASI.belakangPanggung = { set: 'belakangPanggung', grade: 'panggung', bounds: 
 const blocked = (L, x, z) => (L.blocks || []).some(([a, b, c, d]) => x > a && x < b && z > c && z < d);
 const headY = (sit) => (sit ? 1.73 : 1.98);
 const PEREMPUAN = []; // tokoh tetap ada di TOKOH (cast.js); nama asing dianggap figuran laki-laki
-const SEKOLAH = ['studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
+const SEKOLAH = ['lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
 const castMake = (key, loc) => {
   if (/#syal$/.test(key)) { const c = castMake(key.replace(/#syal$/, ''), loc); syal(c); return c; }
   const [k, opt] = key.split('#'); // mis. "dimas#perban"
@@ -223,7 +231,7 @@ export function autoShot(d) {
       if (pintu) { P = pintu.position.clone(); N = new THREE.Vector3(Math.sin(pintu.rotation.y), 0, Math.cos(pintu.rotation.y)); }
       const GURU = ['eko', 'agus', 'wali', 'crispin', 'almis'];
       const duduk = L.seats && !d.berdiri; let seatI = 0;
-      const chars = {}, heads = {};
+      const chars = {}, heads = {}, kosong = [];
       const pn = Object.keys(d.cast || {}).filter(k => /^p\d+$/.test(k)).length;
       if (L.kerumunan) for (let i = 0; i < 14; i++) { const c = (i % 2 ? CAST.siswi : CAST.siswa)(i * 7 + 3); S.add(c, [-6 + (i % 7) * 2 + (i > 6 ? 1 : 0), 0, -4.2 - (i > 6 ? 1.3 : 0)], 0); c.act(POSES.berdiri, 'senyum', 0, false, i); }
       for (const [slot, key] of Object.entries(d.cast || {})) {
@@ -231,6 +239,8 @@ export function autoShot(d) {
         if (!s && /^p\d+$/.test(slot) && duduk) { const nm0 = key.split('#')[0]; if (GURU.includes(nm0)) s = [1.7, -4.3, -0.35, false]; else { const se = L.seats[seatI++ % L.seats.length]; s = [se[0], se[1], Math.PI, true]; } }
         if (!s && /^p\d+$/.test(slot)) { const i = +slot.slice(1) - 1, off = i - (pn - 1) / 2, c0 = L.center || [0, 0]; s = [c0[0] + off * 1.05, c0[1] + Math.abs(off) * 0.25, -off * 0.12, false]; }
         if (!s) continue;
+        if (key === 'kosong' || key === '-') { kosong.push([s[0], s[1]]); continue; } // kursi sengaja dibiarkan kosong (tidak diisi figuran)
+        if (Array.isArray(s) && s[5]) { d.pose = d.pose || {}; d.pose[key.split('#')[0]] ??= s[5]; } // pose bawaan slot (duduk di tangga, dsb.)
         if (!Array.isArray(s)) { // naik motor: tokoh jadi anak dari objek motor
           const m = S.scene.getObjectByName(s.motor); if (!m) continue;
           const c = castMake(key, d.loc); const name = key.split('#')[0]; m.add(c.root); c.root.position.set(s.lx, s.ly, 0); c.root.rotation.y = Math.PI / 2;
@@ -260,14 +270,15 @@ export function autoShot(d) {
         if (d.pose?.[name] === 'teh') { const gl = glass('#b5651d'); c.handOf(-1).add(gl); gl.position.set(0, -0.2, 0.05); }
         if (d.pose?.[name] === 'perbaiki') { const kp = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.32, 0.05), new THREE.MeshToonMaterial({ color: '#9aa0a6' })); kp.position.set(0, -0.2, 0.05); c.handOf(-1).add(kp); }
         if ((d.helm || []).includes(name)) { const h = helm('#c0392b'); h.position.y = 0.42; c.head.add(h); c.userData = { helm: h }; }
-        heads[name] = { x: s[0], y: headY(s[3]) + (s[4] || 0), z: s[1], rot: s[2] };
+        heads[name] = { x: s[0], y: headY(s[3]) + (s[4] || 0) - (d.pose?.[name] === 'pelukLutut' ? 0.3 : d.pose?.[name] === 'dudukTangga' ? 0.16 : 0), z: s[1], rot: s[2] };
         if (/^(piala|cat)/.test(d.pose?.[name] || '')) { const pr = d.pose[name] === 'piala' ? piala() : kalengCat(); c.handOf(-1).add(pr); pr.position.set(0.18, -0.05, 0.12); pr.rotation.set(Math.PI / 2 - 0.4, 0, 0); }
-        if (/^(hp|telepon|game)/.test(d.pose?.[name] || '')) { const ph = phone(); c.handOf(-1).add(ph); ph.position.set(0, -0.12, 0.1); ph.rotation.set(0, 0, Math.PI);
-          ph.draw(x => drawChat(x, { title: 'Chat', messages: [{ text: '...' }] })); }
+        if (/^(hp|telepon|game|rebahHp|sodorHp)/.test(d.pose?.[name] || '')) { const ph = phone(); c.handOf(-1).add(ph); ph.position.set(0, -0.12, 0.1); ph.rotation.set(0, 0, Math.PI);
+          ph.draw(x => drawChat(x, { title: 'Chat', messages: [{ text: '...' }] }));
+          if (d.pose[name] === 'rebahHp') { const gl = new THREE.PointLight('#a9c8ff', 0.7, 1.6, 1.5); gl.position.set(0, -0.2, 0.25); ph.add(gl); } }
       }
       const extraHeads = [];
       if (L.seats && !d.sepi) {
-        const taken = Object.values(chars).map(o => [o.c.root.position.x, o.c.root.position.z]);
+        const taken = Object.values(chars).map(o => [o.c.root.position.x, o.c.root.position.z]).concat(kosong);
         L.seats.forEach(([sx, sz], i) => {
           if (taken.some(([x2, z2]) => Math.hypot(x2 - sx, z2 - sz) < 0.4)) return;
           const c = (i % 2 ? CAST.siswi : CAST.siswa)(i * 5 + 1, { name: null }); S.add(c, [sx, 0, sz], Math.PI);
@@ -298,6 +309,11 @@ export function autoShot(d) {
       else if (kind === 'riding') { cam = { pos: [-1.5, 2.3, 7.5], look: [0.2, 1.3, 0], fov: 42 }; }
       else if (kind === 'laptop') cam = { pos: [0.55, 2.55, -1.25], look: [-1.45, 1.2, -3.4], fov: 30 };
       else if (kind === 'kedepan') cam = { pos: [4.6, 2.9, 1.8], look: [-0.6, 1.2, -2.4], fov: 56 };
+      else if (kind === 'rebah') { const h = heads[who] || { x: 2.4, z: -0.2 }; cam = { pos: [h.x - 2.1, 2.9, h.z - 0.7], look: [h.x, 0.9, h.z - 1.75], fov: 44 }; }
+      else if (kind === 'mejaBK') cam = { pos: [0.95, 2.15, -0.55], look: [0.05, 1.0, -1.1], fov: 32 };
+      else if (kind === 'bkSiswa') cam = { pos: [1.15, 2.0, -2.05], look: [0, 1.45, 0.1], fov: 48 };
+      else if (kind === 'toa') cam = { pos: [5.4, 2.7, -1.2], look: [7.5, 4.15, -3.0], fov: 42 };
+      else if (kind === 'tangga') cam = { pos: [-1.6, 2.6, 2.6], look: [-4.6, 1.1, -2.6], fov: 46 };
       else if (kind === 'tidur') cam = { pos: [2.4, 3.6, 1.6], look: [2.4, 0.7, -1.6], fov: 46 };
       else if (kind === 'dua' && Object.keys(heads).length === 2) cam = solveOts(L, heads, who) || solveGroup(L, heads);
       else if (duduk && Object.values(heads).filter(h => h.y < 1.8).length >= 2) { const hs = Object.values(heads).filter(h => h.y < 1.8); const cx = hs.reduce((a2, h) => a2 + h.x, 0) / hs.length, cz = hs.reduce((a2, h) => a2 + h.z, 0) / hs.length;
@@ -386,12 +402,15 @@ export function autoShot(d) {
                 const k2 = ease(Math.min(1, q * 3)); ang = Math.max(-1.4, Math.min(1.4, ang)); p = combine(p, { headY: ang * 0.85 * k2, torsoY: ang * 0.35 * k2 }); }
             }
           }
+          if (d.pose?.[name] === 'rebahHp') { const sl = S.scene.getObjectByName('selimut'); if (sl) { sl.position.y = 0.95; sl.position.z = -0.45; sl.scale.z = 0.6; } c.root.position.set(B.x, 0.78, B.z + 0.05); c.root.rotation.set(-Math.PI / 2, 0, 0);
+            const talking = (d.talk || []).some(([a, b, w]) => w === name && t >= a && t <= b); c.act(combine(POSES.rebahHp, { elR: POSES.rebahHp.elR + Math.sin(t * 1.3) * 0.04 }), d.expr?.[name] || 'senyum', t, talking, 0); continue; }
           if (d.pose?.[name] === 'tidur') { const sl = S.scene.getObjectByName('selimut'); if (sl) sl.position.y = 1.02; c.root.position.set(B.x, 0.8, B.z + 0.05); c.root.rotation.set(-Math.PI / 2, 0, 0); c.applyPose({}); c.talking = false; c.setFace('merem', t); continue; }
           c.root.position.x = px; c.root.position.z = pz; c.root.rotation.y = rot;
           const talking = (d.talk || []).some(([a, b, w]) => w === name && t >= a && t <= b);
           c.act(p, d.expr?.[name] || 'netral', t, talking, seed.indexOf(name));
         }
         S.scene.userData.anim?.(t);
+        { const g = S.scene.getObjectByName('gelombangToa'); if (g) { g.visible = kind === 'toa'; if (g.visible) g.children.forEach((r, i) => { const u = (lt * 1.1 + i / 3) % 1; r.scale.setScalar(0.4 + u * 1.8); r.material.opacity = 0.75 * (1 - u); }); } }
         // pemandangan bergerak, roda, hujan, motor tua datang, oleng
         const sp = (S.scene.userData.gerakSpeed || 0) * (d.oleng ? Math.max(0, 1 - lt / 1.2) : 1);
         const ger = S.scene.getObjectByName('gerak'); if (ger) ger.position.x = -((d.oleng ? sp * lt * 0.5 : t * sp) % 40);
@@ -497,7 +516,8 @@ function phoneShot(S, d) {
         for (let r = 40; r < 160; r += 55) { c.beginPath(); c.arc(cx, cy, r, 0, Math.PI * 2); c.stroke(); }
         return;
       }
-      if (ph.jenis === 'notif') { drawLock(c, { time: ph.jam || '19.42', date: ph.hari ? ph.hari + ', 14 Juli' : undefined, notifs: [{ title: ph.judul || '', body: ph.pesan?.[0] || '', av }] }); return; }
+      if (['story', 'menfess', 'profil', 'hitam', 'video'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
+      if (ph.jenis === 'notif') { const ps = (ph.pesan || ['']).length > 1 ? ph.pesan : [ph.pesan?.[0] || '']; drawLock(c, { time: ph.jam || '19.42', date: ph.hari ? ph.hari + ', 14 Juli' : undefined, notifs: ps.filter((m, i) => i === 0 || lt > (i / ps.length) * dur * 0.7).map(m => ({ title: ph.judul || '', body: m, av })) }); return; }
       drawChat(c, { title: ph.judul || '', subtitle: ph.sub || '', dark: !!ph.gelap, group: !!ph.grup, av, time: ph.jam,
         messages: (ph.pesan || []).map((m, i) => { const [from, text] = m.includes(':') && ph.grup ? m.split(/:(.*)/s) : ['', m];
           if (m.trim().startsWith('#')) return { kind: 'sys', text: m.trim().slice(1).trim(), alpha: pop(lt, (i / Math.max(1, n)) * dur * 0.7) };

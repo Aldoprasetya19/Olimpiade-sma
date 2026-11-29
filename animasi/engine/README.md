@@ -148,3 +148,20 @@ Dipakai jika pengguna memberi **lagu + panduan bagian (timestamp)**, bukan VO ce
 - Aksi: *keluar dari ...* / *pergi* di lokasi berpintu → berjalan keluar lewat pintu lalu hilang. Pose: `bawaGitar`, `akustikBerdiri`
   (gitar akustik pinjaman), `silau`, `rangkulKiri/Kanan`. SFX: `pecah` (suara pecah), `senar` (TENG senar putus), `ketuk`, `ceklek`.
 - `produksi/satu_lagu6/buat_semua.sh` merender keenam bagian.
+
+## Seri "Satu Tangkapan Layar" (st1–st4): media sosial, lorong, ruang BK, tangga belakang
+- Layar HP baru (`lib/igui.js`), dipilih lewat kamera naskah:
+  `{hp-story} [akun | teks tambahan... | #jepret]` story video (kilat tangkapan layar bila `#jepret`),
+  `{hp-menfess} [akun | jumlahSuka | user: komentar ...]` unggahan akun menfess (suka naik, komentar muncul bergiliran),
+  `{hp-profil} [akun | bio]` profil yang unggahannya hilang → "Belum Ada Postingan",
+  `{hp-hitam} [akun | teks | >teks diketik | #kirim]` story latar hitam tanpa stiker,
+  `{hp-video} [akun | >user: komentar diketik ^lanjutan | ~nama sedang mengetik]` unggahan video + komentar.
+  `{hp-notif}` dengan beberapa pesan = beberapa notifikasi bertumpuk.
+- Lokasi: `lorong10` (pengeras suara di dinding; kamera `{toa}` + gelombang suara), `tangga` (slot `bawah` = duduk memeluk
+  lutut di anak tangga terbawah, `tengah` = berdiri di anak tangga tengah, `atasDua` = duduk dua anak tangga di atasnya;
+  kamera `{tangga}`), `ruangBK` (Pak Eko di balik meja, siswa duduk di seberang; kamera `{mejaBK}` ke cetakan di meja,
+  `{bkSiswa}` wajah siswa dari sisi guru).
+- Kamar: pose `rebahHp` di slot `kasur` = berbaring memegang HP (cahaya layar), kamera `{rebah}`.
+- Kursi kosong di kelas: `dudukKanan=kosong` → tidak diisi figuran. Slot boleh punya pose bawaan (elemen ke-6).
+- Flag `(statis)` = kata kerja di baris itu tidak memicu aksi (mis. "menyodorkan HP-nya", "datang hanya untuk ...").
+- Pose baru: pelukLutut, dudukTangga, bela (tangan membela diri), saku (tangan di saku), sodorHp, rebahHp.

@@ -1,0 +1,22 @@
+# judul: JEJAK | DIGITAL
+# akhir: BERSAMBUNG... | Bagian 3: Ruang BK
+[lorong10] kiri=naura kanan=kharan
+NARATOR {lebar} (naura:sodorHp, naura=marah, kharan=cemas, statis): Di lorong yang sepi, Naura menyodorkan HP-nya,
+NARATOR {hp-menfess} [menfess.nyuatan | 300 | anon.ny: konser buat kucing doang 💀 | bimaa: suaranya fals wkwk | dw.put: malu2in sekolah | xx.ray: hapus aja akunnya, cringe]: isinya komentar-komentar di unggahan menfess, satu lebih kejam dari yang lain.
+NAURA (marah, naura:sodorHp): "Puas?"
+KHARAN (panik, kharan:bela): "Bukan aku yang nyebar! Aku kirim di grup doang!"
+[lorong10] kiri=naura kanan=kharan samping=justin
+NARATOR {lebar} (justin:saku, justin=serius, naura=marah, kharan=cemas): Justin, yang ikut menyusul, bicara pelan.
+JUSTIN (kecewa, justin:saku): "Tapi yang nulis kan kamu, Ran."
+NARATOR {cu:kharan} (kharan:hp, kharan=cemas, justin:saku): Kharan terdiam. Dia membuka grup dan menelusuri.
+NARATOR {hp-grup} [10 Gabut@07.12 | > Siapa yang nyebar ke luar?? | Sisil: aku terusin ke sepupuku, buat lucu-lucuan doang | Sisil: maaf 🙏]: Sisil mengaku meneruskannya ke sepupunya, buat lucu-lucuan.
+NARATOR {hp-grup} [10 Gabut@07.13 | Sisil: sepupuku terusin ke temennya | Sisil: terus ada yang kirim ke menfess | Justin: ...]: Sepupunya meneruskannya ke teman, lalu seseorang mengirimnya ke akun menfess.
+NARATOR {lebar} (kharan=bersalah, naura=marah, justin=kecewa, justin:saku): Satu tangkapan layar berpindah dari tangan ke tangan, dan tidak ada yang merasa bersalah.
+[lorong10] dinding=kharan
+NARATOR {mcu:kharan} (kharan:hp, kharan=cemas): Kharan membuka akun Nikita.
+NARATOR {hp-profil} [nikita.nyanyi | cover lagu dari kamar]: Semua video cover lagunya yang dia unggah hampir setahun sudah hilang.
+NARATOR {cu:kharan} (kharan:hp, kharan=sedih): Akunnya kosong.
+NARATOR {toa} (sfx=dengung@tiba): Tiba-tiba, pengeras suara sekolah berbunyi.
+NARATOR {toa}: "Kharan, kelas sepuluh.
+NARATOR {cu:kharan} (kharan:hp, kharan=kaget): Harap segera ke ruang BK."
+NARATOR {akhir}: Bersambung.

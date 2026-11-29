@@ -1,0 +1,24 @@
+# judul: RUANG | BK
+# akhir: BERSAMBUNG... | Bagian 4: Penonton Kedua
+[ruangBK] guru=eko siswaDuduk=kharan
+NARATOR {lebar} (eko:silang, eko=serius, kharan:tunduk, kharan=bersalah): Di ruang BK, Pak Eko duduk dengan tangan terlipat.
+NARATOR {mejaBK} (eko:silang, kharan:tunduk): Di mejanya ada cetakan tangkapan layar itu.
+NARATOR {bkSiswa} (kharan:tunduk, kharan=cemas, eko:silang): Kharan menunggu dimarahi.
+NARATOR {cu:eko} (eko:silang, eko=serius, kharan:tunduk): Tapi Pak Eko hanya bertanya satu hal.
+EKO (tenang, eko:silang, kharan:tunduk): "Kamu mau minta maaf, atau mau menunggu sampai semua orang lupa?"
+NARATOR {bkSiswa} (kharan:tunduk, kharan=bersalah, eko:silang): Kharan tidak bisa menjawab.
+EKO (serius, eko:silang, kharan:tunduk): "Nikita tidak masuk dua hari.
+EKO (serius, eko:silang, kharan:tunduk): Ibunya menelepon.
+EKO (sedih, eko:silang, kharan:tunduk): Katanya, dia tidak mau keluar kamar."
+[tangga] lorong=kharan
+NARATOR {lebar} (kharan=sedih, statis): Pulang sekolah, Kharan tidak langsung ke parkiran.
+NARATOR {lebar} (kharan=sedih): Dia berjalan tanpa arah sampai ke tangga belakang.
+[tangga] bawah=nikita
+NARATOR {tangga} (nikita=sedih, statis): Di anak tangga paling bawah, Nikita duduk sendirian sambil memeluk lututnya.
+NARATOR {cu:nikita} (nikita=sedih, statis): Ternyata dia datang hanya untuk mengambil buku.
+[tangga] bawah=nikita tengah=kharan
+NARATOR {tangga} (kharan=kaget, nikita=sedih, statis): Kharan berhenti.
+NARATOR {cu:kharan} (kharan=cemas): Mulutnya kering.
+NARATOR {cu:nikita} (nikita=netral): Nikita mengangkat kepala, menatapnya, lalu bicara dengan suara datar.
+NIKITA (datar): "Aku sudah bilang ke Mama, aku mau pindah sekolah."
+NARATOR {akhir}: Bersambung.

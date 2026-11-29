@@ -1,0 +1,25 @@
+# judul: SATU TANGKAPAN | LAYAR
+# akhir: BERSAMBUNG... | Bagian 2: Jejak Digital
+[kamar] kasur=kharan
+NARATOR {rebah} (kharan:rebahHp, kharan=senyum, sfx=ding@ramai): Jam sepuluh malam, grup kelas 10 Gabut sedang ramai.
+NARATOR {hp-story} (sfx=jepret@tangkapan) [nikita.nyanyi | #jepret]: Kharan mengirim tangkapan layar story Instagram Nikita.
+NARATOR {hp-story} [nikita.nyanyi]: Di video itu, Nikita menyanyi sambil memetik ukulele di kamarnya.
+NARATOR {rebah} (kharan:rebahHp, kharan=senang): Kharan menambahkan tulisan.
+NARATOR {hp-story} [nikita.nyanyi | Haha, konser tunggal.]: "Haha, konser tunggal.
+NARATOR {hp-story} [nikita.nyanyi | Haha, konser tunggal. | Penonton: kucingnya doang.]: Penonton: kucingnya doang."
+NARATOR {hp-grup} (sfx=ding@meledak) [10 Gabut@22.01 | > 📷 Foto: Haha, konser tunggal. Penonton: kucingnya doang. | Raka: WKWKWKWK | Tio: 😂😂😂]: Grup langsung meledak.
+NARATOR {hp-grup} (sfx=ding@stiker+ding@bertumpuk) [10 Gabut@22.01 | Raka: WKWKWKWK | Tio: 😂😂😂 | Putri: 💀💀💀 | Bima: wkwkwk | Dewi: «stiker tertawa»]: Stiker tertawa, emoji tengkorak, dan balasan wkwkwk bertumpuk.
+NARATOR {hp-grup} (sfx=ding@stiker) [10 Gabut@22.02 | Putri: 💀💀💀 | Bima: wkwkwk | Justin: «stiker tertawa» 🤣🤣]: Justin ikut mengirim stiker.
+NARATOR {hp-grup} (sfx=ding@membalas) [10 Gabut@22.02 | Justin: «stiker tertawa» 🤣🤣 | Sisil: jahat banget, tapi lucu 😂]: Sisil membalas, "Jahat banget, tapi lucu."
+NARATOR {rebah} (kharan:rebahHp, kharan=senang, sfx=tawa@tertawa): Kharan tertawa sendiri di kasurnya.
+NARATOR {rebah} (kharan:rebahHp, kharan=senyum): Toh cuma grup kecil, isinya teman dekat.
+[kelas] dudukKiri=kharan dudukKanan=kosong
+NARATOR {hp-notif} (sfx=getar@paginya+getar@bergetar+getar@henti) [menfess.nyuatan | menandai kamu di sebuah postingan | 120 orang menyukai postingan | 58 komentar baru]: Paginya, HP Kharan bergetar terus tanpa henti.
+NARATOR {hp-menfess} (sfx=getar@lengkap) [menfess.nyuatan | 300 | raka_x: wkwk kasian kucingnya | anon.ny: konser buat kucing doang 💀]: Tangkapan layar itu, lengkap dengan tulisannya,
+NARATOR {hp-menfess} [menfess.nyuatan | 300 | raka_x: wkwk kasian kucingnya | anon.ny: konser buat kucing doang 💀 | bimaa: suaranya fals wkwk]: sudah diunggah akun menfess sekolah.
+NARATOR {hp-menfess} (sfx=getar@ratus) [menfess.nyuatan | 300 | anon.ny: konser buat kucing doang 💀 | bimaa: suaranya fals wkwk | dw.put: malu2in sekolah | xx.ray: hapus aja akunnya]: Tiga ratus suka, ratusan komentar.
+NARATOR {mcu:kharan} (kharan=cemas, kharan:tengok): Di kelas, kursi Nikita kosong.
+[kelas] dudukKiri=kharan dudukKanan=kosong depanMejaKiri=naura
+NARATOR {dua} (naura=marah, naura:tanganMeja, kharan=kaget, statis): Lalu, Naura berdiri di depan meja Kharan, wajahnya dingin.
+NAURA (marah, naura:tanganMeja): "Kharan, ikut aku. Sekarang."
+NARATOR {akhir}: Bersambung.

@@ -303,6 +303,16 @@ export const SETS = {
     const board = signBoard(o.signText || 'XII IPA 2'); board.position.set(0.9, 0, 0); pivot.add(board);
     for (const x of [-0.8, 0.8]) { const ch = box(0.025, 1.0, 0.025, '#444', [x + 0.9, 0.6, 0]); ch.userData.chain = x; pivot.add(ch); }
     scene.add(sign);
+    // pengeras suara (toa) di dinding kanan + gelombang suara (tampil hanya di shot 'toa')
+    const toa = new THREE.Group(); toa.position.set(7.55, 4.25, -3.0);
+    toa.add(box(0.3, 0.12, 0.12, '#666', [0.12, 0, 0]));
+    const horn = mesh(new THREE.CylinderGeometry(0.34, 0.09, 0.55, 18, 1, true), toon('#e8e8e8', { side: THREE.DoubleSide })); horn.rotation.z = Math.PI / 2 + 0.35; horn.position.set(-0.22, -0.08, 0); toa.add(horn);
+    const back = mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.16, 12), toon('#555')); back.rotation.z = Math.PI / 2 - 0.35; back.position.set(0.06, 0.02, 0); toa.add(back);
+    scene.add(toa);
+    const gel = new THREE.Group(); gel.name = 'gelombangToa'; gel.visible = false; gel.position.set(7.0, 4.0, -3.0); gel.rotation.set(0, Math.PI / 2, 0.35);
+    for (let i = 0; i < 3; i++) gel.add(new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.025, 6, 32), new THREE.MeshBasicMaterial({ color: '#fff7c2', transparent: true, opacity: 0.6, depthWrite: false })));
+    scene.add(gel);
+    if (o.buku) for (let i = 0; i < 4; i++) scene.add(box(0.42 - i * 0.03, 0.07, 0.3, ['#c0392b', '#2980b9', '#27ae60', '#f1c40f'][i], [-3.55, 0.34 + i * 0.07, -1.5], { rot: [0, i * 0.15, 0] }));
     return { sign, pivot, board };
   },
   belakangKantin(scene) {
@@ -367,7 +377,7 @@ export const SETS = {
     }
     return { desks };
   },
-  ruangGuru(scene) {
+  ruangGuru(scene, o = {}) {
     scene.userData.clear = 0x222222;
     room(scene, { w: 12, d: 11, h: 4.6, wall: '#e6ecdf', floorMat: toon('#fff', { map: tiles('#d9d4c8', '#bdb6a6', 6) }), trim: '#6a8caf' });
     lights(scene, { sky: '#f6fbff', ground: '#8d8f8a', hemi: 1.6, sunI: 1.4, sunPos: [5, 9, 6] });
@@ -383,6 +393,16 @@ export const SETS = {
     scene.add(box(1.6, 1.0, 0.05, '#fdfdfd', [-5.95, 2.6, -2], { rot: [0, Math.PI / 2, 0] }));
     const pt = plant(); pt.position.set(-5, 0, -4.5); scene.add(pt);
     const pg = door('#7a5236'); pg.position.set(5.94, 0, 1.5); pg.rotation.y = -Math.PI / 2; scene.add(pg);
+    if (o.bk) { // ruang BK: papan nama, kursi siswa, cetakan tangkapan layar di meja
+      const cv = document.createElement('canvas'); cv.width = 512; cv.height = 128; const x = cv.getContext('2d'); x.fillStyle = '#2f5d8a'; x.fillRect(0, 0, 512, 128); x.fillStyle = '#fff'; x.font = '900 64px Nunito, sans-serif'; x.textAlign = 'center'; x.fillText('RUANG BK', 256, 88);
+      const pl = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.4), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cv) })); pl.position.set(1.2, 3.7, -5.42); scene.add(pl);
+      const cs = chair('#5a6a7a'); cs.position.set(0, 0, 0.1); cs.rotation.y = Math.PI; scene.add(cs);
+      const kv = document.createElement('canvas'); kv.width = 256; kv.height = 360; const k = kv.getContext('2d'); k.fillStyle = '#fafafa'; k.fillRect(0, 0, 256, 360);
+      k.fillStyle = '#5b2c83'; k.fillRect(14, 14, 228, 26); k.fillStyle = '#c9a27a'; k.fillRect(30, 52, 196, 210); k.fillStyle = '#e06666'; k.fillRect(90, 150, 80, 112); k.fillStyle = '#d8a06c'; k.beginPath(); k.arc(130, 125, 34, 0, Math.PI * 2); k.fill(); k.fillStyle = '#5a3a22'; k.fillRect(96, 88, 68, 26);
+      k.fillStyle = '#fff'; k.fillRect(50, 215, 156, 24); k.fillStyle = '#111'; k.font = '800 15px Nunito, sans-serif'; k.textAlign = 'center'; k.fillText('konser tunggal', 128, 232);
+      k.fillStyle = '#999'; for (let i = 0; i < 4; i++) k.fillRect(24, 280 + i * 18, 150 + (i % 2) * 50, 8);
+      const kertas = new THREE.Mesh(new THREE.PlaneGeometry(0.42, 0.59), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(kv) })); kertas.rotation.set(-Math.PI / 2, 0, Math.PI); kertas.position.set(0, 1.0, -1.05); scene.add(kertas);
+    }
     return { mejaY: 1.0 };
   },
   toko(scene) { // toko kelontong sore

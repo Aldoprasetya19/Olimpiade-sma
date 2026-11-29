@@ -1,0 +1,31 @@
+# judul: PENONTON | KEDUA
+# akhir: SELESAI | Satu Tangkapan Layar
+[tangga] bawah=nikita tengah=kharan
+KHARAN (panik): "Jangan!"
+[tangga] bawah=nikita atasDua=kharan
+NARATOR {tangga} (kharan=bersalah, nikita=sedih, statis): Kharan duduk dua anak tangga di atasnya.
+KHARAN (menyesal): "Nik, aku minta maaf."
+NIKITA (datar): "Kenapa nggak lewat chat aja?
+NIKITA (datar): Lebih gampang, kan?"
+KHARAN (serius): "Karena yang lewat chat itu yang bikin semua ini."
+NARATOR {cu:nikita} (nikita=sedih, nikita:tunduk): Nikita diam lama.
+NIKITA (sedih): "Aku nyanyi di kamar karena di situ aku nggak takut.
+NIKITA (nangis): Sekarang, di situ pun aku malu."
+NARATOR {cu:kharan} (kharan=bersalah): Kalimat itu menghantam Kharan lebih keras dari apa pun.
+[kamar] pinggirKasur=kharan
+NARATOR {hp} (kharan:hp) [menfess.nyuatan@21.10 | > Min, tolong hapus postingan soal Nikita. | > Itu salahku. Dia nggak pantas digituin. | # Postingan telah dihapus]: Malam itu, dia mengirim pesan ke admin menfess sampai unggahan itu dihapus.
+NARATOR {mcu:kharan} (kharan:hp, kharan=serius): Lalu, dia membuat story di akunnya sendiri.
+NARATOR {hp-hitam} [kharan]: Tanpa bercanda dan tanpa stiker.
+NARATOR {hp-hitam} [kharan | >Aku yang bikin tangkapan layar soal Nikita.]: "Aku yang bikin tangkapan layar soal Nikita.
+NARATOR {hp-hitam} [kharan | Aku yang bikin tangkapan layar soal Nikita. | >Itu jahat.]: Itu jahat.
+NARATOR {hp-hitam} [kharan | Aku yang bikin tangkapan layar soal Nikita. | Itu jahat. | Aku minta maaf. | #kirim]: Aku minta maaf."
+[kamar] kasur=kharan
+NARATOR {hp-notif} (sfx=ding@mengunggah) [nikita.nyanyi | membagikan video baru]: Seminggu kemudian, akun Nikita yang kosong tiba-tiba mengunggah satu video.
+NARATOR {hp-video} [nikita.nyanyi]: Dia menyanyi di kamar dengan ukulele yang sama.
+NARATOR {rebah} (kharan:rebahHp, kharan=cemas): Kharan menulis komentar dengan jari gemetar.
+NARATOR {hp-video} [nikita.nyanyi | >kharan: Penonton kedua, setelah kucingnya.]: "Penonton kedua, setelah kucingnya.
+NARATOR {hp-video} [nikita.nyanyi | >kharan: Penonton kedua, setelah kucingnya. ^Bagus banget, Nik!]: Bagus banget, Nik!"
+NARATOR {rebah} (kharan:rebahHp, kharan=cemas): Satu menit berlalu.
+NARATOR {hp-video} [nikita.nyanyi | kharan: Penonton kedua, setelah kucingnya. Bagus banget, Nik! | ~nikita sedang mengetik]: Lalu, di bawah komentarnya muncul tulisan kecil.
+NARATOR {rebah} (kharan:rebahHp, kharan=lega): Nikita sedang mengetik...
+NARATOR {akhir}: Selesai.

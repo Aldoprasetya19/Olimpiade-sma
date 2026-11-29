@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narasi,Oswald,74,&H00FFFFFF,&H00FFFFFF,&H402A1E1E,&H90000000,-1,0,0,0,100,100,0,0,1,2,4,5,10,10,10,1
+Style: Chip,Oswald,28,&H002A1E1E,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,3,0,3,4,0,5,10,10,10,1
+Style: Judul,Oswald,112,&H00FFFFFF,&H00FFFFFF,&H302A1E1E,&H90000000,-1,0,0,0,100,100,1,0,1,2,3,5,10,10,10,1
+Style: Logo,Oswald,32,&H00FFFFFF,&H00FFFFFF,&H80000000,&H00000000,-1,0,0,0,100,100,2,0,1,1,0,7,10,10,10,1
+Style: Handle,Oswald,34,&H60FFFFFF,&H60FFFFFF,&HA0000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,10,10,10,1
+Style: Bersambung,Oswald,96,&H004AD8FF,&H00FFFFFF,&H60000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,2,5,10,10,10,1
+Style: SubJudul,Oswald,44,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,5,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.70,0:00:01.48,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}JAM SEPULUH MALAM,
+Dialogue: 2,0:00:01.48,0:00:02.16,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GRUP KELAS 10
+Dialogue: 2,0:00:02.16,0:00:04.01,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GABUT SEDANG RAMAI.
+Dialogue: 2,0:00:04.06,0:00:04.62,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KHARAN MENGIRIM
+Dialogue: 2,0:00:04.62,0:00:05.44,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TANGKAPAN LAYAR
+Dialogue: 2,0:00:05.44,0:00:06.26,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}STORY INSTAGRAM
+Dialogue: 2,0:00:06.26,0:00:06.87,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NIKITA.
+Dialogue: 2,0:00:07.26,0:00:08.48,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DI VIDEO ITU,
+Dialogue: 2,0:00:08.48,0:00:09.28,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NIKITA MENYANYI
+Dialogue: 2,0:00:09.28,0:00:10.10,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SAMBIL MEMETIK
+Dialogue: 2,0:00:10.10,0:00:11.47,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}UKULELE DI KAMARNYA.
+Dialogue: 2,0:00:11.72,0:00:12.68,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KHARAN MENAMBAHKAN
+Dialogue: 2,0:00:12.68,0:00:13.57,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TULISAN.
+Dialogue: 2,0:00:13.92,0:00:14.46,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"HAHA,
+Dialogue: 2,0:00:14.46,0:00:15.73,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KONSER TUNGGAL.
+Dialogue: 2,0:00:15.86,0:00:17.26,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PENONTON: KUCINGNYA
+Dialogue: 2,0:00:17.26,0:00:17.97,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DOANG."
+Dialogue: 2,0:00:18.38,0:00:19.28,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GRUP LANGSUNG
+Dialogue: 2,0:00:19.28,0:00:20.45,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MELEDAK.
+Dialogue: 2,0:00:20.52,0:00:21.80,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}STIKER TERTAWA,
+Dialogue: 2,0:00:21.80,0:00:22.66,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}EMOJI TENGKORAK,
+Dialogue: 2,0:00:22.66,0:00:24.82,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DAN BALASAN WKWKWK
+Dialogue: 2,0:00:24.82,0:00:25.91,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BERTUMPUK.
+Dialogue: 2,0:00:26.32,0:00:27.24,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}JUSTIN IKUT MENGIRIM
+Dialogue: 2,0:00:27.24,0:00:27.96,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}STIKER.
+Dialogue: 2,0:00:27.96,0:00:29.38,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SISIL MEMBALAS,
+Dialogue: 2,0:00:29.38,0:00:30.48,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"JAHAT BANGET,
+Dialogue: 2,0:00:30.48,0:00:31.69,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TAPI LUCU."
+Dialogue: 2,0:00:31.75,0:00:32.38,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KHARAN TERTAWA
+Dialogue: 2,0:00:32.38,0:00:34.11,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SENDIRI DI KASURNYA.
+Dialogue: 2,0:00:34.12,0:00:34.68,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TOH CUMA GRUP
+Dialogue: 2,0:00:34.68,0:00:35.62,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KECIL,
+Dialogue: 2,0:00:35.62,0:00:36.71,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ISINYA TEMAN DEKAT.
+Dialogue: 2,0:00:37.60,0:00:38.49,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PAGINYA,
+Dialogue: 2,0:00:38.49,0:00:39.82,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HP KHARAN BERGETAR
+Dialogue: 2,0:00:39.82,0:00:41.15,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TERUS TANPA HENTI.
+Dialogue: 2,0:00:41.50,0:00:42.92,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TANGKAPAN LAYAR ITU,
+Dialogue: 2,0:00:42.92,0:00:43.58,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LENGKAP DENGAN
+Dialogue: 2,0:00:43.58,0:00:44.39,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TULISANNYA,
+Dialogue: 2,0:00:44.56,0:00:45.84,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SUDAH DIUNGGAH AKUN
+Dialogue: 2,0:00:45.84,0:00:46.99,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENFESS SEKOLAH.
+Dialogue: 2,0:00:47.11,0:00:48.70,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TIGA RATUS SUKA,
+Dialogue: 2,0:00:48.70,0:00:49.89,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}RATUSAN KOMENTAR.
+Dialogue: 2,0:00:50.34,0:00:51.28,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DI KELAS,
+Dialogue: 2,0:00:51.28,0:00:52.55,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KURSI NIKITA KOSONG.
+Dialogue: 2,0:00:53.36,0:00:53.79,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LALU,
+Dialogue: 2,0:00:53.79,0:00:54.64,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NAURA BERDIRI DI
+Dialogue: 2,0:00:54.64,0:00:56.02,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DEPAN MEJA KHARAN,
+Dialogue: 2,0:00:56.02,0:00:57.03,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WAJAHNYA DINGIN.
+Dialogue: 2,0:00:57.53,0:00:58.18,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"KHARAN,
+Dialogue: 3,0:00:57.53,0:00:58.18,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}NAURA
+Dialogue: 2,0:00:58.18,0:00:59.18,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IKUT AKU.
+Dialogue: 3,0:00:58.18,0:00:59.18,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}NAURA
+Dialogue: 2,0:00:59.18,0:00:59.51,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SEKARANG."
+Dialogue: 3,0:00:59.18,0:00:59.51,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}NAURA
+Dialogue: 4,0:00:00.00,0:00:00.70,Judul,,0,0,0,,{\pos(360,422)}SATU TANGKAPAN
+Dialogue: 4,0:00:00.00,0:00:00.70,Judul,,0,0,0,,{\pos(360,506)\1c&H004AD8FF}LAYAR
+Dialogue: 6,0:00:59.56,0:01:02.86,Bersambung,,0,0,0,,{\pos(360,602)\fad(250,0)}BERSAMBUNG...
+Dialogue: 6,0:00:59.76,0:01:02.86,SubJudul,,0,0,0,,{\pos(360,682)\fad(250,0)}Bagian 2: Jejak Digital

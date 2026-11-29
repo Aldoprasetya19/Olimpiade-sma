@@ -165,3 +165,10 @@ Dipakai jika pengguna memberi **lagu + panduan bagian (timestamp)**, bukan VO ce
 - Kursi kosong di kelas: `dudukKanan=kosong` → tidak diisi figuran. Slot boleh punya pose bawaan (elemen ke-6).
 - Flag `(statis)` = kata kerja di baris itu tidak memicu aksi (mis. "menyodorkan HP-nya", "datang hanya untuk ...").
 - Pose baru: pelukLutut, dudukTangga, bela (tangan membela diri), saku (tangan di saku), sodorHp, rebahHp.
+
+## Teaser "Satu Tangkapan Layar" (tz3 + tz3k, landscape)
+- `produksi/teaser3/buat_teaser3.py --render`: lagu disunting jadi 90 dtk (`POTONG`), lirik .ass, SFX, lalu **layar terbelah**
+  22,2–32,3 dtk: kiri = bagian tengah tz3 (Nikita), kanan = bagian tengah tz3k (Kharan), digabung ffmpeg (crop 640 + overlay + garis).
+- Lokasi kamar Nikita: `kamarNikita` (lampu hangat, lampu tumblr, kucing tidur, ponsel `hpRekam` bersandar di tumpukan buku),
+  `kamarNikitaTutup` (tirai tertutup, ukulele di sudut), `kamarNikitaGelap` (lampu mati, tidur), `kamarNikitaBangun` (kucing bangun).
+- Pose `ukulele` (duduk memetik), kamera `{hpRekam}` (layar ponsel merekam), `{kucing}`. Props `ukulele()`, `kucing({ bangun })` di `sets.js`.

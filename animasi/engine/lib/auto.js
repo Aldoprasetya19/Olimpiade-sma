@@ -2,7 +2,7 @@
 // Dipakai oleh episode hasil tools/naskah_ke_episode.py. Lihat engine/README.md bagian "Jalur hemat".
 import * as THREE from 'three';
 import { CAST, santai, TOKOH } from './cast.js';
-import { SETS, phone, piala, kalengCat, helm, glass, gitar, mikrofon, pasangGitar, gitarListrik, stik, ampli, syal } from './sets.js';
+import { SETS, ukulele, phone, piala, kalengCat, helm, glass, gitar, mikrofon, pasangGitar, gitarListrik, stik, ampli, syal } from './sets.js';
 import { hud as HUD } from './core.js';
 import { POSES, combine, addPose, idle, mixPose, walkPose } from './char.js';
 import { ease, lerp, GRADES as GRADES_REF } from './core.js';
@@ -65,6 +65,10 @@ export const LOKASI = {
     slot: { kiri: [-0.15, 1.5, 1.15, false], kanan: [1.45, 1.5, -1.15, false], samping: [2.5, 1.15, -1.0, false], dinding: [1.0, -5.2, 0.15, false] }, lebarCam: { pos: [1.1, 2.4, 6.8], look: [1.1, 1.5, 1.2], fov: 46 } },
   tangga: { set: 'sekolahTangga', setOpts: { signText: 'X IPA 1', buku: true }, grade: 'sore', bounds: [-7.6, 7.6, -5.6, 5.6], lebarCam: { pos: [-1.6, 2.6, 2.6], look: [-4.6, 1.1, -2.6], fov: 46 },
     slot: { bawah: [-4.0, -1.45, 0, true, 0, 'pelukLutut'], tengah: [-5.0, -3.5, 0, false, 1.5], atasDua: [-5.05, -2.5, 0, true, 0.6, 'dudukTangga'], lorong: [-3.0, -0.2, -Math.PI / 2, false] } },
+  kamarNikita: { set: 'kamar', setOpts: { nikita: true }, grade: 'hangat', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { kasur: [2.4, -0.2, Math.PI, false], pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
+  kamarNikitaTutup: { set: 'kamar', setOpts: { nikita: true, tirai: true, ukuleleSudut: true, tanpaHp: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
+  kamarNikitaGelap: { set: 'kamar', setOpts: { nikita: true, gelap: true, tanpaHp: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { kasur: [2.4, -0.2, Math.PI, false], pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
+  kamarNikitaBangun: { set: 'kamar', setOpts: { nikita: true, kucingBangun: true }, grade: 'hangat', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
   ruangBK: { set: 'ruangGuru', setOpts: { bk: true }, grade: 'pagi', bounds: [-5.6, 5.6, -5.1, 5.1], lebarCam: { pos: [3.2, 2.9, 2.6], look: [0, 1.2, -1.3], fov: 50 },
     slot: { guru: [0, -2.6, 0, true], siswaDuduk: [0, 0.1, Math.PI, true] } },
   studio: { set: 'studio', grade: 'hangat', bounds: [-4.6, 4.6, -4.6, 4.6], center: [0, -1.0],
@@ -258,6 +262,7 @@ export function autoShot(d) {
         if (d.pose?.[name] === 'drum') for (const sd of [-1, 1]) { const st = stik(); c.handOf(sd).add(st); st.position.set(0, -0.1, 0.12); st.rotation.set(1.2, 0, 0); }
         if (/^(micDua|gemetar)$/.test(d.pose?.[name] || '')) { const mc = mikrofon(); c.handOf(-1).add(mc); mc.position.set(0.08, -0.05, 0.12); mc.rotation.set(0, 0, 0.5); }
         if (d.pose?.[name] === 'bawaGitar') { const gt = gitar(); c.handOf(-1).add(gt); gt.position.set(0.05, -0.55, 0.15); gt.rotation.set(0.1, 0, Math.PI); }
+        if (d.pose?.[name] === 'ukulele') { const u = pasangGitar(c, POSES.gitar, ukulele()); u.position.z += 0.13; u.position.y -= 0.04; }
         if (d.pose?.[name] === 'akustikBerdiri') pasangGitar(c, POSES.akustikBerdiri, gitar());
         if (d.pose?.[name] === 'sodorMic') { const mc = mikrofon(); c.handOf(-1).add(mc); mc.position.set(0.05, -0.12, 0.1); mc.rotation.set(1.3, 0, 0); }
         if (d.pose?.[name] === 'angkat') { const a = ampli(0.55, 0.5); a.position.set(0, 0.05, 0.62); c.torso.add(a); }
@@ -309,9 +314,11 @@ export function autoShot(d) {
       else if (kind === 'riding') { cam = { pos: [-1.5, 2.3, 7.5], look: [0.2, 1.3, 0], fov: 42 }; }
       else if (kind === 'laptop') cam = { pos: [0.55, 2.55, -1.25], look: [-1.45, 1.2, -3.4], fov: 30 };
       else if (kind === 'kedepan') cam = { pos: [4.6, 2.9, 1.8], look: [-0.6, 1.2, -2.4], fov: 56 };
-      else if (kind === 'rebah') { const h = heads[who] || { x: 2.4, z: -0.2 }; cam = { pos: [h.x - 2.1, 2.9, h.z - 0.7], look: [h.x, 0.9, h.z - 1.75], fov: 44 }; }
+      else if (kind === 'rebah') { const h = heads[who] || { x: 2.4, z: -0.2 }; cam = { pos: [h.x - 0.9, 2.85, h.z - 0.75], look: [h.x, 0.95, h.z - 1.95], fov: 40 }; }
       else if (kind === 'mejaBK') cam = { pos: [0.95, 2.15, -0.55], look: [0.05, 1.0, -1.1], fov: 32 };
       else if (kind === 'bkSiswa') cam = { pos: [1.15, 2.0, -2.05], look: [0, 1.45, 0.1], fov: 48 };
+      else if (kind === 'hpRekam') cam = { pos: [0.95, 1.1, -0.95], look: [0.2, 0.8, -1.25], fov: 30 };
+      else if (kind === 'kucing') cam = { pos: [0.1, 0.75, 0.7], look: [1.05, 0.15, -0.35], fov: 36 };
       else if (kind === 'toa') cam = { pos: [5.4, 2.7, -1.2], look: [7.5, 4.15, -3.0], fov: 42 };
       else if (kind === 'tangga') cam = { pos: [-1.6, 2.6, 2.6], look: [-4.6, 1.1, -2.6], fov: 46 };
       else if (kind === 'tidur') cam = { pos: [2.4, 3.6, 1.6], look: [2.4, 0.7, -1.6], fov: 46 };
@@ -331,6 +338,7 @@ export function autoShot(d) {
           if (ps0 === 'pinggang') p = combine(p, POSES.pinggang);
           const ANIM0 = ['gitar', 'akustikBerdiri', 'gitarBerdiri', 'bass', 'drum', 'keyboard', 'vokal'];
           if (ps0 === 'gitar') p = combine(POSES.gitar, { elR: -1.25 + Math.sin(t * (d.ceria ? 14 : 5)) * 0.18 });
+          if (ps0 === 'ukulele') p = combine(POSES.gitar, { elR: -1.25 + Math.sin(t * 6) * 0.15, headX: 0.32, headZ: Math.sin(t * 1.2) * 0.08 });
           if (ps0 === 'akustikBerdiri') p = combine(POSES.akustikBerdiri, { elR: -1.25 + Math.sin(t * (d.ceria ? 14 : 8)) * 0.15 });
           if (ps0 === 'gitarBerdiri' || ps0 === 'bass') p = combine(POSES.gitarBerdiri, { elR: -1.25 + Math.sin(t * (d.ceria ? 14 : 8)) * 0.15, headX: 0.2 + Math.sin(t * 4) * 0.05 });
           if (ps0 === 'drum') { const e = d.ceria ? 12 : 7; p = combine(POSES.drum, { shR: [-0.9 + Math.max(0, Math.sin(t * e)) * 0.45, 0, 0.35], shL: [-0.9 + Math.max(0, Math.sin(t * e + Math.PI)) * 0.45, 0, -0.35], headX: 0.15 + Math.sin(t * e) * 0.04 }); }
@@ -348,7 +356,7 @@ export function autoShot(d) {
           if (ps0 === 'teh') p = combine(p, POSES.minum, { elR: -1.6 - Math.max(0, Math.sin(t * 1.3)) * 0.5, headX: -Math.max(0, Math.sin(t * 1.3)) * 0.15 });
           if (ps0 === 'lepasHelm' && c.userData?.helm) { const kl2 = d.tl ? Math.max(0, Math.min(1, (t - d.tl[0]) / Math.max(0.5, d.tl[1] - d.tl[0]))) : k; const q = Math.max(0, Math.min(1, (kl2 - 0.2) / 0.6)); c.userData.helm.position.y = 0.42 + q * 0.9; c.userData.helm.visible = q < 0.98; p = combine(p, { shR: [-2.6 * Math.min(1, q * 2), 0, 0.3], elR: -0.6, shL: [-2.6 * Math.min(1, q * 2), 0, -0.3], elL: -0.6 }); }
           if (d.diam && ANIM0.includes(ps0)) p = combine(POSES[ps0 === 'bass' ? 'gitarBerdiri' : ps0], ps0 === 'drum' ? {} : {});
-          const ANIM_POSE = ['gitar', 'akustikBerdiri', 'gitarBerdiri', 'bass', 'drum', 'keyboard', 'vokal', 'micDua', 'gemetar', 'senter'];
+          const ANIM_POSE = ['ukulele', 'gitar', 'akustikBerdiri', 'gitarBerdiri', 'bass', 'drum', 'keyboard', 'vokal', 'micDua', 'gemetar', 'senter'];
           const extra = ANIM_POSE.includes(d.pose?.[name]) ? null : d.pose?.[name] === 'game' ? AKSI_POSE.game : /^(piala|cat)$/.test(d.pose?.[name]) ? POSES.bawa : d.pose?.[name] === 'telepon' ? { shR: [-0.35, 0, 0.55], elR: -2.5, headZ: -0.1 } : POSES[d.pose?.[name]]; if (extra) p = combine(p, extra);
           if (d.pose?.[name] === 'angguk') p = combine(p, { headX: lt < 1 ? Math.max(0, Math.sin(lt * 9)) * 0.3 : 0 });
           if (props[name]?.parent === c.handOf(-1) && props[name].visible !== false) p = combine(p, props[name].userData.kind === 'kertas' ? AKSI_POSE.baca : props[name].userData.kind === 'hp' ? POSES.hp : AKSI_POSE.bawa);

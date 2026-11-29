@@ -146,6 +146,27 @@ export function termos() { const g = new THREE.Group(); const c = mesh(new THREE
 export function gitar() { const g = new THREE.Group(); const b = mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.1, 20), toon('#7b3f1a')); b.rotation.x = Math.PI / 2; g.add(b);
   const b2 = mesh(new THREE.CylinderGeometry(0.21, 0.21, 0.1, 20), toon('#7b3f1a')); b2.rotation.x = Math.PI / 2; b2.position.y = 0.3; g.add(b2);
   const h = mesh(new THREE.CircleGeometry(0.08, 14), flat('#2b1a10')); h.position.set(0, 0.08, 0.051); g.add(h); g.add(box(0.07, 0.75, 0.05, '#3a2414', [0, 0.75, 0])); g.add(box(0.11, 0.18, 0.05, '#2a1a0e', [0, 1.2, 0])); return g; }
+export function ukulele() { const g = new THREE.Group(); const w = '#c98a4b';
+  const b = mesh(new THREE.CylinderGeometry(0.23, 0.23, 0.09, 20), toon(w)); b.rotation.x = Math.PI / 2; g.add(b);
+  const b2 = mesh(new THREE.CylinderGeometry(0.18, 0.18, 0.09, 20), toon(w)); b2.rotation.x = Math.PI / 2; b2.position.y = 0.25; g.add(b2);
+  const h = mesh(new THREE.CircleGeometry(0.065, 14), flat('#2b1a10')); h.position.set(0, 0.16, 0.046); g.add(h);
+  g.add(box(0.055, 0.62, 0.04, '#6b3d1e', [0, 0.62, 0])); g.add(box(0.09, 0.13, 0.04, '#3a2210', [0, 1.0, 0])); return g; }
+export function kucing(o = {}) { // kucing oranye: melingkar tidur, atau duduk (bangun)
+  const g = new THREE.Group(); g.name = 'kucing'; const war = '#e8913a';
+  const sp = (r, sx, sy, sz, x, y, z, c = war) => { const m = mesh(new THREE.SphereGeometry(r, 16, 12), toon(c)); m.scale.set(sx, sy, sz); m.position.set(x, y, z); g.add(m); return m; };
+  const telinga = (x, y, z, ry) => { const e = mesh(new THREE.ConeGeometry(0.045, 0.08, 4), toon(war)); e.position.set(x, y, z); e.rotation.y = ry; g.add(e); };
+  if (!o.bangun) {
+    const badan = sp(0.2, 1.3, 0.6, 1.0, 0, 0.12, 0); badan.name = 'badanKucing';
+    sp(0.1, 1, 0.9, 1, 0.2, 0.12, 0.13); telinga(0.17, 0.22, 0.13, 0); telinga(0.25, 0.21, 0.1, 0);
+    const ek = mesh(new THREE.TorusGeometry(0.2, 0.04, 8, 16, Math.PI * 0.9), toon(war)); ek.rotation.x = Math.PI / 2; ek.position.set(0, 0.06, 0); g.add(ek);
+    for (const dx of [-0.08, 0.02, 0.12]) g.add(box(0.03, 0.01, 0.12, '#c46f22', [dx, 0.24, -0.02], { cast: false }));
+  } else {
+    sp(0.16, 1, 1.25, 1.1, 0, 0.2, 0); sp(0.12, 1, 0.95, 1, 0, 0.45, 0.05); telinga(-0.065, 0.56, 0.05, 0); telinga(0.065, 0.56, 0.05, 0);
+    for (const dx of [-0.045, 0.045]) { const m = mesh(new THREE.SphereGeometry(0.02, 8, 6), flat('#2b1a10')); m.position.set(dx, 0.47, 0.16); g.add(m); }
+    const ek = box(0.05, 0.05, 0.3, war, [0.12, 0.04, -0.15], { rot: [0, 0.5, 0] }); g.add(ek);
+  }
+  return g;
+}
 // gitar dipasang mengikuti kedua tangan pose gitar: badan di tangan kanan (petik), leher menuju tangan kiri
 export function pasangGitar(c, pose = POSES.gitar, alat = null) {
   const g = alat || gitar(); c.torso.add(g); c.applyPose(pose); c.root.updateMatrixWorld(true);
@@ -503,6 +524,19 @@ export const SETS = {
     const win = windowPane(1.8, 1.4, '#1d2b4f'); win.position.set(-4.45, 2.3, -1); win.rotation.y = Math.PI / 2; scene.add(win);
     const moon = mesh(new THREE.SphereGeometry(0.15, 12, 8), flat('#f4f1c8')); moon.position.set(-4.43, 2.6, -1.3); scene.add(moon);
     const pr = door('#6b4430'); pr.position.set(4.44, 0, 1.8); pr.rotation.y = -Math.PI / 2; scene.add(pr);
+    if (o.nikita) { // kamar Nikita: lampu hangat, lampu tumblr, poster, kucing, ponsel bersandar di tumpukan buku
+      if (!o.gelap) { const hl = new THREE.PointLight('#ffcf8f', 2.6, 8, 1.2); hl.position.set(-0.6, 3.3, 0.6); scene.add(hl); }
+      for (let i = 0; i < 12; i++) { const m = mesh(new THREE.SphereGeometry(0.045, 8, 6), new THREE.MeshBasicMaterial({ color: o.gelap ? '#6b5a30' : (i % 2 ? '#ffe27a' : '#fff4c0') })); m.position.set(0.9 + i * 0.3, 2.75 - Math.sin(i / 11 * Math.PI) * 0.25, -3.9); scene.add(m); }
+      scene.add(box(0.9, 1.1, 0.03, noOutline(flat('#c06c84')), [-2.6, 2.5, -3.95])); scene.add(box(0.7, 0.9, 0.03, noOutline(flat('#9fc6e8')), [3.6, 2.4, -3.95]));
+      const rug = mesh(new THREE.CircleGeometry(1.1, 24), noOutline(toon('#d9a5b3'))); rug.rotation.x = -Math.PI / 2; rug.position.set(0.6, 0.012, -1.0); scene.add(rug);
+      if (o.tirai) scene.add(box(0.12, 2.0, 2.2, '#7a4a6a', [-4.35, 2.3, -1]));
+      if (o.ukuleleSudut) { const u = ukulele(); u.position.set(-3.75, 0.2, -3.55); u.rotation.set(-0.25, 0.6, 0.15); scene.add(u); }
+      if (!o.tanpaHp) {
+        for (let i = 0; i < 7; i++) scene.add(box(0.5 - (i % 3) * 0.04, 0.08, 0.36 - (i % 2) * 0.03, ['#c0392b', '#2980b9', '#27ae60', '#f1c40f', '#8e44ad', '#e67e22', '#16a085'][i], [0.25, 0.04 + i * 0.08, -1.25], { rot: [0, i * 0.12 - 0.3, 0] }));
+        const hp = phone(); hp.name = 'hpRekam'; hp.position.set(0.18, 0.56 + 0.24, -1.25); hp.rotation.set(0, Math.PI / 2, 0); hp.rotateX(-0.22); scene.add(hp);
+      }
+      const k = kucing({ bangun: o.kucingBangun }); k.position.set(o.kucingBangun ? 0.75 : 1.05, 0, o.kucingBangun ? -0.6 : -0.35); k.rotation.y = o.kucingBangun ? 1.3 : 0.4; scene.add(k);
+    }
     return {};
   },
   jalan(scene, o = {}) { // jalan aspal/tanah, pemandangan di grup 'gerak' (digeser untuk ilusi melaju)

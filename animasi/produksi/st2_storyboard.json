@@ -1,0 +1,325 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 58.0,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "NAURA": {
+   "warna": "#FFD84A"
+  },
+  "KHARAN": {
+   "warna": "#8FE3D8"
+  },
+  "JUSTIN": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 58.0,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.74,
+     "teks": "Di lorong yang"
+    },
+    {
+     "start": 0.74,
+     "end": 1.82,
+     "teks": "sepi,"
+    },
+    {
+     "start": 1.82,
+     "end": 3.31,
+     "teks": "Naura menyodorkan"
+    },
+    {
+     "start": 3.31,
+     "end": 3.71,
+     "teks": "HP-nya,"
+    },
+    {
+     "start": 3.98,
+     "end": 4.75,
+     "teks": "isinya"
+    },
+    {
+     "start": 4.75,
+     "end": 5.36,
+     "teks": "komentar-komentar di"
+    },
+    {
+     "start": 5.36,
+     "end": 7.06,
+     "teks": "unggahan menfess,"
+    },
+    {
+     "start": 7.06,
+     "end": 7.96,
+     "teks": "satu lebih kejam"
+    },
+    {
+     "start": 7.96,
+     "end": 9.01,
+     "teks": "dari yang lain."
+    },
+    {
+     "start": 9.16,
+     "end": 9.91,
+     "teks": "\"Puas?\"",
+     "siapa": "NAURA"
+    },
+    {
+     "start": 10.28,
+     "end": 11.0,
+     "teks": "\"Bukan aku yang",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 11.0,
+     "end": 11.8,
+     "teks": "nyebar!",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 11.8,
+     "end": 12.48,
+     "teks": "Aku kirim di",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 12.48,
+     "end": 13.61,
+     "teks": "grup doang!\"",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 13.99,
+     "end": 14.52,
+     "teks": "Justin,"
+    },
+    {
+     "start": 14.52,
+     "end": 15.98,
+     "teks": "yang ikut menyusul,"
+    },
+    {
+     "start": 15.98,
+     "end": 16.89,
+     "teks": "bicara pelan."
+    },
+    {
+     "start": 17.0,
+     "end": 18.08,
+     "teks": "\"Tapi yang nulis",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 18.08,
+     "end": 18.73,
+     "teks": "kan kamu,",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 18.73,
+     "end": 19.06,
+     "teks": "Ran.\"",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 19.06,
+     "end": 20.66,
+     "teks": "Kharan terdiam."
+    },
+    {
+     "start": 20.66,
+     "end": 21.66,
+     "teks": "Dia membuka grup"
+    },
+    {
+     "start": 21.66,
+     "end": 23.05,
+     "teks": "dan menelusuri."
+    },
+    {
+     "start": 23.36,
+     "end": 24.02,
+     "teks": "Sisil mengaku"
+    },
+    {
+     "start": 24.02,
+     "end": 24.88,
+     "teks": "meneruskannya ke"
+    },
+    {
+     "start": 24.88,
+     "end": 25.88,
+     "teks": "sepupunya,"
+    },
+    {
+     "start": 25.88,
+     "end": 26.8,
+     "teks": "buat lucu-lucuan."
+    },
+    {
+     "start": 26.8,
+     "end": 27.9,
+     "teks": "Sepupunya"
+    },
+    {
+     "start": 27.9,
+     "end": 28.7,
+     "teks": "meneruskannya ke"
+    },
+    {
+     "start": 28.7,
+     "end": 29.6,
+     "teks": "teman,"
+    },
+    {
+     "start": 29.6,
+     "end": 30.66,
+     "teks": "lalu seseorang"
+    },
+    {
+     "start": 30.66,
+     "end": 32.36,
+     "teks": "mengirimnya ke akun"
+    },
+    {
+     "start": 32.36,
+     "end": 32.76,
+     "teks": "menfess."
+    },
+    {
+     "start": 33.14,
+     "end": 34.16,
+     "teks": "Satu tangkapan layar"
+    },
+    {
+     "start": 34.16,
+     "end": 35.14,
+     "teks": "berpindah dari"
+    },
+    {
+     "start": 35.14,
+     "end": 36.44,
+     "teks": "tangan ke tangan,"
+    },
+    {
+     "start": 36.44,
+     "end": 37.42,
+     "teks": "dan tidak ada"
+    },
+    {
+     "start": 37.42,
+     "end": 37.86,
+     "teks": "yang merasa"
+    },
+    {
+     "start": 37.86,
+     "end": 38.67,
+     "teks": "bersalah."
+    },
+    {
+     "start": 39.18,
+     "end": 40.6,
+     "teks": "Kharan membuka akun"
+    },
+    {
+     "start": 40.6,
+     "end": 41.19,
+     "teks": "Nikita."
+    },
+    {
+     "start": 41.68,
+     "end": 42.64,
+     "teks": "Semua video cover"
+    },
+    {
+     "start": 42.64,
+     "end": 43.86,
+     "teks": "lagunya yang dia"
+    },
+    {
+     "start": 43.86,
+     "end": 44.76,
+     "teks": "unggah hampir"
+    },
+    {
+     "start": 44.76,
+     "end": 45.9,
+     "teks": "setahun sudah"
+    },
+    {
+     "start": 45.9,
+     "end": 46.73,
+     "teks": "hilang."
+    },
+    {
+     "start": 46.78,
+     "end": 47.99,
+     "teks": "Akunnya kosong."
+    },
+    {
+     "start": 48.37,
+     "end": 48.91,
+     "teks": "Tiba-tiba,"
+    },
+    {
+     "start": 48.91,
+     "end": 49.7,
+     "teks": "pengeras suara"
+    },
+    {
+     "start": 49.7,
+     "end": 50.83,
+     "teks": "sekolah berbunyi."
+    },
+    {
+     "start": 51.19,
+     "end": 51.7,
+     "teks": "\"Kharan,"
+    },
+    {
+     "start": 51.7,
+     "end": 52.83,
+     "teks": "kelas sepuluh."
+    },
+    {
+     "start": 52.9,
+     "end": 53.7,
+     "teks": "Harap segera ke"
+    },
+    {
+     "start": 53.7,
+     "end": 54.65,
+     "teks": "ruang BK.\""
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "JEJAK",
+  "baris2": "DIGITAL",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 54.7,
+  "end": 58.0,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 3: Ruang BK"
+ }
+}

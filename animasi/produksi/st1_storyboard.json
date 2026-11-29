@@ -1,0 +1,304 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 62.86,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "NAURA": {
+   "warna": "#FFD84A"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 62.86,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.48,
+     "teks": "Jam sepuluh malam,"
+    },
+    {
+     "start": 1.48,
+     "end": 2.16,
+     "teks": "grup kelas 10"
+    },
+    {
+     "start": 2.16,
+     "end": 4.01,
+     "teks": "Gabut sedang ramai."
+    },
+    {
+     "start": 4.06,
+     "end": 4.62,
+     "teks": "Kharan mengirim"
+    },
+    {
+     "start": 4.62,
+     "end": 5.44,
+     "teks": "tangkapan layar"
+    },
+    {
+     "start": 5.44,
+     "end": 6.26,
+     "teks": "story Instagram"
+    },
+    {
+     "start": 6.26,
+     "end": 6.87,
+     "teks": "Nikita."
+    },
+    {
+     "start": 7.26,
+     "end": 8.48,
+     "teks": "Di video itu,"
+    },
+    {
+     "start": 8.48,
+     "end": 9.28,
+     "teks": "Nikita menyanyi"
+    },
+    {
+     "start": 9.28,
+     "end": 10.1,
+     "teks": "sambil memetik"
+    },
+    {
+     "start": 10.1,
+     "end": 11.47,
+     "teks": "ukulele di kamarnya."
+    },
+    {
+     "start": 11.72,
+     "end": 12.68,
+     "teks": "Kharan menambahkan"
+    },
+    {
+     "start": 12.68,
+     "end": 13.57,
+     "teks": "tulisan."
+    },
+    {
+     "start": 13.92,
+     "end": 14.46,
+     "teks": "\"Haha,"
+    },
+    {
+     "start": 14.46,
+     "end": 15.73,
+     "teks": "konser tunggal."
+    },
+    {
+     "start": 15.86,
+     "end": 17.26,
+     "teks": "Penonton: kucingnya"
+    },
+    {
+     "start": 17.26,
+     "end": 17.97,
+     "teks": "doang.\""
+    },
+    {
+     "start": 18.38,
+     "end": 19.28,
+     "teks": "Grup langsung"
+    },
+    {
+     "start": 19.28,
+     "end": 20.45,
+     "teks": "meledak."
+    },
+    {
+     "start": 20.52,
+     "end": 21.8,
+     "teks": "Stiker tertawa,"
+    },
+    {
+     "start": 21.8,
+     "end": 22.66,
+     "teks": "emoji tengkorak,"
+    },
+    {
+     "start": 22.66,
+     "end": 24.82,
+     "teks": "dan balasan wkwkwk"
+    },
+    {
+     "start": 24.82,
+     "end": 25.91,
+     "teks": "bertumpuk."
+    },
+    {
+     "start": 26.32,
+     "end": 27.24,
+     "teks": "Justin ikut mengirim"
+    },
+    {
+     "start": 27.24,
+     "end": 27.96,
+     "teks": "stiker."
+    },
+    {
+     "start": 27.96,
+     "end": 29.38,
+     "teks": "Sisil membalas,"
+    },
+    {
+     "start": 29.38,
+     "end": 30.48,
+     "teks": "\"Jahat banget,"
+    },
+    {
+     "start": 30.48,
+     "end": 31.69,
+     "teks": "tapi lucu.\""
+    },
+    {
+     "start": 31.75,
+     "end": 32.38,
+     "teks": "Kharan tertawa"
+    },
+    {
+     "start": 32.38,
+     "end": 34.11,
+     "teks": "sendiri di kasurnya."
+    },
+    {
+     "start": 34.12,
+     "end": 34.68,
+     "teks": "Toh cuma grup"
+    },
+    {
+     "start": 34.68,
+     "end": 35.62,
+     "teks": "kecil,"
+    },
+    {
+     "start": 35.62,
+     "end": 36.71,
+     "teks": "isinya teman dekat."
+    },
+    {
+     "start": 37.6,
+     "end": 38.49,
+     "teks": "Paginya,"
+    },
+    {
+     "start": 38.49,
+     "end": 39.82,
+     "teks": "HP Kharan bergetar"
+    },
+    {
+     "start": 39.82,
+     "end": 41.15,
+     "teks": "terus tanpa henti."
+    },
+    {
+     "start": 41.5,
+     "end": 42.92,
+     "teks": "Tangkapan layar itu,"
+    },
+    {
+     "start": 42.92,
+     "end": 43.58,
+     "teks": "lengkap dengan"
+    },
+    {
+     "start": 43.58,
+     "end": 44.39,
+     "teks": "tulisannya,"
+    },
+    {
+     "start": 44.56,
+     "end": 45.84,
+     "teks": "sudah diunggah akun"
+    },
+    {
+     "start": 45.84,
+     "end": 46.99,
+     "teks": "menfess sekolah."
+    },
+    {
+     "start": 47.11,
+     "end": 48.7,
+     "teks": "Tiga ratus suka,"
+    },
+    {
+     "start": 48.7,
+     "end": 49.89,
+     "teks": "ratusan komentar."
+    },
+    {
+     "start": 50.34,
+     "end": 51.28,
+     "teks": "Di kelas,"
+    },
+    {
+     "start": 51.28,
+     "end": 52.55,
+     "teks": "kursi Nikita kosong."
+    },
+    {
+     "start": 53.36,
+     "end": 53.79,
+     "teks": "Lalu,"
+    },
+    {
+     "start": 53.79,
+     "end": 54.64,
+     "teks": "Naura berdiri di"
+    },
+    {
+     "start": 54.64,
+     "end": 56.02,
+     "teks": "depan meja Kharan,"
+    },
+    {
+     "start": 56.02,
+     "end": 57.03,
+     "teks": "wajahnya dingin."
+    },
+    {
+     "start": 57.53,
+     "end": 58.18,
+     "teks": "\"Kharan,",
+     "siapa": "NAURA"
+    },
+    {
+     "start": 58.18,
+     "end": 59.18,
+     "teks": "ikut aku.",
+     "siapa": "NAURA"
+    },
+    {
+     "start": 59.18,
+     "end": 59.51,
+     "teks": "Sekarang.\"",
+     "siapa": "NAURA"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "SATU TANGKAPAN",
+  "baris2": "LAYAR",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 59.56,
+  "end": 62.86,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 2: Jejak Digital"
+ }
+}

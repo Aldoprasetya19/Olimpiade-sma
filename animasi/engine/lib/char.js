@@ -351,6 +351,11 @@ export const POSES = {
   saku: { shR: [0.14, 0, 0.14], elR: -0.38, shL: [0.14, 0, -0.14], elL: -0.38, headX: 0.05 },
   sodorHp: { shR: [-1.45, 0, 0.05], elR: -0.45, headX: 0.05 },
   rebahHp: { shR: [-2.05, 0, 0.32], elR: -1.05, shL: [-2.05, 0, -0.32], elL: -1.05, headX: -0.12 },
+  // seri Salah Ucap di Depan Lab
+  roti: { shR: [-0.55, 0, 0.25], elR: -1.55 }, rotiMakan: { shR: [-0.75, 0, 0.32], elR: -2.25, headX: 0.02 }, botol: { shR: [-0.55, 0, 0.25], elR: -1.55 },
+  tutupMulut: { shR: [-0.85, 0, 0.35], elR: -2.35, headX: 0.12 }, dongak: { headX: -0.5, torsoX: -0.08 }, ketuk: { shR: [-1.35, 0, 0.2], elR: -1.5 },
+  angkatTangan: { shR: [-2.8, 0, 0.15], elR: -0.25 }, tawaTunduk: { torsoX: 0.4, headX: 0.35, shR: [-0.5, 0, 0.3], elR: -1.3, shL: [-0.5, 0, -0.3], elL: -1.3 },
+  condong: { torsoX: 0.22, headX: -0.05, shR: [-0.3, 0, 0.1], elR: -0.9, shL: [-0.3, 0, -0.1], elL: -0.9 },
   sandar: { torsoX: -0.06, headX: 0.32, shR: [-0.55, 0, 0.32], elR: -1.45 },
   bawa: { shR: [-0.45, 0, 0.2], elR: -1.3, shL: [-0.45, 0, -0.2], elL: -1.3 },
   kerja: { shR: [-2.6, 0, 0.1], elR: -0.5, shL: [-2.5, 0, -0.1], elL: -0.6, headX: -0.5 },

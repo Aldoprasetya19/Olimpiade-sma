@@ -1,0 +1,568 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 95.37,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "KHARAN": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "JUSTIN": {
+   "warna": "#C7A4FF"
+  },
+  "GELLY": {
+   "warna": "#FFB3C7"
+  },
+  "EKO": {
+   "warna": "#A8D8F8"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 95.37,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.02,
+     "teks": "Bel istirahat baru"
+    },
+    {
+     "start": 1.02,
+     "end": 2.34,
+     "teks": "berbunyi ketika"
+    },
+    {
+     "start": 2.34,
+     "end": 3.16,
+     "teks": "Kharan dan Justin"
+    },
+    {
+     "start": 3.16,
+     "end": 4.16,
+     "teks": "muncul di pintu"
+    },
+    {
+     "start": 4.16,
+     "end": 5.25,
+     "teks": "kelas sebelas."
+    },
+    {
+     "start": 5.35,
+     "end": 5.86,
+     "teks": "\"Do,",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 5.86,
+     "end": 6.36,
+     "teks": "Gelly.",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 6.36,
+     "end": 7.02,
+     "teks": "Ke kantor guru,",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 7.02,
+     "end": 7.57,
+     "teks": "yuk.\"",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 7.76,
+     "end": 8.64,
+     "teks": "Aldo menutup"
+    },
+    {
+     "start": 8.64,
+     "end": 9.65,
+     "teks": "bukunya."
+    },
+    {
+     "start": 9.68,
+     "end": 10.35,
+     "teks": "\"Ngapain?\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 10.56,
+     "end": 11.84,
+     "teks": "\"Cari Pak Eko.",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 11.84,
+     "end": 12.22,
+     "teks": "Ada yang mau",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 12.22,
+     "end": 12.95,
+     "teks": "ditanyain.\"",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 13.32,
+     "end": 14.56,
+     "teks": "Justin melirik ke"
+    },
+    {
+     "start": 14.56,
+     "end": 15.51,
+     "teks": "arah kantin."
+    },
+    {
+     "start": 15.7,
+     "end": 16.62,
+     "teks": "\"Sebentar aja,",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 16.62,
+     "end": 17.22,
+     "teks": "ya.",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 17.22,
+     "end": 18.45,
+     "teks": "Aku belum makan.\"",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 18.85,
+     "end": 19.8,
+     "teks": "Gelly langsung"
+    },
+    {
+     "start": 19.8,
+     "end": 20.73,
+     "teks": "berdiri."
+    },
+    {
+     "start": 21.05,
+     "end": 22.5,
+     "teks": "\"Tumben semangat.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 22.5,
+     "end": 23.34,
+     "teks": "\"Aku juga punya",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 23.34,
+     "end": 24.27,
+     "teks": "pertanyaan.\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 24.48,
+     "end": 25.5,
+     "teks": "Mereka menemukan Pak"
+    },
+    {
+     "start": 25.5,
+     "end": 26.72,
+     "teks": "Eko sedang merapikan"
+    },
+    {
+     "start": 26.72,
+     "end": 27.99,
+     "teks": "berkas di meja."
+    },
+    {
+     "start": 28.28,
+     "end": 29.56,
+     "teks": "Gelly mengetuk pintu"
+    },
+    {
+     "start": 29.56,
+     "end": 30.55,
+     "teks": "yang terbuka."
+    },
+    {
+     "start": 30.6,
+     "end": 30.96,
+     "teks": "\"Permisi,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 30.96,
+     "end": 31.56,
+     "teks": "Pak.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 31.56,
+     "end": 32.64,
+     "teks": "Lagi sibuk?\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 32.64,
+     "end": 33.37,
+     "teks": "\"Kenapa?\"",
+     "siapa": "EKO"
+    },
+    {
+     "start": 33.58,
+     "end": 34.22,
+     "teks": "\"Duduk di depan",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 34.22,
+     "end": 34.8,
+     "teks": "lab komputer,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 34.8,
+     "end": 35.04,
+     "teks": "yuk,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 35.04,
+     "end": 35.54,
+     "teks": "Pak.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 35.54,
+     "end": 36.53,
+     "teks": "Ngobrol sebentar.\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 36.72,
+     "end": 37.72,
+     "teks": "Pak Eko menatap"
+    },
+    {
+     "start": 37.72,
+     "end": 39.31,
+     "teks": "mereka bergantian."
+    },
+    {
+     "start": 39.44,
+     "end": 40.58,
+     "teks": "\"Kalian manggil guru",
+     "siapa": "EKO"
+    },
+    {
+     "start": 40.58,
+     "end": 41.18,
+     "teks": "buat diajak",
+     "siapa": "EKO"
+    },
+    {
+     "start": 41.18,
+     "end": 42.27,
+     "teks": "nongkrong?\"",
+     "siapa": "EKO"
+    },
+    {
+     "start": 42.34,
+     "end": 43.2,
+     "teks": "\"Sekalian belajar,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 43.2,
+     "end": 43.73,
+     "teks": "Pak.\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 44.08,
+     "end": 44.7,
+     "teks": "Beberapa menit"
+    },
+    {
+     "start": 44.7,
+     "end": 45.7,
+     "teks": "kemudian,"
+    },
+    {
+     "start": 45.7,
+     "end": 46.7,
+     "teks": "mereka sudah duduk"
+    },
+    {
+     "start": 46.7,
+     "end": 47.44,
+     "teks": "di bangku depan"
+    },
+    {
+     "start": 47.44,
+     "end": 47.79,
+     "teks": "lab."
+    },
+    {
+     "start": 48.12,
+     "end": 49.18,
+     "teks": "Pak Eko meletakkan"
+    },
+    {
+     "start": 49.18,
+     "end": 49.74,
+     "teks": "berkas di"
+    },
+    {
+     "start": 49.74,
+     "end": 50.6,
+     "teks": "sampingnya,"
+    },
+    {
+     "start": 50.6,
+     "end": 51.44,
+     "teks": "sementara Aldo"
+    },
+    {
+     "start": 51.44,
+     "end": 52.38,
+     "teks": "membuka bungkus"
+    },
+    {
+     "start": 52.38,
+     "end": 52.95,
+     "teks": "roti."
+    },
+    {
+     "start": 53.14,
+     "end": 54.0,
+     "teks": "\"Nah.",
+     "siapa": "EKO"
+    },
+    {
+     "start": 54.0,
+     "end": 54.83,
+     "teks": "Mau tanya apa?\"",
+     "siapa": "EKO"
+    },
+    {
+     "start": 55.09,
+     "end": 56.26,
+     "teks": "Gelly mencondongkan"
+    },
+    {
+     "start": 56.26,
+     "end": 57.5,
+     "teks": "badan dengan wajah"
+    },
+    {
+     "start": 57.5,
+     "end": 58.06,
+     "teks": "serius."
+    },
+    {
+     "start": 58.44,
+     "end": 58.96,
+     "teks": "\"Pak,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 58.96,
+     "end": 59.8,
+     "teks": "reproduksi pada",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 59.8,
+     "end": 60.78,
+     "teks": "anjing itu",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 60.78,
+     "end": 62.03,
+     "teks": "sebenarnya gimana?\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 62.2,
+     "end": 63.82,
+     "teks": "Tangan Aldo berhenti"
+    },
+    {
+     "start": 63.82,
+     "end": 64.84,
+     "teks": "di depan mulut."
+    },
+    {
+     "start": 65.34,
+     "end": 66.64,
+     "teks": "Kharan menoleh"
+    },
+    {
+     "start": 66.64,
+     "end": 67.29,
+     "teks": "pelan."
+    },
+    {
+     "start": 67.36,
+     "end": 68.77,
+     "teks": "\"Itu pertanyaanmu?\"",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 69.02,
+     "end": 69.88,
+     "teks": "\"Iya.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 69.88,
+     "end": 70.47,
+     "teks": "Kenapa?\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 71.0,
+     "end": 72.75,
+     "teks": "Justin menghela"
+    },
+    {
+     "start": 72.75,
+     "end": 73.15,
+     "teks": "napas."
+    },
+    {
+     "start": 73.34,
+     "end": 74.2,
+     "teks": "\"Kirain mau bahas",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 74.2,
+     "end": 75.27,
+     "teks": "tugas.\"",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 75.28,
+     "end": 76.64,
+     "teks": "Pak Eko membetulkan"
+    },
+    {
+     "start": 76.64,
+     "end": 77.85,
+     "teks": "posisi duduk."
+    },
+    {
+     "start": 77.88,
+     "end": 78.88,
+     "teks": "\"Ya sudah.",
+     "siapa": "EKO"
+    },
+    {
+     "start": 78.88,
+     "end": 79.79,
+     "teks": "Bapak jelaskan.\"",
+     "siapa": "EKO"
+    },
+    {
+     "start": 79.96,
+     "end": 80.88,
+     "teks": "Aldo kembali"
+    },
+    {
+     "start": 80.88,
+     "end": 81.93,
+     "teks": "menggigit rotinya."
+    },
+    {
+     "start": 82.17,
+     "end": 83.66,
+     "teks": "Ia kira obrolan"
+    },
+    {
+     "start": 83.66,
+     "end": 84.36,
+     "teks": "itu akan menjadi"
+    },
+    {
+     "start": 84.36,
+     "end": 85.24,
+     "teks": "pelajaran biologi"
+    },
+    {
+     "start": 85.24,
+     "end": 86.21,
+     "teks": "biasa."
+    },
+    {
+     "start": 86.38,
+     "end": 87.86,
+     "teks": "Sampai Gelly"
+    },
+    {
+     "start": 87.86,
+     "end": 88.6,
+     "teks": "mengangkat tangan"
+    },
+    {
+     "start": 88.6,
+     "end": 89.05,
+     "teks": "lagi."
+    },
+    {
+     "start": 89.2,
+     "end": 90.22,
+     "teks": "\"Kalau begitu,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 90.22,
+     "end": 90.64,
+     "teks": "saya punya",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 90.64,
+     "end": 91.74,
+     "teks": "pertanyaan sejarah,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 91.74,
+     "end": 92.04,
+     "teks": "Pak.\"",
+     "siapa": "GELLY"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "KATANYA",
+  "baris2": "SEBENTAR",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 92.07,
+  "end": 95.37,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 2: Pertanyaan Sejarah"
+ }
+}

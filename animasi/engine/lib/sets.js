@@ -151,6 +151,8 @@ export function ukulele() { const g = new THREE.Group(); const w = '#c98a4b';
   const b2 = mesh(new THREE.CylinderGeometry(0.18, 0.18, 0.09, 20), toon(w)); b2.rotation.x = Math.PI / 2; b2.position.y = 0.25; g.add(b2);
   const h = mesh(new THREE.CircleGeometry(0.065, 14), flat('#2b1a10')); h.position.set(0, 0.16, 0.046); g.add(h);
   g.add(box(0.055, 0.62, 0.04, '#6b3d1e', [0, 0.62, 0])); g.add(box(0.09, 0.13, 0.04, '#3a2210', [0, 1.0, 0])); return g; }
+export function roti() { const g = new THREE.Group(); g.add(box(0.16, 0.09, 0.11, '#d9a066', [0, 0, 0], { round: 0.03 })); g.add(box(0.17, 0.05, 0.12, '#f2f2f2', [0, -0.05, 0])); return g; }
+export function botol() { const g = new THREE.Group(); const b = mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.24, 12), toon('#cfe8f5')); g.add(b); const t = mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.04, 10), toon('#2d7dd2')); t.position.y = 0.14; g.add(t); return g; }
 export function kucing(o = {}) { // kucing oranye: melingkar tidur, atau duduk (bangun)
   const g = new THREE.Group(); g.name = 'kucing'; const war = '#e8913a';
   const sp = (r, sx, sy, sz, x, y, z, c = war) => { const m = mesh(new THREE.SphereGeometry(r, 16, 12), toon(c)); m.scale.set(sx, sy, sz); m.position.set(x, y, z); g.add(m); return m; };
@@ -335,6 +337,26 @@ export const SETS = {
     scene.add(gel);
     if (o.buku) for (let i = 0; i < 4; i++) scene.add(box(0.42 - i * 0.03, 0.07, 0.3, ['#c0392b', '#2980b9', '#27ae60', '#f1c40f'][i], [-3.55, 0.34 + i * 0.07, -1.5], { rot: [0, i * 0.15, 0] }));
     return { sign, pivot, board };
+  },
+  terasLab(scene) { // teras depan lab komputer: bangku kayu panjang, atap teras, halaman sekolah
+    scene.userData.clear = 0x222222;
+    sky(scene, '#a9d3ef', '#eef5f2');
+    const ground = mesh(new THREE.PlaneGeometry(40, 40), noOutline(toon('#fff', { map: tiles('#c9c2b2', '#ada695', 14) })), { cast: false }); ground.rotation.x = -Math.PI / 2; scene.add(ground);
+    lights(scene, { sky: '#eaf4ff', ground: '#8f8a80', hemi: 1.7, sun: '#fff3dd', sunI: 1.5, sunPos: [-6, 10, 7] });
+    scene.add(box(16, 4.4, 0.4, '#e8e2d0', [0, 2.2, -1.8], { cast: true })); scene.add(box(16, 0.9, 0.42, '#7a8f9c', [0, 0.45, -1.79]));
+    const dr = door('#5f6f7a'); dr.position.set(3.6, 0, -1.58); scene.add(dr);
+    for (const x of [-5.2, -2.6, 0.2]) { const w = windowPane(2.0, 1.3, '#bfe0f0'); w.position.set(x, 2.3, -1.58); scene.add(w); }
+    const pl = textPlane(2.6, 0.5, (c, w, h) => { c.fillStyle = '#2f5d8a'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.font = `900 ${h * 0.6}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('LAB KOMPUTER', w / 2, h / 2 + 2); });
+    pl.position.set(3.6, 3.5, -1.57); scene.add(pl);
+    scene.add(box(16.4, 0.18, 3.4, '#b5543c', [0, 4.1, -0.2])); for (const x of [-7.4, -2.6, 2.4, 7.4]) scene.add(box(0.22, 4.0, 0.22, '#d9d2bf', [x, 2.0, 1.3]));
+    scene.add(box(16, 0.12, 3.1, '#d6cfbd', [0, 0.06, -0.25], { cast: false }));
+    // bangku kayu panjang (dudukan ±0,47)
+    scene.add(box(5.8, 0.08, 0.48, '#8b5a3c', [0, 0.47, -0.62], { round: 0.02 })); scene.add(box(5.8, 0.42, 0.06, '#7a4e33', [0, 0.85, -0.9], { rot: [-0.12, 0, 0] }));
+    for (const x of [-2.7, 0, 2.7]) for (const z of [-0.8, -0.45]) scene.add(box(0.07, 0.47, 0.07, '#5a3a24', [x, 0.235, z]));
+    for (let i = 0; i < 4; i++) scene.add(box(0.34, 0.05, 0.26, ['#f2f2f2', '#f7e08a', '#a8d0f0', '#f2f2f2'][i], [1.6, 0.53 + i * 0.05, -0.68], { rot: [0, i * 0.1, 0] })); // tumpukan berkas
+    for (let i = 0; i < 6; i++) { const t = tree(3.2 + (i % 3) * 0.6); t.position.set(-9 + i * 3.6, 0, 8 + (i % 2) * 2.5); scene.add(t); }
+    scene.add(box(5, 2.6, 3, '#e6d3b3', [-6, 1.3, 13])); scene.add(box(5.4, 0.2, 3.4, '#a14b3a', [-6, 2.7, 13])); // kantin di kejauhan
+    return {};
   },
   belakangKantin(scene) {
     scene.userData.clear = 0x222222;

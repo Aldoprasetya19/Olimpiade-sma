@@ -9,8 +9,8 @@ ALDO (bingung, aldo:bukuTutup): "Ngapain?"
 KHARAN (santai, aldo:bukuTutup): "Cari Pak Eko. Ada yang mau ditanyain."
 NARATOR {cu:justin} (justin=cemas, aldo:bukuTutup): Justin melirik ke arah kantin.
 JUSTIN (cemas, aldo:bukuTutup): "Sebentar aja, ya. Aku belum makan."
-[kelas] dudukKiri=aldo lorong=gelly ambang1=kharan ambang2=justin
-NARATOR {cu:gelly} (gelly=senang, aldo:bukuTutup, sfx=kursi@berdiri): Gelly langsung berdiri.
+NARATOR {mcu:gelly} (gelly=senang, gelly:duduk>berdiri, aldo:bukuTutup, sfx=kursi@berdiri): Gelly langsung berdiri.
+[kelas] dudukKiri=aldo berdiriKanan=gelly ambang1=kharan ambang2=justin
 ALDO (curiga, aldo:bukuTutup): "Tumben semangat."
 GELLY (serius, aldo:bukuTutup): "Aku juga punya pertanyaan."
 [ruangGuru] guru=eko siswa1=gelly siswa2=aldo siswa3=kharan siswa4=justin
@@ -35,9 +35,9 @@ NARATOR {cu:aldo} (aldo:rotiMakan, aldo=kaget): Tangan Aldo berhenti di depan mu
 NARATOR {cu:kharan} (kharan=kaget, aldo:rotiMakan): Kharan menoleh pelan.
 KHARAN (curiga, aldo:rotiMakan): "Itu pertanyaanmu?"
 GELLY (netral, aldo:roti): "Iya. Kenapa?"
-NARATOR {cu:justin} (justin=kecewa, sfx=hela@menghela, aldo:roti): Justin menghela napas.
+NARATOR {cu:justin} (justin=kecewa, justin:hela, sfx=hela@menghela, aldo:roti): Justin menghela napas.
 JUSTIN (kecewa, aldo:roti): "Kirain mau bahas tugas."
-NARATOR {cu:eko} (eko=senyum, aldo:roti): Pak Eko membetulkan posisi duduk.
+NARATOR {cu:eko} (eko=senyum, eko:hela>tegak, aldo:roti): Pak Eko membetulkan posisi duduk.
 EKO (senyum, aldo:roti): "Ya sudah. Bapak jelaskan."
 NARATOR {mcu:aldo} (aldo:rotiMakan, aldo=senyum): Aldo kembali menggigit rotinya.
 NARATOR {lebar} (aldo=senyum, gelly=fokus, aldo:roti): Ia kira obrolan itu akan menjadi pelajaran biologi biasa.

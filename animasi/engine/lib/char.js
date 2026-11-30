@@ -352,7 +352,9 @@ export const POSES = {
   sodorHp: { shR: [-1.45, 0, 0.05], elR: -0.45, headX: 0.05 },
   rebahHp: { shR: [-2.05, 0, 0.32], elR: -1.05, shL: [-2.05, 0, -0.32], elL: -1.05, headX: -0.12 },
   // seri Salah Ucap di Depan Lab
-  roti: { shR: [-0.7, 0, 0.3], elR: -1.45 }, bukaRoti: { shR: [-0.95, 0, 0.35], elR: -1.5, shL: [-0.95, 0, -0.35], elL: -1.5, headX: 0.32 },
+  roti: { shR: [-0.7, 0, 0.3], elR: -1.45 }, taruhRoti: { shR: [-0.25, 0, 0.2], elR: -0.9, headX: 0.25 }, botolMinum: { shR: [-0.9, 0, 0.3], elR: -2.4, headX: -0.25 }, botolTurun: { shR: [-0.35, 0, 0.2], elR: -1.1, headX: 0.05 },
+  jam: { shL: [-1.0, 0, -0.45], elL: -1.6, shR: [-0.7, 0, 0.4], elR: -1.2, headX: 0.5, headY: 0.25 }, tegak: { headX: -0.05, torsoX: -0.06 }, hela: { torsoX: 0.12, headX: 0.2, shR: [0.05, 0, 0.1], shL: [0.05, 0, -0.1] },
+  tanganKeLaptop: { shR: [-0.95, 0, 0.15], elR: -0.5, torsoX: 0.12 }, bukaRoti: { shR: [-0.95, 0, 0.35], elR: -1.5, shL: [-0.95, 0, -0.35], elL: -1.5, headX: 0.32 },
   bukuTerbuka: { shR: [-0.75, 0, 0.18], elR: -0.9, shL: [-0.75, 0, -0.18], elL: -0.9, headX: 0.2 }, tutupBuku: { shR: [-0.85, 0, 0.1], elR: -0.8, shL: [-0.75, 0, -0.18], elL: -0.9, headX: 0.25 }, bukuTutup: { shR: [-0.75, 0, 0.18], elR: -0.9, shL: [-0.75, 0, -0.18], elL: -0.9 },
   taruhBerkas: { shL: [-0.55, 0, -0.75], elL: -0.35, torsoZ: 0.12, headY: 0.45, headX: 0.25 }, rotiMakan: { shR: [-0.75, 0, 0.32], elR: -2.25, headX: 0.02 }, botol: { shR: [-0.55, 0, 0.25], elR: -1.55 },
   tutupMulut: { shR: [-0.85, 0, 0.35], elR: -2.35, headX: 0.12 }, dongak: { headX: -0.5, torsoX: -0.08 }, ketuk: { shR: [-1.35, 0, 0.2], elR: -1.5 },

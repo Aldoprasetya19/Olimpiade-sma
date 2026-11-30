@@ -179,3 +179,20 @@ Dipakai jika pengguna memberi **lagu + panduan bagian (timestamp)**, bukan VO ce
   (roti besar dengan bungkus merah yang terbuka), `botol`, `taruhBerkas` (berkas di tangan lalu muncul di bangku), `ketuk` (pintu lokasi terbuka),
   `kertas` (memegang berkas). Kamera `{bel}` = bel sekolah merah di dinding kelas bergetar. Kelas: `laptop=nama` = laptop di meja tokoh.
 - Ruang guru: slot `pintuKetuk`, `dekatPintu1..3` untuk adegan mengetuk pintu.
+
+## Standar kualitas animasi cerita (arahan pengguna, berlaku untuk semua video)
+Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render sebelum diserahkan.
+1. **Naskah & VO**: urutan, dialog dan VO asli dipertahankan; waktu tindakan mengikuti ucapan/jeda; narasi diterjemahkan jadi tindakan
+   terlihat (mis. "ingin mengubah slide lalu berhenti" = tangan mendekati laptop, berhenti, ditarik kembali → pose `tanganKeLaptop>tanganMeja`).
+2. **Properti & lingkungan**: benda yang disebut/dibutuhkan ada di jangkauan tokoh dan dipakai dengan benar (buku, roti, botol, berkas, laptop, HP);
+   isi layar/jam/slide sesuai cerita & terbaca; kesinambungan barang/pakaian antar-shot.
+3. **Kamera**: wide untuk mengenalkan tempat, medium untuk interaksi, close-up untuk ekspresi penting, insert untuk layar/tangan/barang,
+   OTS bila perlu sudut pandang tokoh; reaksi pendengar ditampilkan bila lebih penting; hindari zoom terus-menerus & potongan terlalu cepat;
+   wajah/tindakan penting tidak tertutup.
+4. **Gerak alami**: persiapan → gerak utama → penyelesaian (pose bertahap `A>B`, dihitung dari waktu kalimat, mis. `duduk>berdiri`,
+   `jam>tegak`, `botolMinum>botolTurun`, `roti>taruhRoti`, `hela>tegak`); tokoh yang mendengar **otomatis menoleh ke pembicara** dengan jeda
+   reaksi berbeda tiap tokoh, pembicara menoleh ke lawan bicara terakhir; jangan semua tokoh bergerak bersamaan atau gestur berulang.
+5. **Ekspresi & interaksi**: mata, alis, mulut, kepala, postur; sebab-akibat (mendengar → paham → bereaksi → menjawab); beri ruang diam.
+6. **Cahaya, teks, audio**: wajah terbaca; VO asli tanpa diubah; SFX sesuai tindakan di bawah dialog; musik tidak menutupi ucapan;
+   subtitle pendek di area aman, tidak menutupi wajah/tangan/layar HP.
+7. **Periksa**: satu lembar cuplikan + frame sebelum/sesudah tiap aksi bertahap; perbaiki shot kaku, objek hilang, tubuh menembus benda.

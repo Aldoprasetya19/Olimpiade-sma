@@ -84,7 +84,7 @@ def detect_actions(L, castnames, hold, last_subj, scene_loc='', scene_berdiri=Fa
         if w == 'saling' and i + 1 < len(toks) and toks[i + 1] in ('pandang', 'menatap', 'tatap', 'berpandangan', 'pandangan'):
             for s_ in subj or []: acts.append({'who': s_, 'a': 'tatap', 't': round(times[i], 2), 'dur': 2.5, 'to': '*'})
             continue
-        if w in ('menatap', 'memandang', 'melihat', 'menoleh') and subj:
+        if w in ('menatap', 'memandang', 'melihat', 'menoleh', 'pandang') and subj:
             tgt = next((x for x in toks[i + 1:i + 4] if x in castnames and x not in subj), None)
             if tgt or any(x.startswith(('sahabat', 'teman', 'temannya')) for x in toks[i + 1:i + 3]):
                 for s_ in subj: acts.append({'who': s_, 'a': 'tatap', 't': round(times[i], 2), 'dur': 2.5, 'to': tgt or '*'})

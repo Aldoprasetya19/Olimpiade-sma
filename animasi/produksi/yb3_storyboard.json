@@ -1,0 +1,378 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 69.02,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "STEFAN": {
+   "warna": "#FFD84A"
+  },
+  "GELLY": {
+   "warna": "#8FE3D8"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "FEBRI": {
+   "warna": "#FFB3C7"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 69.02,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.33,
+     "teks": "Wajah Stefan dan"
+    },
+    {
+     "start": 1.33,
+     "end": 2.34,
+     "teks": "Gelly muncul di"
+    },
+    {
+     "start": 2.34,
+     "end": 3.02,
+     "teks": "layar."
+    },
+    {
+     "start": 3.02,
+     "end": 4.48,
+     "teks": "\"Aku susun slidenya.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 4.48,
+     "end": 4.96,
+     "teks": "Gel,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 4.96,
+     "end": 5.8,
+     "teks": "kamu bisa ringkas",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 5.8,
+     "end": 6.75,
+     "teks": "bagian hasil?\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 7.12,
+     "end": 8.19,
+     "teks": "\"Bisa.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 8.19,
+     "end": 8.54,
+     "teks": "Do,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 8.54,
+     "end": 10.15,
+     "teks": "kesimpulannya kamu, ya.\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 10.42,
+     "end": 11.83,
+     "teks": "Aldo mengangguk."
+    },
+    {
+     "start": 11.94,
+     "end": 12.58,
+     "teks": "Untuk pertama"
+    },
+    {
+     "start": 12.58,
+     "end": 14.12,
+     "teks": "kalinya minggu itu,"
+    },
+    {
+     "start": 14.12,
+     "end": 15.24,
+     "teks": "daftar pekerjaannya"
+    },
+    {
+     "start": 15.24,
+     "end": 16.93,
+     "teks": "tinggal satu bagian."
+    },
+    {
+     "start": 17.46,
+     "end": 18.48,
+     "teks": "Sabtu sore,"
+    },
+    {
+     "start": 18.48,
+     "end": 19.42,
+     "teks": "mereka bertemu untuk"
+    },
+    {
+     "start": 19.42,
+     "end": 20.17,
+     "teks": "latihan."
+    },
+    {
+     "start": 20.52,
+     "end": 21.72,
+     "teks": "Stefan memakai warna"
+    },
+    {
+     "start": 21.72,
+     "end": 22.72,
+     "teks": "yang berbeda dari"
+    },
+    {
+     "start": 22.72,
+     "end": 24.1,
+     "teks": "rencana Aldo."
+    },
+    {
+     "start": 24.1,
+     "end": 24.78,
+     "teks": "Tangannya sudah"
+    },
+    {
+     "start": 24.78,
+     "end": 26.04,
+     "teks": "bergerak ke laptop,"
+    },
+    {
+     "start": 26.04,
+     "end": 26.93,
+     "teks": "lalu berhenti."
+    },
+    {
+     "start": 27.04,
+     "end": 28.12,
+     "teks": "\"Kenapa bagian ini",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 28.12,
+     "end": 28.96,
+     "teks": "dibikin kuning?\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 28.96,
+     "end": 29.82,
+     "teks": "\"Biar angka",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 29.82,
+     "end": 30.28,
+     "teks": "pentingnya",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 30.28,
+     "end": 31.38,
+     "teks": "kelihatan.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 31.38,
+     "end": 32.72,
+     "teks": "Aldo melihat layar"
+    },
+    {
+     "start": 32.72,
+     "end": 33.26,
+     "teks": "dari bangku"
+    },
+    {
+     "start": 33.26,
+     "end": 34.3,
+     "teks": "belakang."
+    },
+    {
+     "start": 34.3,
+     "end": 35.7,
+     "teks": "Ternyata lebih mudah"
+    },
+    {
+     "start": 35.7,
+     "end": 36.47,
+     "teks": "dibaca."
+    },
+    {
+     "start": 37.22,
+     "end": 38.36,
+     "teks": "\"Oke,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 38.36,
+     "end": 39.33,
+     "teks": "bagian ini aja.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 39.54,
+     "end": 40.3,
+     "teks": "Senin,"
+    },
+    {
+     "start": 40.3,
+     "end": 42.05,
+     "teks": "mereka kembali maju."
+    },
+    {
+     "start": 42.26,
+     "end": 43.24,
+     "teks": "Kali ini,"
+    },
+    {
+     "start": 43.24,
+     "end": 44.18,
+     "teks": "saat Aldo selesai"
+    },
+    {
+     "start": 44.18,
+     "end": 45.17,
+     "teks": "bicara,"
+    },
+    {
+     "start": 45.17,
+     "end": 45.9,
+     "teks": "Gelly langsung"
+    },
+    {
+     "start": 45.9,
+     "end": 47.01,
+     "teks": "melanjutkan."
+    },
+    {
+     "start": 47.2,
+     "end": 48.1,
+     "teks": "Stefan menutup"
+    },
+    {
+     "start": 48.1,
+     "end": 49.37,
+     "teks": "presentasi."
+    },
+    {
+     "start": 49.48,
+     "end": 50.8,
+     "teks": "Seusai pelajaran,"
+    },
+    {
+     "start": 50.8,
+     "end": 51.4,
+     "teks": "seorang teman"
+    },
+    {
+     "start": 51.4,
+     "end": 52.63,
+     "teks": "menghampiri Aldo."
+    },
+    {
+     "start": 52.88,
+     "end": 53.28,
+     "teks": "\"Do,",
+     "siapa": "FEBRI"
+    },
+    {
+     "start": 53.28,
+     "end": 54.1,
+     "teks": "bisa bantu bikin",
+     "siapa": "FEBRI"
+    },
+    {
+     "start": 54.1,
+     "end": 54.97,
+     "teks": "poster kelas?\"",
+     "siapa": "FEBRI"
+    },
+    {
+     "start": 55.2,
+     "end": 56.68,
+     "teks": "Aldo hampir menjawab"
+    },
+    {
+     "start": 56.68,
+     "end": 57.64,
+     "teks": "seperti biasa."
+    },
+    {
+     "start": 57.64,
+     "end": 59.32,
+     "teks": "Lalu ia membuka"
+    },
+    {
+     "start": 59.32,
+     "end": 60.73,
+     "teks": "jadwal di ponselnya."
+    },
+    {
+     "start": 60.98,
+     "end": 61.62,
+     "teks": "\"Aku bisa bantu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 61.62,
+     "end": 62.64,
+     "teks": "judulnya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 62.64,
+     "end": 63.66,
+     "teks": "Buat gambar sama",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 63.66,
+     "end": 64.72,
+     "teks": "susunannya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 64.72,
+     "end": 65.22,
+     "teks": "kita bagi ke",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 65.22,
+     "end": 65.65,
+     "teks": "siapa?\"",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "BAGIANNYA",
+  "baris2": "SIAPA?",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 65.72,
+  "end": 69.02,
+  "judul": "SELESAI",
+  "sub": "Yang Selalu Bilang Bisa"
+ }
+}

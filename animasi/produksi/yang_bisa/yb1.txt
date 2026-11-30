@@ -1,0 +1,25 @@
+# judul: AKU | SAJA
+# akhir: BERSAMBUNG... | Bagian 2: Disuruh Menunggu
+[kelas sepi] dudukKiri=aldo dudukKanan=gelly depanSamping=stefan
+NARATOR {lebar}: Setiap ada tugas kelompok, jawaban Aldo hampir selalu sama.
+ALDO (ramah): "Bisa. Aku aja."
+NARATOR {cu:stefan} (stefan=senyum): Untuk presentasi Jumat, Stefan menawarkan diri menyusun slide.
+ALDO (santai): "Biar aku sekalian. Aku sudah punya templatenya."
+GELLY (ragu): "Terus bagianku?"
+ALDO (ringan): "Nanti bantu ngomong aja."
+NARATOR {lebar} (aldo=senyum, gelly=bingung, stefan=netral): Mereka sepakat bertemu Kamis sore untuk latihan.
+[kamar grade=sore] mejaBelajar=aldo
+NARATOR {mcu:aldo} (aldo:hp, aldo=cemas): Kamis sore, Aldo membatalkan latihan. Slide belum selesai.
+NARATOR {hp} [Gelly | Do, boleh minta file sementaranya? | > Besok pagi aja, ya. Tenang, aku beresin.]: Gelly meminta berkas sementara, tetapi Aldo menyuruhnya menunggu.
+[kamar] mejaBelajar=aldo
+NARATOR {laptop}: Jam satu malam, Aldo masih memperbaiki warna judul.
+NARATOR {cu:aldo} (aldo=ngantuk): Bagian kesimpulan bahkan belum dibuat.
+[kelas berdiri] p1=gelly p2=aldo p3=stefan
+NARATOR {cu:aldo} (aldo=ngantuk, gelly=cemas): Paginya, ia maju dengan mata berat.
+NARATOR {kedepan} (aldo=bingung, gelly=cemas, stefan=cemas): Dua kali ia membaca kalimat yang sama, lalu kehilangan urutan penjelasan.
+[kelas] p1=aldo p2=crispin
+PAK CRISPIN (lembut): "Aldo, duduk dulu. Teman kelompokmu bisa melanjutkan."
+[kelas berdiri] p1=gelly p2=stefan
+NARATOR {cu:gelly} (gelly=kaget): Gelly menatap slide yang baru pertama kali dilihatnya.
+GELLY (pelan): "Maaf, Pak. Kami belum pernah menerima berkasnya."
+NARATOR {akhir}: Bersambung.

@@ -1,0 +1,19 @@
+# judul: DISURUH | MENUNGGU
+# akhir: BERSAMBUNG... | Bagian 3: Bagiannya Siapa?
+[kelas] p1=aldo p2=gelly p3=stefan p4=crispin
+NARATOR {cu:crispin} (crispin=senyum): Pak Crispin meminta mereka melanjutkan presentasi Senin, setelah berlatih bersama.
+[kelas sepi] dudukKiri=aldo dudukKanan=gelly depanSamping=stefan
+NARATOR {mcu:aldo} (aldo=fokus): Saat istirahat, Aldo masih menatap laptopnya.
+ALDO (kesal): "Kalau aku nggak kerjain, takutnya nggak selesai."
+STEFAN (pelan): "Tapi waktu aku mau bantu, kamu bilang sudah pegang."
+GELLY (kecewa): "Aku minta filenya tiga kali, Do."
+NARATOR {cu:aldo} (aldo:hp, aldo=bersalah): Aldo membuka grup. Pesan-pesan itu masih ada.
+NARATOR {hp-grup} [Grup Kelompok | Stefan: Kirim bahan mentahnya aja. Aku bisa mulai susun. | > Sebentar. Biar aku rapikan dulu.]: Di bawahnya, Aldo sendiri membalas, "Sebentar. Biar aku rapikan dulu."
+ALDO (ragu): "Aku takut hasilnya beda-beda."
+STEFAN (tenang): "Ya bisa kita cek bareng. Nggak harus kamu ganti semuanya."
+NARATOR {lebar} (aldo=bersalah, gelly=netral, stefan=netral): Aldo ingin membela diri, tetapi melihat dua temannya membereskan buku dan menunggunya, ia kehabisan alasan.
+[kamar grade=sore] mejaBelajar=aldo
+NARATOR {laptop}: Sore itu, ia membuka berkas yang belum selesai, lalu mengirimkannya ke grup.
+ALDO (pelan, aldo:hp): "Masih berantakan. Bisa bantu aku?"
+NARATOR {hp-notif} (sfx=ding@panggilan) [Grup Kelompok | Stefan memulai panggilan video]: Belum sempat Aldo meletakkan ponsel, panggilan masuk dari grup mereka.
+NARATOR {akhir}: Bersambung.

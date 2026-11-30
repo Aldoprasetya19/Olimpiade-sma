@@ -39,7 +39,7 @@ ALIAS = {'santai': 'senyum', 'pelan': 'netral', 'bingung': 'curiga', 'ragu': 'me
          'jujur': 'serius', 'lembut': 'senyum', 'ramah': 'senang', 'hangat': 'senyum', 'kesal': 'marah', 'takut': 'cemas', 'tenang': 'netral',
          'yakin': 'serius', 'penasaran': 'curiga', 'menyelidik': 'curiga', 'gugup': 'cemas', 'tegas': 'serius', 'kritis': 'serius', 'terbata': 'cemas',
          'mengangguk': 'senyum', 'panik': 'kaget', 'heran': 'curiga', 'sinis': 'curiga', 'datar': 'netral', 'tegang': 'cemas', 'menunduk': 'bersalah',
-         'tersenyum': 'senyum', 'tertawa': 'senang'}
+         'tersenyum': 'senyum', 'tertawa': 'senang', 'ringan': 'senyum', 'kecewa': 'kecewa'}
 key = lambda w: re.sub(r'^(pak|bu|kak) ', '', w.strip().lower()).replace(' ', '')
 ex = lambda e: ALIAS.get(e.strip().lower(), e.strip())
 norm = lambda w: re.sub(r'[^0-9a-z]', '', w.lower())
@@ -158,7 +158,7 @@ def main():
         if s.startswith('['):
             m = re.match(r'\[(\w+)([^\]]*)\]\s*(.*)', s)
             opts = dict(x.split('=') for x in m.group(2).split() if '=' in x)
-            scene = {'loc': m.group(1), 'berdiri': 'berdiri' in m.group(2).split(), 'grade': opts.get('grade'), 'cast': dict(x.split('=') for x in m.group(3).split() if '=' in x), 'expr': {}, 'hold': {}}
+            scene = {'loc': m.group(1), 'berdiri': 'berdiri' in m.group(2).split(), 'sepi': 'sepi' in m.group(2).split(), 'grade': opts.get('grade'), 'cast': dict(x.split('=') for x in m.group(3).split() if '=' in x), 'expr': {}, 'hold': {}}
             continue
         m = LINE.match(s)
         if not m: sys.exit(f'Baris tidak dikenali: {s}')

@@ -1,0 +1,320 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 57.98,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "STEFAN": {
+   "warna": "#8FE3D8"
+  },
+  "GELLY": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 57.98,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.04,
+     "teks": "Pak Crispin meminta"
+    },
+    {
+     "start": 1.04,
+     "end": 1.98,
+     "teks": "mereka melanjutkan"
+    },
+    {
+     "start": 1.98,
+     "end": 2.98,
+     "teks": "presentasi Senin,"
+    },
+    {
+     "start": 2.98,
+     "end": 4.0,
+     "teks": "setelah berlatih"
+    },
+    {
+     "start": 4.0,
+     "end": 5.13,
+     "teks": "bersama."
+    },
+    {
+     "start": 5.26,
+     "end": 6.94,
+     "teks": "Saat istirahat,"
+    },
+    {
+     "start": 6.94,
+     "end": 7.84,
+     "teks": "Aldo masih menatap"
+    },
+    {
+     "start": 7.84,
+     "end": 8.73,
+     "teks": "laptopnya."
+    },
+    {
+     "start": 8.88,
+     "end": 9.52,
+     "teks": "\"Kalau aku nggak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 9.52,
+     "end": 10.44,
+     "teks": "kerjain,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 10.44,
+     "end": 11.0,
+     "teks": "takutnya nggak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 11.0,
+     "end": 11.87,
+     "teks": "selesai.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 12.04,
+     "end": 13.14,
+     "teks": "\"Tapi waktu aku",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 13.14,
+     "end": 14.18,
+     "teks": "mau bantu,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 14.18,
+     "end": 14.84,
+     "teks": "kamu bilang sudah",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 14.84,
+     "end": 15.69,
+     "teks": "pegang.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 16.02,
+     "end": 17.04,
+     "teks": "\"Aku minta filenya",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 17.04,
+     "end": 18.37,
+     "teks": "tiga kali, Do.\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 18.66,
+     "end": 20.45,
+     "teks": "Aldo membuka grup."
+    },
+    {
+     "start": 20.45,
+     "end": 21.22,
+     "teks": "Pesan-pesan itu"
+    },
+    {
+     "start": 21.22,
+     "end": 22.19,
+     "teks": "masih ada."
+    },
+    {
+     "start": 22.6,
+     "end": 23.6,
+     "teks": "Di bawahnya,"
+    },
+    {
+     "start": 23.6,
+     "end": 24.24,
+     "teks": "Aldo sendiri"
+    },
+    {
+     "start": 24.24,
+     "end": 25.44,
+     "teks": "membalas,"
+    },
+    {
+     "start": 25.44,
+     "end": 26.18,
+     "teks": "\"Sebentar."
+    },
+    {
+     "start": 26.18,
+     "end": 26.84,
+     "teks": "Biar aku rapikan"
+    },
+    {
+     "start": 26.84,
+     "end": 27.33,
+     "teks": "dulu.\""
+    },
+    {
+     "start": 27.58,
+     "end": 29.53,
+     "teks": "\"Aku takut hasilnya",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 29.53,
+     "end": 29.93,
+     "teks": "beda-beda.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.07,
+     "end": 31.02,
+     "teks": "\"Ya bisa kita",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 31.02,
+     "end": 32.08,
+     "teks": "cek bareng.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 32.08,
+     "end": 32.76,
+     "teks": "Nggak harus kamu",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 32.76,
+     "end": 34.21,
+     "teks": "ganti semuanya.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 34.48,
+     "end": 35.34,
+     "teks": "Aldo ingin membela"
+    },
+    {
+     "start": 35.34,
+     "end": 36.3,
+     "teks": "diri,"
+    },
+    {
+     "start": 36.3,
+     "end": 37.22,
+     "teks": "tetapi melihat dua"
+    },
+    {
+     "start": 37.22,
+     "end": 38.32,
+     "teks": "temannya membereskan"
+    },
+    {
+     "start": 38.32,
+     "end": 38.86,
+     "teks": "buku dan"
+    },
+    {
+     "start": 38.86,
+     "end": 40.3,
+     "teks": "menunggunya,"
+    },
+    {
+     "start": 40.3,
+     "end": 41.75,
+     "teks": "ia kehabisan alasan."
+    },
+    {
+     "start": 42.68,
+     "end": 43.66,
+     "teks": "Sore itu,"
+    },
+    {
+     "start": 43.66,
+     "end": 44.54,
+     "teks": "ia membuka berkas"
+    },
+    {
+     "start": 44.54,
+     "end": 45.96,
+     "teks": "yang belum selesai,"
+    },
+    {
+     "start": 45.96,
+     "end": 46.72,
+     "teks": "lalu mengirimkannya"
+    },
+    {
+     "start": 46.72,
+     "end": 47.31,
+     "teks": "ke grup."
+    },
+    {
+     "start": 47.54,
+     "end": 49.18,
+     "teks": "\"Masih berantakan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 49.18,
+     "end": 50.17,
+     "teks": "Bisa bantu aku?\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 50.46,
+     "end": 51.56,
+     "teks": "Belum sempat Aldo"
+    },
+    {
+     "start": 51.56,
+     "end": 52.96,
+     "teks": "meletakkan ponsel,"
+    },
+    {
+     "start": 52.96,
+     "end": 53.88,
+     "teks": "panggilan masuk dari"
+    },
+    {
+     "start": 53.88,
+     "end": 54.57,
+     "teks": "grup mereka."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "DISURUH",
+  "baris2": "MENUNGGU",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 54.68,
+  "end": 57.98,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 3: Bagiannya Siapa?"
+ }
+}

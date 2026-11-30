@@ -282,6 +282,17 @@ export function autoShot(d) {
           if (d.pose[name] === 'rebahHp') { const gl = new THREE.PointLight('#a9c8ff', 0.7, 1.6, 1.5); gl.position.set(0, -0.2, 0.25); ph.add(gl); } }
       }
       const extraHeads = [];
+      if (d.cast?.laptop && chars[d.cast.laptop]) { // laptop di meja tokoh (header naskah: laptop=nama), layar berisi slide presentasi
+        const r = chars[d.cast.laptop].c.root, lp = new THREE.Group(); lp.add(new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.03, 0.42), new THREE.MeshToonMaterial({ color: '#9aa0a6' })));
+        const cv = document.createElement('canvas'); cv.width = 512; cv.height = 320; const x = cv.getContext('2d');
+        x.fillStyle = '#f7f9fc'; x.fillRect(0, 0, 512, 320); x.fillStyle = '#2d5d8a'; x.fillRect(0, 0, 512, 64); x.fillStyle = '#fff'; x.font = '800 30px Nunito'; x.fillText('PRESENTASI KELOMPOK', 24, 44);
+        [[40, 120, '#2d5d8a'], [40, 175, '#888'], [40, 230, '#888']].forEach(([px, py, c2], i) => { x.fillStyle = c2; x.fillRect(px, py, 260 - i * 40, 18); });
+        x.fillStyle = '#f1c40f'; x.fillRect(330, 110, 150, 150); x.fillStyle = '#c0392b'; x.font = '900 60px Nunito'; x.fillText('72%', 340, 205);
+        const scr = new THREE.Group(); scr.position.set(0, 0.015, -0.2); scr.rotation.x = -0.28; lp.add(scr);
+        scr.add(new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.4, 0.02), new THREE.MeshToonMaterial({ color: '#5f656b' }))); scr.children[0].position.y = 0.2;
+        const sm = new THREE.Mesh(new THREE.PlaneGeometry(0.57, 0.35), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cv) })); sm.position.set(0, 0.2, 0.012); scr.add(sm);
+        lp.position.set(r.position.x, 1.075, r.position.z - 0.62); lp.rotation.y = r.rotation.y + Math.PI; S.scene.add(lp);
+      }
       if (L.seats && !d.sepi) {
         const taken = Object.values(chars).map(o => [o.c.root.position.x, o.c.root.position.z]).concat(kosong);
         L.seats.forEach(([sx, sz], i) => {

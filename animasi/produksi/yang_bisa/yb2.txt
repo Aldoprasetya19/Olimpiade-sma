@@ -2,7 +2,7 @@
 # akhir: BERSAMBUNG... | Bagian 3: Bagiannya Siapa?
 [kelas] p1=aldo p2=gelly p3=stefan p4=crispin
 NARATOR {cu:crispin} (crispin=senyum): Pak Crispin meminta mereka melanjutkan presentasi Senin, setelah berlatih bersama.
-[kelas sepi] dudukKiri=aldo dudukKanan=gelly depanSamping=stefan
+[kelas sepi] dudukKiri=aldo dudukKanan=gelly depanSamping=stefan laptop=aldo
 NARATOR {mcu:aldo} (aldo=fokus): Saat istirahat, Aldo masih menatap laptopnya.
 ALDO (kesal): "Kalau aku nggak kerjain, takutnya nggak selesai."
 STEFAN (pelan): "Tapi waktu aku mau bantu, kamu bilang sudah pegang."

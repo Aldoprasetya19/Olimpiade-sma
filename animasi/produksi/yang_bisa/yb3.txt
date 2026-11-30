@@ -7,7 +7,7 @@ GELLY (santai): "Bisa. Do, kesimpulannya kamu, ya."
 NARATOR {cu:aldo} (aldo:hp, aldo=senyum): Aldo mengangguk.
 NARATOR {mcu:aldo} (aldo:hp, aldo=lega): Untuk pertama kalinya minggu itu, daftar pekerjaannya tinggal satu bagian.
 NARATOR {mcu:aldo} (aldo=senyum): Sabtu sore, mereka bertemu untuk latihan.
-[kelas sepi] dudukKiri=aldo dudukKanan=gelly depanSamping=stefan
+[kelas sepi] dudukKiri=aldo dudukKanan=gelly depanSamping=stefan laptop=aldo
 NARATOR {cu:aldo} (aldo=curiga): Stefan memakai warna yang berbeda dari rencana Aldo. Tangannya sudah bergerak ke laptop, lalu berhenti.
 ALDO (penasaran): "Kenapa bagian ini dibikin kuning?"
 STEFAN (santai): "Biar angka pentingnya kelihatan."

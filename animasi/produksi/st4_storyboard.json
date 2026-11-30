@@ -1,0 +1,371 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 66.84,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "KHARAN": {
+   "warna": "#FFD84A"
+  },
+  "NIKITA": {
+   "warna": "#8FE3D8"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 66.84,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.15,
+     "teks": "\"Jangan!\"",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 1.29,
+     "end": 2.26,
+     "teks": "Kharan duduk dua"
+    },
+    {
+     "start": 2.26,
+     "end": 3.24,
+     "teks": "anak tangga di"
+    },
+    {
+     "start": 3.24,
+     "end": 4.15,
+     "teks": "atasnya."
+    },
+    {
+     "start": 4.59,
+     "end": 5.18,
+     "teks": "\"Nik,",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 5.18,
+     "end": 7.01,
+     "teks": "aku minta maaf.\"",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 7.02,
+     "end": 7.76,
+     "teks": "\"Kenapa nggak lewat",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 7.76,
+     "end": 8.69,
+     "teks": "chat aja?",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 8.96,
+     "end": 9.78,
+     "teks": "Lebih gampang,",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 9.78,
+     "end": 10.15,
+     "teks": "kan?\"",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 10.3,
+     "end": 11.28,
+     "teks": "\"Karena yang lewat",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 11.28,
+     "end": 12.1,
+     "teks": "chat itu yang",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 12.1,
+     "end": 13.31,
+     "teks": "bikin semua ini.\"",
+     "siapa": "KHARAN"
+    },
+    {
+     "start": 13.61,
+     "end": 14.97,
+     "teks": "Nikita diam lama."
+    },
+    {
+     "start": 15.32,
+     "end": 15.96,
+     "teks": "\"Aku nyanyi di",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 15.96,
+     "end": 17.18,
+     "teks": "kamar karena di",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 17.18,
+     "end": 17.78,
+     "teks": "situ aku nggak",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 17.78,
+     "end": 18.55,
+     "teks": "takut.",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 19.28,
+     "end": 19.6,
+     "teks": "Sekarang,",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 19.6,
+     "end": 20.18,
+     "teks": "di situ pun",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 20.18,
+     "end": 21.19,
+     "teks": "aku malu.\"",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 21.34,
+     "end": 21.94,
+     "teks": "Kalimat itu"
+    },
+    {
+     "start": 21.94,
+     "end": 22.86,
+     "teks": "menghantam Kharan"
+    },
+    {
+     "start": 22.86,
+     "end": 24.43,
+     "teks": "lebih keras dari"
+    },
+    {
+     "start": 24.43,
+     "end": 25.31,
+     "teks": "apa pun."
+    },
+    {
+     "start": 25.38,
+     "end": 25.92,
+     "teks": "Malam itu,"
+    },
+    {
+     "start": 25.92,
+     "end": 26.82,
+     "teks": "dia mengirim pesan"
+    },
+    {
+     "start": 26.82,
+     "end": 27.76,
+     "teks": "ke admin menfess"
+    },
+    {
+     "start": 27.76,
+     "end": 28.98,
+     "teks": "sampai unggahan itu"
+    },
+    {
+     "start": 28.98,
+     "end": 29.67,
+     "teks": "dihapus."
+    },
+    {
+     "start": 30.0,
+     "end": 30.46,
+     "teks": "Lalu,"
+    },
+    {
+     "start": 30.46,
+     "end": 31.42,
+     "teks": "dia membuat story"
+    },
+    {
+     "start": 31.42,
+     "end": 32.59,
+     "teks": "di akunnya sendiri."
+    },
+    {
+     "start": 32.7,
+     "end": 34.02,
+     "teks": "Tanpa bercanda dan"
+    },
+    {
+     "start": 34.02,
+     "end": 35.17,
+     "teks": "tanpa stiker."
+    },
+    {
+     "start": 35.38,
+     "end": 35.94,
+     "teks": "\"Aku yang bikin"
+    },
+    {
+     "start": 35.94,
+     "end": 36.98,
+     "teks": "tangkapan layar soal"
+    },
+    {
+     "start": 36.98,
+     "end": 37.53,
+     "teks": "Nikita."
+    },
+    {
+     "start": 38.08,
+     "end": 39.29,
+     "teks": "Itu jahat."
+    },
+    {
+     "start": 39.34,
+     "end": 40.55,
+     "teks": "Aku minta maaf.\""
+    },
+    {
+     "start": 40.56,
+     "end": 42.04,
+     "teks": "Seminggu kemudian,"
+    },
+    {
+     "start": 42.04,
+     "end": 42.8,
+     "teks": "akun Nikita yang"
+    },
+    {
+     "start": 42.8,
+     "end": 43.98,
+     "teks": "kosong tiba-tiba"
+    },
+    {
+     "start": 43.98,
+     "end": 44.86,
+     "teks": "mengunggah satu"
+    },
+    {
+     "start": 44.86,
+     "end": 45.45,
+     "teks": "video."
+    },
+    {
+     "start": 45.8,
+     "end": 46.56,
+     "teks": "Dia menyanyi di"
+    },
+    {
+     "start": 46.56,
+     "end": 48.08,
+     "teks": "kamar dengan ukulele"
+    },
+    {
+     "start": 48.08,
+     "end": 49.05,
+     "teks": "yang sama."
+    },
+    {
+     "start": 49.23,
+     "end": 49.98,
+     "teks": "Kharan menulis"
+    },
+    {
+     "start": 49.98,
+     "end": 51.28,
+     "teks": "komentar dengan jari"
+    },
+    {
+     "start": 51.28,
+     "end": 52.1,
+     "teks": "gemetar."
+    },
+    {
+     "start": 52.1,
+     "end": 53.42,
+     "teks": "\"Penonton kedua,"
+    },
+    {
+     "start": 53.42,
+     "end": 54.69,
+     "teks": "setelah kucingnya."
+    },
+    {
+     "start": 54.88,
+     "end": 56.18,
+     "teks": "Bagus banget,"
+    },
+    {
+     "start": 56.18,
+     "end": 56.58,
+     "teks": "Nik!\""
+    },
+    {
+     "start": 56.6,
+     "end": 58.24,
+     "teks": "Satu menit berlalu."
+    },
+    {
+     "start": 58.24,
+     "end": 59.06,
+     "teks": "Lalu,"
+    },
+    {
+     "start": 59.06,
+     "end": 60.0,
+     "teks": "di bawah komentarnya"
+    },
+    {
+     "start": 60.0,
+     "end": 60.92,
+     "teks": "muncul tulisan"
+    },
+    {
+     "start": 60.92,
+     "end": 61.47,
+     "teks": "kecil."
+    },
+    {
+     "start": 62.1,
+     "end": 62.9,
+     "teks": "Nikita sedang"
+    },
+    {
+     "start": 62.9,
+     "end": 63.49,
+     "teks": "mengetik..."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "PENONTON",
+  "baris2": "KEDUA",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 63.54,
+  "end": 66.84,
+  "judul": "SELESAI",
+  "sub": "Satu Tangkapan Layar"
+ }
+}

@@ -137,3 +137,38 @@ Dipakai jika pengguna memberi **lagu + panduan bagian (timestamp)**, bukan VO ce
   `{sorot}` (penyanyi di bawah sorot), `{drummer:nama}`; lokasi bisa punya `lebarCam`/`masukCam` tetap. Tinggi panggung (slot ke-5)
   ikut dihitung untuk close-up.
 - SFX baru: `dengung` (feedback pengeras suara), `simbal`. *masuk dengan ...* dan *musik terus berjalan* tidak memicu aksi berjalan.
+
+### Seri panjang "Satu Lagu" 6 bagian (sv1–sv6) + potongan lagu diegetik
+- `produksi/<ep>_lagu.json` → `mix_audio.py` menaruh potongan lagu tepat di detik VO (`at`) dari detik lagu `dari`–`sampai`,
+  `hp: true` = suara dari speaker HP, ducking di bawah VO, musik latar otomatis senyap selama lagu. Dipakai untuk latihan band,
+  rekaman di HP, gladi resik, dan pentas (intro → bait → reff, potong mendadak saat suara pecah/senar putus).
+- Lokasi baru: `teras` (rumah malam, pintu, bangku teras; slot `tamu`, `ambang`, `bangku1/2`), `panggungSore` (gladi resik siang,
+  slot `bibir1..5` duduk di pinggir panggung, `atasJongkok`, `depanBibir`), studio `ambang1/2` (berdiri di pintu),
+  belakang panggung `sampingA/B` (rangkul samping), `tepukA/B`; penonton baris depan `d1..d16` (3 baris).
+- Aksi: *keluar dari ...* / *pergi* di lokasi berpintu → berjalan keluar lewat pintu lalu hilang. Pose: `bawaGitar`, `akustikBerdiri`
+  (gitar akustik pinjaman), `silau`, `rangkulKiri/Kanan`. SFX: `pecah` (suara pecah), `senar` (TENG senar putus), `ketuk`, `ceklek`.
+- `produksi/satu_lagu6/buat_semua.sh` merender keenam bagian.
+
+## Seri "Satu Tangkapan Layar" (st1–st4): media sosial, lorong, ruang BK, tangga belakang
+- Layar HP baru (`lib/igui.js`), dipilih lewat kamera naskah:
+  `{hp-story} [akun | teks tambahan... | #jepret]` story video (kilat tangkapan layar bila `#jepret`),
+  `{hp-menfess} [akun | jumlahSuka | user: komentar ...]` unggahan akun menfess (suka naik, komentar muncul bergiliran),
+  `{hp-profil} [akun | bio]` profil yang unggahannya hilang → "Belum Ada Postingan",
+  `{hp-hitam} [akun | teks | >teks diketik | #kirim]` story latar hitam tanpa stiker,
+  `{hp-video} [akun | >user: komentar diketik ^lanjutan | ~nama sedang mengetik]` unggahan video + komentar.
+  `{hp-notif}` dengan beberapa pesan = beberapa notifikasi bertumpuk.
+- Lokasi: `lorong10` (pengeras suara di dinding; kamera `{toa}` + gelombang suara), `tangga` (slot `bawah` = duduk memeluk
+  lutut di anak tangga terbawah, `tengah` = berdiri di anak tangga tengah, `atasDua` = duduk dua anak tangga di atasnya;
+  kamera `{tangga}`), `ruangBK` (Pak Eko di balik meja, siswa duduk di seberang; kamera `{mejaBK}` ke cetakan di meja,
+  `{bkSiswa}` wajah siswa dari sisi guru).
+- Kamar: pose `rebahHp` di slot `kasur` = berbaring memegang HP (cahaya layar), kamera `{rebah}`.
+- Kursi kosong di kelas: `dudukKanan=kosong` → tidak diisi figuran. Slot boleh punya pose bawaan (elemen ke-6).
+- Flag `(statis)` = kata kerja di baris itu tidak memicu aksi (mis. "menyodorkan HP-nya", "datang hanya untuk ...").
+- Pose baru: pelukLutut, dudukTangga, bela (tangan membela diri), saku (tangan di saku), sodorHp, rebahHp.
+
+## Teaser "Satu Tangkapan Layar" (tz3 + tz3k, landscape)
+- `produksi/teaser3/buat_teaser3.py --render`: lagu disunting jadi 90 dtk (`POTONG`), lirik .ass, SFX, lalu **layar terbelah**
+  22,2–32,3 dtk: kiri = bagian tengah tz3 (Nikita), kanan = bagian tengah tz3k (Kharan), digabung ffmpeg (crop 640 + overlay + garis).
+- Lokasi kamar Nikita: `kamarNikita` (lampu hangat, lampu tumblr, kucing tidur, ponsel `hpRekam` bersandar di tumpukan buku),
+  `kamarNikitaTutup` (tirai tertutup, ukulele di sudut), `kamarNikitaGelap` (lampu mati, tidur), `kamarNikitaBangun` (kucing bangun).
+- Pose `ukulele` (duduk memetik), kamera `{hpRekam}` (layar ponsel merekam), `{kucing}`. Props `ukulele()`, `kucing({ bangun })` di `sets.js`.

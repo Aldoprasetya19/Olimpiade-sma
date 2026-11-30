@@ -1,0 +1,46 @@
+# judul: SEMAKIN | DIJELASKAN
+# akhir: SELESAI | Salah Ucap di Depan Lab
+[terasLab] bangku1=aldo bangku2=kharan bangku3=gelly bangku4=eko bangku5=justin lewat1=raka lewat2=tio
+EKO (senang, aldo:roti): "Kalau didengar begitu, secara tidak langsung kamu bilang dirimu kena HIV, lalu mau menularkannya ke orang zaman dulu."
+GELLY (kaget, gelly:bela, aldo:roti): "BUKAN, PAK!"
+NARATOR {lebar} (gelly:bela, gelly=kaget, aldo:roti): Jawaban Gelly terlalu keras sampai dua siswa yang lewat ikut menoleh.
+NARATOR {cu:kharan} (kharan:tawaTunduk, kharan=senang, sfx=tawa@tertawa, aldo:roti): Kharan langsung tertawa sambil menunduk.
+GELLY (panik, gelly:bela, aldo:roti): "Maksud saya memperkenalkan! Memperkenalkan penyakitnya. Saya nggak kena!"
+NARATOR {mcu:aldo} (aldo=serius): Aldo meletakkan sisa rotinya.
+ALDO (serius, aldo:dagu): "Tapi tadi kamu bilang mau menyebarkan."
+GELLY (panik, gelly:bela): "Iya, maksudnya informasi!"
+ALDO (serius, aldo:dagu): "Nggak ada kata 'informasi' tadi."
+GELLY (marah, gelly:bela): "Ya sekarang aku tambahin!"
+NARATOR {cu:justin} (justin:tunjuk, justin=serius): Justin mengangkat telunjuk.
+JUSTIN (serius, justin:tunjuk): "Nah, satu kata itu penting."
+NARATOR {cu:aldo} (aldo:dagu, aldo=serius): Aldo mengangguk seolah sedang mempertimbangkan pembelaan itu.
+ALDO (serius, aldo:dagu): "Berarti rencana awalmu kena dulu supaya bisa menyebarkan ke zaman dulu?"
+GELLY (panik, gelly:bela): "Nggak ada rencana begitu, Do!"
+NARATOR {dua} (kharan=senang, gelly=cemas, gelly:tepukBahu): Kharan sampai harus bergeser karena Gelly menepuk-nepuk lengannya, meminta bantuan.
+GELLY (cemas, gelly:tepukBahu): "Bilangin, Kharan!"
+NARATOR {cu:kharan} (kharan=senang): Kharan menarik napas, berusaha berhenti tertawa.
+KHARAN (senang): "Aku juga dengarnya menyebarkan."
+NARATOR {cu:gelly} (gelly=cemas): Gelly beralih ke Justin.
+GELLY (cemas): "Kalau kamu?"
+JUSTIN (senyum): "Aku tadi cuma pengin ke kantin. Malah jadi saksi."
+NARATOR {cu:gelly} (gelly:dongak, gelly=sedih): Gelly mendongak ke atap teras.
+GELLY (sedih, gelly:dongak): "Kenapa tadi aku nggak ke kantin aja?"
+NARATOR {cu:eko} (eko:angkatTangan, eko=senyum): Pak Eko mengangkat tangan, menghentikan Aldo yang sudah hendak membalas lagi.
+EKO (senyum): "Sudah, jangan dipelintir terus. Salah ngomong bukan berarti dia sakit."
+GELLY (senang, gelly:tunjuk): "Nah! Itu maksud saya."
+EKO (senyum): "Lain kali bilang mau memberi pengetahuan tentang pencegahannya. Kalau mau menyebarkan penyakit, ya orang kaget."
+NARATOR {cu:gelly} (gelly:angguk, gelly=senyum): Gelly mengangguk cepat.
+GELLY (senyum): "Iya, Pak. Saya mau menyebarkan pengetahuan."
+[terasLab] p1=aldo p2=kharan p3=gelly p4=justin p5=eko
+NARATOR {lebar} (sfx=bel@bel): Bel masuk berbunyi. Pak Eko mengambil berkasnya, sementara mereka berempat berdiri.
+NARATOR {cu:gelly} (gelly=cemas): Baru beberapa langkah, Gelly berbalik.
+GELLY (cemas): "Pak, yang tadi jangan diceritain ke kelas lain, ya."
+NARATOR {cu:eko} (eko=senyum): Pak Eko tersenyum.
+EKO (senyum): "Kenapa?"
+GELLY (cemas): "Takut tersebar."
+NARATOR {dua} (aldo=senang, kharan=senang): Aldo dan Kharan saling pandang.
+NARATOR {cu:gelly} (gelly:tunjuk, gelly=kaget): Gelly langsung menunjuk keduanya.
+GELLY (panik, gelly:tunjuk): "CERITANYA. Yang takut tersebar itu ceritanya!"
+NARATOR {dua} (justin:tepukBahu, justin=senang, gelly=malu): Justin menepuk bahunya.
+JUSTIN (senang, justin:tepukBahu): "Makanya, Gel. Lengkapi kalimat dari awal."
+NARATOR {akhir}: Selesai.

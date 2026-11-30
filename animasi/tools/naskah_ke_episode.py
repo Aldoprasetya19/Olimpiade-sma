@@ -39,7 +39,7 @@ ALIAS = {'santai': 'senyum', 'pelan': 'netral', 'bingung': 'curiga', 'ragu': 'me
          'jujur': 'serius', 'lembut': 'senyum', 'ramah': 'senang', 'hangat': 'senyum', 'kesal': 'marah', 'takut': 'cemas', 'tenang': 'netral',
          'yakin': 'serius', 'penasaran': 'curiga', 'menyelidik': 'curiga', 'gugup': 'cemas', 'tegas': 'serius', 'kritis': 'serius', 'terbata': 'cemas',
          'mengangguk': 'senyum', 'panik': 'kaget', 'heran': 'curiga', 'sinis': 'curiga', 'datar': 'netral', 'tegang': 'cemas', 'menunduk': 'bersalah',
-         'tersenyum': 'senyum', 'tertawa': 'senang'}
+         'tersenyum': 'senyum', 'tertawa': 'senang', 'ringan': 'senyum', 'kecewa': 'kecewa'}
 key = lambda w: re.sub(r'^(pak|bu|kak) ', '', w.strip().lower()).replace(' ', '')
 ex = lambda e: ALIAS.get(e.strip().lower(), e.strip())
 norm = lambda w: re.sub(r'[^0-9a-z]', '', w.lower())
@@ -53,8 +53,8 @@ def transcribe(vo):
     return [{'start': s.start, 'end': s.end, 'text': s.text, 'words': [{'w': w.word, 's': w.start, 'e': w.end} for w in s.words]} for s in segs]
 
 # ---- aksi dari kata kerja narasi
-VERB = [(r'^(berjalan|jalan|melangkah|mendekat|menghampiri|menghampirinya|datang|tiba|maju|masuk)$', 'jalan', 2.0),
-        (r'^(mengendap|mengendapendap)$', 'endap', 2.5), (r'^(pergi|pulang|menjauh|meninggalkan)$', 'pergi', 2.2),
+VERB = [(r'^(berjalan|jalan|melangkah|mendekat|menghampiri|menghampirinya|datang|tiba|maju|masuk|menyusul)$', 'jalan', 2.0),
+        (r'^(mengendap|mengendapendap)$', 'endap', 2.5), (r'^(pergi|pulang|menjauh|meninggalkan|keluar)$', 'pergi', 2.2),
         (r'^(membaca|membacanya)$', 'baca', 2.0), (r'^(menyerahkan|memberikan|menyodorkan|memberi)$', 'beri', 1.6),
         (r'^(menoleh)$', 'menoleh', 0.5), (r'^(menunduk)$', 'tunduk', 1.0), (r'^(mengangguk|menganggukangguk)$', 'angguk', 1.6), (r'^(menyilangkan)$', 'silang', 1.0), (r'^(menahan)$', 'tahan', 1.4),
         (r'^(menaruh|menaruhnya|meletakkan)$', 'taruh', 1.2), (r'^(melirik)$', 'menoleh', 0.5),
@@ -68,7 +68,8 @@ def detect_actions(L, castnames, hold, last_subj, scene_loc='', scene_berdiri=Fa
     for i, w in enumerate(toks):
         if i > 0 and toks[i - 1] in NEG and not w in castnames: continue
         if i > 0 and toks[i - 1] in ('saat', 'terus', 'musik', 'lagu', 'intro') and not w in castnames: continue
-        if w == 'masuk' and i + 1 < len(toks) and toks[i + 1] == 'dengan': continue  # 'masuk dengan ketukan drum' = mulai bermain, bukan berjalan  # 'musik terus berjalan', 'saat masuk reff'
+        if w == 'masuk' and i + 1 < len(toks) and toks[i + 1] == 'dengan': continue
+        if w == 'keluar' and not (i + 1 < len(toks) and toks[i + 1] in ('dari', 'studio', 'kelas', 'rumah', 'ruangan')): continue  # 'baris pertama keluar terlalu pelan' bukan pergi  # 'masuk dengan ketukan drum' = mulai bermain, bukan berjalan  # 'musik terus berjalan', 'saat masuk reff'
         if i > 1 and toks[i - 2] in NEG and toks[i - 1] in ('bisa', 'langsung', 'mau', 'sempat') and not w in castnames: continue
         if w in castnames:
             if i > 0 and subj and toks[i - 1] in castnames + ['dan', 's'] and w not in subj: subj = subj + [w]
@@ -106,6 +107,7 @@ def detect_actions(L, castnames, hold, last_subj, scene_loc='', scene_berdiri=Fa
             for s_ in subj:
                 e = {'who': s_, 'a': a, 't': round(max(L['start'], times[i] - (0.8 if a in ('jalan', 'endap') else 0)), 2), 'dur': dur}
                 if a in ('jalan', 'endap') and w in ('masuk', 'datang', 'tiba'): e['dari'] = 'pintu'
+                if a == 'pergi' and (w == 'keluar' or scene_loc in ('studio', 'kelas', 'ruangGuru', 'lobi', 'gudang', 'teras')): e['lewat'] = 'pintu'
                 if a == 'beri':
                     to = next((x for x in toks[i + 1:] if x in castnames and x != s_), None) or next((x for x in castnames if x != s_), None)
                     if not to: continue
@@ -156,7 +158,7 @@ def main():
         if s.startswith('['):
             m = re.match(r'\[(\w+)([^\]]*)\]\s*(.*)', s)
             opts = dict(x.split('=') for x in m.group(2).split() if '=' in x)
-            scene = {'loc': m.group(1), 'berdiri': 'berdiri' in m.group(2).split(), 'grade': opts.get('grade'), 'cast': dict(x.split('=') for x in m.group(3).split() if '=' in x), 'expr': {}, 'hold': {}}
+            scene = {'loc': m.group(1), 'berdiri': 'berdiri' in m.group(2).split(), 'sepi': 'sepi' in m.group(2).split(), 'grade': opts.get('grade'), 'cast': dict(x.split('=') for x in m.group(3).split() if '=' in x), 'expr': {}, 'hold': {}}
             continue
         m = LINE.match(s)
         if not m: sys.exit(f'Baris tidak dikenali: {s}')
@@ -206,7 +208,7 @@ def main():
         expr, pose, flash, grade = sc['expr'], {}, False, sc.get('grade')
         for o in [x.strip() for x in (L['ex'] or '').split(',') if x.strip()]:
             if o == 'flash': flash = True
-            elif o in ('oleng', 'tanpa', 'ceria', 'diam') or o.startswith(('sfx=', 'ledakan')): pass
+            elif o in ('oleng', 'tanpa', 'ceria', 'diam', 'statis') or o.startswith(('sfx=', 'ledakan')): pass
             elif o.startswith('grade='): grade = o[6:]
             elif '=' in o: k, v = o.split('='); expr[k.strip().lower()] = ex(v)
             elif ':' in o: k, v = o.split(':'); pose[k.strip().lower()] = v.strip()
@@ -255,7 +257,7 @@ def main():
         if cam == 'kertas': d['kertas'] = (L['hp'] or '').strip(); d['cam'] = 'lebar'
         if cam.startswith('hp'):
             parts = [x.strip() for x in (L['hp'] or '').split('|')]
-            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
+            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('story', 'menfess', 'profil', 'hitam', 'video') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('story', 'menfess', 'profil', 'hitam', 'video')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
                           'grup': 'grup' in cam, 'gelap': 'gelap' in cam}
         hold0 = dict(sc.setdefault('hold', {}))
         for nm, ps in list(pose.items()):
@@ -263,6 +265,7 @@ def main():
         if who == 'NARATOR':
             acts, last_subj = detect_actions(L, castnames, sc['hold'], last_subj if last_scene is sc else None, sc['loc'], sc.get('berdiri'))
         else: acts = []
+        if 'statis' in {x.strip() for x in (L['ex'] or '').split(',')}: acts = []  # (statis) = kata kerja di baris ini tidak memicu aksi
         last_scene = sc
         if any(e['a'] == 'kedepan' for e in acts) and (not (L['cam'] or '').strip() or (L['cam'] or '').strip() in ('lebar', 'dua')): d['cam'] = 'kedepan'
         for e in acts:
@@ -371,7 +374,7 @@ def main():
         elif cam in ('penonton', 'sorot'): cyc = [cam, 'lebar']
         elif cam == 'barisDepan': cyc = [cam, 'penonton']
         elif cam.startswith('drummer:'): cyc = [cam, 'lebar']
-        else: cyc = [cam, 'lebar' if cam == 'dua' else 'dua']
+        else: cyc = [cam, 'lebar' if cam == 'dua' else ('cu:' + names[0] if len(names) > 2 else 'dua')]
         n = math.ceil(dur / 4.0)
         for k in range(n):
             e = copy.deepcopy(d); e['t0'] = round(d['t0'] + dur * k / n, 2); e['t1'] = round(d['t0'] + dur * (k + 1) / n, 2)

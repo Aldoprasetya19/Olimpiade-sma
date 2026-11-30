@@ -1,0 +1,25 @@
+# judul: BAGIANNYA | SIAPA?
+# akhir: SELESAI | Yang Selalu Bilang Bisa
+[kamar grade=sore] mejaBelajar=aldo
+NARATOR {hp-notif} [Grup Kelompok | Panggilan video: Stefan, Gelly]: Wajah Stefan dan Gelly muncul di layar.
+STEFAN (ramah): "Aku susun slidenya. Gel, kamu bisa ringkas bagian hasil?"
+GELLY (santai): "Bisa. Do, kesimpulannya kamu, ya."
+NARATOR {cu:aldo} (aldo:hp, aldo=senyum): Aldo mengangguk.
+NARATOR {mcu:aldo} (aldo:hp, aldo=lega): Untuk pertama kalinya minggu itu, daftar pekerjaannya tinggal satu bagian.
+NARATOR {mcu:aldo} (aldo=senyum): Sabtu sore, mereka bertemu untuk latihan.
+[kelas sepi] dudukKiri=aldo dudukKanan=gelly depanSamping=stefan laptop=aldo
+NARATOR {cu:aldo} (aldo=curiga): Stefan memakai warna yang berbeda dari rencana Aldo. Tangannya sudah bergerak ke laptop, lalu berhenti.
+ALDO (penasaran): "Kenapa bagian ini dibikin kuning?"
+STEFAN (santai): "Biar angka pentingnya kelihatan."
+NARATOR {cu:aldo} (aldo=lega): Aldo melihat layar dari bangku belakang. Ternyata lebih mudah dibaca.
+ALDO (pelan): "Oke, bagian ini aja."
+[kelas berdiri] p1=gelly p2=aldo p3=stefan
+NARATOR {kedepan} (aldo=senyum): Senin, mereka kembali maju.
+NARATOR {cu:gelly} (gelly=senyum): Kali ini, saat Aldo selesai bicara, Gelly langsung melanjutkan.
+NARATOR {cu:stefan} (stefan=senyum): Stefan menutup presentasi.
+[kelas sepi] dudukKiri=aldo depanSamping=febri
+NARATOR {dua} (febri=senyum): Seusai pelajaran, seorang teman menghampiri Aldo.
+FEBRI (ramah): "Do, bisa bantu bikin poster kelas?"
+NARATOR {cu:aldo} (aldo:hp, aldo=fokus): Aldo hampir menjawab seperti biasa. Lalu ia membuka jadwal di ponselnya.
+ALDO (ramah): "Aku bisa bantu judulnya. Buat gambar sama susunannya, kita bagi ke siapa?"
+NARATOR {akhir}: Selesai.

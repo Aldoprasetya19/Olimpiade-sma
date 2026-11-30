@@ -1,0 +1,314 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 54.21,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "EKO": {
+   "warna": "#FFD84A"
+  },
+  "NIKITA": {
+   "warna": "#8FE3D8"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 54.21,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.66,
+     "teks": "Di ruang BK,"
+    },
+    {
+     "start": 1.66,
+     "end": 2.36,
+     "teks": "Pak Eko duduk"
+    },
+    {
+     "start": 2.36,
+     "end": 2.84,
+     "teks": "dengan tangan"
+    },
+    {
+     "start": 2.84,
+     "end": 4.01,
+     "teks": "terlipat."
+    },
+    {
+     "start": 4.06,
+     "end": 4.92,
+     "teks": "Di mejanya ada"
+    },
+    {
+     "start": 4.92,
+     "end": 5.66,
+     "teks": "cetakan tangkapan"
+    },
+    {
+     "start": 5.66,
+     "end": 6.49,
+     "teks": "layar itu."
+    },
+    {
+     "start": 6.76,
+     "end": 7.64,
+     "teks": "Kharan menunggu"
+    },
+    {
+     "start": 7.64,
+     "end": 8.43,
+     "teks": "dimarahi."
+    },
+    {
+     "start": 8.56,
+     "end": 9.22,
+     "teks": "Tapi Pak Eko"
+    },
+    {
+     "start": 9.22,
+     "end": 10.24,
+     "teks": "hanya bertanya satu"
+    },
+    {
+     "start": 10.24,
+     "end": 10.67,
+     "teks": "hal."
+    },
+    {
+     "start": 10.82,
+     "end": 11.56,
+     "teks": "\"Kamu mau minta",
+     "siapa": "EKO"
+    },
+    {
+     "start": 11.56,
+     "end": 12.56,
+     "teks": "maaf,",
+     "siapa": "EKO"
+    },
+    {
+     "start": 12.56,
+     "end": 13.54,
+     "teks": "atau mau menunggu",
+     "siapa": "EKO"
+    },
+    {
+     "start": 13.54,
+     "end": 14.34,
+     "teks": "sampai semua orang",
+     "siapa": "EKO"
+    },
+    {
+     "start": 14.34,
+     "end": 14.97,
+     "teks": "lupa?\"",
+     "siapa": "EKO"
+    },
+    {
+     "start": 15.22,
+     "end": 16.16,
+     "teks": "Kharan tidak bisa"
+    },
+    {
+     "start": 16.16,
+     "end": 17.11,
+     "teks": "menjawab."
+    },
+    {
+     "start": 17.18,
+     "end": 18.22,
+     "teks": "\"Nikita tidak masuk",
+     "siapa": "EKO"
+    },
+    {
+     "start": 18.22,
+     "end": 19.07,
+     "teks": "dua hari.",
+     "siapa": "EKO"
+    },
+    {
+     "start": 19.42,
+     "end": 20.68,
+     "teks": "Ibunya menelepon.",
+     "siapa": "EKO"
+    },
+    {
+     "start": 20.88,
+     "end": 21.48,
+     "teks": "Katanya,",
+     "siapa": "EKO"
+    },
+    {
+     "start": 21.48,
+     "end": 22.2,
+     "teks": "dia tidak mau",
+     "siapa": "EKO"
+    },
+    {
+     "start": 22.2,
+     "end": 23.26,
+     "teks": "keluar kamar.\"",
+     "siapa": "EKO"
+    },
+    {
+     "start": 23.26,
+     "end": 24.88,
+     "teks": "Pulang sekolah,"
+    },
+    {
+     "start": 24.88,
+     "end": 25.38,
+     "teks": "Kharan tidak"
+    },
+    {
+     "start": 25.38,
+     "end": 25.86,
+     "teks": "langsung ke"
+    },
+    {
+     "start": 25.86,
+     "end": 26.53,
+     "teks": "parkiran."
+    },
+    {
+     "start": 27.1,
+     "end": 28.2,
+     "teks": "Dia berjalan tanpa"
+    },
+    {
+     "start": 28.2,
+     "end": 29.1,
+     "teks": "arah sampai ke"
+    },
+    {
+     "start": 29.1,
+     "end": 30.0,
+     "teks": "tangga belakang."
+    },
+    {
+     "start": 30.0,
+     "end": 31.22,
+     "teks": "Di anak tangga"
+    },
+    {
+     "start": 31.22,
+     "end": 32.48,
+     "teks": "paling bawah,"
+    },
+    {
+     "start": 32.48,
+     "end": 33.08,
+     "teks": "Nikita duduk"
+    },
+    {
+     "start": 33.08,
+     "end": 34.0,
+     "teks": "sendirian sambil"
+    },
+    {
+     "start": 34.0,
+     "end": 35.41,
+     "teks": "memeluk lututnya."
+    },
+    {
+     "start": 35.7,
+     "end": 36.68,
+     "teks": "Ternyata dia datang"
+    },
+    {
+     "start": 36.68,
+     "end": 37.16,
+     "teks": "hanya untuk"
+    },
+    {
+     "start": 37.16,
+     "end": 38.15,
+     "teks": "mengambil buku."
+    },
+    {
+     "start": 38.57,
+     "end": 39.97,
+     "teks": "Kharan berhenti."
+    },
+    {
+     "start": 40.32,
+     "end": 41.25,
+     "teks": "Mulutnya kering."
+    },
+    {
+     "start": 41.96,
+     "end": 42.86,
+     "teks": "Nikita mengangkat"
+    },
+    {
+     "start": 42.86,
+     "end": 43.84,
+     "teks": "kepala,"
+    },
+    {
+     "start": 43.84,
+     "end": 44.88,
+     "teks": "menatapnya,"
+    },
+    {
+     "start": 44.88,
+     "end": 45.92,
+     "teks": "lalu bicara dengan"
+    },
+    {
+     "start": 45.92,
+     "end": 47.03,
+     "teks": "suara datar."
+    },
+    {
+     "start": 47.18,
+     "end": 48.2,
+     "teks": "\"Aku sudah bilang",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 48.2,
+     "end": 49.4,
+     "teks": "ke Mama,",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 49.4,
+     "end": 50.16,
+     "teks": "aku mau pindah",
+     "siapa": "NIKITA"
+    },
+    {
+     "start": 50.16,
+     "end": 50.91,
+     "teks": "sekolah.\"",
+     "siapa": "NIKITA"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "RUANG",
+  "baris2": "BK",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 50.91,
+  "end": 54.21,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 4: Penonton Kedua"
+ }
+}

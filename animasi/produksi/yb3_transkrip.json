@@ -1,0 +1,836 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.02,
+  "text": " Wajah Stefan dan Geli muncul di layar.",
+  "words": [
+   {
+    "w": " Wajah",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": " Stefan",
+    "s": 0.44,
+    "e": 0.8
+   },
+   {
+    "w": " dan",
+    "s": 0.8,
+    "e": 1.08
+   },
+   {
+    "w": " Geli",
+    "s": 1.08,
+    "e": 1.58
+   },
+   {
+    "w": " muncul",
+    "s": 1.58,
+    "e": 2.14
+   },
+   {
+    "w": " di",
+    "s": 2.14,
+    "e": 2.34
+   },
+   {
+    "w": " layar.",
+    "s": 2.34,
+    "e": 3.02
+   }
+  ]
+ },
+ {
+  "start": 3.02,
+  "end": 4.28,
+  "text": " Aku susun slide-nya.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 3.02,
+    "e": 3.22
+   },
+   {
+    "w": " susun",
+    "s": 3.22,
+    "e": 3.56
+   },
+   {
+    "w": " slide",
+    "s": 3.56,
+    "e": 3.82
+   },
+   {
+    "w": "-nya.",
+    "s": 3.82,
+    "e": 4.28
+   }
+  ]
+ },
+ {
+  "start": 4.48,
+  "end": 6.6,
+  "text": " Gel, kamu bisa ringkas bagian hasil?",
+  "words": [
+   {
+    "w": " Gel,",
+    "s": 4.48,
+    "e": 4.7
+   },
+   {
+    "w": " kamu",
+    "s": 4.96,
+    "e": 5.18
+   },
+   {
+    "w": " bisa",
+    "s": 5.18,
+    "e": 5.46
+   },
+   {
+    "w": " ringkas",
+    "s": 5.46,
+    "e": 5.8
+   },
+   {
+    "w": " bagian",
+    "s": 5.8,
+    "e": 6.12
+   },
+   {
+    "w": " hasil?",
+    "s": 6.12,
+    "e": 6.6
+   }
+  ]
+ },
+ {
+  "start": 7.12,
+  "end": 7.84,
+  "text": " Bisa.",
+  "words": [
+   {
+    "w": " Bisa.",
+    "s": 7.12,
+    "e": 7.84
+   }
+  ]
+ },
+ {
+  "start": 8.02,
+  "end": 10.0,
+  "text": " Doh, kesimpulannya kamu ya?",
+  "words": [
+   {
+    "w": " Doh,",
+    "s": 8.02,
+    "e": 8.46
+   },
+   {
+    "w": " kesimpulannya",
+    "s": 8.54,
+    "e": 9.22
+   },
+   {
+    "w": " kamu",
+    "s": 9.22,
+    "e": 9.78
+   },
+   {
+    "w": " ya?",
+    "s": 9.78,
+    "e": 10.0
+   }
+  ]
+ },
+ {
+  "start": 10.42,
+  "end": 11.68,
+  "text": " Aldo mengangguk.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 10.42,
+    "e": 10.78
+   },
+   {
+    "w": " mengangguk.",
+    "s": 10.78,
+    "e": 11.68
+   }
+  ]
+ },
+ {
+  "start": 11.94,
+  "end": 13.8,
+  "text": " Untuk pertama kalinya minggu itu,",
+  "words": [
+   {
+    "w": " Untuk",
+    "s": 11.94,
+    "e": 12.16
+   },
+   {
+    "w": " pertama",
+    "s": 12.16,
+    "e": 12.58
+   },
+   {
+    "w": " kalinya",
+    "s": 12.58,
+    "e": 12.98
+   },
+   {
+    "w": " minggu",
+    "s": 12.98,
+    "e": 13.32
+   },
+   {
+    "w": " itu,",
+    "s": 13.32,
+    "e": 13.8
+   }
+  ]
+ },
+ {
+  "start": 14.12,
+  "end": 16.78,
+  "text": " daftar pekerjaannya tinggal satu bagian.",
+  "words": [
+   {
+    "w": " daftar",
+    "s": 14.12,
+    "e": 14.48
+   },
+   {
+    "w": " pekerjaannya",
+    "s": 14.48,
+    "e": 15.24
+   },
+   {
+    "w": " tinggal",
+    "s": 15.24,
+    "e": 15.94
+   },
+   {
+    "w": " satu",
+    "s": 15.94,
+    "e": 16.24
+   },
+   {
+    "w": " bagian.",
+    "s": 16.24,
+    "e": 16.78
+   }
+  ]
+ },
+ {
+  "start": 17.46,
+  "end": 20.02,
+  "text": " Sabtu sore, mereka bertemu untuk latihan.",
+  "words": [
+   {
+    "w": " Sabtu",
+    "s": 17.46,
+    "e": 17.76
+   },
+   {
+    "w": " sore,",
+    "s": 17.76,
+    "e": 18.08
+   },
+   {
+    "w": " mereka",
+    "s": 18.48,
+    "e": 18.64
+   },
+   {
+    "w": " bertemu",
+    "s": 18.64,
+    "e": 19.18
+   },
+   {
+    "w": " untuk",
+    "s": 19.18,
+    "e": 19.42
+   },
+   {
+    "w": " latihan.",
+    "s": 19.42,
+    "e": 20.02
+   }
+  ]
+ },
+ {
+  "start": 20.52,
+  "end": 23.92,
+  "text": " Stefan memakai warna yang berbeda dari rencana Aldo.",
+  "words": [
+   {
+    "w": " Stefan",
+    "s": 20.52,
+    "e": 20.88
+   },
+   {
+    "w": " memakai",
+    "s": 20.88,
+    "e": 21.34
+   },
+   {
+    "w": " warna",
+    "s": 21.34,
+    "e": 21.72
+   },
+   {
+    "w": " yang",
+    "s": 21.72,
+    "e": 21.92
+   },
+   {
+    "w": " berbeda",
+    "s": 21.92,
+    "e": 22.46
+   },
+   {
+    "w": " dari",
+    "s": 22.46,
+    "e": 22.72
+   },
+   {
+    "w": " rencana",
+    "s": 22.72,
+    "e": 23.1
+   },
+   {
+    "w": " Aldo.",
+    "s": 23.1,
+    "e": 23.92
+   }
+  ]
+ },
+ {
+  "start": 24.1,
+  "end": 25.68,
+  "text": " Tangannya sudah bergerak ke laptop,",
+  "words": [
+   {
+    "w": " Tangannya",
+    "s": 24.1,
+    "e": 24.44
+   },
+   {
+    "w": " sudah",
+    "s": 24.44,
+    "e": 24.78
+   },
+   {
+    "w": " bergerak",
+    "s": 24.78,
+    "e": 25.2
+   },
+   {
+    "w": " ke",
+    "s": 25.2,
+    "e": 25.3
+   },
+   {
+    "w": " laptop,",
+    "s": 25.3,
+    "e": 25.68
+   }
+  ]
+ },
+ {
+  "start": 26.04,
+  "end": 26.78,
+  "text": " lalu berhenti.",
+  "words": [
+   {
+    "w": " lalu",
+    "s": 26.04,
+    "e": 26.28
+   },
+   {
+    "w": " berhenti.",
+    "s": 26.28,
+    "e": 26.78
+   }
+  ]
+ },
+ {
+  "start": 27.04,
+  "end": 28.96,
+  "text": " Kenapa bagian ini dibikin kuning?",
+  "words": [
+   {
+    "w": " Kenapa",
+    "s": 27.04,
+    "e": 27.54
+   },
+   {
+    "w": " bagian",
+    "s": 27.54,
+    "e": 27.94
+   },
+   {
+    "w": " ini",
+    "s": 27.94,
+    "e": 28.12
+   },
+   {
+    "w": " dibikin",
+    "s": 28.12,
+    "e": 28.56
+   },
+   {
+    "w": " kuning?",
+    "s": 28.56,
+    "e": 28.96
+   }
+  ]
+ },
+ {
+  "start": 28.96,
+  "end": 31.38,
+  "text": " Biar angka pentingnya kelihatan.",
+  "words": [
+   {
+    "w": " Biar",
+    "s": 28.96,
+    "e": 29.58
+   },
+   {
+    "w": " angka",
+    "s": 29.58,
+    "e": 29.82
+   },
+   {
+    "w": " pentingnya",
+    "s": 29.82,
+    "e": 30.28
+   },
+   {
+    "w": " kelihatan.",
+    "s": 30.28,
+    "e": 31.38
+   }
+  ]
+ },
+ {
+  "start": 31.38,
+  "end": 34.12,
+  "text": " Aldo melihat layar dari bangku belakang.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 31.38,
+    "e": 31.8
+   },
+   {
+    "w": " melihat",
+    "s": 31.8,
+    "e": 32.22
+   },
+   {
+    "w": " layar",
+    "s": 32.22,
+    "e": 32.72
+   },
+   {
+    "w": " dari",
+    "s": 32.72,
+    "e": 32.96
+   },
+   {
+    "w": " bangku",
+    "s": 32.96,
+    "e": 33.26
+   },
+   {
+    "w": " belakang.",
+    "s": 33.26,
+    "e": 34.12
+   }
+  ]
+ },
+ {
+  "start": 34.3,
+  "end": 36.32,
+  "text": " Ternyata lebih mudah dibaca.",
+  "words": [
+   {
+    "w": " Ternyata",
+    "s": 34.3,
+    "e": 35.06
+   },
+   {
+    "w": " lebih",
+    "s": 35.06,
+    "e": 35.36
+   },
+   {
+    "w": " mudah",
+    "s": 35.36,
+    "e": 35.7
+   },
+   {
+    "w": " dibaca.",
+    "s": 35.7,
+    "e": 36.32
+   }
+  ]
+ },
+ {
+  "start": 37.22,
+  "end": 39.18,
+  "text": " Oke, bagian ini aja.",
+  "words": [
+   {
+    "w": " Oke,",
+    "s": 37.22,
+    "e": 37.92
+   },
+   {
+    "w": " bagian",
+    "s": 38.36,
+    "e": 38.6
+   },
+   {
+    "w": " ini",
+    "s": 38.6,
+    "e": 38.84
+   },
+   {
+    "w": " aja.",
+    "s": 38.84,
+    "e": 39.18
+   }
+  ]
+ },
+ {
+  "start": 39.54,
+  "end": 41.9,
+  "text": " Senin, mereka kembali maju.",
+  "words": [
+   {
+    "w": " Senin,",
+    "s": 39.54,
+    "e": 40.04
+   },
+   {
+    "w": " mereka",
+    "s": 40.3,
+    "e": 40.7
+   },
+   {
+    "w": " kembali",
+    "s": 40.7,
+    "e": 41.36
+   },
+   {
+    "w": " maju.",
+    "s": 41.36,
+    "e": 41.9
+   }
+  ]
+ },
+ {
+  "start": 42.26,
+  "end": 44.94,
+  "text": " Kali ini, saat Aldo selesai bicara,",
+  "words": [
+   {
+    "w": " Kali",
+    "s": 42.26,
+    "e": 42.6
+   },
+   {
+    "w": " ini,",
+    "s": 42.6,
+    "e": 43.0
+   },
+   {
+    "w": " saat",
+    "s": 43.24,
+    "e": 43.42
+   },
+   {
+    "w": " Aldo",
+    "s": 43.42,
+    "e": 43.82
+   },
+   {
+    "w": " selesai",
+    "s": 43.82,
+    "e": 44.18
+   },
+   {
+    "w": " bicara,",
+    "s": 44.18,
+    "e": 44.94
+   }
+  ]
+ },
+ {
+  "start": 45.28,
+  "end": 46.86,
+  "text": " Geli langsung melanjutkan.",
+  "words": [
+   {
+    "w": " Geli",
+    "s": 45.28,
+    "e": 45.4
+   },
+   {
+    "w": " langsung",
+    "s": 45.4,
+    "e": 45.9
+   },
+   {
+    "w": " melanjutkan.",
+    "s": 45.9,
+    "e": 46.86
+   }
+  ]
+ },
+ {
+  "start": 47.2,
+  "end": 49.22,
+  "text": " Stefan menutup presentasi.",
+  "words": [
+   {
+    "w": " Stefan",
+    "s": 47.2,
+    "e": 47.54
+   },
+   {
+    "w": " menutup",
+    "s": 47.54,
+    "e": 48.1
+   },
+   {
+    "w": " presentasi.",
+    "s": 48.1,
+    "e": 49.22
+   }
+  ]
+ },
+ {
+  "start": 49.48,
+  "end": 52.48,
+  "text": " Seusai pelajaran, seorang teman menghampiri Aldo.",
+  "words": [
+   {
+    "w": " Seusai",
+    "s": 49.48,
+    "e": 49.84
+   },
+   {
+    "w": " pelajaran,",
+    "s": 49.84,
+    "e": 50.52
+   },
+   {
+    "w": " seorang",
+    "s": 50.8,
+    "e": 51.06
+   },
+   {
+    "w": " teman",
+    "s": 51.06,
+    "e": 51.4
+   },
+   {
+    "w": " menghampiri",
+    "s": 51.4,
+    "e": 51.86
+   },
+   {
+    "w": " Aldo.",
+    "s": 51.86,
+    "e": 52.48
+   }
+  ]
+ },
+ {
+  "start": 52.66,
+  "end": 54.82,
+  "text": " Doh, bisa bantu bikin poster kelas?",
+  "words": [
+   {
+    "w": " Doh,",
+    "s": 52.66,
+    "e": 53.26
+   },
+   {
+    "w": " bisa",
+    "s": 53.28,
+    "e": 53.56
+   },
+   {
+    "w": " bantu",
+    "s": 53.56,
+    "e": 53.86
+   },
+   {
+    "w": " bikin",
+    "s": 53.86,
+    "e": 54.1
+   },
+   {
+    "w": " poster",
+    "s": 54.1,
+    "e": 54.4
+   },
+   {
+    "w": " kelas?",
+    "s": 54.4,
+    "e": 54.82
+   }
+  ]
+ },
+ {
+  "start": 55.2,
+  "end": 57.64,
+  "text": " Aldo hampir menjawab seperti biasa.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 55.2,
+    "e": 55.68
+   },
+   {
+    "w": " hampir",
+    "s": 55.68,
+    "e": 56.06
+   },
+   {
+    "w": " menjawab",
+    "s": 56.06,
+    "e": 56.68
+   },
+   {
+    "w": " seperti",
+    "s": 56.68,
+    "e": 57.04
+   },
+   {
+    "w": " biasa.",
+    "s": 57.04,
+    "e": 57.64
+   }
+  ]
+ },
+ {
+  "start": 57.64,
+  "end": 60.58,
+  "text": " Lalu, ia membuka jadwal di ponselnya.",
+  "words": [
+   {
+    "w": " Lalu,",
+    "s": 57.64,
+    "e": 58.56
+   },
+   {
+    "w": " ia",
+    "s": 58.78,
+    "e": 58.86
+   },
+   {
+    "w": " membuka",
+    "s": 58.86,
+    "e": 59.32
+   },
+   {
+    "w": " jadwal",
+    "s": 59.32,
+    "e": 59.78
+   },
+   {
+    "w": " di",
+    "s": 59.78,
+    "e": 59.96
+   },
+   {
+    "w": " ponselnya.",
+    "s": 59.96,
+    "e": 60.58
+   }
+  ]
+ },
+ {
+  "start": 60.98,
+  "end": 62.22,
+  "text": " Aku bisa bantu judulnya.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 60.98,
+    "e": 61.1
+   },
+   {
+    "w": " bisa",
+    "s": 61.1,
+    "e": 61.34
+   },
+   {
+    "w": " bantu",
+    "s": 61.34,
+    "e": 61.62
+   },
+   {
+    "w": " judulnya.",
+    "s": 61.62,
+    "e": 62.22
+   }
+  ]
+ },
+ {
+  "start": 62.64,
+  "end": 65.5,
+  "text": " Buat gambar sama susunannya, kita bagi ke siapa?",
+  "words": [
+   {
+    "w": " Buat",
+    "s": 62.64,
+    "e": 62.84
+   },
+   {
+    "w": " gambar",
+    "s": 62.84,
+    "e": 63.38
+   },
+   {
+    "w": " sama",
+    "s": 63.38,
+    "e": 63.66
+   },
+   {
+    "w": " susunannya,",
+    "s": 63.66,
+    "e": 64.4
+   },
+   {
+    "w": " kita",
+    "s": 64.72,
+    "e": 64.86
+   },
+   {
+    "w": " bagi",
+    "s": 64.86,
+    "e": 65.1
+   },
+   {
+    "w": " ke",
+    "s": 65.1,
+    "e": 65.22
+   },
+   {
+    "w": " siapa?",
+    "s": 65.22,
+    "e": 65.5
+   }
+  ]
+ }
+]

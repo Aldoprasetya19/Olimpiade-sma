@@ -1,0 +1,714 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.98,
+  "text": " Pak Crispin meminta mereka melanjutkan presentasi senin setelah berlatih bersama.",
+  "words": [
+   {
+    "w": " Pak",
+    "s": 0.0,
+    "e": 0.18
+   },
+   {
+    "w": " Crispin",
+    "s": 0.18,
+    "e": 0.66
+   },
+   {
+    "w": " meminta",
+    "s": 0.66,
+    "e": 1.04
+   },
+   {
+    "w": " mereka",
+    "s": 1.04,
+    "e": 1.42
+   },
+   {
+    "w": " melanjutkan",
+    "s": 1.42,
+    "e": 1.98
+   },
+   {
+    "w": " presentasi",
+    "s": 1.98,
+    "e": 2.54
+   },
+   {
+    "w": " senin",
+    "s": 2.54,
+    "e": 2.98
+   },
+   {
+    "w": " setelah",
+    "s": 2.98,
+    "e": 3.66
+   },
+   {
+    "w": " berlatih",
+    "s": 3.66,
+    "e": 4.0
+   },
+   {
+    "w": " bersama.",
+    "s": 4.0,
+    "e": 4.98
+   }
+  ]
+ },
+ {
+  "start": 5.26,
+  "end": 8.58,
+  "text": " Saat istirahat, Aldo masih menatap laptopnya.",
+  "words": [
+   {
+    "w": " Saat",
+    "s": 5.26,
+    "e": 5.5
+   },
+   {
+    "w": " istirahat,",
+    "s": 5.5,
+    "e": 6.58
+   },
+   {
+    "w": " Aldo",
+    "s": 6.94,
+    "e": 7.02
+   },
+   {
+    "w": " masih",
+    "s": 7.02,
+    "e": 7.32
+   },
+   {
+    "w": " menatap",
+    "s": 7.32,
+    "e": 7.84
+   },
+   {
+    "w": " laptopnya.",
+    "s": 7.84,
+    "e": 8.58
+   }
+  ]
+ },
+ {
+  "start": 8.88,
+  "end": 11.72,
+  "text": " Kalau aku nggak kerjain, takutnya nggak selesai.",
+  "words": [
+   {
+    "w": " Kalau",
+    "s": 8.88,
+    "e": 9.08
+   },
+   {
+    "w": " aku",
+    "s": 9.08,
+    "e": 9.32
+   },
+   {
+    "w": " nggak",
+    "s": 9.32,
+    "e": 9.52
+   },
+   {
+    "w": " kerjain,",
+    "s": 9.52,
+    "e": 10.3
+   },
+   {
+    "w": " takutnya",
+    "s": 10.44,
+    "e": 10.86
+   },
+   {
+    "w": " nggak",
+    "s": 10.86,
+    "e": 11.0
+   },
+   {
+    "w": " selesai.",
+    "s": 11.0,
+    "e": 11.72
+   }
+  ]
+ },
+ {
+  "start": 12.04,
+  "end": 15.54,
+  "text": " Tapi waktu aku mau bantu, kamu bilang sudah pegang.",
+  "words": [
+   {
+    "w": " Tapi",
+    "s": 12.04,
+    "e": 12.48
+   },
+   {
+    "w": " waktu",
+    "s": 12.48,
+    "e": 12.84
+   },
+   {
+    "w": " aku",
+    "s": 12.84,
+    "e": 13.14
+   },
+   {
+    "w": " mau",
+    "s": 13.14,
+    "e": 13.3
+   },
+   {
+    "w": " bantu,",
+    "s": 13.3,
+    "e": 13.96
+   },
+   {
+    "w": " kamu",
+    "s": 14.18,
+    "e": 14.3
+   },
+   {
+    "w": " bilang",
+    "s": 14.3,
+    "e": 14.58
+   },
+   {
+    "w": " sudah",
+    "s": 14.58,
+    "e": 14.84
+   },
+   {
+    "w": " pegang.",
+    "s": 14.84,
+    "e": 15.54
+   }
+  ]
+ },
+ {
+  "start": 16.02,
+  "end": 18.22,
+  "text": " Aku minta filenya tiga kali, Do.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 16.02,
+    "e": 16.26
+   },
+   {
+    "w": " minta",
+    "s": 16.26,
+    "e": 16.6
+   },
+   {
+    "w": " filenya",
+    "s": 16.6,
+    "e": 17.04
+   },
+   {
+    "w": " tiga",
+    "s": 17.04,
+    "e": 17.46
+   },
+   {
+    "w": " kali,",
+    "s": 17.46,
+    "e": 17.92
+   },
+   {
+    "w": " Do.",
+    "s": 18.1,
+    "e": 18.22
+   }
+  ]
+ },
+ {
+  "start": 18.66,
+  "end": 19.88,
+  "text": " Aldo membuka grup.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 18.66,
+    "e": 19.08
+   },
+   {
+    "w": " membuka",
+    "s": 19.08,
+    "e": 19.46
+   },
+   {
+    "w": " grup.",
+    "s": 19.46,
+    "e": 19.88
+   }
+  ]
+ },
+ {
+  "start": 20.46,
+  "end": 22.04,
+  "text": " Pesan-pesan itu masih ada.",
+  "words": [
+   {
+    "w": " Pesan",
+    "s": 20.46,
+    "e": 20.7
+   },
+   {
+    "w": "-pesan",
+    "s": 20.7,
+    "e": 21.02
+   },
+   {
+    "w": " itu",
+    "s": 21.02,
+    "e": 21.22
+   },
+   {
+    "w": " masih",
+    "s": 21.22,
+    "e": 21.52
+   },
+   {
+    "w": " ada.",
+    "s": 21.52,
+    "e": 22.04
+   }
+  ]
+ },
+ {
+  "start": 22.6,
+  "end": 25.24,
+  "text": " Di bawahnya, Aldo sendiri membalas.",
+  "words": [
+   {
+    "w": " Di",
+    "s": 22.6,
+    "e": 22.76
+   },
+   {
+    "w": " bawahnya,",
+    "s": 22.76,
+    "e": 23.42
+   },
+   {
+    "w": " Aldo",
+    "s": 23.6,
+    "e": 23.92
+   },
+   {
+    "w": " sendiri",
+    "s": 23.92,
+    "e": 24.24
+   },
+   {
+    "w": " membalas.",
+    "s": 24.24,
+    "e": 25.24
+   }
+  ]
+ },
+ {
+  "start": 25.44,
+  "end": 27.18,
+  "text": " Sebentar, biar aku rapikan dulu.",
+  "words": [
+   {
+    "w": " Sebentar,",
+    "s": 25.44,
+    "e": 25.94
+   },
+   {
+    "w": " biar",
+    "s": 26.18,
+    "e": 26.38
+   },
+   {
+    "w": " aku",
+    "s": 26.38,
+    "e": 26.54
+   },
+   {
+    "w": " rapikan",
+    "s": 26.54,
+    "e": 26.84
+   },
+   {
+    "w": " dulu.",
+    "s": 26.84,
+    "e": 27.18
+   }
+  ]
+ },
+ {
+  "start": 27.58,
+  "end": 29.76,
+  "text": " Aku takut hasilnya beda-beda.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 27.58,
+    "e": 27.82
+   },
+   {
+    "w": " takut",
+    "s": 27.82,
+    "e": 28.4
+   },
+   {
+    "w": " hasilnya",
+    "s": 28.4,
+    "e": 28.98
+   },
+   {
+    "w": " beda",
+    "s": 28.98,
+    "e": 29.28
+   },
+   {
+    "w": "-beda.",
+    "s": 29.28,
+    "e": 29.76
+   }
+  ]
+ },
+ {
+  "start": 29.76,
+  "end": 31.94,
+  "text": " Yah, bisa kita cek bareng.",
+  "words": [
+   {
+    "w": " Yah,",
+    "s": 29.76,
+    "e": 30.44
+   },
+   {
+    "w": " bisa",
+    "s": 30.62,
+    "e": 30.78
+   },
+   {
+    "w": " kita",
+    "s": 30.78,
+    "e": 31.02
+   },
+   {
+    "w": " cek",
+    "s": 31.02,
+    "e": 31.2
+   },
+   {
+    "w": " bareng.",
+    "s": 31.2,
+    "e": 31.94
+   }
+  ]
+ },
+ {
+  "start": 32.08,
+  "end": 34.06,
+  "text": " Nggak harus kamu ganti semuanya.",
+  "words": [
+   {
+    "w": " Nggak",
+    "s": 32.08,
+    "e": 32.28
+   },
+   {
+    "w": " harus",
+    "s": 32.28,
+    "e": 32.52
+   },
+   {
+    "w": " kamu",
+    "s": 32.52,
+    "e": 32.76
+   },
+   {
+    "w": " ganti",
+    "s": 32.76,
+    "e": 33.16
+   },
+   {
+    "w": " semuanya.",
+    "s": 33.16,
+    "e": 34.06
+   }
+  ]
+ },
+ {
+  "start": 34.48,
+  "end": 36.22,
+  "text": " Aldo ingin membela diri.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 34.48,
+    "e": 34.66
+   },
+   {
+    "w": " ingin",
+    "s": 34.66,
+    "e": 34.94
+   },
+   {
+    "w": " membela",
+    "s": 34.94,
+    "e": 35.34
+   },
+   {
+    "w": " diri.",
+    "s": 35.34,
+    "e": 36.22
+   }
+  ]
+ },
+ {
+  "start": 36.3,
+  "end": 40.0,
+  "text": " Tetapi melihat dua temannya membereskan buku dan menunggunya,",
+  "words": [
+   {
+    "w": " Tetapi",
+    "s": 36.3,
+    "e": 36.64
+   },
+   {
+    "w": " melihat",
+    "s": 36.64,
+    "e": 37.0
+   },
+   {
+    "w": " dua",
+    "s": 37.0,
+    "e": 37.22
+   },
+   {
+    "w": " temannya",
+    "s": 37.22,
+    "e": 37.64
+   },
+   {
+    "w": " membereskan",
+    "s": 37.64,
+    "e": 38.32
+   },
+   {
+    "w": " buku",
+    "s": 38.32,
+    "e": 38.62
+   },
+   {
+    "w": " dan",
+    "s": 38.62,
+    "e": 38.86
+   },
+   {
+    "w": " menunggunya,",
+    "s": 38.86,
+    "e": 40.0
+   }
+  ]
+ },
+ {
+  "start": 40.3,
+  "end": 41.6,
+  "text": " ia kehabisan alasan.",
+  "words": [
+   {
+    "w": " ia",
+    "s": 40.3,
+    "e": 40.3
+   },
+   {
+    "w": " kehabisan",
+    "s": 40.3,
+    "e": 40.84
+   },
+   {
+    "w": " alasan.",
+    "s": 40.84,
+    "e": 41.6
+   }
+  ]
+ },
+ {
+  "start": 42.68,
+  "end": 45.72,
+  "text": " Sore itu, ia membuka berkas yang belum selesai,",
+  "words": [
+   {
+    "w": " Sore",
+    "s": 42.68,
+    "e": 42.92
+   },
+   {
+    "w": " itu,",
+    "s": 42.92,
+    "e": 43.38
+   },
+   {
+    "w": " ia",
+    "s": 43.66,
+    "e": 43.76
+   },
+   {
+    "w": " membuka",
+    "s": 43.76,
+    "e": 44.16
+   },
+   {
+    "w": " berkas",
+    "s": 44.16,
+    "e": 44.54
+   },
+   {
+    "w": " yang",
+    "s": 44.54,
+    "e": 44.74
+   },
+   {
+    "w": " belum",
+    "s": 44.74,
+    "e": 44.94
+   },
+   {
+    "w": " selesai,",
+    "s": 44.94,
+    "e": 45.72
+   }
+  ]
+ },
+ {
+  "start": 45.96,
+  "end": 47.16,
+  "text": " lalu mengirimkannya ke grup.",
+  "words": [
+   {
+    "w": " lalu",
+    "s": 45.96,
+    "e": 46.1
+   },
+   {
+    "w": " mengirimkannya",
+    "s": 46.1,
+    "e": 46.72
+   },
+   {
+    "w": " ke",
+    "s": 46.72,
+    "e": 46.94
+   },
+   {
+    "w": " grup.",
+    "s": 46.94,
+    "e": 47.16
+   }
+  ]
+ },
+ {
+  "start": 47.54,
+  "end": 48.6,
+  "text": " Masih berantakan.",
+  "words": [
+   {
+    "w": " Masih",
+    "s": 47.54,
+    "e": 47.88
+   },
+   {
+    "w": " berantakan.",
+    "s": 47.88,
+    "e": 48.6
+   }
+  ]
+ },
+ {
+  "start": 49.18,
+  "end": 50.02,
+  "text": " Bisa bantu aku?",
+  "words": [
+   {
+    "w": " Bisa",
+    "s": 49.18,
+    "e": 49.42
+   },
+   {
+    "w": " bantu",
+    "s": 49.42,
+    "e": 49.66
+   },
+   {
+    "w": " aku?",
+    "s": 49.66,
+    "e": 50.02
+   }
+  ]
+ },
+ {
+  "start": 50.46,
+  "end": 52.58,
+  "text": " Belum sempat Aldo meletakkan ponsel,",
+  "words": [
+   {
+    "w": " Belum",
+    "s": 50.46,
+    "e": 50.8
+   },
+   {
+    "w": " sempat",
+    "s": 50.8,
+    "e": 51.22
+   },
+   {
+    "w": " Aldo",
+    "s": 51.22,
+    "e": 51.56
+   },
+   {
+    "w": " meletakkan",
+    "s": 51.56,
+    "e": 52.1
+   },
+   {
+    "w": " ponsel,",
+    "s": 52.1,
+    "e": 52.58
+   }
+  ]
+ },
+ {
+  "start": 52.96,
+  "end": 54.42,
+  "text": " panggilan masuk dari grup mereka.",
+  "words": [
+   {
+    "w": " panggilan",
+    "s": 52.96,
+    "e": 53.28
+   },
+   {
+    "w": " masuk",
+    "s": 53.28,
+    "e": 53.62
+   },
+   {
+    "w": " dari",
+    "s": 53.62,
+    "e": 53.88
+   },
+   {
+    "w": " grup",
+    "s": 53.88,
+    "e": 54.06
+   },
+   {
+    "w": " mereka.",
+    "s": 54.06,
+    "e": 54.42
+   }
+  ]
+ }
+]

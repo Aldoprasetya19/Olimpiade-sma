@@ -1,0 +1,89 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narasi,Oswald,74,&H00FFFFFF,&H00FFFFFF,&H402A1E1E,&H90000000,-1,0,0,0,100,100,0,0,1,2,4,5,10,10,10,1
+Style: Chip,Oswald,28,&H002A1E1E,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,3,0,3,4,0,5,10,10,10,1
+Style: Judul,Oswald,112,&H00FFFFFF,&H00FFFFFF,&H302A1E1E,&H90000000,-1,0,0,0,100,100,1,0,1,2,3,5,10,10,10,1
+Style: Logo,Oswald,32,&H00FFFFFF,&H00FFFFFF,&H80000000,&H00000000,-1,0,0,0,100,100,2,0,1,1,0,7,10,10,10,1
+Style: Handle,Oswald,34,&H60FFFFFF,&H60FFFFFF,&HA0000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,10,10,10,1
+Style: Bersambung,Oswald,96,&H004AD8FF,&H00FFFFFF,&H60000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,2,5,10,10,10,1
+Style: SubJudul,Oswald,44,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,5,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.70,0:00:01.66,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DI RUANG BK,
+Dialogue: 2,0:00:01.66,0:00:02.36,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PAK EKO DUDUK
+Dialogue: 2,0:00:02.36,0:00:02.84,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DENGAN TANGAN
+Dialogue: 2,0:00:02.84,0:00:04.01,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TERLIPAT.
+Dialogue: 2,0:00:04.06,0:00:04.92,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DI MEJANYA ADA
+Dialogue: 2,0:00:04.92,0:00:05.66,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}CETAKAN TANGKAPAN
+Dialogue: 2,0:00:05.66,0:00:06.49,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LAYAR ITU.
+Dialogue: 2,0:00:06.76,0:00:07.64,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KHARAN MENUNGGU
+Dialogue: 2,0:00:07.64,0:00:08.43,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DIMARAHI.
+Dialogue: 2,0:00:08.56,0:00:09.22,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TAPI PAK EKO
+Dialogue: 2,0:00:09.22,0:00:10.24,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HANYA BERTANYA SATU
+Dialogue: 2,0:00:10.24,0:00:10.67,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HAL.
+Dialogue: 2,0:00:10.82,0:00:11.56,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"KAMU MAU MINTA
+Dialogue: 3,0:00:10.82,0:00:11.56,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:11.56,0:00:12.56,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MAAF,
+Dialogue: 3,0:00:11.56,0:00:12.56,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:12.56,0:00:13.54,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ATAU MAU MENUNGGU
+Dialogue: 3,0:00:12.56,0:00:13.54,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:13.54,0:00:14.34,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SAMPAI SEMUA ORANG
+Dialogue: 3,0:00:13.54,0:00:14.34,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:14.34,0:00:14.97,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LUPA?"
+Dialogue: 3,0:00:14.34,0:00:14.97,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:15.22,0:00:16.16,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KHARAN TIDAK BISA
+Dialogue: 2,0:00:16.16,0:00:17.11,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENJAWAB.
+Dialogue: 2,0:00:17.18,0:00:18.22,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"NIKITA TIDAK MASUK
+Dialogue: 3,0:00:17.18,0:00:18.22,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:18.22,0:00:19.07,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DUA HARI.
+Dialogue: 3,0:00:18.22,0:00:19.07,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:19.42,0:00:20.68,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IBUNYA MENELEPON.
+Dialogue: 3,0:00:19.42,0:00:20.68,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:20.88,0:00:21.48,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KATANYA,
+Dialogue: 3,0:00:20.88,0:00:21.48,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:21.48,0:00:22.20,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DIA TIDAK MAU
+Dialogue: 3,0:00:21.48,0:00:22.20,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:22.20,0:00:23.26,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KELUAR KAMAR."
+Dialogue: 3,0:00:22.20,0:00:23.26,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}EKO
+Dialogue: 2,0:00:23.26,0:00:24.88,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PULANG SEKOLAH,
+Dialogue: 2,0:00:24.88,0:00:25.38,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KHARAN TIDAK
+Dialogue: 2,0:00:25.38,0:00:25.86,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LANGSUNG KE
+Dialogue: 2,0:00:25.86,0:00:26.53,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PARKIRAN.
+Dialogue: 2,0:00:27.10,0:00:28.20,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DIA BERJALAN TANPA
+Dialogue: 2,0:00:28.20,0:00:29.10,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ARAH SAMPAI KE
+Dialogue: 2,0:00:29.10,0:00:30.00,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TANGGA BELAKANG.
+Dialogue: 2,0:00:30.00,0:00:31.22,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DI ANAK TANGGA
+Dialogue: 2,0:00:31.22,0:00:32.48,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PALING BAWAH,
+Dialogue: 2,0:00:32.48,0:00:33.08,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NIKITA DUDUK
+Dialogue: 2,0:00:33.08,0:00:34.00,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SENDIRIAN SAMBIL
+Dialogue: 2,0:00:34.00,0:00:35.41,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MEMELUK LUTUTNYA.
+Dialogue: 2,0:00:35.70,0:00:36.68,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TERNYATA DIA DATANG
+Dialogue: 2,0:00:36.68,0:00:37.16,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HANYA UNTUK
+Dialogue: 2,0:00:37.16,0:00:38.15,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENGAMBIL BUKU.
+Dialogue: 2,0:00:38.57,0:00:39.97,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KHARAN BERHENTI.
+Dialogue: 2,0:00:40.32,0:00:41.25,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MULUTNYA KERING.
+Dialogue: 2,0:00:41.96,0:00:42.86,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NIKITA MENGANGKAT
+Dialogue: 2,0:00:42.86,0:00:43.84,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KEPALA,
+Dialogue: 2,0:00:43.84,0:00:44.88,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENATAPNYA,
+Dialogue: 2,0:00:44.88,0:00:45.92,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LALU BICARA DENGAN
+Dialogue: 2,0:00:45.92,0:00:47.03,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SUARA DATAR.
+Dialogue: 2,0:00:47.18,0:00:48.20,Narasi,,0,0,0,,{\pos(360,902)\1c&H00D8E38F\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"AKU SUDAH BILANG
+Dialogue: 3,0:00:47.18,0:00:48.20,Chip,,0,0,0,,{\pos(360,843)\3c&H00D8E38F\4c&H00D8E38F}NIKITA
+Dialogue: 2,0:00:48.20,0:00:49.40,Narasi,,0,0,0,,{\pos(360,902)\1c&H00D8E38F\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KE MAMA,
+Dialogue: 3,0:00:48.20,0:00:49.40,Chip,,0,0,0,,{\pos(360,843)\3c&H00D8E38F\4c&H00D8E38F}NIKITA
+Dialogue: 2,0:00:49.40,0:00:50.16,Narasi,,0,0,0,,{\pos(360,902)\1c&H00D8E38F\fscx88\fscy88\t(0,90,\fscx100\fscy100)}AKU MAU PINDAH
+Dialogue: 3,0:00:49.40,0:00:50.16,Chip,,0,0,0,,{\pos(360,843)\3c&H00D8E38F\4c&H00D8E38F}NIKITA
+Dialogue: 2,0:00:50.16,0:00:50.91,Narasi,,0,0,0,,{\pos(360,902)\1c&H00D8E38F\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SEKOLAH."
+Dialogue: 3,0:00:50.16,0:00:50.91,Chip,,0,0,0,,{\pos(360,843)\3c&H00D8E38F\4c&H00D8E38F}NIKITA
+Dialogue: 4,0:00:00.00,0:00:00.70,Judul,,0,0,0,,{\pos(360,422)}RUANG
+Dialogue: 4,0:00:00.00,0:00:00.70,Judul,,0,0,0,,{\pos(360,506)\1c&H004AD8FF}BK
+Dialogue: 6,0:00:50.91,0:00:54.21,Bersambung,,0,0,0,,{\pos(360,602)\fad(250,0)}BERSAMBUNG...
+Dialogue: 6,0:00:51.11,0:00:54.21,SubJudul,,0,0,0,,{\pos(360,682)\fad(250,0)}Bagian 4: Penonton Kedua

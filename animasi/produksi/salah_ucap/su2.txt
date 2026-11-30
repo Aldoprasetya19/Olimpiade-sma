@@ -1,0 +1,35 @@
+# judul: PERTANYAAN | SEJARAH
+# akhir: BERSAMBUNG... | Bagian 3: Semakin Dijelaskan
+[terasLab] bangku1=aldo bangku2=kharan bangku3=gelly bangku4=eko bangku5=justin
+EKO (senyum, aldo:roti): "Anjing itu mamalia.
+EKO (serius, aldo:roti): Secara sederhana, sel sperma dari jantan membuahi sel telur betina.
+EKO (senyum, aldo:roti): Setelah itu, embrio berkembang di rahim sampai anaknya lahir."
+GELLY (fokus, gelly:angguk, aldo:roti): "Paham, Pak."
+KHARAN (curiga, aldo:roti): "Kamu dari tadi penasaran itu?"
+GELLY (netral, aldo:roti): "Awalnya."
+ALDO (curiga, aldo:roti): "Awalnya?"
+JUSTIN (senyum, aldo:roti): "Wah, masih ada lanjutannya."
+NARATOR {cu:gelly} (gelly:condong, gelly=serius, aldo:roti): Gelly kembali menghadap Pak Eko.
+GELLY (serius, gelly:condong, aldo:roti): "Pak, kalau orang zaman dulu kenapa nggak kena HIV?"
+EKO (curiga, aldo:roti): "Zaman dulu yang kamu maksud kapan?
+EKO (serius, aldo:roti): Jangan langsung menyimpulkan begitu."
+GELLY (netral, aldo:roti): "Oh."
+NARATOR {cu:gelly} (gelly=bingung, aldo:roti): Gelly terdiam sebentar.
+NARATOR {mcu:aldo} (aldo=senyum, aldo:roti): Aldo mengira pertanyaannya sudah selesai.
+NARATOR {cu:gelly} (gelly=serius, gelly:dagu, aldo:roti): Ternyata belum.
+GELLY (serius, gelly:condong, aldo:roti): "Tapi misalnya ada mesin waktu, saya mau kembali ke zaman dulu buat menyebarkan HIV."
+NARATOR {cu:eko} (eko=kaget, aldo:roti): Pak Eko diam.
+NARATOR {cu:kharan} (kharan:botol, kharan=kaget, aldo:roti): Kharan menurunkan minumannya.
+NARATOR {cu:justin} (justin=kaget, aldo:roti): Justin yang sedang melihat jam langsung mengangkat kepala.
+NARATOR {cu:aldo} (aldo=kaget, aldo:roti): Aldo perlahan menoleh ke arah Gelly.
+NARATOR {lebar} (aldo=kaget, kharan=kaget, justin=kaget, eko=kaget, gelly=netral, kharan:botol, sfx=riuh@selama, aldo:roti): Selama beberapa detik, hanya terdengar suara siswa dari kantin.
+NARATOR {cu:eko} (eko=senang, sfx=tawa@tertawa, aldo:roti): Lalu Pak Eko tertawa.
+EKO (senang, aldo:roti): "Tunggu, tunggu. Coba kamu pikirkan lagi kalimatmu."
+NARATOR {cu:gelly} (gelly=bingung, aldo:roti): Gelly mengerutkan dahi.
+GELLY (bingung, aldo:roti): "Kenapa, Pak?"
+NARATOR {cu:aldo} (aldo:tutupMulut, aldo=senang): Aldo buru-buru menelan rotinya. Bahunya sudah mulai berguncang.
+NARATOR {cu:gelly} (gelly=bingung, aldo:roti): Gelly menatap mereka satu per satu.
+GELLY (bingung, aldo:roti): "Loh. Kok malah ketawa?"
+NARATOR {cu:justin} (justin:tutupMulut, justin=senang, aldo:roti): Justin menutup mulutnya dengan tangan.
+JUSTIN (senang, aldo:roti): "Coba ulang pelan-pelan, Gel."
+NARATOR {akhir}: Bersambung.

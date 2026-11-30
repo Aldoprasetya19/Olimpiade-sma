@@ -172,3 +172,10 @@ Dipakai jika pengguna memberi **lagu + panduan bagian (timestamp)**, bukan VO ce
 - Lokasi kamar Nikita: `kamarNikita` (lampu hangat, lampu tumblr, kucing tidur, ponsel `hpRekam` bersandar di tumpukan buku),
   `kamarNikitaTutup` (tirai tertutup, ukulele di sudut), `kamarNikitaGelap` (lampu mati, tidur), `kamarNikitaBangun` (kucing bangun).
 - Pose `ukulele` (duduk memetik), kamera `{hpRekam}` (layar ponsel merekam), `{kucing}`. Props `ukulele()`, `kucing({ bangun })` di `sets.js`.
+
+## Benda yang disebut narasi harus terlihat (aturan pengguna)
+- Pecah kalimat bila ada dua aksi dari dua tokoh (mis. "Pak Eko meletakkan berkas, | sementara Aldo membuka bungkus roti"), tiap bagian `{cu:pelaku}`.
+- Pose benda: `bukuTerbuka` / `tutupBuku` (sampul menutup selama shot) / `bukuTutup` (buku di meja depan tokoh), `roti` / `rotiMakan` / `bukaRoti`
+  (roti besar dengan bungkus merah yang terbuka), `botol`, `taruhBerkas` (berkas di tangan lalu muncul di bangku), `ketuk` (pintu lokasi terbuka),
+  `kertas` (memegang berkas). Kamera `{bel}` = bel sekolah merah di dinding kelas bergetar. Kelas: `laptop=nama` = laptop di meja tokoh.
+- Ruang guru: slot `pintuKetuk`, `dekatPintu1..3` untuk adegan mengetuk pintu.

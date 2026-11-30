@@ -2,7 +2,7 @@
 // Dipakai oleh episode hasil tools/naskah_ke_episode.py. Lihat engine/README.md bagian "Jalur hemat".
 import * as THREE from 'three';
 import { CAST, santai, TOKOH } from './cast.js';
-import { SETS, ukulele, roti, botol, phone, piala, kalengCat, helm, glass, gitar, mikrofon, pasangGitar, gitarListrik, stik, ampli, syal } from './sets.js';
+import { SETS, box, ukulele, roti, botol, phone, piala, kalengCat, helm, glass, gitar, mikrofon, pasangGitar, gitarListrik, stik, ampli, syal } from './sets.js';
 import { hud as HUD } from './core.js';
 import { POSES, combine, addPose, idle, mixPose, walkPose } from './char.js';
 import { ease, lerp, GRADES as GRADES_REF } from './core.js';
@@ -52,7 +52,7 @@ export const LOKASI = {
   gerbangSore: { set: 'gerbang', setOpts: { sore: true }, grade: 'sore', bounds: [-6.5, 6.5, 1.6, 12], blocks: [[7.0, 9.0, 1.0, 3.0], [-9.0, -7.0, 2.0, 4.0], [-3.3, -1.9, -0.7, 0.7], [1.9, 3.3, -0.7, 0.7], [-9.5, -3.0, -0.4, 0.4], [3.0, 9.5, -0.4, 0.4]],
     slot: { kiri: [-0.75, 1.0, Math.PI / 2, false], kanan: [0.75, 1.0, -Math.PI / 2, false], belakang1: [2.3, 2.0, -Math.PI * 0.3, false], belakang2: [1.5, 2.9, -Math.PI * 0.2, false], intip: [-3.2, 1.0, Math.PI * 0.7, false] } },
   ruangGuru: { set: 'ruangGuru', grade: 'pagi', bounds: [-5.6, 5.6, -5.1, 5.1],
-    slot: { guru: [0, -2.6, 0, true], siswa1: [-1.3, -0.1, Math.PI, false], siswa2: [0, -0.05, Math.PI, false], siswa3: [1.3, -0.15, Math.PI, false], siswa4: [2.4, 0.1, Math.PI + 0.3, false] } },
+    slot: { pintuKetuk: [4.9, 1.7, -Math.PI / 2 - 0.45, false], dekatPintu1: [5.0, 2.8, -Math.PI / 2 - 0.3, false], dekatPintu2: [5.3, 0.6, -Math.PI / 2 - 0.6, false], dekatPintu3: [4.4, 3.1, -Math.PI / 2 - 0.4, false], guru: [0, -2.6, 0, true], siswa1: [-1.3, -0.1, Math.PI, false], siswa2: [0, -0.05, Math.PI, false], siswa3: [1.3, -0.15, Math.PI, false], siswa4: [2.4, 0.1, Math.PI + 0.3, false] } },
   lobi: { set: 'lobi', grade: 'pagi', bounds: [-6.6, 6.6, -5.6, 5.6], center: [0, -2.6], slot: { kiri: [-0.9, -1.0, Math.PI / 2, false], kanan: [0.9, -1.0, -Math.PI / 2, false] } },
   lobiPiala: { set: 'lobi', setOpts: { adaPiala: true }, grade: 'kenangan', bounds: [-6.6, 6.6, -5.6, 5.6], center: [0, -2.6], slot: {} },
   gudang: { set: 'gudang', grade: 'hangat', bounds: [-4.6, 4.6, -4.1, 4.1], center: [0, -1.6], slot: { kiri: [-0.9, 0.6, Math.PI / 2, false], kanan: [0.9, 0.6, -Math.PI / 2, false] } },
@@ -235,6 +235,7 @@ export function autoShot(d) {
       const L = LOKASI[d.loc] || LOKASI.kelas;
       SETS[L.set](S.scene, L.setOpts || {});
       const pintu = S.scene.getObjectByName('pintu'); let P = null, N = null;
+      if (pintu?.userData.leaf && Object.values(d.pose || {}).includes('ketuk')) pintu.userData.leaf.rotation.y = -1.35; // mengetuk pintu yang terbuka
       if (pintu) { P = pintu.position.clone(); N = new THREE.Vector3(Math.sin(pintu.rotation.y), 0, Math.cos(pintu.rotation.y)); }
       const GURU = ['eko', 'agus', 'wali', 'crispin', 'almis'];
       const duduk = L.seats && !d.berdiri; let seatI = 0;
@@ -275,7 +276,13 @@ export function autoShot(d) {
         if (d.pose?.[name] === 'mic') { const mc = mikrofon(); c.handOf(-1).add(mc); mc.position.set(0, -0.1, 0.1); }
         if (d.pose?.[name] === 'ringlight') { const ph = phone(); c.handOf(-1).add(ph); ph.position.set(0, -0.12, 0.1); ph.rotation.set(0, 0, Math.PI); const rl = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.03, 8, 20), new THREE.MeshBasicMaterial({ color: '#fffbe0' })); rl.position.set(0, 0.32, 0); ph.add(rl); }
         if (d.pose?.[name] === 'selebaran') { const kp = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.4), new THREE.MeshBasicMaterial({ color: '#ffe066', side: THREE.DoubleSide })); c.handOf(-1).add(kp); kp.position.set(0, -0.2, 0.1); }
-        if (/^roti/.test(d.pose?.[name] || '')) { const r = roti(); c.handOf(-1).add(r); r.position.set(0, -0.14, 0.06); }
+        if (/^roti|^bukaRoti/.test(d.pose?.[name] || '')) { const r = roti(); r.name = 'rotiTangan'; c.handOf(-1).add(r); r.position.set(0.02, -0.17, 0.12); r.rotation.set(0.3, 0, 0); if (d.pose[name] !== 'bukaRoti') r.getObjectByName('bungkusRoti').visible = false; }
+        if (/^(bukuTerbuka|tutupBuku|bukuTutup)$/.test(d.pose?.[name] || '')) { // buku di meja depan tokoh; tutupBuku = sampul menutup selama shot
+          const bg = new THREE.Group(), piv = new THREE.Group(); bg.add(box(0.2, 0.025, 0.28, '#fdfdf5', [0.1, 0, 0])); bg.add(box(0.21, 0.012, 0.29, '#2d7dd2', [0.1, -0.015, 0]));
+          piv.add(box(0.2, 0.025, 0.28, '#fdfdf5', [-0.1, 0, 0])); piv.add(box(0.21, 0.012, 0.29, '#2d7dd2', [-0.1, -0.015, 0])); for (let i = 0; i < 4; i++) piv.add(box(0.14, 0.003, 0.012, '#888', [-0.1, 0.014, -0.08 + i * 0.05])); bg.add(piv);
+          const rt = c.root; bg.position.set(rt.position.x + Math.sin(rt.rotation.y) * 0.5, 1.09, rt.position.z + Math.cos(rt.rotation.y) * 0.5); bg.rotation.y = rt.rotation.y; S.scene.add(bg);
+          bg.userData = { piv, mode: d.pose[name] }; c.userData = { ...(c.userData || {}), buku: bg }; }
+        if (d.pose?.[name] === 'taruhBerkas') { const bk = new THREE.Group(); for (let i = 0; i < 4; i++) bk.add(box(0.34, 0.05, 0.26, ['#f2f2f2', '#f7e08a', '#a8d0f0', '#f2f2f2'][i], [0, i * 0.05, 0])); c.handOf(1).add(bk); bk.position.set(0, -0.2, 0.05); bk.name = 'berkasTangan'; const bb = S.scene.getObjectByName('berkasBangku'); if (bb) bb.visible = false; }
         if (d.pose?.[name] === 'botol') { const b = botol(); c.handOf(-1).add(b); b.position.set(0, -0.14, 0.06); }
         if (d.pose?.[name] === 'teh') { const gl = glass('#b5651d'); c.handOf(-1).add(gl); gl.position.set(0, -0.2, 0.05); }
         if (d.pose?.[name] === 'perbaiki') { const kp = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.32, 0.05), new THREE.MeshToonMaterial({ color: '#9aa0a6' })); kp.position.set(0, -0.2, 0.05); c.handOf(-1).add(kp); }
@@ -335,6 +342,7 @@ export function autoShot(d) {
       else if (kind === 'bkSiswa') cam = { pos: [1.15, 2.0, -2.05], look: [0, 1.45, 0.1], fov: 48 };
       else if (kind === 'hpRekam') cam = { pos: [0.95, 1.1, -0.95], look: [0.2, 0.8, -1.25], fov: 30 };
       else if (kind === 'kucing') cam = { pos: [0.1, 0.75, 0.7], look: [1.05, 0.15, -0.35], fov: 36 };
+      else if (kind === 'bel') cam = { pos: [-2.7, 2.95, -4.2], look: [-3.6, 3.75, -5.85], fov: 34 };
       else if (kind === 'toa') cam = { pos: [5.4, 2.7, -1.2], look: [7.5, 4.15, -3.0], fov: 42 };
       else if (kind === 'tangga') cam = { pos: [-1.6, 2.6, 2.6], look: [-4.6, 1.1, -2.6], fov: 46 };
       else if (kind === 'tidur') cam = { pos: [2.4, 3.6, 1.6], look: [2.4, 0.7, -1.6], fov: 46 };
@@ -430,6 +438,9 @@ export function autoShot(d) {
                 const k2 = ease(Math.min(1, q * 3)); ang = Math.max(-1.4, Math.min(1.4, ang)); p = combine(p, { headY: ang * 0.85 * k2, torsoY: ang * 0.35 * k2 }); }
             }
           }
+          if (c.userData?.buku) { const B2 = c.userData.buku.userData; const kk = B2.mode === 'tutupBuku' ? ease(Math.max(0, Math.min(1, (lt - 0.35) / 0.7))) : B2.mode === 'bukuTutup' ? 1 : 0; B2.piv.rotation.z = -Math.PI * 0.985 * kk; B2.piv.position.y = kk * 0.03; }
+          if (d.pose?.[name] === 'bukaRoti') { const bkr = c.handOf(-1).getObjectByName('bungkusRoti'); if (bkr) bkr.position.x = 0.08 + Math.min(1, lt / Math.max(0.5, (d.t1 - d.t0) * 0.7)) * 0.2; }
+          if (d.pose?.[name] === 'taruhBerkas') { const bk = c.handOf(1).getObjectByName('berkasTangan'), q2 = Math.min(1, lt / Math.max(0.6, (d.t1 - d.t0) * 0.6)); if (bk && q2 >= 1) { bk.visible = false; const bb = S.scene.getObjectByName('berkasBangku'); if (bb) bb.visible = true; } }
           if (d.pose?.[name] === 'rebahHp') { const sl = S.scene.getObjectByName('selimut'); if (sl) { sl.position.y = 0.95; sl.position.z = -0.45; sl.scale.z = 0.6; } c.root.position.set(B.x, 0.78, B.z + 0.05); c.root.rotation.set(-Math.PI / 2, 0, 0);
             const talking = (d.talk || []).some(([a, b, w]) => w === name && t >= a && t <= b); c.act(combine(POSES.rebahHp, { elR: POSES.rebahHp.elR + Math.sin(t * 1.3) * 0.04 }), d.expr?.[name] || 'senyum', t, talking, 0); continue; }
           if (d.pose?.[name] === 'tidur') { const sl = S.scene.getObjectByName('selimut'); if (sl) sl.position.y = 1.02; c.root.position.set(B.x, 0.8, B.z + 0.05); c.root.rotation.set(-Math.PI / 2, 0, 0); c.applyPose({}); c.talking = false; c.setFace('merem', t); continue; }
@@ -438,6 +449,7 @@ export function autoShot(d) {
           c.act(p, d.expr?.[name] || 'netral', t, talking, seed.indexOf(name));
         }
         S.scene.userData.anim?.(t);
+        if (kind === 'bel') { const b = S.scene.getObjectByName('belSekolah'); if (b) { b.rotation.z = Math.sin(t * 70) * 0.04; b.position.x = -3.6 + Math.sin(t * 90) * 0.008; } }
         { const g = S.scene.getObjectByName('gelombangToa'); if (g) { g.visible = kind === 'toa'; if (g.visible) g.children.forEach((r, i) => { const u = (lt * 1.1 + i / 3) % 1; r.scale.setScalar(0.4 + u * 1.8); r.material.opacity = 0.75 * (1 - u); }); } }
         // pemandangan bergerak, roda, hujan, motor tua datang, oleng
         const sp = (S.scene.userData.gerakSpeed || 0) * (d.oleng ? Math.max(0, 1 - lt / 1.2) : 1);

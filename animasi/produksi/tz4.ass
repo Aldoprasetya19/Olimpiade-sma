@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lirik,Oswald,32,&H00FFFFFF,&H0030C2F2,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,2,0,2,40,40,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.30,0:00:15.50,Lirik,,0,0,0,,{\fad(200,200)}Kupasang ponsel di atas buku
+Dialogue: 0,0:00:15.60,0:00:18.60,Lirik,,0,0,0,,{\fad(200,200)}Kucari nada, kuulang dulu
+Dialogue: 0,0:00:18.70,0:00:22.10,Lirik,,0,0,0,,{\fad(200,200)}Seekor kucing tertidur dekat kaki
+Dialogue: 0,0:00:22.20,0:00:25.50,Lirik,,0,0,0,,{\fad(200,200)}Malam itu aku senang bernyanyi
+Dialogue: 0,0:00:25.60,0:00:28.20,Lirik,,0,0,0,,{\fad(200,200)}Tak kupikir harus sempurna
+Dialogue: 0,0:00:28.30,0:00:32.00,Lirik,,0,0,0,,{\fad(200,200)}Ada yang sumbang, kubiarkan saja
+Dialogue: 0,0:00:32.10,0:00:35.20,Lirik,,0,0,0,,{\fad(200,200)}Lalu kuunggah sebelum tidur
+Dialogue: 0,0:00:35.30,0:00:38.90,Lirik,,0,0,0,,{\fad(200,200)}Paginya ingin kuhapus suaraku
+Dialogue: 0,0:00:39.00,0:00:42.60,Lirik,,0,0,0,,{\fad(200,200)}Namaku ramai di layar kalian
+Dialogue: 0,0:00:42.70,0:00:45.50,Lirik,,0,0,0,,{\fad(200,200)}Aku tak sanggup membacanya
+Dialogue: 0,0:00:45.60,0:00:47.40,Lirik,,0,0,0,,{\fad(200,200)}Seragam masih di gantungan
+Dialogue: 0,0:00:47.50,0:00:50.90,Lirik,,0,0,0,,{\fad(200,200)}“Ma, boleh di rumah saja?”
+Dialogue: 0,0:00:51.10,0:00:54.60,Lirik,,0,0,0,,{\fad(200,200)}Aku bernyanyi di kamar sendiri
+Dialogue: 0,0:00:54.70,0:00:57.30,Lirik,,0,0,0,,{\fad(200,200)}Kenapa malu sampai ke sini?
+Dialogue: 0,0:00:57.40,0:01:01.20,Lirik,,0,0,0,,{\fad(200,200)}Kututup pintu, kumatikan layar
+Dialogue: 0,0:01:01.30,0:01:04.40,Lirik,,0,0,0,,{\fad(200,200)}Tawa kalian masih terdengar
+Dialogue: 0,0:01:04.50,0:01:07.10,Lirik,,0,0,0,,{\fad(200,200)}Kau bilang hanya bercanda
+Dialogue: 0,0:01:07.20,0:01:09.10,Lirik,,0,0,0,,{\fad(200,200)}Aku menghapus semua lagunya
+Dialogue: 0,0:01:09.20,0:01:10.50,Lirik,,0,0,0,,{\fad(200,200)}Sekarang saat ingin bersuara
+Dialogue: 0,0:01:10.60,0:01:14.50,Lirik,,0,0,0,,{\fad(200,200)}Aku teringat kalian tertawa
+Dialogue: 0,0:01:15.60,0:01:18.90,Lirik,,0,0,0,,{\fad(200,200)}Dua hari tak kubuka jendela
+Dialogue: 0,0:01:19.00,0:01:22.30,Lirik,,0,0,0,,{\fad(200,200)}Pesan temanku kubaca saja
+Dialogue: 0,0:01:22.40,0:01:25.00,Lirik,,0,0,0,,{\fad(200,200)}Ukulele masih dekat kasur
+Dialogue: 0,0:01:25.10,0:01:28.70,Lirik,,0,0,0,,{\fad(200,200)}Kupindahkan agar bisa tidur
+Dialogue: 0,0:01:28.80,0:01:31.60,Lirik,,0,0,0,,{\fad(200,200)}Datang ke kelas mengambil buku
+Dialogue: 0,0:01:31.70,0:01:34.80,Lirik,,0,0,0,,{\fad(200,200)}Kuharap tak bertemu siapa pun
+Dialogue: 0,0:01:34.90,0:01:38.00,Lirik,,0,0,0,,{\fad(200,200)}Tapi kau duduk di tangga itu
+Dialogue: 0,0:01:38.10,0:01:41.60,Lirik,,0,0,0,,{\fad(200,200)}Bertanya apa boleh menunggu
+Dialogue: 0,0:01:41.70,0:01:44.60,Lirik,,0,0,0,,{\fad(200,200)}Kau bilang menyesal, aku percaya
+Dialogue: 0,0:01:44.70,0:01:48.10,Lirik,,0,0,0,,{\fad(200,200)}Tapi aku masih menunduk
+Dialogue: 0,0:01:48.20,0:01:50.60,Lirik,,0,0,0,,{\fad(200,200)}Belum tahu harus jawab apa
+Dialogue: 0,0:01:50.70,0:01:54.50,Lirik,,0,0,0,,{\fad(200,200)}Selain, “Aku mau pindah dulu.”
+Dialogue: 0,0:01:55.10,0:01:58.80,Lirik,,0,0,0,,{\fad(200,200)}Aku bernyanyi di kamar sendiri
+Dialogue: 0,0:01:58.90,0:02:01.60,Lirik,,0,0,0,,{\fad(200,200)}Kenapa malu sampai ke sini?
+Dialogue: 0,0:02:01.70,0:02:05.20,Lirik,,0,0,0,,{\fad(200,200)}Kututup pintu, kumatikan layar
+Dialogue: 0,0:02:05.30,0:02:08.20,Lirik,,0,0,0,,{\fad(200,200)}Tawa kalian masih terdengar
+Dialogue: 0,0:02:08.30,0:02:11.10,Lirik,,0,0,0,,{\fad(200,200)}Kau bilang hanya bercanda
+Dialogue: 0,0:02:11.20,0:02:13.20,Lirik,,0,0,0,,{\fad(200,200)}Aku menghapus semua lagunya
+Dialogue: 0,0:02:13.30,0:02:14.50,Lirik,,0,0,0,,{\fad(200,200)}Sekarang saat ingin bersuara
+Dialogue: 0,0:02:14.60,0:02:18.00,Lirik,,0,0,0,,{\fad(200,200)}Aku teringat kalian tertawa
+Dialogue: 0,0:02:18.50,0:02:20.40,Lirik,,0,0,0,,{\fad(200,200)}Tak langsung hilang rasa maluku
+Dialogue: 0,0:02:20.50,0:02:22.00,Lirik,,0,0,0,,{\fad(200,200)}Kutaruh ponsel, kuambil gitarku
+Dialogue: 0,0:02:22.10,0:02:23.80,Lirik,,0,0,0,,{\fad(200,200)}Baru satu bait, berhenti dulu
+Dialogue: 0,0:02:23.90,0:02:25.20,Lirik,,0,0,0,,{\fad(200,200)}Besok malam kucoba lagi
+Dialogue: 0,0:02:25.30,0:02:26.90,Lirik,,0,0,0,,{\fad(200,200)}Kucingku bangun, mendekat perlahan
+Dialogue: 0,0:02:27.00,0:02:29.20,Lirik,,0,0,0,,{\fad(200,200)}Lagu yang putus akhirnya kuselesaikan
+Dialogue: 0,0:02:29.30,0:02:31.40,Lirik,,0,0,0,,{\fad(200,200)}Aku bernyanyi di kamar sendiri
+Dialogue: 0,0:02:31.50,0:02:32.60,Lirik,,0,0,0,,{\fad(200,200)}Masih gemetar, tetap kumulai
+Dialogue: 0,0:02:32.70,0:02:34.90,Lirik,,0,0,0,,{\fad(200,200)}Kupasang ponsel di atas buku
+Dialogue: 0,0:02:35.00,0:02:36.00,Lirik,,0,0,0,,{\fad(200,200)}Kali ini tak kuhapus dulu
+Dialogue: 0,0:02:36.10,0:02:37.90,Lirik,,0,0,0,,{\fad(200,200)}Ada komentarmu di bawah sana
+Dialogue: 0,0:02:38.00,0:02:41.20,Lirik,,0,0,0,,{\fad(200,200)}Lama kupandang sebelum kubaca
+Dialogue: 0,0:02:41.30,0:02:43.40,Lirik,,0,0,0,,{\fad(200,200)}Belum tahu bisa seperti semula
+Dialogue: 0,0:02:43.50,0:02:45.80,Lirik,,0,0,0,,{\fad(200,200)}Tapi malam ini aku bersuara
+Dialogue: 0,0:02:45.90,0:02:49.00,Lirik,,0,0,0,,{\fad(200,200)}Kucingku tidur dekat kaki
+Dialogue: 0,0:02:49.10,0:02:52.00,Lirik,,0,0,0,,{\fad(200,200)}Petikan terakhir pelan berhenti
+Dialogue: 0,0:02:52.10,0:02:55.60,Lirik,,0,0,0,,{\fad(200,200)}Kubuka pesan, kutulis untukmu
+Dialogue: 0,0:02:55.70,0:02:59.30,Lirik,,0,0,0,,{\fad(200,200)}“Tadi lagunya sampai habis, kan?”

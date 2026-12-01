@@ -341,6 +341,7 @@ export function autoShot(d) {
       else if (kind === 'mejaBK') cam = { pos: [0.95, 2.15, -0.55], look: [0.05, 1.0, -1.1], fov: 32 };
       else if (kind === 'bkSiswa') cam = { pos: [1.15, 2.0, -2.05], look: [0, 1.45, 0.1], fov: 48 };
       else if (kind === 'hpRekam') cam = { pos: [0.95, 1.1, -0.95], look: [0.2, 0.8, -1.25], fov: 30 };
+      else if (kind === 'ukuleleSudut') cam = { pos: [-2.5, 1.15, -2.0], look: [-3.75, 0.6, -3.55], fov: 38 };
       else if (kind === 'kucing') cam = { pos: [0.1, 0.75, 0.7], look: [1.05, 0.15, -0.35], fov: 36 };
       else if (kind === 'bel') cam = { pos: [-2.7, 2.95, -4.2], look: [-3.6, 3.75, -5.85], fov: 34 };
       else if (kind === 'toa') cam = { pos: [5.4, 2.7, -1.2], look: [7.5, 4.15, -3.0], fov: 42 };

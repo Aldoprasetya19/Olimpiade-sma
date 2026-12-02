@@ -59,7 +59,7 @@ VERB = [(r'^(berjalan|jalan|melangkah|mendekat|menghampiri|menghampirinya|datang
         (r'^(menoleh)$', 'menoleh', 0.5), (r'^(menunduk)$', 'tunduk', 1.0), (r'^(mengangguk|menganggukangguk)$', 'angguk', 1.6), (r'^(menyilangkan)$', 'silang', 1.0), (r'^(menahan)$', 'tahan', 1.4),
         (r'^(menaruh|menaruhnya|meletakkan)$', 'taruh', 1.2), (r'^(melirik)$', 'menoleh', 0.5),
         (r'^(menunjuk|menemukan)$', 'tunjuk', 1.4), (r'^(mengintip)$', 'intip', 1.6), (r'^(meraba)$', 'raba', 2.0)]
-PROPW = {'map': 'kertas', 'foto': 'kertas', 'kertas': 'kertas', 'surat': 'kertas', 'catatan': 'kertas', 'lembar': 'kertas', 'piala': 'piala', 'cat': 'cat', 'kaleng': 'cat', 'ponsel': 'hp', 'hp': 'hp', 'mikrofon': 'mic', 'mic': 'mic'}
+PROPW = {'map': 'kertas', 'foto': 'kertas', 'kertas': 'kertas', 'surat': 'kertas', 'catatan': 'kertas', 'lembar': 'kertas', 'piala': 'piala', 'cat': 'cat', 'kaleng': 'cat', 'ponsel': 'hp', 'hp': 'hp', 'mikrofon': 'mic', 'mic': 'mic', 'pulpen': 'pulpen', 'pulpennya': 'pulpen'}
 
 def detect_actions(L, castnames, hold, last_subj, scene_loc='', scene_berdiri=False):
     toks = [w[0][1] for w in L['words']]; times = [w[1][0] for w in L['words']]
@@ -199,7 +199,7 @@ def main():
     duration = round(max(audio + 0.3, (akhir or audio) + 3.3), 2)
     jd = 0.7 if meta.get('judul') else 0
     shots, caps, karakter, ci = [], [], {}, 0
-    talk_all = [[round(L['start'], 2), round(L['end'], 2), key(L['who'])] for L in lines if L['who'].strip().upper() != 'NARATOR']
+    talk_all = [[round(L['start'], 2), round(L['end'], 2), key(L['who'])] for L in lines if L['who'].strip().upper() != 'NARATOR' and 'batin' not in (L['ex'] or '')]  # (batin) = bicara dalam hati: mulut diam
     spoken = [L for L in lines if (L['cam'] or '') != 'akhir']
     last_subj, last_scene, prev_acts, state, sfx_cues = None, None, [], {}, []
     for n, L in enumerate(spoken):
@@ -208,7 +208,7 @@ def main():
         expr, pose, flash, grade = sc['expr'], {}, False, sc.get('grade')
         for o in [x.strip() for x in (L['ex'] or '').split(',') if x.strip()]:
             if o == 'flash': flash = True
-            elif o in ('oleng', 'tanpa', 'ceria', 'diam', 'statis') or o.startswith(('sfx=', 'ledakan')): pass
+            elif o in ('oleng', 'tanpa', 'ceria', 'diam', 'statis', 'batin') or o.startswith(('sfx=', 'ledakan')): pass
             elif o.startswith('grade='): grade = o[6:]
             elif '=' in o: k, v = o.split('='); expr[k.strip().lower()] = ex(v)
             elif ':' in o: k, v = o.split(':'); pose[k.strip().lower()] = v.strip()

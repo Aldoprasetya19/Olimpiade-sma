@@ -196,3 +196,13 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 6. **Cahaya, teks, audio**: wajah terbaca; VO asli tanpa diubah; SFX sesuai tindakan di bawah dialog; musik tidak menutupi ucapan;
    subtitle pendek di area aman, tidak menutupi wajah/tangan/layar HP.
 7. **Periksa**: satu lembar cuplikan + frame sebelum/sesudah tiap aksi bertahap; perbaiki shot kaku, objek hilang, tubuh menembus benda.
+
+## Seri "Cuma Sepuluh" (cs1–cs3): ujian di kelas
+- Header kelas `ujian=semua` → lembar soal + lembar jawaban di meja tiap tokoh siswa; close-up `cu/mcu` diambil dari lorong bangku
+  (tidak terhalang kepala murid), `{dua}` = Aldo & Gelly dari depan, `{lebar}` = sudut depan kelas.
+- Slot kelas: `tengahKiri`, `tengahKanan` (baris kedua), `depanKiri` (bangku tepat di depan), `belakangA/G/S` (berdiri di belakang kelas).
+- Sisipan 2D penuh layar (`lib/sisip.js`): `{soal:N}` lembar soal nomor N disorot (`soal:0` = seluruh lembar, teks dari foto soal pengguna),
+  `{jawab:1a+1b}` tulisan tangan bertahap (baris dicoret), `{jawab:2+tinta}` tinta memudar, `{jawab:akhir}` ringkasan, `{jam:08.25}`,
+  `{coretan}` pulpen tanpa tinta, `{pensil}` tempat pensil kosong.
+- Pose: `tulis`, `coret`, `tintaHabis` (dengan pulpen), `balikHalaman`, `lihatJam`, `isak`, `usapMata`, `serahPulpen`; kata *pulpen* = barang yang bisa disodorkan.
+- Flag `(batin)` pada dialog = bicara dalam hati (mulut tidak bergerak); tulis "(dalam hati)" di awal teks subtitle.

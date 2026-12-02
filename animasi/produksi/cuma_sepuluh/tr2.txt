@@ -1,0 +1,42 @@
+0.0  Aldo akhirnya membaca soal-soal berikutnya.
+3.7  Nomor 4 meminta mencari rumus fungsi fx dari komposisi f komposisi gx
+9.4  sama dengan 6x2 dikurangi 12x ditambah 11
+13.4  dan gx sama dengan x dikurangi 1.
+16.9  Lalu menentukan fungsi inversenya
+19.2  jika domain dibatasi x lebih dari atau sama dengan 0.
+23.5  Nomor 5 bercerita tentang pabrik kertas dengan 2 tahap mesin
+27.5  yang mengolah bahan baku kayu sebanyak x ton
+30.5  lewat fungsi m sama dengan 0.8x dikurangi 2
+34.5  dan y sama dengan 0.9m dikurangi 1.5
+39.0  untuk menghasilkan 18.3 ton kertas siap pakai.
+43.7  Yang ini nanti dulu.
+45.9  Ia beralih ke nomor 6.
+47.6  Tentang lingkaran berpusat di O berjari-jari 21 cm
+51.6  dengan sudut pusat AOB 120 derajat.
+55.7  Soal itu menanyakan besar sudut keliling ACB,
+59.0  panjang busur kecil AB, serta luas juring AOB.
+63.0  Soal itu mirip latihan di buku.
+65.1  Aldo mulai menulis.
+67.1  Setelah itu, ia mengerjakan nomor 3
+69.3  tentang fungsi rasional hx sama dengan 4x dikurangi 3
+73.9  per 2x ditambah 5.
+76.2  Ia membuktikan secara matematis mengapa fungsi tersebut memiliki invers
+80.5  lalu mencari rumus h-inverse x beserta daerah asalnya.
+85.6  Dua jawaban selesai.
+87.6  Nafasnya mulai lebih teratur.
+89.7  15 menit lagi.
+91.6  Aldo memilih nomor 2
+93.2  yang menyajikan fungsi fx sama dengan akar dari x dikurangi 3
+98.2  dan gx sama dengan 2x ditambah 1 per x dikurangi 4
+103.8  untuk dicari domain masing-masing
+106.1  serta domain fungsi komposisi f komposisi gx.
+110.6  Jangan lupa,
+111.3  penyebut gak boleh 0
+112.9  dan yang didalam akar harus lebih dari atau sama dengan 0.
+117.0  Tetapi saat menulis syarat domain komposisinya,
+120.3  tinta pulpen tersendat.
+122.2  Ia menggoreskan pulpen di kertas coretan.
+124.9  Tidak muncul apa-apa.
+126.9  Tempat pensilnya dibuka.
+128.8  Tidak ada pulpen cadangan.
+130.6  Jangan sekarang!

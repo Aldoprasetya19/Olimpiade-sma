@@ -1,0 +1,27 @@
+# judul: TINTA | TERAKHIR
+# akhir: BERSAMBUNG... | Bagian 3: Nomor Satu Bisa Menunggu
+[kelas] tengahKiri=aldo tengahKanan=gelly depanKiri=stefan guruDepan=almis ujian=semua
+NARATOR {mcu:aldo} (aldo:tulis, aldo=cemas, gelly:tulis, stefan:tulis): Aldo akhirnya membaca soal-soal berikutnya.
+NARATOR {soal:4}: Nomor empat meminta mencari rumus fungsi f(x) dari komposisi (f ∘ g)(x) = 6x² − 12x + 11 dan g(x) = x − 1,
+NARATOR {soal:4}: lalu menentukan fungsi inversnya jika domain dibatasi x ≥ 0.
+NARATOR {soal:5}: Nomor lima bercerita tentang pabrik kertas dengan dua tahap mesin yang mengolah bahan baku kayu sebanyak x ton
+NARATOR {soal:5}: lewat fungsi m = 0,8x − 2 dan y = 0,9m − 1,5 untuk menghasilkan 18,3 ton kertas siap pakai.
+ALDO (cemas, batin, aldo:dagu, gelly:tulis, stefan:tulis): (dalam hati) Yang ini nanti dulu.
+NARATOR {soal:6}: Ia beralih ke nomor enam, tentang lingkaran berpusat di O berjari-jari 21 cm dengan sudut pusat ∠AOB = 120°.
+NARATOR {soal:6}: Soal itu menanyakan besar sudut keliling ∠ACB, panjang busur kecil AB, serta luas juring AOB.
+NARATOR {cu:aldo} (aldo:tulis, aldo=senyum, gelly:tulis, stefan:tulis): Soal itu mirip latihan di buku.
+NARATOR {jawab:6}: Aldo mulai menulis.
+NARATOR {soal:3}: Setelah itu, ia mengerjakan nomor tiga tentang fungsi rasional h(x) = (4x − 3)/(2x + 5).
+NARATOR {jawab:3}: Ia membuktikan secara matematis mengapa fungsi tersebut memiliki invers, lalu mencari rumus h⁻¹(x) beserta daerah asalnya.
+NARATOR {mcu:aldo} (aldo:tulis, aldo=lega, gelly:tulis, stefan:tulis): Dua jawaban selesai. Napasnya mulai lebih teratur.
+PAK ALMIS (tenang, aldo:tulis, gelly:tulis, stefan:tulis): "Lima belas menit lagi."
+NARATOR {soal:2}: Aldo memilih nomor dua yang menyajikan fungsi f(x) = √(x − 3) dan g(x) = (2x + 1)/(x − 4)
+NARATOR {soal:2}: untuk dicari domain masing-masing serta domain fungsi komposisi (f ∘ g)(x).
+ALDO (fokus, batin, aldo:tulis, gelly:tulis, stefan:tulis): (dalam hati) Jangan lupa, penyebut nggak boleh nol dan yang di dalam akar harus lebih dari atau sama dengan nol.
+NARATOR {jawab:2+tinta}: Tetapi saat menulis syarat domain komposisinya, tinta pulpen tersendat.
+NARATOR {coretan} (sfx=kertas@menggoreskan): Ia menggoreskan pulpen di kertas coretan.
+NARATOR {cu:aldo} (aldo:tintaHabis, aldo=kaget, gelly:tulis, stefan:tulis): Tidak muncul apa-apa.
+NARATOR {pensil} (sfx=ceklek@dibuka): Tempat pensilnya dibuka.
+NARATOR {cu:aldo} (aldo=cemas, aldo:dagu, gelly:tulis, stefan:tulis): Tidak ada pulpen cadangan.
+ALDO (kaget, batin, gelly:tulis, stefan:tulis): (dalam hati) Jangan sekarang...
+NARATOR {akhir}: Bersambung.

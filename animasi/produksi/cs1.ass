@@ -1,0 +1,116 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narasi,Oswald,74,&H00FFFFFF,&H00FFFFFF,&H402A1E1E,&H90000000,-1,0,0,0,100,100,0,0,1,2,4,5,10,10,10,1
+Style: Chip,Oswald,28,&H002A1E1E,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,3,0,3,4,0,5,10,10,10,1
+Style: Judul,Oswald,112,&H00FFFFFF,&H00FFFFFF,&H302A1E1E,&H90000000,-1,0,0,0,100,100,1,0,1,2,3,5,10,10,10,1
+Style: Logo,Oswald,32,&H00FFFFFF,&H00FFFFFF,&H80000000,&H00000000,-1,0,0,0,100,100,2,0,1,1,0,7,10,10,10,1
+Style: Handle,Oswald,34,&H60FFFFFF,&H60FFFFFF,&HA0000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,10,10,10,1
+Style: Bersambung,Oswald,96,&H004AD8FF,&H00FFFFFF,&H60000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,2,5,10,10,10,1
+Style: SubJudul,Oswald,44,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,5,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.70,0:00:01.16,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ALDO TERSENYUM,
+Dialogue: 2,0:00:01.16,0:00:02.16,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KETIKA PAK ALMIS
+Dialogue: 2,0:00:02.16,0:00:03.67,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MEMBAGIKAN LEMBAR SOAL
+Dialogue: 2,0:00:03.74,0:00:04.38,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ASESMEN SUMATIF
+Dialogue: 2,0:00:04.38,0:00:05.30,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}AKHIR SEMESTER
+Dialogue: 2,0:00:05.30,0:00:07.21,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GANJIL MATEMATIKA.
+Dialogue: 2,0:00:07.33,0:00:09.02,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"SEPULUH SOAL ESAI.
+Dialogue: 3,0:00:07.33,0:00:09.02,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:00:09.02,0:00:10.34,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KOMPOSISI DAN INVERS
+Dialogue: 3,0:00:09.02,0:00:10.34,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:00:10.34,0:00:11.26,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FUNGSI,
+Dialogue: 3,0:00:10.34,0:00:11.26,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:00:11.26,0:00:12.60,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LALU LINGKARAN DAN
+Dialogue: 3,0:00:11.26,0:00:12.60,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:00:12.60,0:00:13.81,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GARIS SINGGUNG.
+Dialogue: 3,0:00:12.60,0:00:13.81,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:00:13.82,0:00:14.69,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WAKTUNYA SEMBILAN
+Dialogue: 3,0:00:13.82,0:00:14.69,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:00:14.69,0:00:15.74,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PULUH MENIT.
+Dialogue: 3,0:00:14.69,0:00:15.74,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:00:15.74,0:00:16.64,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TULISKAN LANGKAH
+Dialogue: 3,0:00:15.74,0:00:16.64,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:00:16.64,0:00:17.55,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PENGERJAANNYA."
+Dialogue: 3,0:00:16.64,0:00:17.55,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:00:17.55,0:00:18.59,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}(DALAM HATI) CUMA
+Dialogue: 3,0:00:17.55,0:00:18.59,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:00:18.59,0:00:19.12,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SEPULUH.
+Dialogue: 3,0:00:18.59,0:00:19.12,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:00:19.12,0:00:19.71,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}AMAN.
+Dialogue: 3,0:00:19.12,0:00:19.71,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:00:20.03,0:00:20.76,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PONSEL SUDAH
+Dialogue: 2,0:00:20.76,0:00:21.80,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DISIMPAN,
+Dialogue: 2,0:00:21.80,0:00:22.58,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MEJA SUDAH
+Dialogue: 2,0:00:22.58,0:00:23.39,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DIKOSONGKAN.
+Dialogue: 2,0:00:23.76,0:00:24.40,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ALDO LANGSUNG
+Dialogue: 2,0:00:24.40,0:00:25.22,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENGERJAKAN NOMOR
+Dialogue: 2,0:00:25.22,0:00:25.62,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SATU,
+Dialogue: 2,0:00:25.62,0:00:26.50,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YANG MEMBERIKAN
+Dialogue: 2,0:00:26.50,0:00:28.34,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FUNGSI F(X) =
+Dialogue: 2,0:00:28.34,0:00:30.00,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}3X − 5
+Dialogue: 2,0:00:30.00,0:00:32.12,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DAN G(X) =
+Dialogue: 2,0:00:32.12,0:00:33.89,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}X² + 2X
+Dialogue: 2,0:00:33.89,0:00:35.09,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}− 1.
+Dialogue: 2,0:00:35.24,0:00:36.20,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BAGIAN (A) YANG
+Dialogue: 2,0:00:36.20,0:00:37.28,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MEMINTA RUMUS FUNGSI
+Dialogue: 2,0:00:37.28,0:00:39.14,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}(2F − G)(X)
+Dialogue: 2,0:00:39.14,0:00:39.78,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BERHASIL IA
+Dialogue: 2,0:00:39.78,0:00:40.62,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SELESAIKAN DENGAN
+Dialogue: 2,0:00:40.62,0:00:41.25,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MULUS.
+Dialogue: 2,0:00:41.90,0:00:43.10,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TETAPI SAAT MASUK
+Dialogue: 2,0:00:43.10,0:00:44.52,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KE BAGIAN (B)
+Dialogue: 2,0:00:44.52,0:00:46.70,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}UNTUK MENCARI NILAI
+Dialogue: 2,0:00:46.70,0:00:47.59,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DARI (G ∘
+Dialogue: 2,0:00:47.59,0:00:47.80,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}F)(2),
+Dialogue: 2,0:00:47.80,0:00:48.80,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IA MEMPEROLEH HASIL
+Dialogue: 2,0:00:48.80,0:00:49.68,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BERBEDA SETIAP
+Dialogue: 2,0:00:49.68,0:00:50.44,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENGULANG.
+Dialogue: 2,0:00:50.44,0:00:50.72,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}(DALAM HATI) YANG
+Dialogue: 3,0:00:50.44,0:00:50.72,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:00:50.72,0:00:51.50,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DIMASUKKAN DULU
+Dialogue: 3,0:00:50.72,0:00:51.50,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:00:51.50,0:00:52.42,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FUNGSI YANG MANA,
+Dialogue: 3,0:00:51.50,0:00:52.42,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:00:52.42,0:00:52.91,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SIH?
+Dialogue: 3,0:00:52.42,0:00:52.91,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:00:53.19,0:00:54.72,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IA MENCORET,
+Dialogue: 2,0:00:54.72,0:00:55.96,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENGHITUNG ULANG,
+Dialogue: 2,0:00:55.96,0:00:57.29,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LALU MENCORET LAGI.
+Dialogue: 2,0:00:57.72,0:00:58.80,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DARI SEBELAH,
+Dialogue: 2,0:00:58.80,0:00:59.46,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TERDENGAR SUARA
+Dialogue: 2,0:00:59.46,0:01:00.79,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HALAMAN DIBALIK.
+Dialogue: 2,0:01:01.00,0:01:01.68,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ALDO MAKIN TIDAK
+Dialogue: 2,0:01:01.68,0:01:02.42,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MAU MENINGGALKAN
+Dialogue: 2,0:01:02.42,0:01:03.15,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NOMOR SATU.
+Dialogue: 2,0:01:03.18,0:01:03.54,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}(DALAM HATI)
+Dialogue: 3,0:01:03.18,0:01:03.54,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:01:03.54,0:01:05.06,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SEBENTAR LAGI.
+Dialogue: 3,0:01:03.54,0:01:05.06,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:01:05.06,0:01:06.53,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}INI HARUSNYA BISA.
+Dialogue: 3,0:01:05.06,0:01:06.53,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:01:07.00,0:01:08.33,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"WAKTU TERSISA TIGA
+Dialogue: 3,0:01:07.00,0:01:08.33,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:01:08.33,0:01:09.61,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PULUH LIMA MENIT."
+Dialogue: 3,0:01:08.33,0:01:09.61,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}PAK ALMIS
+Dialogue: 2,0:01:09.78,0:01:11.01,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ALDO TERKEJUT.
+Dialogue: 2,0:01:11.26,0:01:12.41,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IA MELIHAT JAM,
+Dialogue: 2,0:01:12.70,0:01:13.72,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LALU MENATAP LEMBAR
+Dialogue: 2,0:01:13.72,0:01:14.57,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}JAWABANNYA.
+Dialogue: 2,0:01:15.04,0:01:16.04,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NOMOR SATU BELUM
+Dialogue: 2,0:01:16.04,0:01:17.19,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TUNTAS.
+Dialogue: 2,0:01:17.32,0:01:18.20,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SEMBILAN SOAL
+Dialogue: 2,0:01:18.20,0:01:18.78,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LAINNYA MASIH
+Dialogue: 2,0:01:18.78,0:01:19.55,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENUNGGU.
+Dialogue: 4,0:00:00.00,0:00:00.70,Judul,,0,0,0,,{\pos(360,422)}CUMA
+Dialogue: 4,0:00:00.00,0:00:00.70,Judul,,0,0,0,,{\pos(360,506)\1c&H004AD8FF}SEPULUH
+Dialogue: 6,0:01:19.67,0:01:22.97,Bersambung,,0,0,0,,{\pos(360,602)\fad(250,0)}BERSAMBUNG...
+Dialogue: 6,0:01:19.87,0:01:22.97,SubJudul,,0,0,0,,{\pos(360,682)\fad(250,0)}Bagian 2: Tinta Terakhir

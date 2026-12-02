@@ -1,0 +1,425 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 82.97,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "PAK ALMIS": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 82.97,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.16,
+     "teks": "Aldo tersenyum,"
+    },
+    {
+     "start": 1.16,
+     "end": 2.16,
+     "teks": "ketika Pak Almis"
+    },
+    {
+     "start": 2.16,
+     "end": 3.67,
+     "teks": "membagikan lembar soal"
+    },
+    {
+     "start": 3.74,
+     "end": 4.38,
+     "teks": "Asesmen Sumatif"
+    },
+    {
+     "start": 4.38,
+     "end": 5.3,
+     "teks": "Akhir Semester"
+    },
+    {
+     "start": 5.3,
+     "end": 7.21,
+     "teks": "Ganjil Matematika."
+    },
+    {
+     "start": 7.33,
+     "end": 9.02,
+     "teks": "\"Sepuluh soal esai.",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 9.02,
+     "end": 10.34,
+     "teks": "Komposisi dan invers",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 10.34,
+     "end": 11.26,
+     "teks": "fungsi,",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 11.26,
+     "end": 12.6,
+     "teks": "lalu lingkaran dan",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 12.6,
+     "end": 13.81,
+     "teks": "garis singgung.",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 13.82,
+     "end": 14.69,
+     "teks": "Waktunya sembilan",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 14.69,
+     "end": 15.74,
+     "teks": "puluh menit.",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 15.74,
+     "end": 16.64,
+     "teks": "Tuliskan langkah",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 16.64,
+     "end": 17.55,
+     "teks": "pengerjaannya.\"",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 17.55,
+     "end": 18.59,
+     "teks": "(dalam hati) Cuma",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.59,
+     "end": 19.12,
+     "teks": "sepuluh.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 19.12,
+     "end": 19.71,
+     "teks": "Aman.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 20.03,
+     "end": 20.76,
+     "teks": "Ponsel sudah"
+    },
+    {
+     "start": 20.76,
+     "end": 21.8,
+     "teks": "disimpan,"
+    },
+    {
+     "start": 21.8,
+     "end": 22.58,
+     "teks": "meja sudah"
+    },
+    {
+     "start": 22.58,
+     "end": 23.39,
+     "teks": "dikosongkan."
+    },
+    {
+     "start": 23.76,
+     "end": 24.4,
+     "teks": "Aldo langsung"
+    },
+    {
+     "start": 24.4,
+     "end": 25.22,
+     "teks": "mengerjakan nomor"
+    },
+    {
+     "start": 25.22,
+     "end": 25.62,
+     "teks": "satu,"
+    },
+    {
+     "start": 25.62,
+     "end": 26.5,
+     "teks": "yang memberikan"
+    },
+    {
+     "start": 26.5,
+     "end": 28.34,
+     "teks": "fungsi f(x) ="
+    },
+    {
+     "start": 28.34,
+     "end": 30.0,
+     "teks": "3x − 5"
+    },
+    {
+     "start": 30.0,
+     "end": 32.12,
+     "teks": "dan g(x) ="
+    },
+    {
+     "start": 32.12,
+     "end": 33.89,
+     "teks": "x² + 2x"
+    },
+    {
+     "start": 33.89,
+     "end": 35.09,
+     "teks": "− 1."
+    },
+    {
+     "start": 35.24,
+     "end": 36.2,
+     "teks": "Bagian (a) yang"
+    },
+    {
+     "start": 36.2,
+     "end": 37.28,
+     "teks": "meminta rumus fungsi"
+    },
+    {
+     "start": 37.28,
+     "end": 39.14,
+     "teks": "(2f − g)(x)"
+    },
+    {
+     "start": 39.14,
+     "end": 39.78,
+     "teks": "berhasil ia"
+    },
+    {
+     "start": 39.78,
+     "end": 40.62,
+     "teks": "selesaikan dengan"
+    },
+    {
+     "start": 40.62,
+     "end": 41.25,
+     "teks": "mulus."
+    },
+    {
+     "start": 41.9,
+     "end": 43.1,
+     "teks": "Tetapi saat masuk"
+    },
+    {
+     "start": 43.1,
+     "end": 44.52,
+     "teks": "ke bagian (b)"
+    },
+    {
+     "start": 44.52,
+     "end": 46.7,
+     "teks": "untuk mencari nilai"
+    },
+    {
+     "start": 46.7,
+     "end": 47.59,
+     "teks": "dari (g ∘"
+    },
+    {
+     "start": 47.59,
+     "end": 47.8,
+     "teks": "f)(2),"
+    },
+    {
+     "start": 47.8,
+     "end": 48.8,
+     "teks": "ia memperoleh hasil"
+    },
+    {
+     "start": 48.8,
+     "end": 49.68,
+     "teks": "berbeda setiap"
+    },
+    {
+     "start": 49.68,
+     "end": 50.44,
+     "teks": "mengulang."
+    },
+    {
+     "start": 50.44,
+     "end": 50.72,
+     "teks": "(dalam hati) Yang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 50.72,
+     "end": 51.5,
+     "teks": "dimasukkan dulu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 51.5,
+     "end": 52.42,
+     "teks": "fungsi yang mana,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 52.42,
+     "end": 52.91,
+     "teks": "sih?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 53.19,
+     "end": 54.72,
+     "teks": "Ia mencoret,"
+    },
+    {
+     "start": 54.72,
+     "end": 55.96,
+     "teks": "menghitung ulang,"
+    },
+    {
+     "start": 55.96,
+     "end": 57.29,
+     "teks": "lalu mencoret lagi."
+    },
+    {
+     "start": 57.72,
+     "end": 58.8,
+     "teks": "Dari sebelah,"
+    },
+    {
+     "start": 58.8,
+     "end": 59.46,
+     "teks": "terdengar suara"
+    },
+    {
+     "start": 59.46,
+     "end": 60.79,
+     "teks": "halaman dibalik."
+    },
+    {
+     "start": 61.0,
+     "end": 61.68,
+     "teks": "Aldo makin tidak"
+    },
+    {
+     "start": 61.68,
+     "end": 62.42,
+     "teks": "mau meninggalkan"
+    },
+    {
+     "start": 62.42,
+     "end": 63.15,
+     "teks": "nomor satu."
+    },
+    {
+     "start": 63.18,
+     "end": 63.54,
+     "teks": "(dalam hati)",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 63.54,
+     "end": 65.06,
+     "teks": "Sebentar lagi.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 65.06,
+     "end": 66.53,
+     "teks": "Ini harusnya bisa.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 67.0,
+     "end": 68.33,
+     "teks": "\"Waktu tersisa tiga",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 68.33,
+     "end": 69.61,
+     "teks": "puluh lima menit.\"",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 69.78,
+     "end": 71.01,
+     "teks": "Aldo terkejut."
+    },
+    {
+     "start": 71.26,
+     "end": 72.41,
+     "teks": "Ia melihat jam,"
+    },
+    {
+     "start": 72.7,
+     "end": 73.72,
+     "teks": "lalu menatap lembar"
+    },
+    {
+     "start": 73.72,
+     "end": 74.57,
+     "teks": "jawabannya."
+    },
+    {
+     "start": 75.04,
+     "end": 76.04,
+     "teks": "Nomor satu belum"
+    },
+    {
+     "start": 76.04,
+     "end": 77.19,
+     "teks": "tuntas."
+    },
+    {
+     "start": 77.32,
+     "end": 78.2,
+     "teks": "Sembilan soal"
+    },
+    {
+     "start": 78.2,
+     "end": 78.78,
+     "teks": "lainnya masih"
+    },
+    {
+     "start": 78.78,
+     "end": 79.55,
+     "teks": "menunggu."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "CUMA",
+  "baris2": "SEPULUH",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 79.67,
+  "end": 82.97,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 2: Tinta Terakhir"
+ }
+}

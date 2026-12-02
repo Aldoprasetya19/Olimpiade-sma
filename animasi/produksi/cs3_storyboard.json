@@ -1,0 +1,581 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 105.71,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "GELLY": {
+   "warna": "#8FE3D8"
+  },
+  "STEFAN": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 105.71,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.08,
+     "teks": "Aldo menoleh ke"
+    },
+    {
+     "start": 1.08,
+     "end": 2.04,
+     "teks": "sebelahnya dan"
+    },
+    {
+     "start": 2.04,
+     "end": 2.84,
+     "teks": "berbisik pelan"
+    },
+    {
+     "start": 2.84,
+     "end": 3.97,
+     "teks": "kepada Gelly."
+    },
+    {
+     "start": 3.97,
+     "end": 4.36,
+     "teks": "\"Gel,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 4.36,
+     "end": 5.7,
+     "teks": "pulpenku habis.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 5.7,
+     "end": 6.39,
+     "teks": "Ada cadangan?\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 6.72,
+     "end": 7.16,
+     "teks": "\"Ada,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 7.16,
+     "end": 7.94,
+     "teks": "nih.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 7.94,
+     "end": 8.73,
+     "teks": "Pakai aja.\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 9.01,
+     "end": 10.14,
+     "teks": "Gelly menyodorkan"
+    },
+    {
+     "start": 10.14,
+     "end": 11.47,
+     "teks": "pulpen cadangannya."
+    },
+    {
+     "start": 11.98,
+     "end": 13.06,
+     "teks": "\"Makasih,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 13.06,
+     "end": 13.46,
+     "teks": "Gel.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 13.48,
+     "end": 14.28,
+     "teks": "Aldo menuntaskan"
+    },
+    {
+     "start": 14.28,
+     "end": 15.1,
+     "teks": "nomor dua,"
+    },
+    {
+     "start": 15.1,
+     "end": 15.78,
+     "teks": "lalu kembali ke"
+    },
+    {
+     "start": 15.78,
+     "end": 16.57,
+     "teks": "nomor empat dan"
+    },
+    {
+     "start": 16.57,
+     "end": 17.3,
+     "teks": "lima yang sempat"
+    },
+    {
+     "start": 17.3,
+     "end": 18.03,
+     "teks": "ia lewati."
+    },
+    {
+     "start": 18.36,
+     "end": 19.4,
+     "teks": "Pada nomor enam,"
+    },
+    {
+     "start": 19.4,
+     "end": 20.24,
+     "teks": "yang sempat terhenti"
+    },
+    {
+     "start": 20.24,
+     "end": 20.68,
+     "teks": "di bagian"
+    },
+    {
+     "start": 20.68,
+     "end": 21.48,
+     "teks": "perhitungan luas"
+    },
+    {
+     "start": 21.48,
+     "end": 23.34,
+     "teks": "juring AOB dengan"
+    },
+    {
+     "start": 23.34,
+     "end": 24.88,
+     "teks": "π = 22/7,"
+    },
+    {
+     "start": 25.04,
+     "end": 25.66,
+     "teks": "ia buru-buru"
+    },
+    {
+     "start": 25.66,
+     "end": 26.54,
+     "teks": "menuliskan rumus"
+    },
+    {
+     "start": 26.54,
+     "end": 27.04,
+     "teks": "akhirnya."
+    },
+    {
+     "start": 27.04,
+     "end": 28.26,
+     "teks": "Perhitungannya belum"
+    },
+    {
+     "start": 28.26,
+     "end": 29.22,
+     "teks": "tuntas ketika waktu"
+    },
+    {
+     "start": 29.22,
+     "end": 30.4,
+     "teks": "habis."
+    },
+    {
+     "start": 30.4,
+     "end": 31.58,
+     "teks": "Lima jawaban selesai"
+    },
+    {
+     "start": 31.58,
+     "end": 32.54,
+     "teks": "penuh,"
+    },
+    {
+     "start": 32.54,
+     "end": 33.3,
+     "teks": "dari nomor dua"
+    },
+    {
+     "start": 33.3,
+     "end": 34.59,
+     "teks": "sampai lima."
+    },
+    {
+     "start": 34.78,
+     "end": 35.7,
+     "teks": "Nomor satu dan"
+    },
+    {
+     "start": 35.7,
+     "end": 37.38,
+     "teks": "enam baru sebagian,"
+    },
+    {
+     "start": 37.38,
+     "end": 38.24,
+     "teks": "sementara nomor"
+    },
+    {
+     "start": 38.24,
+     "end": 39.18,
+     "teks": "tujuh sampai"
+    },
+    {
+     "start": 39.18,
+     "end": 39.58,
+     "teks": "sepuluh,"
+    },
+    {
+     "start": 39.66,
+     "end": 40.58,
+     "teks": "mulai dari persamaan"
+    },
+    {
+     "start": 40.58,
+     "end": 41.64,
+     "teks": "lingkaran,"
+    },
+    {
+     "start": 41.64,
+     "end": 42.76,
+     "teks": "garis singgung,"
+    },
+    {
+     "start": 42.76,
+     "end": 43.5,
+     "teks": "hingga jangkauan"
+    },
+    {
+     "start": 43.5,
+     "end": 44.24,
+     "teks": "menara pemancar"
+    },
+    {
+     "start": 44.24,
+     "end": 45.68,
+     "teks": "telekomunikasi,"
+    },
+    {
+     "start": 45.68,
+     "end": 46.24,
+     "teks": "belum sempat"
+    },
+    {
+     "start": 46.24,
+     "end": 47.1,
+     "teks": "tersentuh sama"
+    },
+    {
+     "start": 47.1,
+     "end": 47.55,
+     "teks": "sekali."
+    },
+    {
+     "start": 47.78,
+     "end": 48.69,
+     "teks": "\"Gimana tadi?\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 49.18,
+     "end": 50.04,
+     "teks": "\"Aku debat sama",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 50.04,
+     "end": 51.18,
+     "teks": "nomor satu hampir",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 51.18,
+     "end": 52.44,
+     "teks": "sejam.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 52.44,
+     "end": 53.32,
+     "teks": "Cuma sanggup sampai",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 53.32,
+     "end": 54.57,
+     "teks": "nomor enam.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 54.62,
+     "end": 55.9,
+     "teks": "\"Terus siapa yang",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 55.9,
+     "end": 56.22,
+     "teks": "menang?\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 56.22,
+     "end": 58.2,
+     "teks": "\"Nomor satu.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 58.52,
+     "end": 59.2,
+     "teks": "Aldo mengembalikan"
+    },
+    {
+     "start": 59.2,
+     "end": 60.24,
+     "teks": "pulpen milik Gelly"
+    },
+    {
+     "start": 60.24,
+     "end": 61.48,
+     "teks": "dengan senyum tipis"
+    },
+    {
+     "start": 61.48,
+     "end": 63.07,
+     "teks": "yang dipaksakan."
+    },
+    {
+     "start": 63.38,
+     "end": 64.16,
+     "teks": "Saat lorong mulai"
+    },
+    {
+     "start": 64.16,
+     "end": 65.34,
+     "teks": "sepi dan siswa"
+    },
+    {
+     "start": 65.34,
+     "end": 66.22,
+     "teks": "lain berhamburan ke"
+    },
+    {
+     "start": 66.22,
+     "end": 67.31,
+     "teks": "kantin,"
+    },
+    {
+     "start": 67.36,
+     "end": 68.3,
+     "teks": "Aldo berbelok ke"
+    },
+    {
+     "start": 68.3,
+     "end": 68.92,
+     "teks": "bagian belakang"
+    },
+    {
+     "start": 68.92,
+     "end": 70.47,
+     "teks": "kelas yang kosong."
+    },
+    {
+     "start": 70.56,
+     "end": 71.18,
+     "teks": "Bahunya mulai"
+    },
+    {
+     "start": 71.18,
+     "end": 72.35,
+     "teks": "bergetar."
+    },
+    {
+     "start": 72.38,
+     "end": 73.04,
+     "teks": "Air mata yang"
+    },
+    {
+     "start": 73.04,
+     "end": 73.74,
+     "teks": "sejak tadi ia"
+    },
+    {
+     "start": 73.74,
+     "end": 75.24,
+     "teks": "tahan akhirnya jatuh"
+    },
+    {
+     "start": 75.24,
+     "end": 76.39,
+     "teks": "membasahi pipinya."
+    },
+    {
+     "start": 76.66,
+     "end": 77.5,
+     "teks": "\"Do?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 77.5,
+     "end": 80.07,
+     "teks": "Kamu nggak apa-apa?\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 80.6,
+     "end": 81.92,
+     "teks": "\"Aku udah belajar",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 81.92,
+     "end": 83.26,
+     "teks": "semalaman,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 83.26,
+     "end": 83.26,
+     "teks": "Gel...",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 83.26,
+     "end": 84.7,
+     "teks": "tapi gara-gara keras",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 84.7,
+     "end": 85.97,
+     "teks": "kepala di nomor",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 85.97,
+     "end": 86.42,
+     "teks": "satu,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 86.42,
+     "end": 87.3,
+     "teks": "empat soal terakhir",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 87.3,
+     "end": 88.66,
+     "teks": "bahkan nggak sempat",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 88.66,
+     "end": 89.06,
+     "teks": "kubaca.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 89.11,
+     "end": 90.0,
+     "teks": "\"Nggak apa-apa,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 90.0,
+     "end": 90.56,
+     "teks": "Do.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 90.56,
+     "end": 91.72,
+     "teks": "Yang penting kamu",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 91.72,
+     "end": 93.02,
+     "teks": "udah usaha maksimal",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 93.02,
+     "end": 93.56,
+     "teks": "sampai detik",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 93.56,
+     "end": 94.47,
+     "teks": "terakhir.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 94.6,
+     "end": 95.54,
+     "teks": "Aldo mengusap air"
+    },
+    {
+     "start": 95.54,
+     "end": 96.8,
+     "teks": "matanya perlahan"
+    },
+    {
+     "start": 96.8,
+     "end": 98.1,
+     "teks": "sambil menarik napas"
+    },
+    {
+     "start": 98.1,
+     "end": 99.38,
+     "teks": "panjang,"
+    },
+    {
+     "start": 99.38,
+     "end": 100.42,
+     "teks": "berusaha menenangkan"
+    },
+    {
+     "start": 100.42,
+     "end": 101.76,
+     "teks": "diri ditemani kedua"
+    },
+    {
+     "start": 101.76,
+     "end": 102.31,
+     "teks": "temannya."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "NOMOR SATU",
+  "baris2": "BISA MENUNGGU",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 102.41,
+  "end": 105.71,
+  "judul": "SELESAI",
+  "sub": "Cuma Sepuluh"
+ }
+}

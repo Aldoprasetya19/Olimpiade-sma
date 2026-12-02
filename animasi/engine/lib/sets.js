@@ -152,6 +152,7 @@ export function ukulele() { const g = new THREE.Group(); const w = '#c98a4b';
   const h = mesh(new THREE.CircleGeometry(0.065, 14), flat('#2b1a10')); h.position.set(0, 0.16, 0.046); g.add(h);
   g.add(box(0.055, 0.62, 0.04, '#6b3d1e', [0, 0.62, 0])); g.add(box(0.09, 0.13, 0.04, '#3a2210', [0, 1.0, 0])); return g; }
 export function roti() { const g = new THREE.Group(); g.add(box(0.26, 0.13, 0.16, '#d9a066', [0, 0, 0], { round: 0.05 })); g.add(box(0.2, 0.03, 0.1, '#8a4b20', [0, 0.07, 0])); const bk = box(0.15, 0.15, 0.18, '#e74c3c', [0.08, -0.01, 0], { round: 0.02 }); bk.name = 'bungkusRoti'; g.add(bk); return g; }
+export function pulpen() { const g = new THREE.Group(); const b = mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.17, 8), toon('#2d7dd2')); g.add(b); const t = mesh(new THREE.ConeGeometry(0.014, 0.03, 8), toon('#ddd')); t.position.y = -0.1; t.rotation.x = Math.PI; g.add(t); return g; }
 export function botol() { const g = new THREE.Group(); const b = mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.24, 12), toon('#cfe8f5')); g.add(b); const t = mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.04, 10), toon('#2d7dd2')); t.position.y = 0.14; g.add(t); return g; }
 export function kucing(o = {}) { // kucing oranye: melingkar tidur, atau duduk (bangun)
   const g = new THREE.Group(); g.name = 'kucing'; const war = '#e8913a';

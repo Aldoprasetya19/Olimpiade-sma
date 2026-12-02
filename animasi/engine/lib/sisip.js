@@ -57,14 +57,16 @@ export function drawSisip(x, jenis, arg, lt, dur) {
       const R = [['1', 'sebagian', '#e67e22'], ['2', 'selesai ✓', '#27ae60'], ['3', 'selesai ✓', '#27ae60'], ['4', 'selesai ✓', '#27ae60'], ['5', 'selesai ✓', '#27ae60'], ['6', 'sebagian', '#e67e22'], ['7', '—', '#999'], ['8', '—', '#999'], ['9', '—', '#999'], ['10', '—', '#999']];
       R.forEach(([no, st, c], i) => { const k = clamp((lt - i * 0.18) / 0.3); x.globalAlpha = k; x.fillStyle = '#1f3a93'; x.font = 'italic 700 34px Nunito'; x.fillText(`${no}.`, -230, -360 + i * 80); x.fillStyle = c; x.font = '800 32px Nunito'; x.fillText(st, -150, -360 + i * 80); }); x.globalAlpha = 1;
     } else {
-      const keys = arg.split('+'); let rows = []; for (const k of keys) rows = rows.concat((JWB[k] || []).map(r => [...r, k]));
-      const tinta = keys.includes('tinta'); const total = rows.reduce((a, r) => a + r[0].length, 0); let left = total * clamp(lt / Math.max(0.8, dur * 0.8));
+      const keys = arg.split('+'); let rows = []; for (const k of keys) rows = rows.concat((JWB[k] || []).map(r => [r[0], r[1] === 1 ? 1 : 0, k]));
+      const tinta = keys.includes('tinta'), cAnim = keys.includes('coret'), cDone = keys.includes('tercoret'); // coretan HANYA bila narasi menyebut mencoret
+      const total = rows.reduce((a, r) => a + r[0].length, 0); let left = (cAnim || cDone) ? 1e9 : total * clamp(lt / Math.max(0.8, dur * 0.8)); let ci = 0; const nCoret = rows.filter(r => r[1]).length;
       rows.forEach(([tx, coret], i) => {
         const y = -376 + i * 88; const nch = Math.max(0, Math.min(tx.length, Math.floor(left))); left -= tx.length;
-        x.fillStyle = '#1f3a93'; x.font = 'italic 600 30px Nunito';
+        x.fillStyle = '#1f3a93'; x.font = 'italic 600 26px Nunito';
         if (tinta && i === rows.length - 1) { for (let c = 0; c < nch; c++) { x.globalAlpha = Math.max(0.05, 1 - c / Math.max(1, nch) * 1.1); x.fillText(tx[c], -230 + x.measureText(tx.slice(0, c)).width, y); } x.globalAlpha = 1; }
         else x.fillText(tx.slice(0, nch), -230, y);
-        if (coret && nch >= tx.length) { const w = x.measureText(tx).width; x.strokeStyle = '#1f3a93'; x.lineWidth = 4; x.beginPath(); x.moveTo(-235, y - 10); x.lineTo(-235 + w + 10, y - 8); x.stroke(); x.beginPath(); x.moveTo(-235, y - 2); x.lineTo(-235 + w + 10, y - 16); x.stroke(); }
+        const ck = coret ? (cDone ? 1 : cAnim ? clamp((lt - 0.3 - (ci++) * dur * 0.8 / Math.max(1, nCoret)) / 0.35) : 0) : 0;
+        if (ck > 0 && nch >= tx.length) { const w = x.measureText(tx).width * ck; x.strokeStyle = '#1f3a93'; x.lineWidth = 4; x.beginPath(); x.moveTo(-235, y - 10); x.lineTo(-235 + w + 10, y - 8); x.stroke(); if (ck > 0.5) { x.beginPath(); x.moveTo(-235, y - 2); x.lineTo(-235 + w + 10, y - 16); x.stroke(); } }
       });
       if (keys.includes('tinta')) { x.strokeStyle = 'rgba(31,58,147,0.12)'; x.lineWidth = 3; x.beginPath(); for (let i = 0; i < 6; i++) { x.moveTo(-100 + i * 30, 330); x.lineTo(-60 + i * 30, 300); } x.stroke(); }
     }

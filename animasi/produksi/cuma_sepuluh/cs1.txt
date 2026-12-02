@@ -1,0 +1,27 @@
+# judul: CUMA | SEPULUH
+# akhir: BERSAMBUNG... | Bagian 2: Tinta Terakhir
+[kelas] tengahKiri=aldo tengahKanan=gelly depanKiri=stefan guruDepan=almis ujian=semua
+NARATOR {cu:aldo} (aldo=senyum): Aldo tersenyum,
+NARATOR {cu:almis} (almis:kertas, almis=netral, sfx=kertas@membagikan): ketika Pak Almis membagikan lembar soal
+NARATOR {soal:0}: Asesmen Sumatif Akhir Semester Ganjil Matematika.
+PAK ALMIS (tenang): "Sepuluh soal esai. Komposisi dan invers fungsi, lalu lingkaran dan garis singgung.
+PAK ALMIS (tenang): Waktunya sembilan puluh menit. Tuliskan langkah pengerjaannya."
+ALDO (senyum, batin): (dalam hati) Cuma sepuluh. Aman.
+NARATOR {lebar} (aldo=senyum): Ponsel sudah disimpan, meja sudah dikosongkan.
+NARATOR {mcu:aldo} (aldo:tulis, aldo=fokus, gelly:tulis, stefan:tulis): Aldo langsung mengerjakan nomor satu,
+NARATOR {soal:1}: yang memberikan fungsi f(x) = 3x − 5 dan g(x) = x² + 2x − 1.
+NARATOR {jawab:1a}: Bagian (a) yang meminta rumus fungsi (2f − g)(x) berhasil ia selesaikan dengan mulus.
+NARATOR {cu:aldo} (aldo:tulis, aldo=bingung, gelly:tulis, stefan:tulis): Tetapi saat masuk ke bagian (b) untuk mencari nilai dari (g ∘ f)(2),
+NARATOR {jawab:1a+1b}: ia memperoleh hasil berbeda setiap mengulang.
+ALDO (bingung, batin, aldo:dagu, gelly:tulis, stefan:tulis): (dalam hati) Yang dimasukkan dulu fungsi yang mana, sih?
+NARATOR {jawab:1a+1b+coret} (aldo:coret, aldo=cemas, gelly:tulis, stefan:tulis, sfx=kertas@mencoret+kertas@lagi): Ia mencoret, menghitung ulang, lalu mencoret lagi.
+NARATOR {cu:gelly} (gelly:balikHalaman, gelly=fokus, aldo:coret, stefan:tulis, sfx=kertas@halaman): Dari sebelah, terdengar suara halaman dibalik.
+NARATOR {mcu:aldo} (aldo:tulis, aldo=cemas, gelly:tulis, stefan:tulis): Aldo makin tidak mau meninggalkan nomor satu.
+ALDO (serius, batin, aldo:tulis, gelly:tulis, stefan:tulis): (dalam hati) Sebentar lagi. Ini harusnya bisa.
+PAK ALMIS (tenang, aldo:tulis, gelly:tulis, stefan:tulis): "Waktu tersisa tiga puluh lima menit."
+NARATOR {cu:aldo} (aldo=kaget, aldo:lihatJam): Aldo terkejut.
+NARATOR {jam:08.25}: Ia melihat jam,
+NARATOR {jawab:1a+1b+tercoret}: lalu menatap lembar jawabannya.
+NARATOR {cu:aldo} (aldo=cemas, aldo:tulis, gelly:tulis): Nomor satu belum tuntas.
+NARATOR {soal:0}: Sembilan soal lainnya masih menunggu.
+NARATOR {akhir}: Bersambung.

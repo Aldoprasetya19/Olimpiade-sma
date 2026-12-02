@@ -6,7 +6,7 @@ GELLY (kaget, gelly:bela, aldo:roti): "BUKAN, PAK!"
 NARATOR {lebar} (gelly:bela, gelly=kaget, aldo:roti): Jawaban Gelly terlalu keras sampai dua siswa yang lewat ikut menoleh.
 NARATOR {cu:kharan} (kharan:tawaTunduk, kharan=senang, sfx=tawa@tertawa, aldo:roti): Kharan langsung tertawa sambil menunduk.
 GELLY (panik, gelly:bela, aldo:roti): "Maksud saya memperkenalkan! Memperkenalkan penyakitnya. Saya nggak kena!"
-NARATOR {mcu:aldo} (aldo=serius): Aldo meletakkan sisa rotinya.
+NARATOR {mcu:aldo} (aldo=serius, aldo:roti>taruhRoti, statis): Aldo meletakkan sisa rotinya.
 ALDO (serius, aldo:dagu): "Tapi tadi kamu bilang mau menyebarkan."
 GELLY (panik, gelly:bela): "Iya, maksudnya informasi!"
 ALDO (serius, aldo:dagu): "Nggak ada kata 'informasi' tadi."
@@ -31,8 +31,8 @@ GELLY (senang, gelly:tunjuk): "Nah! Itu maksud saya."
 EKO (senyum): "Lain kali bilang mau memberi pengetahuan tentang pencegahannya. Kalau mau menyebarkan penyakit, ya orang kaget."
 NARATOR {cu:gelly} (gelly:angguk, gelly=senyum): Gelly mengangguk cepat.
 GELLY (senyum): "Iya, Pak. Saya mau menyebarkan pengetahuan."
+NARATOR {lebar} (aldo:duduk>berdiri, kharan:duduk>berdiri, gelly:duduk>berdiri, justin:duduk>berdiri, eko:duduk>berdiri, sfx=bel@bel+kursi@berdiri): Bel masuk berbunyi. Pak Eko mengambil berkasnya, sementara mereka berempat berdiri.
 [terasLab] p1=aldo p2=kharan p3=gelly p4=justin p5=eko
-NARATOR {lebar} (sfx=bel@bel): Bel masuk berbunyi. Pak Eko mengambil berkasnya, sementara mereka berempat berdiri.
 NARATOR {cu:gelly} (gelly=cemas): Baru beberapa langkah, Gelly berbalik.
 GELLY (cemas): "Pak, yang tadi jangan diceritain ke kelas lain, ya."
 NARATOR {cu:eko} (eko=senyum): Pak Eko tersenyum.

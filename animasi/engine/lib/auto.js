@@ -2,13 +2,14 @@
 // Dipakai oleh episode hasil tools/naskah_ke_episode.py. Lihat engine/README.md bagian "Jalur hemat".
 import * as THREE from 'three';
 import { CAST, santai, TOKOH } from './cast.js';
-import { SETS, ukulele, roti, botol, phone, piala, kalengCat, helm, glass, gitar, mikrofon, pasangGitar, gitarListrik, stik, ampli, syal } from './sets.js';
+import { SETS, box, ukulele, roti, botol, pulpen, phone, piala, kalengCat, helm, glass, gitar, mikrofon, pasangGitar, gitarListrik, stik, ampli, syal } from './sets.js';
 import { hud as HUD } from './core.js';
 import { POSES, combine, addPose, idle, mixPose, walkPose } from './char.js';
 import { ease, lerp, GRADES as GRADES_REF } from './core.js';
 import { drawChat, drawLock, drawBanner, avatar, statusBar } from './phoneui.js';
 import { phoneInsert } from './shots.js';
 import { drawIG } from './igui.js';
+import { drawSisip } from './sisip.js';
 
 // ---------- lokasi: slot tokoh [x, z, rotY, duduk?], batas kamera, grade bawaan
 const MOTOR_SLOT = { motor1Depan: { motor: 'motor1', lx: 0.05, ly: 0.5, pose: 'naik' }, motor1Belakang: { motor: 'motor1', lx: -0.5, ly: 0.55, pose: 'bonceng' },
@@ -17,7 +18,7 @@ export const LOKASI = {
   rumah: { set: 'rumah', grade: 'malam', bounds: [-5.6, 5.6, -5.1, 5.1],
     slot: { meja: [0, 1.0, Math.PI, true], dudukKiri: [0, 1.0, Math.PI, true], kiriMeja: [-1.25, 0, Math.PI / 2, true], kananMeja: [1.25, 0, -Math.PI / 2, true], seberang: [0, -1.0, 0, true], dapur: [2.0, -4.1, Math.PI * 0.1, false], dekatMeja: [1.6, 0.2, -Math.PI / 2, false] } },
   kelas: { set: 'kelas', grade: 'pagi', bounds: [-6.1, 6.1, -5.6, 5.6], center: [0, -4.4], seats: [[-0.47, -1.45], [0.47, -1.45], [-0.47, 0.85], [0.47, 0.85], [2.73, -1.45], [3.67, -1.45], [-3.67, -1.45], [-2.73, -1.45], [2.73, 0.85], [3.67, 0.85], [-3.67, 0.85], [-2.73, 0.85], [-0.47, 3.15], [0.47, 3.15], [2.73, 3.15], [3.67, 3.15], [-3.67, 3.15], [-2.73, 3.15]],
-    slot: { dudukKiri: [-0.47, -1.45, Math.PI, true], dudukKanan: [0.47, -1.45, Math.PI, true], depanMeja: [-0.2, -3.4, 0, false], depanMejaKiri: [-0.47, -2.75, 0, false], depanSamping: [-1.7, -2.5, 0.85, false], ambang1: [5.2, -4.3, -Math.PI / 2 - 0.5, false], ambang2: [5.4, -3.3, -Math.PI / 2 - 0.3, false], guruDepan: [1.7, -4.3, -0.35, false], lorong: [1.6, -1.45, -Math.PI / 2, false] } },
+    slot: { dudukKiri: [-0.47, -1.45, Math.PI, true], dudukKanan: [0.47, -1.45, Math.PI, true], depanMeja: [-0.2, -3.4, 0, false], depanMejaKiri: [-0.47, -2.75, 0, false], depanSamping: [-1.7, -2.5, 0.85, false], tengahKiri: [-0.47, 0.85, Math.PI, true], tengahKanan: [0.47, 0.85, Math.PI, true], depanKiri: [-0.47, -1.45, Math.PI, true], belakangA: [0, 4.75, Math.PI - 0.15, false], belakangG: [-0.95, 4.4, Math.PI / 2 + 0.25, false], belakangS: [0.95, 4.4, -Math.PI / 2 - 0.25, false], berdiriKanan: [0.5, -0.85, Math.PI - 0.35, false], ambang1: [5.2, -4.3, -Math.PI / 2 - 0.5, false], ambang2: [5.4, -3.3, -Math.PI / 2 - 0.3, false], guruDepan: [1.7, -4.3, -0.35, false], lorong: [1.6, -1.45, -Math.PI / 2, false] } },
   kamar: { set: 'kamar', grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { mejaBelajar: [-1.5, -2.45, Math.PI, true], kasur: [2.4, -0.2, Math.PI, false], pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
   jalanAspal: { set: 'jalan', setOpts: { speed: 9, motors: [[0, 1.2, '#c0392b', 'motor1'], [0, -1.2, '#2980b9', 'motor2']] }, grade: 'pagi', bounds: [-30, 30, -20, 20], slot: MOTOR_SLOT },
   jalanTanah: { set: 'jalan', setOpts: { speed: 5, tanah: true, kelapa: true, motors: [[0, 1.2, '#c0392b', 'motor1'], [0, -1.2, '#2980b9', 'motor2']] }, grade: 'pagi', bounds: [-30, 30, -20, 20], slot: MOTOR_SLOT },
@@ -52,7 +53,7 @@ export const LOKASI = {
   gerbangSore: { set: 'gerbang', setOpts: { sore: true }, grade: 'sore', bounds: [-6.5, 6.5, 1.6, 12], blocks: [[7.0, 9.0, 1.0, 3.0], [-9.0, -7.0, 2.0, 4.0], [-3.3, -1.9, -0.7, 0.7], [1.9, 3.3, -0.7, 0.7], [-9.5, -3.0, -0.4, 0.4], [3.0, 9.5, -0.4, 0.4]],
     slot: { kiri: [-0.75, 1.0, Math.PI / 2, false], kanan: [0.75, 1.0, -Math.PI / 2, false], belakang1: [2.3, 2.0, -Math.PI * 0.3, false], belakang2: [1.5, 2.9, -Math.PI * 0.2, false], intip: [-3.2, 1.0, Math.PI * 0.7, false] } },
   ruangGuru: { set: 'ruangGuru', grade: 'pagi', bounds: [-5.6, 5.6, -5.1, 5.1],
-    slot: { guru: [0, -2.6, 0, true], siswa1: [-1.3, -0.1, Math.PI, false], siswa2: [0, -0.05, Math.PI, false], siswa3: [1.3, -0.15, Math.PI, false], siswa4: [2.4, 0.1, Math.PI + 0.3, false] } },
+    slot: { pintuKetuk: [4.9, 1.7, -Math.PI / 2 - 0.45, false], dekatPintu1: [5.0, 2.8, -Math.PI / 2 - 0.3, false], dekatPintu2: [5.3, 0.6, -Math.PI / 2 - 0.6, false], dekatPintu3: [4.4, 3.1, -Math.PI / 2 - 0.4, false], guru: [0, -2.6, 0, true], siswa1: [-1.3, -0.1, Math.PI, false], siswa2: [0, -0.05, Math.PI, false], siswa3: [1.3, -0.15, Math.PI, false], siswa4: [2.4, 0.1, Math.PI + 0.3, false] } },
   lobi: { set: 'lobi', grade: 'pagi', bounds: [-6.6, 6.6, -5.6, 5.6], center: [0, -2.6], slot: { kiri: [-0.9, -1.0, Math.PI / 2, false], kanan: [0.9, -1.0, -Math.PI / 2, false] } },
   lobiPiala: { set: 'lobi', setOpts: { adaPiala: true }, grade: 'kenangan', bounds: [-6.6, 6.6, -5.6, 5.6], center: [0, -2.6], slot: {} },
   gudang: { set: 'gudang', grade: 'hangat', bounds: [-4.6, 4.6, -4.1, 4.1], center: [0, -1.6], slot: { kiri: [-0.9, 0.6, Math.PI / 2, false], kanan: [0.9, 0.6, -Math.PI / 2, false] } },
@@ -72,6 +73,8 @@ export const LOKASI = {
   terasLab: { set: 'terasLab', grade: 'pagi', bounds: [-8, 8, -1.3, 12], center: [0, 0.9], lebarCam: { pos: [0.2, 2.2, 5.4], look: [0.2, 1.1, -0.6], fov: 52 },
     slot: { bangku1: [-2.15, -0.6, 0.12, true], bangku2: [-1.08, -0.6, 0.05, true], bangku3: [0, -0.6, 0.35, true], bangku4: [1.08, -0.6, -0.35, true], bangku5: [2.25, -0.6, -0.15, true],
       lewat1: [-3.6, 2.6, Math.PI / 2 + 0.6, false], lewat2: [-4.4, 3.0, Math.PI / 2 + 0.6, false] } },
+  lorong11: { set: 'sekolahTangga', setOpts: { signText: 'XI IPA 1' }, grade: 'pagi', bounds: [-7.6, 7.6, -5.6, 5.6], lebarCam: { pos: [1.1, 2.4, 6.8], look: [1.1, 1.5, 1.2], fov: 46 },
+    slot: { kiri: [-0.15, 1.5, 1.15, false], kanan: [1.45, 1.5, -1.15, false], samping: [2.5, 1.15, -1.0, false] } },
   ruangBK: { set: 'ruangGuru', setOpts: { bk: true }, grade: 'pagi', bounds: [-5.6, 5.6, -5.1, 5.1], lebarCam: { pos: [3.2, 2.9, 2.6], look: [0, 1.2, -1.3], fov: 50 },
     slot: { guru: [0, -2.6, 0, true], siswaDuduk: [0, 0.1, Math.PI, true] } },
   studio: { set: 'studio', grade: 'hangat', bounds: [-4.6, 4.6, -4.6, 4.6], center: [0, -1.0],
@@ -96,7 +99,7 @@ LOKASI.belakangPanggung = { set: 'belakangPanggung', grade: 'panggung', bounds: 
 const blocked = (L, x, z) => (L.blocks || []).some(([a, b, c, d]) => x > a && x < b && z > c && z < d);
 const headY = (sit) => (sit ? 1.73 : 1.98);
 const PEREMPUAN = []; // tokoh tetap ada di TOKOH (cast.js); nama asing dianggap figuran laki-laki
-const SEKOLAH = ['terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
+const SEKOLAH = ['lorong11', 'terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
 const castMake = (key, loc) => {
   if (/#syal$/.test(key)) { const c = castMake(key.replace(/#syal$/, ''), loc); syal(c); return c; }
   const [k, opt] = key.split('#'); // mis. "dimas#perban"
@@ -187,6 +190,7 @@ function makeProp(kind) {
   if (kind === 'piala') { const g = piala(); g.userData.off = [[0.15, -0.05, 0.12], [Math.PI / 2 - 0.4, 0, 0]]; return g; }
   if (kind === 'cat') { const g = kalengCat(); g.userData.off = [[0.05, -0.12, 0.1], [Math.PI / 2 - 0.4, 0, 0]]; return g; }
   if (kind === 'mic') { const g = mikrofon(); g.userData.off = [[0.08, -0.05, 0.12], [0, 0, 0.5]]; return g; }
+  if (kind === 'pulpen') { const g = pulpen(); g.userData.off = [[0, -0.12, 0.06], [0.4, 0, 0]]; return g; }
   if (kind === 'hp') { const g = phone(); g.userData.off = [[0, -0.12, 0.1], [0, 0, Math.PI]]; return g; }
   const g = kertasProp(); g.userData.off = [[0, -0.2, 0.1], [0, 0, Math.PI]]; return g;
 }
@@ -235,6 +239,7 @@ export function autoShot(d) {
       const L = LOKASI[d.loc] || LOKASI.kelas;
       SETS[L.set](S.scene, L.setOpts || {});
       const pintu = S.scene.getObjectByName('pintu'); let P = null, N = null;
+      if (pintu?.userData.leaf && Object.values(d.pose || {}).includes('ketuk')) pintu.userData.leaf.rotation.y = -1.35; // mengetuk pintu yang terbuka
       if (pintu) { P = pintu.position.clone(); N = new THREE.Vector3(Math.sin(pintu.rotation.y), 0, Math.cos(pintu.rotation.y)); }
       const GURU = ['eko', 'agus', 'wali', 'crispin', 'almis'];
       const duduk = L.seats && !d.berdiri; let seatI = 0;
@@ -275,8 +280,19 @@ export function autoShot(d) {
         if (d.pose?.[name] === 'mic') { const mc = mikrofon(); c.handOf(-1).add(mc); mc.position.set(0, -0.1, 0.1); }
         if (d.pose?.[name] === 'ringlight') { const ph = phone(); c.handOf(-1).add(ph); ph.position.set(0, -0.12, 0.1); ph.rotation.set(0, 0, Math.PI); const rl = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.03, 8, 20), new THREE.MeshBasicMaterial({ color: '#fffbe0' })); rl.position.set(0, 0.32, 0); ph.add(rl); }
         if (d.pose?.[name] === 'selebaran') { const kp = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.4), new THREE.MeshBasicMaterial({ color: '#ffe066', side: THREE.DoubleSide })); c.handOf(-1).add(kp); kp.position.set(0, -0.2, 0.1); }
-        if (/^roti/.test(d.pose?.[name] || '')) { const r = roti(); c.handOf(-1).add(r); r.position.set(0, -0.14, 0.06); }
-        if (d.pose?.[name] === 'botol') { const b = botol(); c.handOf(-1).add(b); b.position.set(0, -0.14, 0.06); }
+        if (/^roti|^bukaRoti|>roti/.test(d.pose?.[name] || '')) { const r = roti(); r.name = 'rotiTangan'; c.handOf(-1).add(r); r.position.set(0.02, -0.17, 0.12); r.rotation.set(0.3, 0, 0); if (d.pose[name] !== 'bukaRoti') r.getObjectByName('bungkusRoti').visible = false; }
+        if (/^(tulis|coret|tintaHabis|serahPulpen)/.test(d.pose?.[name] || '')) { const pn = pulpen(); c.handOf(-1).add(pn); pn.position.set(0, -0.12, 0.06); pn.rotation.set(0.4, 0, 0); }
+        if (d.cast?.ujian && !GURU.includes(name) && d.loc.startsWith('kelas') && c.root.position.z > -3) { // lembar soal + lembar jawaban di meja tiap peserta ujian
+          const rt = c.root, fx = Math.sin(rt.rotation.y), fz = Math.cos(rt.rotation.y);
+          for (const [dx, col, nm] of [[-0.17, '#fbfbf5', 'soal'], [0.16, '#fdfdf8', 'jawab']]) { const sh = box(0.3, 0.006, 0.42, col, [rt.position.x + fx * 0.52 - fz * dx, 1.075, rt.position.z + fz * 0.52 + fx * dx], { rot: [0, rt.rotation.y + (nm === 'soal' ? 0.12 : -0.05), 0] }); S.scene.add(sh);
+            for (let i = 0; i < 6; i++) { const ln = box(0.22, 0.002, 0.012, nm === 'soal' ? '#555' : '#1f3a93', [0, 0.004, -0.15 + i * 0.05], { cast: false }); sh.add(ln); } } }
+        if (/^(bukuTerbuka|tutupBuku|bukuTutup)$/.test(d.pose?.[name] || '')) { // buku di meja depan tokoh; tutupBuku = sampul menutup selama shot
+          const bg = new THREE.Group(), piv = new THREE.Group(); bg.add(box(0.2, 0.025, 0.28, '#fdfdf5', [0.1, 0, 0])); bg.add(box(0.21, 0.012, 0.29, '#2d7dd2', [0.1, -0.015, 0]));
+          piv.add(box(0.2, 0.025, 0.28, '#fdfdf5', [-0.1, 0, 0])); piv.add(box(0.21, 0.012, 0.29, '#2d7dd2', [-0.1, -0.015, 0])); for (let i = 0; i < 4; i++) piv.add(box(0.14, 0.003, 0.012, '#888', [-0.1, 0.014, -0.08 + i * 0.05])); bg.add(piv);
+          const rt = c.root; bg.position.set(rt.position.x + Math.sin(rt.rotation.y) * 0.5, 1.09, rt.position.z + Math.cos(rt.rotation.y) * 0.5); bg.rotation.y = rt.rotation.y; S.scene.add(bg);
+          bg.userData = { piv, mode: d.pose[name] }; c.userData = { ...(c.userData || {}), buku: bg }; }
+        if (d.pose?.[name] === 'taruhBerkas') { const bk = new THREE.Group(); for (let i = 0; i < 4; i++) bk.add(box(0.34, 0.05, 0.26, ['#f2f2f2', '#f7e08a', '#a8d0f0', '#f2f2f2'][i], [0, i * 0.05, 0])); c.handOf(1).add(bk); bk.position.set(0, -0.2, 0.05); bk.name = 'berkasTangan'; const bb = S.scene.getObjectByName('berkasBangku'); if (bb) bb.visible = false; }
+        if (/^botol|>botol/.test(d.pose?.[name] || '')) { const b = botol(); c.handOf(-1).add(b); b.position.set(0, -0.14, 0.06); }
         if (d.pose?.[name] === 'teh') { const gl = glass('#b5651d'); c.handOf(-1).add(gl); gl.position.set(0, -0.2, 0.05); }
         if (d.pose?.[name] === 'perbaiki') { const kp = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.32, 0.05), new THREE.MeshToonMaterial({ color: '#9aa0a6' })); kp.position.set(0, -0.2, 0.05); c.handOf(-1).add(kp); }
         if ((d.helm || []).includes(name)) { const h = helm('#c0392b'); h.position.y = 0.42; c.head.add(h); c.userData = { helm: h }; }
@@ -316,7 +332,12 @@ export function autoShot(d) {
       const base = {}; for (const [n, { c }] of Object.entries(chars)) base[n] = { x: c.root.position.x, z: c.root.position.z, r: c.root.rotation.y };
       const [kind, who] = (d.cam || 'dua').split(':');
       let cam;
-      if ((kind === 'cu' || kind === 'mcu') && heads[who]) cam = solveCam(L, heads, who, kind === 'cu' ? { dist: 3.3, fov: 40, obst: extraHeads } : { dist: 4.3, fov: 46, high: 0.05, obst: extraHeads });
+      if (d.cast?.ujian && (kind === 'cu' || kind === 'mcu') && heads[who] && heads[who].z > -3) { // kelas ujian penuh: kamera dari lorong bangku, agak tinggi, tidak terhalang kepala murid lain
+        const h = heads[who], sg = h.x < 0 ? -1 : 1, depan = h.z < -1;
+        cam = { pos: [h.x + sg * 1.1, depan ? 1.95 : 2.0, h.z - (depan ? 2.1 : 2.45)], look: [h.x, h.y - (kind === 'cu' ? 0.2 : 0.4), h.z], fov: kind === 'cu' ? 40 : 52 }; }
+      else if (d.cast?.ujian && kind === 'dua' && heads.aldo && heads.gelly) { const cx = (heads.aldo.x + heads.gelly.x) / 2, cz = heads.aldo.z; cam = { pos: [cx + 0.15, 2.75, cz - 2.5], look: [cx, 1.25, cz], fov: 54 }; }
+      else if (d.cast?.ujian && kind === 'lebar') cam = { pos: [3.3, 3.0, -4.7], look: [-0.2, 1.15, 0.6], fov: 52 };
+      else if ((kind === 'cu' || kind === 'mcu') && heads[who]) cam = solveCam(L, heads, who, kind === 'cu' ? { dist: 3.3, fov: 40, obst: extraHeads } : { dist: 4.3, fov: 46, high: 0.05, obst: extraHeads });
       else if (kind === 'masuk' && P && heads[who]) { const h = heads[who]; cam = solveGroup(L, { a: { x: P.x + N.x * 0.6, y: 1.9, z: P.z + N.z * 0.6, rot: Math.atan2(h.x - P.x, h.z - P.z) }, b: { ...h, rot: Math.atan2(P.x - h.x, P.z - h.z) } }, true); }
       else if (kind === 'ban') { const m = S.scene.getObjectByName('motor1'); const w = new THREE.Vector3(); (m?.userData.roda[0] || m)?.getWorldPosition(w); cam = { pos: [w.x + 1.4, 1.25, w.z - 2.0], look: [w.x, 0.45, w.z + 0.2], fov: 40 }; }
       else if (kind === 'pengendara') { const m = S.scene.getObjectByName('motorTua'); cam = { pos: [m.position.x - 2.4, 2.05, m.position.z + 1.0], look: [m.position.x, 1.85, m.position.z], fov: 38 }; }
@@ -334,7 +355,9 @@ export function autoShot(d) {
       else if (kind === 'mejaBK') cam = { pos: [0.95, 2.15, -0.55], look: [0.05, 1.0, -1.1], fov: 32 };
       else if (kind === 'bkSiswa') cam = { pos: [1.15, 2.0, -2.05], look: [0, 1.45, 0.1], fov: 48 };
       else if (kind === 'hpRekam') cam = { pos: [0.95, 1.1, -0.95], look: [0.2, 0.8, -1.25], fov: 30 };
+      else if (kind === 'ukuleleSudut') cam = { pos: [-2.5, 1.15, -2.0], look: [-3.75, 0.6, -3.55], fov: 38 };
       else if (kind === 'kucing') cam = { pos: [0.1, 0.75, 0.7], look: [1.05, 0.15, -0.35], fov: 36 };
+      else if (kind === 'bel') cam = { pos: [-2.7, 2.95, -4.2], look: [-3.6, 3.75, -5.85], fov: 34 };
       else if (kind === 'toa') cam = { pos: [5.4, 2.7, -1.2], look: [7.5, 4.15, -3.0], fov: 42 };
       else if (kind === 'tangga') cam = { pos: [-1.6, 2.6, 2.6], look: [-4.6, 1.1, -2.6], fov: 46 };
       else if (kind === 'tidur') cam = { pos: [2.4, 3.6, 1.6], look: [2.4, 0.7, -1.6], fov: 46 };
@@ -358,6 +381,11 @@ export function autoShot(d) {
           if (ps0 === 'pinggang') p = combine(p, POSES.pinggang);
           const ANIM0 = ['gitar', 'akustikBerdiri', 'gitarBerdiri', 'bass', 'drum', 'keyboard', 'vokal'];
           if (ps0 === 'gitar') p = combine(POSES.gitar, { elR: -1.25 + Math.sin(t * (d.ceria ? 14 : 5)) * 0.18 });
+          if (ps0 === 'tulis') p = combine(POSES.duduk, POSES.tulis, { elR: POSES.tulis.elR + Math.sin(t * 7 + 1) * 0.12, shR: [POSES.tulis.shR[0] + Math.sin(t * 3.1) * 0.05, 0, POSES.tulis.shR[2] + Math.sin(t * 5.3) * 0.08], headX: 0.3 + Math.sin(t * 0.9) * 0.04 });
+          if (ps0 === 'coret') p = combine(POSES.duduk, POSES.tulis, { elR: POSES.tulis.elR + Math.sin(t * 16) * 0.2, shR: [POSES.tulis.shR[0], 0, POSES.tulis.shR[2] + Math.sin(t * 16) * 0.18], headX: 0.45 });
+          if (ps0 === 'tintaHabis') p = combine(POSES.duduk, POSES.tulis, { elR: POSES.tulis.elR + Math.sin(t * 11) * 0.22, shR: [POSES.tulis.shR[0] + Math.sin(t * 11) * 0.06, 0, POSES.tulis.shR[2] + Math.sin(t * 11) * 0.15], headX: 0.5 });
+          if (ps0 === 'isak') p = combine(p, POSES.usapMata, { torsoX: 0.12 + Math.abs(Math.sin(t * 7)) * 0.05, headX: 0.3 + Math.sin(t * 7) * 0.03 });
+          if (ps0 === 'balikHalaman') { const u = (t * 0.7) % 1; p = combine(POSES.duduk, POSES.tulis, { shL: [-0.8, 0, -0.3 + Math.sin(u * Math.PI) * 0.6], elL: -0.9, headX: 0.25 }); }
           if (ps0 === 'ukulele') p = combine(POSES.gitar, { elR: -1.25 + Math.sin(t * 6) * 0.15, headX: 0.32, headZ: Math.sin(t * 1.2) * 0.08 });
           if (ps0 === 'akustikBerdiri') p = combine(POSES.akustikBerdiri, { elR: -1.25 + Math.sin(t * (d.ceria ? 14 : 8)) * 0.15 });
           if (ps0 === 'gitarBerdiri' || ps0 === 'bass') p = combine(POSES.gitarBerdiri, { elR: -1.25 + Math.sin(t * (d.ceria ? 14 : 8)) * 0.15, headX: 0.2 + Math.sin(t * 4) * 0.05 });
@@ -376,7 +404,7 @@ export function autoShot(d) {
           if (ps0 === 'teh') p = combine(p, POSES.minum, { elR: -1.6 - Math.max(0, Math.sin(t * 1.3)) * 0.5, headX: -Math.max(0, Math.sin(t * 1.3)) * 0.15 });
           if (ps0 === 'lepasHelm' && c.userData?.helm) { const kl2 = d.tl ? Math.max(0, Math.min(1, (t - d.tl[0]) / Math.max(0.5, d.tl[1] - d.tl[0]))) : k; const q = Math.max(0, Math.min(1, (kl2 - 0.2) / 0.6)); c.userData.helm.position.y = 0.42 + q * 0.9; c.userData.helm.visible = q < 0.98; p = combine(p, { shR: [-2.6 * Math.min(1, q * 2), 0, 0.3], elR: -0.6, shL: [-2.6 * Math.min(1, q * 2), 0, -0.3], elL: -0.6 }); }
           if (d.diam && ANIM0.includes(ps0)) p = combine(POSES[ps0 === 'bass' ? 'gitarBerdiri' : ps0], ps0 === 'drum' ? {} : {});
-          const ANIM_POSE = ['ukulele', 'gitar', 'akustikBerdiri', 'gitarBerdiri', 'bass', 'drum', 'keyboard', 'vokal', 'micDua', 'gemetar', 'senter'];
+          const ANIM_POSE = ['tulis', 'coret', 'tintaHabis', 'isak', 'balikHalaman', 'ukulele', 'gitar', 'akustikBerdiri', 'gitarBerdiri', 'bass', 'drum', 'keyboard', 'vokal', 'micDua', 'gemetar', 'senter'];
           const extra = ANIM_POSE.includes(d.pose?.[name]) ? null : d.pose?.[name] === 'game' ? AKSI_POSE.game : /^(piala|cat)$/.test(d.pose?.[name]) ? POSES.bawa : d.pose?.[name] === 'telepon' ? { shR: [-0.35, 0, 0.55], elR: -2.5, headZ: -0.1 } : POSES[d.pose?.[name]]; if (extra) p = combine(p, extra);
           if (d.pose?.[name] === 'angguk') p = combine(p, { headX: lt < 1 ? Math.max(0, Math.sin(lt * 9)) * 0.3 : 0 });
           if (props[name]?.parent === c.handOf(-1) && props[name].visible !== false) p = combine(p, props[name].userData.kind === 'kertas' ? AKSI_POSE.baca : props[name].userData.kind === 'hp' ? POSES.hp : AKSI_POSE.bawa);
@@ -430,6 +458,25 @@ export function autoShot(d) {
                 const k2 = ease(Math.min(1, q * 3)); ang = Math.max(-1.4, Math.min(1.4, ang)); p = combine(p, { headY: ang * 0.85 * k2, torsoY: ang * 0.35 * k2 }); }
             }
           }
+          const LT = d.tl ? t - d.tl[0] : lt, LD = d.tl ? d.tl[1] - d.tl[0] : d.t1 - d.t0; // waktu dalam kalimat (shot yang dipecah tetap bersambung)
+          // pose bertahap "A>B": persiapan singkat, gerakan utama, lalu tahan (mis. jam>berdiri, duduk>berdiri, rotiMakan>taruhRoti)
+          const ps1 = d.pose?.[name] || '';
+          if (ps1.includes('>')) { const [pa, pb] = ps1.split('>'); const dur0 = LD, a0 = Math.min(0.9, dur0 * 0.3), len = Math.min(1.0, Math.max(0.45, dur0 * 0.35));
+            const kk = ease(Math.max(0, Math.min(1, (LT - a0) / len))); const PA = pa === 'duduk' ? POSES.duduk : (POSES[pa] || {}), PB = pb === 'berdiri' && pa === 'duduk' ? POSES.berdiri : (POSES[pb] || {});
+            p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
+          // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
+          if (Object.keys(chars).length >= 2 && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk)/.test(ps1)) {
+            const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
+            let tgN = null, t0g = 0;
+            if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
+            else if (cur && cur[2] === name) { const prev = TK.filter(([a, b, w]) => b < cur[0] + 0.01 && w !== name && chars[w]).pop(); if (prev && cur[0] - prev[1] < 6) { tgN = prev[2]; t0g = cur[0]; } }
+            else { const prev = TK.filter(([a, b]) => b <= t).pop(); if (prev && prev[2] !== name && chars[prev[2]] && t - prev[1] < 2.5) { tgN = prev[2]; t0g = prev[0]; } }
+            if (tgN) { const tg = chars[tgN].c.root.position; let ang = Math.atan2(tg.x - px, tg.z - pz) - rot; while (ang > Math.PI) ang -= 2 * Math.PI; while (ang < -Math.PI) ang += 2 * Math.PI;
+              const delay = 0.12 + (seed.indexOf(name) % 3) * 0.12, kg = ease(Math.max(0, Math.min(1, (t - t0g - delay) / 0.45))); ang = Math.max(-1.25, Math.min(1.25, ang));
+              const w = cur && cur[2] === name ? 0.55 : 0.8; p = combine(p, { headY: (p.headY || 0) + ang * w * kg, torsoY: (p.torsoY || 0) + ang * 0.18 * kg }); } }
+          if (c.userData?.buku) { const B2 = c.userData.buku.userData; const kk = B2.mode === 'tutupBuku' ? ease(Math.max(0, Math.min(1, (LT - 0.35) / 0.7))) : B2.mode === 'bukuTutup' ? 1 : 0; B2.piv.rotation.z = -Math.PI * 0.985 * kk; B2.piv.position.y = kk * 0.03; }
+          if (d.pose?.[name] === 'bukaRoti') { const bkr = c.handOf(-1).getObjectByName('bungkusRoti'); if (bkr) bkr.position.x = 0.08 + Math.min(1, LT / Math.max(0.5, LD * 0.7)) * 0.2; }
+          if (d.pose?.[name] === 'taruhBerkas') { const bk = c.handOf(1).getObjectByName('berkasTangan'), q2 = Math.min(1, LT / Math.max(0.6, LD * 0.6)); if (bk && q2 >= 1) { bk.visible = false; const bb = S.scene.getObjectByName('berkasBangku'); if (bb) bb.visible = true; } }
           if (d.pose?.[name] === 'rebahHp') { const sl = S.scene.getObjectByName('selimut'); if (sl) { sl.position.y = 0.95; sl.position.z = -0.45; sl.scale.z = 0.6; } c.root.position.set(B.x, 0.78, B.z + 0.05); c.root.rotation.set(-Math.PI / 2, 0, 0);
             const talking = (d.talk || []).some(([a, b, w]) => w === name && t >= a && t <= b); c.act(combine(POSES.rebahHp, { elR: POSES.rebahHp.elR + Math.sin(t * 1.3) * 0.04 }), d.expr?.[name] || 'senyum', t, talking, 0); continue; }
           if (d.pose?.[name] === 'tidur') { const sl = S.scene.getObjectByName('selimut'); if (sl) sl.position.y = 1.02; c.root.position.set(B.x, 0.8, B.z + 0.05); c.root.rotation.set(-Math.PI / 2, 0, 0); c.applyPose({}); c.talking = false; c.setFace('merem', t); continue; }
@@ -438,6 +485,7 @@ export function autoShot(d) {
           c.act(p, d.expr?.[name] || 'netral', t, talking, seed.indexOf(name));
         }
         S.scene.userData.anim?.(t);
+        if (kind === 'bel') { const b = S.scene.getObjectByName('belSekolah'); if (b) { b.rotation.z = Math.sin(t * 70) * 0.04; b.position.x = -3.6 + Math.sin(t * 90) * 0.008; } }
         { const g = S.scene.getObjectByName('gelombangToa'); if (g) { g.visible = kind === 'toa'; if (g.visible) g.children.forEach((r, i) => { const u = (lt * 1.1 + i / 3) % 1; r.scale.setScalar(0.4 + u * 1.8); r.material.opacity = 0.75 * (1 - u); }); } }
         // pemandangan bergerak, roda, hujan, motor tua datang, oleng
         const sp = (S.scene.userData.gerakSpeed || 0) * (d.oleng ? Math.max(0, 1 - lt / 1.2) : 1);
@@ -461,6 +509,7 @@ export function autoShot(d) {
           if ((t * 2 | 0) % 2 === 0) { x.fillStyle = '#111'; x.fillRect(40 + (isi ? 380 - ((isi - 1) % 3) * 50 : 0), isi ? 92 + (isi - 1) * 22 - 6 : 82, 2, 18); }
           LY.tex.needsUpdate = true; }
         if (d.foto) drawFoto(HUD, d.foto, lt);
+        if (['soal', 'jawab', 'coretan', 'pensil', 'jam'].includes(kind)) drawSisip(HUD, kind, who, lt, d.t1 - d.t0);
         if (d.kertas) {
           const a = Math.min(1, lt / 0.4), x = HUD; x.save(); x.globalAlpha = a; x.fillStyle = 'rgba(0,0,0,0.35)'; x.fillRect(0, 0, 720, 1280);
           x.translate(360, 560); x.rotate(-0.04); x.fillStyle = '#f7f1e1'; x.shadowColor = 'rgba(0,0,0,0.4)'; x.shadowBlur = 30; x.fillRect(-270, -230, 540, 460); x.shadowBlur = 0;

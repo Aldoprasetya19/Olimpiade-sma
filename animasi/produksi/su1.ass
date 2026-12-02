@@ -18,10 +18,10 @@ Style: SubJudul,Oswald,44,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,-1,0,0,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 2,0:00:00.70,0:00:01.02,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BEL ISTIRAHAT BARU
-Dialogue: 2,0:00:01.02,0:00:02.34,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BERBUNYI KETIKA
-Dialogue: 2,0:00:02.34,0:00:03.16,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KHARAN DAN JUSTIN
-Dialogue: 2,0:00:03.16,0:00:04.16,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MUNCUL DI PINTU
-Dialogue: 2,0:00:04.16,0:00:05.25,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KELAS SEBELAS.
+Dialogue: 2,0:00:01.02,0:00:01.72,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BERBUNYI
+Dialogue: 2,0:00:01.72,0:00:02.76,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KETIKA KHARAN DAN
+Dialogue: 2,0:00:02.76,0:00:03.94,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}JUSTIN MUNCUL DI
+Dialogue: 2,0:00:03.94,0:00:05.25,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PINTU KELAS SEBELAS.
 Dialogue: 2,0:00:05.35,0:00:05.86,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"DO,
 Dialogue: 3,0:00:05.35,0:00:05.86,Chip,,0,0,0,,{\pos(360,843)\3c&H004AD8FF\4c&H004AD8FF}KHARAN
 Dialogue: 2,0:00:05.86,0:00:06.36,Narasi,,0,0,0,,{\pos(360,902)\1c&H004AD8FF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GELLY.

@@ -1,0 +1,578 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 135.19,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "PAK ALMIS": {
+   "warna": "#8FE3D8"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 135.19,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.04,
+     "teks": "Aldo akhirnya"
+    },
+    {
+     "start": 1.04,
+     "end": 2.1,
+     "teks": "membaca soal-soal"
+    },
+    {
+     "start": 2.1,
+     "end": 3.09,
+     "teks": "berikutnya."
+    },
+    {
+     "start": 3.7,
+     "end": 4.72,
+     "teks": "Nomor empat meminta"
+    },
+    {
+     "start": 4.72,
+     "end": 6.0,
+     "teks": "mencari rumus fungsi"
+    },
+    {
+     "start": 6.0,
+     "end": 7.5,
+     "teks": "f(x) dari komposisi"
+    },
+    {
+     "start": 7.5,
+     "end": 9.96,
+     "teks": "(f ∘ g)(x)"
+    },
+    {
+     "start": 9.96,
+     "end": 11.64,
+     "teks": "= 6x² −"
+    },
+    {
+     "start": 11.64,
+     "end": 13.4,
+     "teks": "12x + 11"
+    },
+    {
+     "start": 13.4,
+     "end": 15.28,
+     "teks": "dan g(x) ="
+    },
+    {
+     "start": 15.28,
+     "end": 16.75,
+     "teks": "x − 1,"
+    },
+    {
+     "start": 16.92,
+     "end": 17.86,
+     "teks": "lalu menentukan"
+    },
+    {
+     "start": 17.86,
+     "end": 19.16,
+     "teks": "fungsi inversnya"
+    },
+    {
+     "start": 19.16,
+     "end": 20.44,
+     "teks": "jika domain dibatasi"
+    },
+    {
+     "start": 20.44,
+     "end": 23.09,
+     "teks": "x ≥ 0."
+    },
+    {
+     "start": 23.54,
+     "end": 24.84,
+     "teks": "Nomor lima bercerita"
+    },
+    {
+     "start": 24.84,
+     "end": 25.58,
+     "teks": "tentang pabrik"
+    },
+    {
+     "start": 25.58,
+     "end": 26.7,
+     "teks": "kertas dengan dua"
+    },
+    {
+     "start": 26.7,
+     "end": 27.84,
+     "teks": "tahap mesin yang"
+    },
+    {
+     "start": 27.84,
+     "end": 28.84,
+     "teks": "mengolah bahan baku"
+    },
+    {
+     "start": 28.84,
+     "end": 30.08,
+     "teks": "kayu sebanyak x"
+    },
+    {
+     "start": 30.08,
+     "end": 30.5,
+     "teks": "ton"
+    },
+    {
+     "start": 30.5,
+     "end": 32.28,
+     "teks": "lewat fungsi m"
+    },
+    {
+     "start": 32.28,
+     "end": 34.1,
+     "teks": "= 0,8x −"
+    },
+    {
+     "start": 34.1,
+     "end": 36.22,
+     "teks": "2 dan y"
+    },
+    {
+     "start": 36.22,
+     "end": 38.34,
+     "teks": "= 0,9m −"
+    },
+    {
+     "start": 38.34,
+     "end": 39.52,
+     "teks": "1,5 untuk"
+    },
+    {
+     "start": 39.52,
+     "end": 41.52,
+     "teks": "menghasilkan 18,3"
+    },
+    {
+     "start": 41.52,
+     "end": 42.66,
+     "teks": "ton kertas siap"
+    },
+    {
+     "start": 42.66,
+     "end": 43.23,
+     "teks": "pakai."
+    },
+    {
+     "start": 43.27,
+     "end": 43.8,
+     "teks": "(dalam hati) Yang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 43.8,
+     "end": 45.59,
+     "teks": "ini nanti dulu.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 45.88,
+     "end": 46.66,
+     "teks": "Ia beralih ke"
+    },
+    {
+     "start": 46.66,
+     "end": 47.64,
+     "teks": "nomor enam,"
+    },
+    {
+     "start": 47.64,
+     "end": 48.42,
+     "teks": "tentang lingkaran"
+    },
+    {
+     "start": 48.42,
+     "end": 49.87,
+     "teks": "berpusat di O"
+    },
+    {
+     "start": 49.87,
+     "end": 51.58,
+     "teks": "berjari-jari 21 cm"
+    },
+    {
+     "start": 51.58,
+     "end": 53.12,
+     "teks": "dengan sudut pusat"
+    },
+    {
+     "start": 53.12,
+     "end": 54.83,
+     "teks": "∠AOB = 120°."
+    },
+    {
+     "start": 55.7,
+     "end": 56.78,
+     "teks": "Soal itu menanyakan"
+    },
+    {
+     "start": 56.78,
+     "end": 57.88,
+     "teks": "besar sudut keliling"
+    },
+    {
+     "start": 57.88,
+     "end": 59.02,
+     "teks": "∠ACB,"
+    },
+    {
+     "start": 59.02,
+     "end": 59.9,
+     "teks": "panjang busur kecil"
+    },
+    {
+     "start": 59.9,
+     "end": 60.6,
+     "teks": "AB,"
+    },
+    {
+     "start": 60.6,
+     "end": 61.66,
+     "teks": "serta luas juring"
+    },
+    {
+     "start": 61.66,
+     "end": 62.91,
+     "teks": "AOB."
+    },
+    {
+     "start": 62.98,
+     "end": 63.64,
+     "teks": "Soal itu mirip"
+    },
+    {
+     "start": 63.64,
+     "end": 65.01,
+     "teks": "latihan di buku."
+    },
+    {
+     "start": 65.14,
+     "end": 66.99,
+     "teks": "Aldo mulai menulis."
+    },
+    {
+     "start": 67.06,
+     "end": 68.0,
+     "teks": "Setelah itu,"
+    },
+    {
+     "start": 68.0,
+     "end": 69.14,
+     "teks": "ia mengerjakan nomor"
+    },
+    {
+     "start": 69.14,
+     "end": 70.46,
+     "teks": "tiga tentang fungsi"
+    },
+    {
+     "start": 70.46,
+     "end": 72.32,
+     "teks": "rasional h(x) ="
+    },
+    {
+     "start": 72.32,
+     "end": 74.72,
+     "teks": "(4x − 3)/(2x"
+    },
+    {
+     "start": 74.72,
+     "end": 75.89,
+     "teks": "+ 5)."
+    },
+    {
+     "start": 76.24,
+     "end": 77.08,
+     "teks": "Ia membuktikan"
+    },
+    {
+     "start": 77.08,
+     "end": 78.16,
+     "teks": "secara matematis"
+    },
+    {
+     "start": 78.16,
+     "end": 79.04,
+     "teks": "mengapa fungsi"
+    },
+    {
+     "start": 79.04,
+     "end": 80.0,
+     "teks": "tersebut memiliki"
+    },
+    {
+     "start": 80.0,
+     "end": 80.46,
+     "teks": "invers,"
+    },
+    {
+     "start": 80.46,
+     "end": 82.65,
+     "teks": "lalu mencari rumus"
+    },
+    {
+     "start": 82.65,
+     "end": 83.66,
+     "teks": "h⁻¹(x) beserta"
+    },
+    {
+     "start": 83.66,
+     "end": 84.75,
+     "teks": "daerah asalnya."
+    },
+    {
+     "start": 85.56,
+     "end": 87.78,
+     "teks": "Dua jawaban selesai."
+    },
+    {
+     "start": 87.78,
+     "end": 88.72,
+     "teks": "Napasnya mulai lebih"
+    },
+    {
+     "start": 88.72,
+     "end": 89.41,
+     "teks": "teratur."
+    },
+    {
+     "start": 89.53,
+     "end": 90.48,
+     "teks": "\"Lima belas menit",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 90.48,
+     "end": 91.33,
+     "teks": "lagi.\"",
+     "siapa": "PAK ALMIS"
+    },
+    {
+     "start": 91.58,
+     "end": 92.87,
+     "teks": "Aldo memilih nomor"
+    },
+    {
+     "start": 92.87,
+     "end": 94.18,
+     "teks": "dua yang menyajikan"
+    },
+    {
+     "start": 94.18,
+     "end": 96.9,
+     "teks": "fungsi f(x) ="
+    },
+    {
+     "start": 96.9,
+     "end": 98.22,
+     "teks": "√(x − 3)"
+    },
+    {
+     "start": 98.22,
+     "end": 100.32,
+     "teks": "dan g(x) ="
+    },
+    {
+     "start": 100.32,
+     "end": 102.72,
+     "teks": "(2x + 1)/(x"
+    },
+    {
+     "start": 102.72,
+     "end": 103.8,
+     "teks": "− 4)"
+    },
+    {
+     "start": 103.8,
+     "end": 105.69,
+     "teks": "untuk dicari domain"
+    },
+    {
+     "start": 105.69,
+     "end": 106.66,
+     "teks": "masing-masing serta"
+    },
+    {
+     "start": 106.66,
+     "end": 107.46,
+     "teks": "domain fungsi"
+    },
+    {
+     "start": 107.46,
+     "end": 109.4,
+     "teks": "komposisi (f ∘"
+    },
+    {
+     "start": 109.4,
+     "end": 110.31,
+     "teks": "g)(x)."
+    },
+    {
+     "start": 110.31,
+     "end": 110.78,
+     "teks": "(dalam hati) Jangan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 110.78,
+     "end": 111.32,
+     "teks": "lupa,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 111.32,
+     "end": 112.69,
+     "teks": "penyebut nggak boleh",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 112.69,
+     "end": 113.7,
+     "teks": "nol dan yang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 113.7,
+     "end": 114.48,
+     "teks": "di dalam akar",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 114.48,
+     "end": 115.66,
+     "teks": "harus lebih dari",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 115.66,
+     "end": 116.71,
+     "teks": "atau sama dengan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 116.71,
+     "end": 117.0,
+     "teks": "nol.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 117.0,
+     "end": 118.18,
+     "teks": "Tetapi saat menulis"
+    },
+    {
+     "start": 118.18,
+     "end": 118.82,
+     "teks": "syarat domain"
+    },
+    {
+     "start": 118.82,
+     "end": 120.34,
+     "teks": "komposisinya,"
+    },
+    {
+     "start": 120.34,
+     "end": 120.92,
+     "teks": "tinta pulpen"
+    },
+    {
+     "start": 120.92,
+     "end": 122.09,
+     "teks": "tersendat."
+    },
+    {
+     "start": 122.2,
+     "end": 122.94,
+     "teks": "Ia menggoreskan"
+    },
+    {
+     "start": 122.94,
+     "end": 123.78,
+     "teks": "pulpen di kertas"
+    },
+    {
+     "start": 123.78,
+     "end": 124.69,
+     "teks": "coretan."
+    },
+    {
+     "start": 124.94,
+     "end": 126.23,
+     "teks": "Tidak muncul"
+    },
+    {
+     "start": 126.23,
+     "end": 126.63,
+     "teks": "apa-apa."
+    },
+    {
+     "start": 126.86,
+     "end": 127.76,
+     "teks": "Tempat pensilnya"
+    },
+    {
+     "start": 127.76,
+     "end": 128.43,
+     "teks": "dibuka."
+    },
+    {
+     "start": 128.84,
+     "end": 129.62,
+     "teks": "Tidak ada pulpen"
+    },
+    {
+     "start": 129.62,
+     "end": 130.35,
+     "teks": "cadangan."
+    },
+    {
+     "start": 130.35,
+     "end": 130.94,
+     "teks": "(dalam hati) Jangan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 130.94,
+     "end": 131.75,
+     "teks": "sekarang...",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "TINTA",
+  "baris2": "TERAKHIR",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 131.89,
+  "end": 135.19,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 3: Nomor Satu Bisa Menunggu"
+ }
+}

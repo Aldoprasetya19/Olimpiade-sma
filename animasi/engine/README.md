@@ -172,3 +172,37 @@ Dipakai jika pengguna memberi **lagu + panduan bagian (timestamp)**, bukan VO ce
 - Lokasi kamar Nikita: `kamarNikita` (lampu hangat, lampu tumblr, kucing tidur, ponsel `hpRekam` bersandar di tumpukan buku),
   `kamarNikitaTutup` (tirai tertutup, ukulele di sudut), `kamarNikitaGelap` (lampu mati, tidur), `kamarNikitaBangun` (kucing bangun).
 - Pose `ukulele` (duduk memetik), kamera `{hpRekam}` (layar ponsel merekam), `{kucing}`. Props `ukulele()`, `kucing({ bangun })` di `sets.js`.
+
+## Benda yang disebut narasi harus terlihat (aturan pengguna)
+- Pecah kalimat bila ada dua aksi dari dua tokoh (mis. "Pak Eko meletakkan berkas, | sementara Aldo membuka bungkus roti"), tiap bagian `{cu:pelaku}`.
+- Pose benda: `bukuTerbuka` / `tutupBuku` (sampul menutup selama shot) / `bukuTutup` (buku di meja depan tokoh), `roti` / `rotiMakan` / `bukaRoti`
+  (roti besar dengan bungkus merah yang terbuka), `botol`, `taruhBerkas` (berkas di tangan lalu muncul di bangku), `ketuk` (pintu lokasi terbuka),
+  `kertas` (memegang berkas). Kamera `{bel}` = bel sekolah merah di dinding kelas bergetar. Kelas: `laptop=nama` = laptop di meja tokoh.
+- Ruang guru: slot `pintuKetuk`, `dekatPintu1..3` untuk adegan mengetuk pintu.
+
+## Standar kualitas animasi cerita (arahan pengguna, berlaku untuk semua video)
+Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render sebelum diserahkan.
+1. **Naskah & VO**: urutan, dialog dan VO asli dipertahankan; waktu tindakan mengikuti ucapan/jeda; narasi diterjemahkan jadi tindakan
+   terlihat (mis. "ingin mengubah slide lalu berhenti" = tangan mendekati laptop, berhenti, ditarik kembali → pose `tanganKeLaptop>tanganMeja`).
+2. **Properti & lingkungan**: benda yang disebut/dibutuhkan ada di jangkauan tokoh dan dipakai dengan benar (buku, roti, botol, berkas, laptop, HP);
+   isi layar/jam/slide sesuai cerita & terbaca; kesinambungan barang/pakaian antar-shot.
+3. **Kamera**: wide untuk mengenalkan tempat, medium untuk interaksi, close-up untuk ekspresi penting, insert untuk layar/tangan/barang,
+   OTS bila perlu sudut pandang tokoh; reaksi pendengar ditampilkan bila lebih penting; hindari zoom terus-menerus & potongan terlalu cepat;
+   wajah/tindakan penting tidak tertutup.
+4. **Gerak alami**: persiapan → gerak utama → penyelesaian (pose bertahap `A>B`, dihitung dari waktu kalimat, mis. `duduk>berdiri`,
+   `jam>tegak`, `botolMinum>botolTurun`, `roti>taruhRoti`, `hela>tegak`); tokoh yang mendengar **otomatis menoleh ke pembicara** dengan jeda
+   reaksi berbeda tiap tokoh, pembicara menoleh ke lawan bicara terakhir; jangan semua tokoh bergerak bersamaan atau gestur berulang.
+5. **Ekspresi & interaksi**: mata, alis, mulut, kepala, postur; sebab-akibat (mendengar → paham → bereaksi → menjawab); beri ruang diam.
+6. **Cahaya, teks, audio**: wajah terbaca; VO asli tanpa diubah; SFX sesuai tindakan di bawah dialog; musik tidak menutupi ucapan;
+   subtitle pendek di area aman, tidak menutupi wajah/tangan/layar HP.
+7. **Periksa**: satu lembar cuplikan + frame sebelum/sesudah tiap aksi bertahap; perbaiki shot kaku, objek hilang, tubuh menembus benda.
+
+## Seri "Cuma Sepuluh" (cs1–cs3): ujian di kelas
+- Header kelas `ujian=semua` → lembar soal + lembar jawaban di meja tiap tokoh siswa; close-up `cu/mcu` diambil dari lorong bangku
+  (tidak terhalang kepala murid), `{dua}` = Aldo & Gelly dari depan, `{lebar}` = sudut depan kelas.
+- Slot kelas: `tengahKiri`, `tengahKanan` (baris kedua), `depanKiri` (bangku tepat di depan), `belakangA/G/S` (berdiri di belakang kelas).
+- Sisipan 2D penuh layar (`lib/sisip.js`): `{soal:N}` lembar soal nomor N disorot (`soal:0` = seluruh lembar, teks dari foto soal pengguna),
+  `{jawab:1a+1b}` tulisan tangan bertahap (baris dicoret), `{jawab:2+tinta}` tinta memudar, `{jawab:akhir}` ringkasan, `{jam:08.25}`,
+  `{coretan}` pulpen tanpa tinta, `{pensil}` tempat pensil kosong.
+- Pose: `tulis`, `coret`, `tintaHabis` (dengan pulpen), `balikHalaman`, `lihatJam`, `isak`, `usapMata`, `serahPulpen`; kata *pulpen* = barang yang bisa disodorkan.
+- Flag `(batin)` pada dialog = bicara dalam hati (mulut tidak bergerak); tulis "(dalam hati)" di awal teks subtitle.

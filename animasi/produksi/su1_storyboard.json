@@ -42,23 +42,23 @@
     },
     {
      "start": 1.02,
-     "end": 2.34,
-     "teks": "berbunyi ketika"
+     "end": 1.72,
+     "teks": "berbunyi"
     },
     {
-     "start": 2.34,
-     "end": 3.16,
-     "teks": "Kharan dan Justin"
+     "start": 1.72,
+     "end": 2.76,
+     "teks": "ketika Kharan dan"
     },
     {
-     "start": 3.16,
-     "end": 4.16,
-     "teks": "muncul di pintu"
+     "start": 2.76,
+     "end": 3.94,
+     "teks": "Justin muncul di"
     },
     {
-     "start": 4.16,
+     "start": 3.94,
      "end": 5.25,
-     "teks": "kelas sebelas."
+     "teks": "pintu kelas sebelas."
     },
     {
      "start": 5.35,

@@ -6,7 +6,7 @@ export const CAST_REF = {};
 import { PW, PH } from './phoneui.js';
 
 export function mesh(geo, mat, { cast = true, recv = true } = {}) { const m = new THREE.Mesh(geo, mat); m.castShadow = cast; m.receiveShadow = recv; return m; }
-function box(w, h, d, color, pos, opts = {}) {
+export function box(w, h, d, color, pos, opts = {}) {
   const m = mesh(opts.round ? rbox(w, h, d, opts.round) : new THREE.BoxGeometry(w, h, d), typeof color === 'string' ? toon(color, opts.mat || {}) : color, opts);
   m.position.set(...pos); if (opts.rot) m.rotation.set(...opts.rot); return m;
 }
@@ -151,7 +151,8 @@ export function ukulele() { const g = new THREE.Group(); const w = '#c98a4b';
   const b2 = mesh(new THREE.CylinderGeometry(0.18, 0.18, 0.09, 20), toon(w)); b2.rotation.x = Math.PI / 2; b2.position.y = 0.25; g.add(b2);
   const h = mesh(new THREE.CircleGeometry(0.065, 14), flat('#2b1a10')); h.position.set(0, 0.16, 0.046); g.add(h);
   g.add(box(0.055, 0.62, 0.04, '#6b3d1e', [0, 0.62, 0])); g.add(box(0.09, 0.13, 0.04, '#3a2210', [0, 1.0, 0])); return g; }
-export function roti() { const g = new THREE.Group(); g.add(box(0.16, 0.09, 0.11, '#d9a066', [0, 0, 0], { round: 0.03 })); g.add(box(0.17, 0.05, 0.12, '#f2f2f2', [0, -0.05, 0])); return g; }
+export function roti() { const g = new THREE.Group(); g.add(box(0.26, 0.13, 0.16, '#d9a066', [0, 0, 0], { round: 0.05 })); g.add(box(0.2, 0.03, 0.1, '#8a4b20', [0, 0.07, 0])); const bk = box(0.15, 0.15, 0.18, '#e74c3c', [0.08, -0.01, 0], { round: 0.02 }); bk.name = 'bungkusRoti'; g.add(bk); return g; }
+export function pulpen() { const g = new THREE.Group(); const b = mesh(new THREE.CylinderGeometry(0.014, 0.014, 0.17, 8), toon('#2d7dd2')); g.add(b); const t = mesh(new THREE.ConeGeometry(0.014, 0.03, 8), toon('#ddd')); t.position.y = -0.1; t.rotation.x = Math.PI; g.add(t); return g; }
 export function botol() { const g = new THREE.Group(); const b = mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.24, 12), toon('#cfe8f5')); g.add(b); const t = mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.04, 10), toon('#2d7dd2')); t.position.y = 0.14; g.add(t); return g; }
 export function kucing(o = {}) { // kucing oranye: melingkar tidur, atau duduk (bangun)
   const g = new THREE.Group(); g.name = 'kucing'; const war = '#e8913a';
@@ -353,7 +354,7 @@ export const SETS = {
     // bangku kayu panjang (dudukan ±0,47)
     scene.add(box(5.8, 0.08, 0.48, '#8b5a3c', [0, 0.47, -0.62], { round: 0.02 })); scene.add(box(5.8, 0.42, 0.06, '#7a4e33', [0, 0.85, -0.9], { rot: [-0.12, 0, 0] }));
     for (const x of [-2.7, 0, 2.7]) for (const z of [-0.8, -0.45]) scene.add(box(0.07, 0.47, 0.07, '#5a3a24', [x, 0.235, z]));
-    for (let i = 0; i < 4; i++) scene.add(box(0.34, 0.05, 0.26, ['#f2f2f2', '#f7e08a', '#a8d0f0', '#f2f2f2'][i], [1.6, 0.53 + i * 0.05, -0.68], { rot: [0, i * 0.1, 0] })); // tumpukan berkas
+    const bk = new THREE.Group(); bk.name = 'berkasBangku'; for (let i = 0; i < 4; i++) bk.add(box(0.34, 0.05, 0.26, ['#f2f2f2', '#f7e08a', '#a8d0f0', '#f2f2f2'][i], [1.6, 0.53 + i * 0.05, -0.68], { rot: [0, i * 0.1, 0] })); scene.add(bk); // tumpukan berkas
     for (let i = 0; i < 6; i++) { const t = tree(3.2 + (i % 3) * 0.6); t.position.set(-9 + i * 3.6, 0, 8 + (i % 2) * 2.5); scene.add(t); }
     scene.add(box(5, 2.6, 3, '#e6d3b3', [-6, 1.3, 13])); scene.add(box(5.4, 0.2, 3.4, '#a14b3a', [-6, 2.7, 13])); // kantin di kejauhan
     return {};
@@ -407,6 +408,8 @@ export const SETS = {
     const wb = box(4.4, 1.6, 0.06, '#fdfdfd', [0, 2.6, -5.95]); scene.add(wb); scene.add(box(4.6, 1.8, 0.04, '#9aa3a8', [0, 2.6, -5.97]));
     for (let i = 0; i < 3; i++) { const w = windowPane(1.8, 1.6, '#cbe7f4'); w.position.set(-6.45, 2.5, -3 + i * 2.6); w.rotation.y = Math.PI / 2; scene.add(w); }
     const clock = mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.06, 24), toon('#fff')); clock.rotation.x = Math.PI / 2; clock.position.set(3.4, 3.7, -5.95); scene.add(clock);
+    const bel = new THREE.Group(); bel.name = 'belSekolah'; bel.position.set(-3.6, 3.8, -5.85); const dome = mesh(new THREE.SphereGeometry(0.22, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), toon('#c0392b')); dome.rotation.x = Math.PI / 2; bel.add(dome);
+    bel.add(box(0.12, 0.12, 0.1, '#555', [0, -0.3, 0.02])); bel.add(box(0.04, 0.1, 0.04, '#333', [0, -0.18, 0.08])); scene.add(bel);
     // mading / poster pemilihan
     scene.add(box(2.2, 1.4, 0.06, '#b07a4a', [6.45, 2.5, -2.5], { rot: [0, -Math.PI / 2, 0] }));
     const poster = textPlane(1.0, 1.25, (x, w, h) => { x.fillStyle = '#fff7e0'; x.fillRect(0, 0, w, h); x.fillStyle = '#c0392b'; x.font = `bold ${w * 0.09}px Oswald`; x.textAlign = 'center'; x.fillText('PEMILIHAN', w / 2, h * 0.1); x.fillText('KETUA PANITIA', w / 2, h * 0.19); x.fillStyle = '#333'; x.font = `bold ${w * 0.07}px Oswald`; x.fillText('PENSI 2025', w / 2, h * 0.27); for (const [i, n] of ['ALDO', 'BAGAS'].entries()) { x.fillStyle = ['#9fd3f2', '#f4a6a6'][i]; x.fillRect(w * (0.1 + i * 0.45), h * 0.33, w * 0.35, h * 0.4); x.fillStyle = '#222'; x.fillText(n, w * (0.275 + i * 0.45), h * 0.82); } });

@@ -17,10 +17,10 @@ GELLY (netral, aldo:roti): "Oh."
 NARATOR {cu:gelly} (gelly=bingung, aldo:roti): Gelly terdiam sebentar.
 NARATOR {mcu:aldo} (aldo=senyum, aldo:roti): Aldo mengira pertanyaannya sudah selesai.
 NARATOR {cu:gelly} (gelly=serius, gelly:dagu, aldo:roti): Ternyata belum.
-GELLY (serius, gelly:condong, aldo:roti): "Tapi misalnya ada mesin waktu, saya mau kembali ke zaman dulu buat menyebarkan HIV."
+GELLY (serius, gelly:condong, kharan:botolMinum, justin:jam, aldo:roti): "Tapi misalnya ada mesin waktu, saya mau kembali ke zaman dulu buat menyebarkan HIV."
 NARATOR {cu:eko} (eko=kaget, aldo:roti): Pak Eko diam.
-NARATOR {cu:kharan} (kharan:botol, kharan=kaget, aldo:roti): Kharan menurunkan minumannya.
-NARATOR {cu:justin} (justin=kaget, aldo:roti): Justin yang sedang melihat jam langsung mengangkat kepala.
+NARATOR {cu:kharan} (kharan:botolMinum>botolTurun, kharan=kaget, aldo:roti): Kharan menurunkan minumannya.
+NARATOR {cu:justin} (justin=kaget, justin:jam>tegak, aldo:roti): Justin yang sedang melihat jam langsung mengangkat kepala.
 NARATOR {cu:aldo} (aldo=kaget, aldo:roti): Aldo perlahan menoleh ke arah Gelly.
 NARATOR {lebar} (aldo=kaget, kharan=kaget, justin=kaget, eko=kaget, gelly=netral, kharan:botol, sfx=riuh@selama, aldo:roti): Selama beberapa detik, hanya terdengar suara siswa dari kantin.
 NARATOR {cu:eko} (eko=senang, sfx=tawa@tertawa, aldo:roti): Lalu Pak Eko tertawa.

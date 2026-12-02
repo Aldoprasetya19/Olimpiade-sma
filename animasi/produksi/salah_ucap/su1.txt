@@ -1,21 +1,24 @@
 # judul: KATANYA | SEBENTAR
 # akhir: BERSAMBUNG... | Bagian 2: Pertanyaan Sejarah
 [kelas] dudukKiri=aldo dudukKanan=gelly ambang1=kharan ambang2=justin
-NARATOR {lebar} (sfx=bel@bel): Bel istirahat baru berbunyi ketika Kharan dan Justin muncul di pintu kelas sebelas.
-KHARAN (ramah): "Do, Gelly. Ke kantor guru, yuk."
-NARATOR {cu:aldo} (sfx=kertas@menutup): Aldo menutup bukunya.
-ALDO (bingung): "Ngapain?"
-KHARAN (santai): "Cari Pak Eko. Ada yang mau ditanyain."
-NARATOR {cu:justin} (justin=cemas): Justin melirik ke arah kantin.
-JUSTIN (cemas): "Sebentar aja, ya. Aku belum makan."
-[kelas] dudukKiri=aldo lorong=gelly ambang1=kharan ambang2=justin
-NARATOR {cu:gelly} (gelly=senang, sfx=kursi@berdiri): Gelly langsung berdiri.
-ALDO (curiga): "Tumben semangat."
-GELLY (serius): "Aku juga punya pertanyaan."
+NARATOR {bel} (aldo:bukuTerbuka, sfx=bel@bel): Bel istirahat baru berbunyi
+NARATOR {masuk} (aldo:bukuTerbuka): ketika Kharan dan Justin muncul di pintu kelas sebelas.
+KHARAN (ramah, aldo:bukuTerbuka): "Do, Gelly. Ke kantor guru, yuk."
+NARATOR {mcu:aldo} (aldo:tutupBuku, sfx=kertas@menutup): Aldo menutup bukunya.
+ALDO (bingung, aldo:bukuTutup): "Ngapain?"
+KHARAN (santai, aldo:bukuTutup): "Cari Pak Eko. Ada yang mau ditanyain."
+NARATOR {cu:justin} (justin=cemas, aldo:bukuTutup): Justin melirik ke arah kantin.
+JUSTIN (cemas, aldo:bukuTutup): "Sebentar aja, ya. Aku belum makan."
+NARATOR {mcu:gelly} (gelly=senang, gelly:duduk>berdiri, aldo:bukuTutup, sfx=kursi@berdiri): Gelly langsung berdiri.
+[kelas] dudukKiri=aldo berdiriKanan=gelly ambang1=kharan ambang2=justin
+ALDO (curiga, aldo:bukuTutup): "Tumben semangat."
+GELLY (serius, aldo:bukuTutup): "Aku juga punya pertanyaan."
 [ruangGuru] guru=eko siswa1=gelly siswa2=aldo siswa3=kharan siswa4=justin
-NARATOR {cu:eko} (eko:tanganMeja, eko=fokus): Mereka menemukan Pak Eko sedang merapikan berkas di meja.
+NARATOR {cu:eko} (eko:kertas, eko=fokus): Mereka menemukan Pak Eko sedang merapikan berkas di meja.
+[ruangGuru] guru=eko pintuKetuk=gelly dekatPintu1=aldo dekatPintu2=kharan dekatPintu3=justin
 NARATOR {cu:gelly} (gelly:ketuk, sfx=ketuk@mengetuk): Gelly mengetuk pintu yang terbuka.
-GELLY (senyum): "Permisi, Pak. Lagi sibuk?"
+GELLY (senyum, gelly:ketuk): "Permisi, Pak. Lagi sibuk?"
+[ruangGuru] guru=eko siswa1=gelly siswa2=aldo siswa3=kharan siswa4=justin
 EKO (curiga): "Kenapa?"
 GELLY (senang): "Duduk di depan lab komputer, yuk, Pak. Ngobrol sebentar."
 NARATOR {cu:eko} (eko=curiga): Pak Eko menatap mereka bergantian.
@@ -23,7 +26,8 @@ EKO (curiga): "Kalian manggil guru buat diajak nongkrong?"
 GELLY (senang): "Sekalian belajar, Pak."
 [terasLab] bangku1=aldo bangku2=kharan bangku3=gelly bangku4=eko bangku5=justin
 NARATOR {lebar} (aldo:roti): Beberapa menit kemudian, mereka sudah duduk di bangku depan lab.
-NARATOR {mcu:aldo} (sfx=kertas@bungkus, aldo:roti): Pak Eko meletakkan berkas di sampingnya, sementara Aldo membuka bungkus roti.
+NARATOR {cu:eko} (eko:taruhBerkas, statis, aldo:roti): Pak Eko meletakkan berkas di sampingnya,
+NARATOR {cu:aldo} (aldo:bukaRoti, sfx=kertas@bungkus): sementara Aldo membuka bungkus roti.
 EKO (senyum, aldo:roti): "Nah. Mau tanya apa?"
 NARATOR {cu:gelly} (gelly:condong, gelly=serius, aldo:roti): Gelly mencondongkan badan dengan wajah serius.
 GELLY (serius, gelly:condong, aldo:roti): "Pak, reproduksi pada anjing itu sebenarnya gimana?"
@@ -31,9 +35,9 @@ NARATOR {cu:aldo} (aldo:rotiMakan, aldo=kaget): Tangan Aldo berhenti di depan mu
 NARATOR {cu:kharan} (kharan=kaget, aldo:rotiMakan): Kharan menoleh pelan.
 KHARAN (curiga, aldo:rotiMakan): "Itu pertanyaanmu?"
 GELLY (netral, aldo:roti): "Iya. Kenapa?"
-NARATOR {cu:justin} (justin=kecewa, sfx=hela@menghela, aldo:roti): Justin menghela napas.
+NARATOR {cu:justin} (justin=kecewa, justin:hela, sfx=hela@menghela, aldo:roti): Justin menghela napas.
 JUSTIN (kecewa, aldo:roti): "Kirain mau bahas tugas."
-NARATOR {cu:eko} (eko=senyum, aldo:roti): Pak Eko membetulkan posisi duduk.
+NARATOR {cu:eko} (eko=senyum, eko:hela>tegak, aldo:roti): Pak Eko membetulkan posisi duduk.
 EKO (senyum, aldo:roti): "Ya sudah. Bapak jelaskan."
 NARATOR {mcu:aldo} (aldo:rotiMakan, aldo=senyum): Aldo kembali menggigit rotinya.
 NARATOR {lebar} (aldo=senyum, gelly=fokus, aldo:roti): Ia kira obrolan itu akan menjadi pelajaran biologi biasa.

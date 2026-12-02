@@ -1,0 +1,34 @@
+# judul: NOMOR SATU | BISA MENUNGGU
+# akhir: SELESAI | Cuma Sepuluh
+[kelas] tengahKiri=aldo tengahKanan=gelly depanKiri=stefan guruDepan=almis ujian=semua
+NARATOR {mcu:aldo} (aldo=cemas, gelly:tulis, stefan:tulis): Aldo menoleh ke sebelahnya dan berbisik pelan kepada Gelly.
+ALDO (cemas, gelly:tulis, stefan:tulis): "Gel, pulpenku habis. Ada cadangan?"
+GELLY (senyum, stefan:tulis): "Ada, nih. Pakai aja."
+NARATOR {dua} (gelly=senyum, aldo=lega, stefan:tulis): Gelly menyodorkan pulpen cadangannya.
+ALDO (lega, stefan:tulis): "Makasih, Gel."
+NARATOR {mcu:aldo} (aldo:tulis, aldo=fokus, gelly:tulis, stefan:tulis): Aldo menuntaskan nomor dua,
+NARATOR {jawab:45}: lalu kembali ke nomor empat dan lima yang sempat ia lewati.
+NARATOR {soal:6}: Pada nomor enam, yang sempat terhenti di bagian perhitungan luas juring AOB dengan π = 22/7,
+NARATOR {jawab:6+6c}: ia buru-buru menuliskan rumus akhirnya.
+NARATOR {jam:09.00} (sfx=bel@habis): Perhitungannya belum tuntas ketika waktu habis.
+NARATOR {jawab:akhir}: Lima jawaban selesai penuh, dari nomor dua sampai lima.
+NARATOR {jawab:akhir}: Nomor satu dan enam baru sebagian, sementara nomor tujuh sampai sepuluh,
+NARATOR {soal:10}: mulai dari persamaan lingkaran, garis singgung, hingga jangkauan menara pemancar telekomunikasi, belum sempat tersentuh sama sekali.
+[lorong11] kiri=gelly kanan=aldo samping=stefan
+GELLY (penasaran): "Gimana tadi?"
+ALDO (sedih): "Aku debat sama nomor satu hampir sejam. Cuma sanggup sampai nomor enam."
+STEFAN (senyum): "Terus siapa yang menang?"
+ALDO (kecewa): "Nomor satu."
+NARATOR {mcu:aldo} (aldo:serahPulpen, aldo=paksa, statis): Aldo mengembalikan pulpen milik Gelly dengan senyum tipis yang dipaksakan.
+[lorong11] kanan=aldo
+NARATOR {lebar} (aldo=sedih, statis): Saat lorong mulai sepi dan siswa lain berhamburan ke kantin,
+[kelas sepi] belakangA=aldo
+NARATOR {lebar} (aldo=sedih): Aldo berbelok ke bagian belakang kelas yang kosong.
+NARATOR {cu:aldo} (aldo:isak, aldo=sedih): Bahunya mulai bergetar.
+NARATOR {cu:aldo} (aldo:isak, aldo=nangis): Air mata yang sejak tadi ia tahan akhirnya jatuh membasahi pipinya.
+[kelas sepi] belakangA=aldo belakangG=gelly belakangS=stefan
+GELLY (cemas): "Do? Kamu nggak apa-apa?"
+ALDO (nangis, aldo:isak): "Aku udah belajar semalaman, Gel... tapi gara-gara keras kepala di nomor satu, empat soal terakhir bahkan nggak sempat kubaca."
+STEFAN (senyum, aldo:isak): "Nggak apa-apa, Do. Yang penting kamu udah usaha maksimal sampai detik terakhir."
+NARATOR {lebar} (aldo:usapMata, aldo=sedih, stefan:tepukBahu, gelly=sedih): Aldo mengusap air matanya perlahan sambil menarik napas panjang, berusaha menenangkan diri ditemani kedua temannya.
+NARATOR {akhir}: Selesai.

@@ -108,7 +108,7 @@ function comments(c, list, y0, lt, dur, opt = {}) {
 }
 
 export function drawIG(c, ph, lt, dur) {
-  if (['unggah', 'storyLagu', 'penonton'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
+  if (['unggah', 'storyLagu', 'penonton', 'kunci'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
   const jepret = (ph.pesan || []).includes('#jepret'), kirim = (ph.pesan || []).includes('#kirim'); const P = (ph.pesan || []).filter(m => !/^#(jepret|kirim)$/.test(m));
   if (ph.jenis === 'story') { // story Nikita (+ tulisan tambahan Kharan, diketik)
     c.fillStyle = '#000'; c.fillRect(0, 0, 540, 1080); videoNikita(c, 0, 90, 540, 900, lt);
@@ -194,14 +194,22 @@ export function drawIG2(c, ph, lt, dur) {
     c.fillStyle = '#666'; c.font = '600 18px Nunito'; c.fillText(P[1] || 'potongan lagu', 196, 452); for (let i = 0; i < 14; i++) { c.fillStyle = '#e8913a'; const hh = 6 + Math.abs(Math.sin(lt * 5 + i)) * 14; c.fillRect(196 + i * 16, 476 - hh, 8, hh); }
     if (P[2]) { stickerText(c, P[2], 270, 640, 30, 470); } return;
   }
+  if (ph.jenis === 'kunci') { // daftar penonton lalu layar dikunci: gelap memantulkan wajah
+    const k = clamp((lt - dur * 0.4) / 0.25);
+    if (k < 1) { drawIG2(c, { ...ph, jenis: 'penonton', pesan: ['106', '106'] }, lt, dur); }
+    c.fillStyle = `rgba(0,0,0,${k})`; c.fillRect(0, 0, 540, 1080);
+    if (k > 0.5) { c.globalAlpha = (k - 0.5) * 0.5; c.fillStyle = '#3a4a66'; c.beginPath(); c.roundRect(150, 360, 240, 230, 50); c.fill(); c.fillRect(120, 590, 300, 300); c.globalAlpha = 1; }
+    return;
+  }
   if (ph.jenis === 'penonton') { // daftar penonton story, ditarik untuk disegarkan berkali-kali
-    const a = parseInt(P[0]) || 0, b = parseInt(P[1]) || a, nama = P.slice(2); c.fillStyle = '#fff'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam);
+    const a = parseInt(P[0]) || 0, b = parseInt(P[1]) || a, nama = P.slice(2).filter(n => !n.startsWith('#')); c.fillStyle = '#fff'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam);
     senja(c, 200, 120, 140, 230, lt); const per = 1.4, ph2 = (lt % per) / per, tarik = ph2 < 0.45 ? Math.sin(ph2 / 0.45 * Math.PI) : 0;
     const cnt = Math.round(a + (b - a) * clamp(lt / Math.max(0.5, dur * 0.9))); c.fillStyle = '#111'; c.font = '800 26px Nunito'; c.textAlign = 'center'; c.fillText(`👁 ${cnt} penonton`, 270, 400); c.textAlign = 'left';
     c.fillStyle = '#dbdbdb'; c.fillRect(0, 420, 540, 2); const dy = tarik * 70;
     if (tarik > 0.05) { c.strokeStyle = '#999'; c.lineWidth = 5; c.beginPath(); c.arc(270, 455 + dy * 0.3, 16, lt * 8, lt * 8 + 4.5); c.stroke(); }
     const list = (nama.length ? nama : NAMA).concat(NAMA); const off = Math.floor(lt / per);
-    for (let i = 0; i < 9; i++) { const nm = list[(i + off * 2) % list.length]; const y = 480 + dy + i * 66; avatar(c, 56, y + 18, 24, avOf(nm, i)); c.fillStyle = '#111'; c.font = '700 23px Nunito'; c.fillText(nm, 96, y + 26); if ((i + off) % 3 === 0) { c.fillStyle = '#e74c3c'; c.font = '700 22px Nunito'; c.fillText('♥', 480, y + 26); } }
+    const kosong = (ph.pesan || []).includes('#kosong'); if (kosong) { c.strokeStyle = '#bbb'; c.setLineDash([8, 6]); c.lineWidth = 3; c.beginPath(); c.roundRect(30, 450 + dy, 480, 56, 12); c.stroke(); c.setLineDash([]); c.fillStyle = '#aaa'; c.font = 'italic 600 20px Nunito'; c.fillText('...', 60, 486 + dy); }
+    for (let i = 0; i < 9; i++) { const nm = list[(i + off * 2) % list.length]; const y = 480 + dy + i * 66 + (kosong ? 50 : 0); avatar(c, 56, y + 18, 24, avOf(nm, i)); c.fillStyle = '#111'; c.font = '700 23px Nunito'; c.fillText(nm, 96, y + 26); if ((i + off) % 3 === 0) { c.fillStyle = '#e74c3c'; c.font = '700 22px Nunito'; c.fillText('♥', 480, y + 26); } }
     // tanda tarik-untuk-menyegarkan (tanpa tangan menutupi layar)
     if (tarik > 0.05) { c.fillStyle = `rgba(120,120,120,${tarik})`; c.font = '600 18px Nunito'; c.textAlign = 'center'; c.fillText('↓ tarik untuk menyegarkan', 270, 445 + dy * 0.2); c.textAlign = 'left'; } return;
   }

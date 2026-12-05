@@ -66,8 +66,9 @@ export const LOKASI = {
     slot: { kiri: [-0.15, 1.5, 1.15, false], kanan: [1.45, 1.5, -1.15, false], samping: [2.5, 1.15, -1.0, false], dinding: [1.0, -5.2, 0.15, false] }, lebarCam: { pos: [1.1, 2.4, 6.8], look: [1.1, 1.5, 1.2], fov: 46 } },
   tangga: { set: 'sekolahTangga', setOpts: { signText: 'X IPA 1', buku: true }, grade: 'sore', bounds: [-7.6, 7.6, -5.6, 5.6], lebarCam: { pos: [-1.6, 2.6, 2.6], look: [-4.6, 1.1, -2.6], fov: 46 },
     slot: { bawah: [-4.0, -1.45, 0, true, 0, 'pelukLutut'], tengah: [-5.0, -3.5, 0, false, 1.5], atasDua: [-5.05, -2.5, 0, true, 0.6, 'dudukTangga'], lorong: [-3.0, -0.2, -Math.PI / 2, false] } },
+  balkon: { set: 'balkon', grade: 'senja', bounds: [-7, 7, -1.2, 2.4], lebarCam: { pos: [1.6, 1.9, 2.2], look: [-0.3, 1.6, -3], fov: 50 }, slot: { tepi: [0, -0.7, Math.PI, false] } },
   kamarHujan: { set: 'kamar', setOpts: { hujan: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], kasur: [2.4, -0.2, Math.PI, false] } },
-  kamarReda: { set: 'kamar', setOpts: { reda: true, hpMeja: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
+  kamarReda: { set: 'kamar', setOpts: { reda: true, hpMeja: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], diJendela: [-3.55, -0.95, -Math.PI / 2, false] } },
   kamarNikita: { set: 'kamar', setOpts: { nikita: true }, grade: 'hangat', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { kasur: [2.4, -0.2, Math.PI, false], pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
   kamarNikitaTutup: { set: 'kamar', setOpts: { nikita: true, tirai: true, ukuleleSudut: true, tanpaHp: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
   kamarNikitaGelap: { set: 'kamar', setOpts: { nikita: true, gelap: true, tanpaHp: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { kasur: [2.4, -0.2, Math.PI, false], pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
@@ -101,7 +102,7 @@ LOKASI.belakangPanggung = { set: 'belakangPanggung', grade: 'panggung', bounds: 
 const blocked = (L, x, z) => (L.blocks || []).some(([a, b, c, d]) => x > a && x < b && z > c && z < d);
 const headY = (sit) => (sit ? 1.73 : 1.98);
 const PEREMPUAN = []; // tokoh tetap ada di TOKOH (cast.js); nama asing dianggap figuran laki-laki
-const SEKOLAH = ['lorong11', 'terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
+const SEKOLAH = ['balkon', 'lorong11', 'terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
 const castMake = (key, loc) => {
   if (/#syal$/.test(key)) { const c = castMake(key.replace(/#syal$/, ''), loc); syal(c); return c; }
   const [k, opt] = key.split('#'); // mis. "dimas#perban"
@@ -363,6 +364,7 @@ export function autoShot(d) {
       else if (kind === 'kucing') cam = { pos: [0.1, 0.75, 0.7], look: [1.05, 0.15, -0.35], fov: 36 };
       else if (kind === 'bel') cam = { pos: [-2.7, 2.95, -4.2], look: [-3.6, 3.75, -5.85], fov: 34 };
       else if (kind === 'mejaKamar') cam = { pos: [-0.55, 1.55, -2.35], look: [-1.1, 0.98, -3.05], fov: 34 };
+      else if (kind === 'wajahJendela') cam = { pos: [-4.3, 2.0, 1.0], look: [-3.55, 1.82, -0.95], fov: 44 };
       else if (kind === 'jendela') cam = { pos: [-2.3, 2.1, -0.3], look: [-4.45, 2.3, -1.0], fov: 40 };
       else if (kind === 'panJendela') { cam = { pos: [0.9, 1.9, 0.6], look: [-1.3, 1.0, -3.1], fov: 50 }; d.camEnd = { pos: [-0.6, 2.05, 0.2], look: [-4.45, 2.3, -1.0], fov: 46 }; }
       else if (kind === 'toa') cam = { pos: [5.4, 2.7, -1.2], look: [7.5, 4.15, -3.0], fov: 42 };
@@ -601,7 +603,7 @@ function phoneShot(S, d) {
         for (let r = 40; r < 160; r += 55) { c.beginPath(); c.arc(cx, cy, r, 0, Math.PI * 2); c.stroke(); }
         return;
       }
-      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
+      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton', 'kunci'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
       if (ph.jenis === 'notif') { const ps = (ph.pesan || ['']).length > 1 ? ph.pesan : [ph.pesan?.[0] || '']; drawLock(c, { time: ph.jam || '19.42', date: ph.hari ? ph.hari + ', 14 Juli' : undefined, notifs: ps.filter((m, i) => i === 0 || lt > (i / ps.length) * dur * 0.7).map(m => ({ title: ph.judul || '', body: m, av })) }); return; }
       drawChat(c, { title: ph.judul || '', subtitle: ph.sub || '', dark: !!ph.gelap, group: !!ph.grup, av, time: ph.jam,
         messages: (ph.pesan || []).map((m, i) => { const [from, text] = m.includes(':') && ph.grup ? m.split(/:(.*)/s) : ['', m];

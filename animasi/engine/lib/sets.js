@@ -339,6 +339,20 @@ export const SETS = {
     if (o.buku) for (let i = 0; i < 4; i++) scene.add(box(0.42 - i * 0.03, 0.07, 0.3, ['#c0392b', '#2980b9', '#27ae60', '#f1c40f'][i], [-3.55, 0.34 + i * 0.07, -1.5], { rot: [0, i * 0.15, 0] }));
     return { sign, pivot, board };
   },
+  balkon(scene) { // balkon lantai dua sekolah menghadap langit senja
+    scene.userData.clear = 0x222222;
+    sky(scene, '#5a3d7a', '#f6a35c');
+    lights(scene, { sky: '#ffd7a8', ground: '#7a5a50', hemi: 1.5, sun: '#ffb070', sunI: 1.7, sunPos: [-2, 4, -10] });
+    const sun = new THREE.Mesh(new THREE.SphereGeometry(1.6, 24, 16), new THREE.MeshBasicMaterial({ color: '#ffe2a0' })); sun.position.set(3, 3.2, -30); scene.add(sun);
+    for (let i = 0; i < 6; i++) { const cl = new THREE.Mesh(new THREE.SphereGeometry(1, 12, 8), new THREE.MeshBasicMaterial({ color: '#f7b2a0', transparent: true, opacity: 0.6 })); cl.scale.set(4 + i % 3, 0.5, 1); cl.position.set(-14 + i * 6, 6 + (i % 2) * 2, -32); scene.add(cl); }
+    for (let i = 0; i < 14; i++) { const h = 2 + ((i * 7) % 5); scene.add(box(2.6, h, 2.6, ['#4a3550', '#3f2e48', '#55405a'][i % 3], [-18 + i * 2.8, h / 2 - 5, -18 - (i % 3) * 3])); }
+    for (let i = 0; i < 8; i++) { const t = tree(3 + (i % 3)); t.position.set(-14 + i * 4, -5, -10 - (i % 2) * 2); scene.add(t); }
+    scene.add(box(14, 0.3, 4, '#d6cfbd', [0, -0.15, 0.5])); scene.add(box(14, 4.5, 0.4, '#e8e2d0', [0, 2.25, 2.7]));
+    const dr = door('#7b5236'); dr.position.set(3.5, 0, 2.48); dr.rotation.y = Math.PI; scene.add(dr);
+    scene.add(box(14, 0.12, 0.12, '#5a5a5a', [0, 1.05, -1.4])); for (let i = 0; i < 15; i++) scene.add(box(0.06, 1.05, 0.06, '#5a5a5a', [-7 + i, 0.52, -1.4]));
+    scene.add(box(14, 0.4, 0.25, '#cfc6b3', [0, 0.2, -1.45]));
+    return {};
+  },
   terasLab(scene) { // teras depan lab komputer: bangku kayu panjang, atap teras, halaman sekolah
     scene.userData.clear = 0x222222;
     sky(scene, '#a9d3ef', '#eef5f2');

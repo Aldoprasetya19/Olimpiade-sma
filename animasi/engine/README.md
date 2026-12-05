@@ -206,3 +206,11 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
   `{coretan}` pulpen tanpa tinta, `{pensil}` tempat pensil kosong.
 - Pose: `tulis`, `coret`, `tintaHabis` (dengan pulpen), `balikHalaman`, `lihatJam`, `isak`, `usapMata`, `serahPulpen`; kata *pulpen* = barang yang bisa disodorkan.
 - Flag `(batin)` pada dialog = bicara dalam hati (mulut tidak bergerak); tulis "(dalam hati)" di awal teks subtitle.
+
+## "Satu Nama di Daftar Penonton" (sn): kamar hujan, Instagram, kilas balik
+- Lokasi `kamarHujan` (tetesan & garis hujan mengalir di kaca jendela, cahaya layar HP di wajah) dan `kamarReda` (tetesan diam memantulkan lampu,
+  HP tergeletak di meja belajar). Kamera `{jendela}`, `{panJendela}` (geser pelan dari meja ke jendela), `{mejaKamar}`. SFX `hujan` (12,5 dtk).
+- Pose `kunciHp`: layar HP padam di tengah kalimat. Tokoh `misteri` = siswi tanpa nama (kilas balik koridor, `[lorong11 grade=senja]`).
+- Layar HP: `{hp-unggah} [akun | kutipan]` unggah foto senja, `{hp-storyLagu} [akun | judul lagu | keterangan | teks]`,
+  `{hp-penonton} [akun | dari | sampai | nama...]` daftar penonton story yang disegarkan berulang (angka naik, tanpa tangan menutupi layar).
+- Negasi kata kerja juga untuk "tidak pernah/kunjung/juga ..." (mis. "tidak pernah datang" tidak memicu jalan).

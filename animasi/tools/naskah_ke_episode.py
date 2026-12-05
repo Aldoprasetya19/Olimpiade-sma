@@ -70,7 +70,7 @@ def detect_actions(L, castnames, hold, last_subj, scene_loc='', scene_berdiri=Fa
         if i > 0 and toks[i - 1] in ('saat', 'terus', 'musik', 'lagu', 'intro') and not w in castnames: continue
         if w == 'masuk' and i + 1 < len(toks) and toks[i + 1] == 'dengan': continue
         if w == 'keluar' and not (i + 1 < len(toks) and toks[i + 1] in ('dari', 'studio', 'kelas', 'rumah', 'ruangan')): continue  # 'baris pertama keluar terlalu pelan' bukan pergi  # 'masuk dengan ketukan drum' = mulai bermain, bukan berjalan  # 'musik terus berjalan', 'saat masuk reff'
-        if i > 1 and toks[i - 2] in NEG and toks[i - 1] in ('bisa', 'langsung', 'mau', 'sempat') and not w in castnames: continue
+        if i > 1 and toks[i - 2] in NEG and toks[i - 1] in ('bisa', 'langsung', 'mau', 'sempat', 'pernah', 'kunjung', 'juga', 'jadi') and not w in castnames: continue
         if w in castnames:
             if i > 0 and subj and toks[i - 1] in castnames + ['dan', 's'] and w not in subj: subj = subj + [w]
             elif not (subj and w in subj and i > 0 and toks[i - 1] in castnames + ['dan', 's']): subj = [w]
@@ -257,7 +257,7 @@ def main():
         if cam == 'kertas': d['kertas'] = (L['hp'] or '').strip(); d['cam'] = 'lebar'
         if cam.startswith('hp'):
             parts = [x.strip() for x in (L['hp'] or '').split('|')]
-            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('story', 'menfess', 'profil', 'hitam', 'video') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('story', 'menfess', 'profil', 'hitam', 'video')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
+            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
                           'grup': 'grup' in cam, 'gelap': 'gelap' in cam}
         hold0 = dict(sc.setdefault('hold', {}))
         for nm, ps in list(pose.items()):

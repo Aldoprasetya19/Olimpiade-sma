@@ -549,6 +549,18 @@ export const SETS = {
     const win = windowPane(1.8, 1.4, '#1d2b4f'); win.position.set(-4.45, 2.3, -1); win.rotation.y = Math.PI / 2; scene.add(win);
     const moon = mesh(new THREE.SphereGeometry(0.15, 12, 8), flat('#f4f1c8')); moon.position.set(-4.43, 2.6, -1.3); scene.add(moon);
     const pr = door('#6b4430'); pr.position.set(4.44, 0, 1.8); pr.rotation.y = -Math.PI / 2; scene.add(pr);
+    if (o.hujan || o.reda) { // jendela malam: hujan (tetesan mengalir) atau reda (tetesan diam memantulkan lampu)
+      const cv = document.createElement('canvas'); cv.width = 256; cv.height = 200; const x = cv.getContext('2d'); const tex = new THREE.CanvasTexture(cv);
+      const pl = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 1.3), new THREE.MeshBasicMaterial({ map: tex, transparent: true })); pl.position.set(-4.4, 2.3, -1); pl.rotation.y = Math.PI / 2; scene.add(pl);
+      const R = [...Array(40)].map((_, i) => ({ x: (i * 53) % 256, y: (i * 97) % 200, r: 1.5 + (i % 4), v: 18 + (i % 5) * 9 })), L = [...Array(14)].map((_, i) => ({ x: 10 + (i * 71) % 236, y: 120 + (i * 37) % 70, c: ['#ffd27a', '#ffeaa0', '#9fd0ff'][i % 3] }));
+      scene.userData.anim = (t) => { x.clearRect(0, 0, 256, 200); x.fillStyle = 'rgba(20,30,60,0.35)'; x.fillRect(0, 0, 256, 200);
+        for (const l of L) { x.fillStyle = l.c; x.globalAlpha = 0.5; x.beginPath(); x.arc(l.x, l.y, 5, 0, Math.PI * 2); x.fill(); } x.globalAlpha = 1;
+        for (const d of R) { const y = o.hujan ? (d.y + t * d.v) % 210 : d.y; x.fillStyle = 'rgba(220,235,255,0.75)'; x.beginPath(); x.arc(d.x, y, d.r, 0, Math.PI * 2); x.fill();
+          if (o.hujan) { x.strokeStyle = 'rgba(220,235,255,0.35)'; x.lineWidth = d.r * 0.8; x.beginPath(); x.moveTo(d.x, y - d.r * 6); x.lineTo(d.x, y); x.stroke(); } else { x.fillStyle = 'rgba(255,220,140,0.9)'; x.fillRect(d.x - 0.6, y - 0.6, 1.2, 1.2); } }
+        if (o.hujan) { x.strokeStyle = 'rgba(200,215,240,0.25)'; x.lineWidth = 1; for (let i = 0; i < 30; i++) { const xx = (i * 37 + t * 40) % 256, yy = (i * 61 + t * 300) % 220; x.beginPath(); x.moveTo(xx, yy); x.lineTo(xx - 3, yy + 14); x.stroke(); } }
+        tex.needsUpdate = true; };
+      if (o.hpMeja) { const hp = phone(); hp.name = 'hpMeja'; hp.position.set(-1.05, 0.98, -3.05); hp.rotation.set(-Math.PI / 2, 0, 0.4); scene.add(hp); }
+    }
     if (o.nikita) { // kamar Nikita: lampu hangat, lampu tumblr, poster, kucing, ponsel bersandar di tumpukan buku
       if (!o.gelap) { const hl = new THREE.PointLight('#ffcf8f', 2.6, 8, 1.2); hl.position.set(-0.6, 3.3, 0.6); scene.add(hl); }
       for (let i = 0; i < 12; i++) { const m = mesh(new THREE.SphereGeometry(0.045, 8, 6), new THREE.MeshBasicMaterial({ color: o.gelap ? '#6b5a30' : (i % 2 ? '#ffe27a' : '#fff4c0') })); m.position.set(0.9 + i * 0.3, 2.75 - Math.sin(i / 11 * Math.PI) * 0.25, -3.9); scene.add(m); }

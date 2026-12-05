@@ -37,6 +37,7 @@ def crowd(d, k=1.0):
 SFX = {
  'bel': lambda: mix(*[at(env(sum(np.sin(2 * np.pi * f * t(1.6)) * a for f, a in ((880, 1), (1320, .5), (2200, .25))) * dec(1.6, 3)), s, int(SR * 2.4)) for s in (0, 0.7)]),
  'riuh': lambda: crowd(2.5, 0.9),
+ 'hujan': lambda: env(bp(noise(12.5), 700, 6000) * 0.22 + mix(*[at(bp(noise(0.03), 2000, 7000) * dec(0.03, 90) * 0.5, s, int(SR * 12.5)) for s in rng.uniform(0, 12.3, 90)]), 1.2, 1.5),  # hujan rintik (alas suara 12,5 dtk)
  'receh': lambda: mix(*[at(np.sin(2 * np.pi * rng.uniform(3000, 6000) * t(0.08)) * dec(0.08, 60), rng.uniform(0, 0.9), SR) for _ in range(9)]),
  'kempis': lambda: env(np.sign(np.sin(2 * np.pi * np.cumsum(np.linspace(380, 150, int(SR * 1.3)) * (1 + 0.03 * np.sin(2 * np.pi * 6 * t(1.3)))) / SR)) * 0.5, 0.02, 0.3),
  'bagasi': lambda: mix(env(lp(noise(0.3), 0.08) * dec(0.3, 15)), np.sin(2 * np.pi * 70 * t(0.5)) * dec(0.5, 9)),

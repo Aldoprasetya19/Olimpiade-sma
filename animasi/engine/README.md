@@ -214,3 +214,5 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 - Layar HP: `{hp-unggah} [akun | kutipan]` unggah foto senja, `{hp-storyLagu} [akun | judul lagu | keterangan | teks]`,
   `{hp-penonton} [akun | dari | sampai | nama...]` daftar penonton story yang disegarkan berulang (angka naik, tanpa tangan menutupi layar).
 - Negasi kata kerja juga untuk "tidak pernah/kunjung/juga ..." (mis. "tidak pernah datang" tidak memicu jalan).
+- Jendela kamar (`kamarHujan`/`kamarReda`) berupa daun jendela berengsel: pose `bukaJendela` (slot `diJendela`) = tangan meraih gagang, daun
+  jendela terayun ±35° ke dalam kamar, lalu tangan turun; kamera `{bukaJendela}` dari samping dinding. `kamarRedaBuka` = jendela sudah terbuka.

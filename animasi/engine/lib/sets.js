@@ -565,7 +565,15 @@ export const SETS = {
     const pr = door('#6b4430'); pr.position.set(4.44, 0, 1.8); pr.rotation.y = -Math.PI / 2; scene.add(pr);
     if (o.hujan || o.reda) { // jendela malam: hujan (tetesan mengalir) atau reda (tetesan diam memantulkan lampu)
       const cv = document.createElement('canvas'); cv.width = 256; cv.height = 200; const x = cv.getContext('2d'); const tex = new THREE.CanvasTexture(cv);
-      const pl = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 1.3), new THREE.MeshBasicMaterial({ map: tex, transparent: true })); pl.position.set(-4.4, 2.3, -1); pl.rotation.y = Math.PI / 2; scene.add(pl);
+      const pl = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 1.3), new THREE.MeshBasicMaterial({ map: tex, transparent: true })); pl.rotation.y = Math.PI / 2;
+      // daun jendela berengsel (engsel di sisi z = -0,1), membuka ke dalam kamar; di baliknya pemandangan malam
+      const piv = new THREE.Group(); piv.name = 'daunJendela'; piv.position.set(-4.45, 2.3, -0.1); scene.add(piv);
+      win.position.set(0, 0, -0.9); piv.add(win); pl.position.set(0.05, 0, -0.9); piv.add(pl);
+      const vc = document.createElement('canvas'); vc.width = 256; vc.height = 200; const v = vc.getContext('2d'); const vg = v.createLinearGradient(0, 0, 0, 200); vg.addColorStop(0, '#0f1a38'); vg.addColorStop(1, '#2a3a66'); v.fillStyle = vg; v.fillRect(0, 0, 256, 200);
+      for (let i = 0; i < 40; i++) { v.fillStyle = 'rgba(255,255,255,0.8)'; v.fillRect((i * 67) % 256, (i * 29) % 110, 1.5, 1.5); }
+      v.fillStyle = '#141b2e'; for (let i = 0; i < 9; i++) v.fillRect(i * 30, 140 - (i % 3) * 18, 28, 80); for (let i = 0; i < 16; i++) { v.fillStyle = ['#ffd27a', '#ffeaa0'][i % 2]; v.fillRect(6 + (i * 37) % 250, 150 + (i * 13) % 40, 4, 4); }
+      const view = new THREE.Mesh(new THREE.PlaneGeometry(1.75, 1.35), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(vc) })); view.position.set(-4.47, 2.3, -1); view.rotation.y = Math.PI / 2; scene.add(view);
+      scene.userData.setJendela = (k) => { piv.rotation.y = -0.6 * k; }; scene.userData.setJendela(o.terbuka ? 1 : 0);
       const R = [...Array(40)].map((_, i) => ({ x: (i * 53) % 256, y: (i * 97) % 200, r: 1.5 + (i % 4), v: 18 + (i % 5) * 9 })), L = [...Array(14)].map((_, i) => ({ x: 10 + (i * 71) % 236, y: 120 + (i * 37) % 70, c: ['#ffd27a', '#ffeaa0', '#9fd0ff'][i % 3] }));
       scene.userData.anim = (t) => { x.clearRect(0, 0, 256, 200); x.fillStyle = 'rgba(20,30,60,0.35)'; x.fillRect(0, 0, 256, 200);
         for (const l of L) { x.fillStyle = l.c; x.globalAlpha = 0.5; x.beginPath(); x.arc(l.x, l.y, 5, 0, Math.PI * 2); x.fill(); } x.globalAlpha = 1;

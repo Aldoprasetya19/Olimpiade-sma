@@ -59,9 +59,9 @@ s(147.2, 152.9, 'kamarReda', { diJendela: 'aldo' }, 'wajahJendela', { e: { aldo:
 s(152.9, 156.5, 'kamarReda', {}, 'jendela', {});
 s(156.5, 159.7, 'kamarReda', { diJendela: 'aldo' }, 'wajahJendela', { e: { aldo: 'senyum' } });
 s(159.7, 166.3, 'kamarReda', { diJendela: 'aldo' }, 'lebar', { e: { aldo: 'senyum' }, fix: { pos: [0.6, 1.9, 0.4], look: [-1.2, 1.0, -3.1], fov: 48 }, end: { pos: [0.2, 2.0, 0.4], look: [-3.6, 1.9, -1.0], fov: 46 } });
-s(166.3, 170.1, 'kamarReda', {}, 'jendela', {});
-s(170.1, 172.8, 'kamarReda', { diJendela: 'aldo' }, 'mejaKamar', {});
-s(172.8, 186, 'kamarReda', { diJendela: 'aldo' }, 'lebar', { e: { aldo: 'senyum' }, fix: { pos: [-1.6, 1.95, 0.9], look: [-3.5, 1.8, -1.0], fov: 44 }, end: { pos: [1.4, 2.6, 2.6], look: [-3.0, 1.6, -1.2], fov: 52 } });
+s(166.3, 170.1, 'kamarReda', { diJendela: 'aldo' }, 'bukaJendela', { p: { aldo: 'bukaJendela' }, e: { aldo: 'lega' } });
+s(170.1, 172.8, 'kamarRedaBuka', { diJendela: 'aldo' }, 'mejaKamar', {});
+s(172.8, 186, 'kamarRedaBuka', { diJendela: 'aldo' }, 'lebar', { e: { aldo: 'senyum' }, fix: { pos: [-1.6, 1.95, 0.9], look: [-3.5, 1.8, -1.0], fov: 44 }, end: { pos: [1.4, 2.6, 2.6], look: [-3.0, 1.6, -1.2], fov: 52 } });
 
 // ---------- HUD sinematik
 const BAR = () => (H > W ? 150 : 88);

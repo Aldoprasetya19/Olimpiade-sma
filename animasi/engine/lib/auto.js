@@ -68,6 +68,7 @@ export const LOKASI = {
     slot: { bawah: [-4.0, -1.45, 0, true, 0, 'pelukLutut'], tengah: [-5.0, -3.5, 0, false, 1.5], atasDua: [-5.05, -2.5, 0, true, 0.6, 'dudukTangga'], lorong: [-3.0, -0.2, -Math.PI / 2, false] } },
   balkon: { set: 'balkon', grade: 'senja', bounds: [-7, 7, -1.2, 2.4], lebarCam: { pos: [1.6, 1.9, 2.2], look: [-0.3, 1.6, -3], fov: 50 }, slot: { tepi: [0, -0.7, Math.PI, false] } },
   kamarHujan: { set: 'kamar', setOpts: { hujan: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], kasur: [2.4, -0.2, Math.PI, false] } },
+  kamarRedaBuka: { set: 'kamar', setOpts: { reda: true, hpMeja: true, terbuka: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], diJendela: [-3.55, -0.95, -Math.PI / 2, false] } },
   kamarReda: { set: 'kamar', setOpts: { reda: true, hpMeja: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], diJendela: [-3.55, -0.95, -Math.PI / 2, false] } },
   kamarNikita: { set: 'kamar', setOpts: { nikita: true }, grade: 'hangat', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { kasur: [2.4, -0.2, Math.PI, false], pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
   kamarNikitaTutup: { set: 'kamar', setOpts: { nikita: true, tirai: true, ukuleleSudut: true, tanpaHp: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
@@ -365,6 +366,7 @@ export function autoShot(d) {
       else if (kind === 'bel') cam = { pos: [-2.7, 2.95, -4.2], look: [-3.6, 3.75, -5.85], fov: 34 };
       else if (kind === 'mejaKamar') cam = { pos: [-0.55, 1.55, -2.35], look: [-1.1, 0.98, -3.05], fov: 34 };
       else if (kind === 'wajahJendela') cam = { pos: [-4.3, 2.0, 1.0], look: [-3.55, 1.82, -0.95], fov: 44 };
+      else if (kind === 'bukaJendela') cam = { pos: [-3.75, 2.05, 1.9], look: [-3.9, 1.95, -1.0], fov: 52 };
       else if (kind === 'jendela') cam = { pos: [-2.3, 2.1, -0.3], look: [-4.45, 2.3, -1.0], fov: 40 };
       else if (kind === 'panJendela') { cam = { pos: [0.9, 1.9, 0.6], look: [-1.3, 1.0, -3.1], fov: 50 }; d.camEnd = { pos: [-0.6, 2.05, 0.2], look: [-4.45, 2.3, -1.0], fov: 46 }; }
       else if (kind === 'toa') cam = { pos: [5.4, 2.7, -1.2], look: [7.5, 4.15, -3.0], fov: 42 };
@@ -484,6 +486,9 @@ export function autoShot(d) {
               const delay = 0.12 + (seed.indexOf(name) % 3) * 0.12, kg = ease(Math.max(0, Math.min(1, (t - t0g - delay) / 0.45))); ang = Math.max(-1.25, Math.min(1.25, ang));
               const w = cur && cur[2] === name ? 0.55 : 0.8; p = combine(p, { headY: (p.headY || 0) + ang * w * kg, torsoY: (p.torsoY || 0) + ang * 0.18 * kg }); } }
           if (c.userData?.buku) { const B2 = c.userData.buku.userData; const kk = B2.mode === 'tutupBuku' ? ease(Math.max(0, Math.min(1, (LT - 0.35) / 0.7))) : B2.mode === 'bukuTutup' ? 1 : 0; B2.piv.rotation.z = -Math.PI * 0.985 * kk; B2.piv.position.y = kk * 0.03; }
+          if (d.pose?.[name] === 'bukaJendela') { // tangan meraih gagang, mendorong daun jendela, lalu turun kembali
+            const kb = ease(Math.max(0, Math.min(1, (LT - LD * 0.25) / Math.max(0.6, LD * 0.35)))), ang = Math.sin(Math.min(1, Math.max(0, (LT - LD * 0.1) / (LD * 0.75))) * Math.PI);
+            p = combine(p, { shR: [-1.45 * ang, 0, 0.15 + 0.25 * ang], elR: -0.25 - 0.3 * (1 - ang), headX: -0.05 }); S.scene.userData.setJendela?.(kb); }
           if (d.pose?.[name] === 'kunciHp' && LT > LD * 0.45) { const ph = c.handOf(-1).getObjectByName('hpTangan'); if (ph && !ph.userData.mati) { ph.draw(x => { x.fillStyle = '#000'; x.fillRect(0, 0, 540, 1080); }); ph.userData.mati = true; const gl = ph.getObjectByName('cahayaHp'); if (gl) gl.intensity = 0; } }
           if (d.pose?.[name] === 'bukaRoti') { const bkr = c.handOf(-1).getObjectByName('bungkusRoti'); if (bkr) bkr.position.x = 0.08 + Math.min(1, LT / Math.max(0.5, LD * 0.7)) * 0.2; }
           if (d.pose?.[name] === 'taruhBerkas') { const bk = c.handOf(1).getObjectByName('berkasTangan'), q2 = Math.min(1, LT / Math.max(0.6, LD * 0.6)); if (bk && q2 >= 1) { bk.visible = false; const bb = S.scene.getObjectByName('berkasBangku'); if (bb) bb.visible = true; } }

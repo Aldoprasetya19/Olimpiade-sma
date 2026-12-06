@@ -1,0 +1,427 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 70.99,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "STEFAN": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 70.99,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.22,
+     "teks": "Benar saja ucapan"
+    },
+    {
+     "start": 1.22,
+     "end": 1.91,
+     "teks": "Stefan."
+    },
+    {
+     "start": 2.19,
+     "end": 2.9,
+     "teks": "Sepuluh menit"
+    },
+    {
+     "start": 2.9,
+     "end": 4.02,
+     "teks": "kemudian,"
+    },
+    {
+     "start": 4.02,
+     "end": 4.56,
+     "teks": "rintik hujan"
+    },
+    {
+     "start": 4.56,
+     "end": 5.68,
+     "teks": "perlahan mengecil"
+    },
+    {
+     "start": 5.68,
+     "end": 6.64,
+     "teks": "hingga menyisakan"
+    },
+    {
+     "start": 6.64,
+     "end": 7.9,
+     "teks": "tetesan air dari"
+    },
+    {
+     "start": 7.9,
+     "end": 9.41,
+     "teks": "ujung atap seng."
+    },
+    {
+     "start": 9.44,
+     "end": 10.22,
+     "teks": "Semburat cahaya"
+    },
+    {
+     "start": 10.22,
+     "end": 11.48,
+     "teks": "jingga mulai muncul"
+    },
+    {
+     "start": 11.48,
+     "end": 12.44,
+     "teks": "dari balik awan"
+    },
+    {
+     "start": 12.44,
+     "end": 13.2,
+     "teks": "yang bergeser"
+    },
+    {
+     "start": 13.2,
+     "end": 14.14,
+     "teks": "perlahan."
+    },
+    {
+     "start": 14.14,
+     "end": 15.16,
+     "teks": "\"Nah,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 15.16,
+     "end": 16.16,
+     "teks": "udah tinggal gerimis",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 16.16,
+     "end": 17.24,
+     "teks": "halus.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 17.24,
+     "end": 18.3,
+     "teks": "Pas banget sebelum",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 18.3,
+     "end": 18.81,
+     "teks": "magrib.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 19.1,
+     "end": 19.84,
+     "teks": "\"Iya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 19.84,
+     "end": 20.62,
+     "teks": "udah aman buat",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 20.62,
+     "end": 21.34,
+     "teks": "jalan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 21.34,
+     "end": 21.96,
+     "teks": "Eh,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 21.96,
+     "end": 22.8,
+     "teks": "teh tadi biar",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 22.8,
+     "end": 23.48,
+     "teks": "aku yang bayar",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 23.48,
+     "end": 24.26,
+     "teks": "sekalian ke ibu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 24.26,
+     "end": 24.83,
+     "teks": "warungnya ya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 24.83,
+     "end": 24.92,
+     "teks": "Fan.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 24.92,
+     "end": 26.22,
+     "teks": "\"Nggak usah,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 26.22,
+     "end": 26.78,
+     "teks": "Do,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 26.78,
+     "end": 27.86,
+     "teks": "udah aku bayar",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 27.86,
+     "end": 28.6,
+     "teks": "bareng belanjaan",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 28.6,
+     "end": 29.44,
+     "teks": "tadi.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 29.44,
+     "end": 30.4,
+     "teks": "Santai aja,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 30.4,
+     "end": 31.49,
+     "teks": "cuma segelas teh.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 33.32,
+     "end": 34.52,
+     "teks": "\"Oke deh,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 34.52,
+     "end": 35.6,
+     "teks": "lain kali gantian",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 35.6,
+     "end": 36.32,
+     "teks": "ya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 36.32,
+     "end": 37.11,
+     "teks": "Makasih banyak.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 37.32,
+     "end": 38.43,
+     "teks": "Aldo berdiri,"
+    },
+    {
+     "start": 38.68,
+     "end": 39.5,
+     "teks": "mengenakan kembali"
+    },
+    {
+     "start": 39.5,
+     "end": 40.18,
+     "teks": "helmnya"
+    },
+    {
+     "start": 40.18,
+     "end": 41.16,
+     "teks": "dan merapikan"
+    },
+    {
+     "start": 41.16,
+     "end": 42.59,
+     "teks": "ritsleting jaketnya."
+    },
+    {
+     "start": 42.92,
+     "end": 43.56,
+     "teks": "Di saat yang"
+    },
+    {
+     "start": 43.56,
+     "end": 44.44,
+     "teks": "sama,"
+    },
+    {
+     "start": 44.44,
+     "end": 45.02,
+     "teks": "Stefan mengambil"
+    },
+    {
+     "start": 45.02,
+     "end": 46.1,
+     "teks": "kantong belanjaannya"
+    },
+    {
+     "start": 46.1,
+     "end": 47.42,
+     "teks": "dan berjalan menuju"
+    },
+    {
+     "start": 47.42,
+     "end": 48.6,
+     "teks": "sepeda motornya yang"
+    },
+    {
+     "start": 48.6,
+     "end": 49.84,
+     "teks": "terparkir di sisi"
+    },
+    {
+     "start": 49.84,
+     "end": 50.81,
+     "teks": "kiri warung."
+    },
+    {
+     "start": 50.97,
+     "end": 51.54,
+     "teks": "\"Duluan ya,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 51.54,
+     "end": 52.02,
+     "teks": "Do.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 52.02,
+     "end": 53.28,
+     "teks": "Hati-hati di jalan,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 53.28,
+     "end": 54.1,
+     "teks": "banyak genangan di",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 54.1,
+     "end": 54.97,
+     "teks": "tikungan depan.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 55.54,
+     "end": 56.36,
+     "teks": "\"Siap,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 56.36,
+     "end": 57.65,
+     "teks": "kamu juga hati-hati,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 57.65,
+     "end": 58.05,
+     "teks": "Fan.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 58.08,
+     "end": 58.9,
+     "teks": "Keduanya saling"
+    },
+    {
+     "start": 58.9,
+     "end": 60.07,
+     "teks": "mengangguk singkat."
+    },
+    {
+     "start": 60.3,
+     "end": 60.7,
+     "teks": "Lalu,"
+    },
+    {
+     "start": 60.7,
+     "end": 61.36,
+     "teks": "menyalakan mesin"
+    },
+    {
+     "start": 61.36,
+     "end": 62.32,
+     "teks": "motor masing-masing"
+    },
+    {
+     "start": 62.32,
+     "end": 63.44,
+     "teks": "dan melaju ke"
+    },
+    {
+     "start": 63.44,
+     "end": 64.48,
+     "teks": "arah yang berlawanan"
+    },
+    {
+     "start": 64.48,
+     "end": 65.4,
+     "teks": "di bawah langit"
+    },
+    {
+     "start": 65.4,
+     "end": 66.78,
+     "teks": "senja yang bersih"
+    },
+    {
+     "start": 66.78,
+     "end": 67.53,
+     "teks": "sehabis hujan."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "LANGIT",
+  "baris2": "SENJA",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 67.69,
+  "end": 70.99,
+  "judul": "TAMAT",
+  "sub": "Jalan Pulang"
+ }
+}

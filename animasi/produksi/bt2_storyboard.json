@@ -1,0 +1,439 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 73.16,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "STEFAN": {
+   "warna": "#8FE3D8"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 73.16,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.34,
+     "teks": "Stefan ikut duduk"
+    },
+    {
+     "start": 1.34,
+     "end": 2.81,
+     "teks": "di sebelah Aldo."
+    },
+    {
+     "start": 2.96,
+     "end": 3.86,
+     "teks": "Suara rintik hujan"
+    },
+    {
+     "start": 3.86,
+     "end": 5.11,
+     "teks": "yang menghantam atap"
+    },
+    {
+     "start": 5.11,
+     "end": 5.84,
+     "teks": "seng terdengar"
+    },
+    {
+     "start": 5.84,
+     "end": 7.04,
+     "teks": "berirama,"
+    },
+    {
+     "start": 7.04,
+     "end": 8.08,
+     "teks": "menciptakan suasana"
+    },
+    {
+     "start": 8.08,
+     "end": 9.1,
+     "teks": "sore yang tenang"
+    },
+    {
+     "start": 9.1,
+     "end": 10.14,
+     "teks": "meski lalu lintas"
+    },
+    {
+     "start": 10.14,
+     "end": 10.92,
+     "teks": "di depan mereka"
+    },
+    {
+     "start": 10.92,
+     "end": 11.94,
+     "teks": "berjalan pelan"
+    },
+    {
+     "start": 11.94,
+     "end": 12.88,
+     "teks": "menembus genangan"
+    },
+    {
+     "start": 12.88,
+     "end": 13.44,
+     "teks": "air."
+    },
+    {
+     "start": 13.44,
+     "end": 14.76,
+     "teks": "\"Enak ya sore-sore",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 14.76,
+     "end": 15.66,
+     "teks": "begini,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 15.66,
+     "end": 16.5,
+     "teks": "nggak perlu mikirin",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.5,
+     "end": 17.56,
+     "teks": "tugas atau jadwal",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 17.56,
+     "end": 19.39,
+     "teks": "rapat apa-apa.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 20.04,
+     "end": 21.16,
+     "teks": "\"Setuju.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 21.16,
+     "end": 22.1,
+     "teks": "Kadang hujan begini",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 22.1,
+     "end": 23.0,
+     "teks": "tuh kayak alasan",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 23.0,
+     "end": 23.86,
+     "teks": "sah buat berhenti",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 23.86,
+     "end": 24.58,
+     "teks": "sebentar dari",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 24.58,
+     "end": 25.92,
+     "teks": "rutinitas, Do.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 25.92,
+     "end": 27.18,
+     "teks": "Stefan menyesap teh"
+    },
+    {
+     "start": 27.18,
+     "end": 28.61,
+     "teks": "hangatnya pelan,"
+    },
+    {
+     "start": 28.78,
+     "end": 29.74,
+     "teks": "lalu melirik ke"
+    },
+    {
+     "start": 29.74,
+     "end": 30.66,
+     "teks": "arah kantong plastik"
+    },
+    {
+     "start": 30.66,
+     "end": 31.78,
+     "teks": "belanjaan yang ia"
+    },
+    {
+     "start": 31.78,
+     "end": 33.22,
+     "teks": "letakkan di atas"
+    },
+    {
+     "start": 33.22,
+     "end": 33.62,
+     "teks": "bangku."
+    },
+    {
+     "start": 33.76,
+     "end": 34.64,
+     "teks": "\"Eh,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 34.64,
+     "end": 35.3,
+     "teks": "ngomong-ngomong,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 35.3,
+     "end": 35.88,
+     "teks": "liburan semester",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 35.88,
+     "end": 36.88,
+     "teks": "besok kamu ada",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 36.88,
+     "end": 37.99,
+     "teks": "rencana pergi ke",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 37.99,
+     "end": 38.26,
+     "teks": "mana?\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 38.26,
+     "end": 39.12,
+     "teks": "\"Belum ada rencana",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 39.12,
+     "end": 40.18,
+     "teks": "jauh sih,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 40.18,
+     "end": 40.52,
+     "teks": "Fan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 40.52,
+     "end": 41.32,
+     "teks": "Paling di rumah",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 41.32,
+     "end": 42.16,
+     "teks": "aja,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 42.16,
+     "end": 42.96,
+     "teks": "bantu beresin gudang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 42.96,
+     "end": 44.1,
+     "teks": "belakang sama",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 44.1,
+     "end": 44.92,
+     "teks": "sesekali main ke",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 44.92,
+     "end": 45.85,
+     "teks": "tempat Gelly.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 45.85,
+     "end": 46.55,
+     "teks": "Kalau kamu?\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 46.84,
+     "end": 48.02,
+     "teks": "\"Paling ikut Bapak",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 48.02,
+     "end": 48.76,
+     "teks": "mancing di sungai",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 48.76,
+     "end": 49.72,
+     "teks": "ujung desa kalau",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 49.72,
+     "end": 50.98,
+     "teks": "cuacanya cerah.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 50.98,
+     "end": 51.74,
+     "teks": "Udah lama nggak",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 51.74,
+     "end": 52.64,
+     "teks": "ikut sejak awal",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 52.64,
+     "end": 53.08,
+     "teks": "semester.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 53.08,
+     "end": 54.88,
+     "teks": "Ponsel Aldo bergetar"
+    },
+    {
+     "start": 54.88,
+     "end": 55.66,
+     "teks": "pelan di saku"
+    },
+    {
+     "start": 55.66,
+     "end": 56.65,
+     "teks": "jaketnya,"
+    },
+    {
+     "start": 56.74,
+     "end": 57.56,
+     "teks": "menampilkan pesan"
+    },
+    {
+     "start": 57.56,
+     "end": 59.19,
+     "teks": "singkat dari ibunya."
+    },
+    {
+     "start": 59.92,
+     "end": 61.38,
+     "teks": "\"Ibu udah nge-chat,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 61.38,
+     "end": 62.13,
+     "teks": "nyuruh jangan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 62.13,
+     "end": 63.05,
+     "teks": "nerobos hujan.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 63.29,
+     "end": 64.73,
+     "teks": "\"Ibu-ibu emang gitu,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 64.73,
+     "end": 65.1,
+     "teks": "Do.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 65.1,
+     "end": 66.36,
+     "teks": "Tenang aja,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 66.36,
+     "end": 66.86,
+     "teks": "ini awan di",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 66.86,
+     "end": 67.6,
+     "teks": "sebelah barat udah",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 67.6,
+     "end": 68.62,
+     "teks": "mulai terang,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 68.62,
+     "end": 69.22,
+     "teks": "bentar lagi juga",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 69.22,
+     "end": 69.81,
+     "teks": "reda.\"",
+     "siapa": "STEFAN"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "TEH HANGAT",
+  "baris2": "& GERIMIS",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 69.86,
+  "end": 73.16,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 3: Langit Senja"
+ }
+}

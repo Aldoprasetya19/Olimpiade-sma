@@ -39,7 +39,7 @@ ALIAS = {'santai': 'senyum', 'pelan': 'netral', 'bingung': 'curiga', 'ragu': 'me
          'jujur': 'serius', 'lembut': 'senyum', 'ramah': 'senang', 'hangat': 'senyum', 'kesal': 'marah', 'takut': 'cemas', 'tenang': 'netral',
          'yakin': 'serius', 'penasaran': 'curiga', 'menyelidik': 'curiga', 'gugup': 'cemas', 'tegas': 'serius', 'kritis': 'serius', 'terbata': 'cemas',
          'mengangguk': 'senyum', 'panik': 'kaget', 'heran': 'curiga', 'sinis': 'curiga', 'datar': 'netral', 'tegang': 'cemas', 'menunduk': 'bersalah',
-         'tersenyum': 'senyum', 'tertawa': 'senang', 'ringan': 'senyum', 'kecewa': 'kecewa'}
+         'tersenyum': 'senyum', 'tertawa': 'senang', 'ringan': 'senyum', 'kecewa': 'kecewa', 'nyengir': 'senang', 'menolak pelan': 'senyum'}
 key = lambda w: re.sub(r'^(pak|bu|kak) ', '', w.strip().lower()).replace(' ', '')
 ex = lambda e: ALIAS.get(e.strip().lower(), e.strip())
 norm = lambda w: re.sub(r'[^0-9a-z]', '', w.lower())
@@ -281,7 +281,8 @@ def main():
         tid = next((k for k, tk in enumerate(_tw) if tk in ('tidur', 'tertidur') and not any(x in ('tidak', 'nggak', 'gak', 'belum', 'bisa', 'jangan') for x in _tw[max(0, k - 2):k])), None) if who == 'NARATOR' else None
         flags = {x.strip() for x in (L['ex'] or '').split(',')}
         if 'oleng' in flags: d['oleng'] = True
-        if sc['loc'].startswith('jalan'): d['helm'] = [v.split('#')[0] for v in sc['cast'].values()]  # semua yang sedang dalam perjalanan motor memakai helm
+        if sc['loc'].startswith('jalan'): d['helm'] = [v.split('#')[0] for v in sc['cast'].values()]
+        if sc['loc'].startswith('warung'): d['helm'] = [k_ for k_, v in pose.items() if v in ('lepasHelm', 'pakaiHelm', 'melaju', 'berhelm', 'ritsleting')] + [v.split('#')[0] for s_, v in sc['cast'].items() if s_.startswith('motor') or (s_.startswith('dekatMotor') and sc['loc'] == 'warungReda')]  # semua yang sedang dalam perjalanan motor memakai helm
         if sc['loc'] == 'gubuk' and any(v == 'lepasHelm' or v == 'datangMotor' for v in pose.values()): d['helm'] = [k_ for k_, v in pose.items() if v in ('lepasHelm', 'datangMotor')]
         if who == 'NARATOR' and re.search(r'menel[e]?pon|telepon', L['txt'].lower()): state['_telepon'] = sc
         def waktu_kata(kata):

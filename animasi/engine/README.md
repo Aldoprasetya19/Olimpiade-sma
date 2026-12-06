@@ -216,3 +216,10 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 - Negasi kata kerja juga untuk "tidak pernah/kunjung/juga ..." (mis. "tidak pernah datang" tidak memicu jalan).
 - Jendela kamar (`kamarHujan`/`kamarReda`) berupa daun jendela berengsel: pose `bukaJendela` (slot `diJendela`) = tangan meraih gagang, daun
   jendela terayun ±35° ke dalam kamar, lalu tangan turun; kamera `{bukaJendela}` dari samping dinding. `kamarRedaBuka` = jendela sudah terbuka.
+
+## Seri "Berteduh" (bt1–bt3): warung beratap seng saat hujan
+- Lokasi `warung` (hujan deras, tirai tetesan dari tepi atap seng, jalan basah & lalu lintas pelan, lampu bohlam kuning, etalase kerupuk,
+  kopi saset tergantung, papan "WARUNG BU SRI"), `warungK` (+ kantong belanja di bangku), `warungReda` (langit senja, matahari, tetesan sisa).
+- Slot: `dudukKiri/Kanan` (bangku), `pintu`, `dekatMotor`, `dekatMotorS/S2`, `motorAldo/motorStefan` (naik motor, pakai helm otomatis).
+- Kamera: `{motorLebar}`, `{motorCu}`, `{stefanMotor}`, `{etalase}`, `{jalanDepan}`, `{langit}`, `{pisah}` (dua motor melaju berlawanan arah).
+- Pose: `lepasHelm`/`pakaiHelm`, `berhelm`, `tepukJaket`, `ritsleting`, `duaGelas` & `tehPegang` (gelas teh beruap), `bawaKantong`, `melaju`.

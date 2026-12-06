@@ -1,0 +1,23 @@
+# judul: LANGIT | SENJA
+# akhir: TAMAT | Jalan Pulang
+[warungReda] dudukKiri=aldo dudukKanan=stefan
+NARATOR {mcu:stefan} (stefan=senyum, stefan:tehPegang, aldo:tehPegang): Benar saja ucapan Stefan.
+NARATOR {jalanDepan}: Sepuluh menit kemudian, rintik hujan perlahan mengecil hingga menyisakan tetesan air dari ujung atap seng.
+NARATOR {langit}: Semburat cahaya jingga mulai muncul dari balik awan yang bergeser perlahan.
+STEFAN (santai, stefan:tehPegang, aldo:tehPegang): "Nah, udah tinggal gerimis halus. Pas banget sebelum magrib."
+ALDO (hangat, aldo:tehPegang, stefan:tehPegang): "Iya, udah aman buat jalan. Eh, teh tadi biar aku yang bayar sekalian ke ibu warungnya ya, Fan."
+STEFAN (menolak pelan, stefan:tehPegang, aldo:tehPegang): "Nggak usah, Do, udah aku bayar bareng belanjaan tadi. Santai aja, cuma segelas teh."
+ALDO (tersenyum, aldo:tehPegang, stefan:tehPegang): "Oke deh, lain kali gantian ya. Makasih banyak."
+NARATOR {mcu:aldo} (aldo:duduk>berdiri, sfx=kursi@berdiri): Aldo berdiri,
+[warungReda] dekatMotor=aldo dudukKanan=stefan
+NARATOR {motorCu} (aldo:pakaiHelm): mengenakan kembali helmnya
+NARATOR {motorCu} (aldo:ritsleting): dan merapikan ritsleting jaketnya.
+[warungReda] dekatMotor=aldo dekatMotorS=stefan
+NARATOR {stefanMotor} (stefan:bawaKantong): Di saat yang sama, Stefan mengambil kantong belanjaannya dan berjalan menuju sepeda motornya yang terparkir di sisi kiri warung.
+[warungReda] dekatMotor=aldo dekatMotorS2=stefan
+STEFAN {stefanMotor} (ramah, stefan:bawaKantong): "Duluan ya, Do. Hati-hati di jalan, banyak genangan di tikungan depan."
+ALDO {motorCu} (santai): "Siap, kamu juga hati-hati, Fan."
+NARATOR {pisah} (aldo:angguk, stefan:angguk): Keduanya saling mengangguk singkat.
+[warungReda] motorAldo=aldo motorStefan=stefan
+NARATOR {pisah} (aldo:melaju, stefan:melaju, sfx=motor@menyalakan): Lalu, menyalakan mesin motor masing-masing dan melaju ke arah yang berlawanan di bawah langit senja yang bersih sehabis hujan.
+NARATOR {akhir}: Tamat.

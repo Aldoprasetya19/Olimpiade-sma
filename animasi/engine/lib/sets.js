@@ -122,6 +122,14 @@ export function piala() {
   return g;
 }
 export function kalengCat() { const g = new THREE.Group(); const c = mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.26, 16), toon('#d8d8d8')); c.position.y = 0.13; g.add(c); const l = mesh(new THREE.CylinderGeometry(0.135, 0.135, 0.03, 16), toon('#e0b020')); l.position.y = 0.27; g.add(l); return g; }
+export function mobilJalan(color = '#2d7dd2') { // mobil sederhana menghadap +x (kaca gelap, lampu depan/belakang)
+  const g = new THREE.Group(); g.add(box(3.4, 0.7, 1.6, color, [0, 0.62, 0], { round: 0.12 })); g.add(box(1.9, 0.6, 1.45, color, [-0.15, 1.22, 0], { round: 0.12 }));
+  for (const sd of [-1, 1]) g.add(box(1.7, 0.42, 0.02, noOutline(flat('#2b3440')), [-0.15, 1.24, sd * 0.735], { cast: false }));
+  g.add(box(0.02, 0.4, 1.3, noOutline(flat('#2b3440')), [0.81, 1.22, 0], { cast: false })); g.add(box(0.02, 0.4, 1.3, noOutline(flat('#2b3440')), [-1.11, 1.22, 0], { cast: false }));
+  const roda = []; for (const x of [-1.1, 1.1]) for (const z of [-0.78, 0.78]) { const w = mesh(new THREE.CylinderGeometry(0.33, 0.33, 0.22, 16), toon('#1d1d1d')); w.rotation.x = Math.PI / 2; w.position.set(x, 0.33, z); g.add(w); roda.push(w); }
+  for (const z of [-0.55, 0.55]) { const l = mesh(new THREE.SphereGeometry(0.1, 10, 8), new THREE.MeshBasicMaterial({ color: '#fff6c8' })); l.position.set(1.71, 0.72, z); g.add(l); const r = mesh(new THREE.SphereGeometry(0.08, 10, 8), new THREE.MeshBasicMaterial({ color: '#e74c3c' })); r.position.set(-1.71, 0.72, z); g.add(r); }
+  g.userData.roda = roda; return g;
+}
 export function motor(color = '#c0392b', tua = false) { // menghadap +x; userData.roda, lampu
   const g = new THREE.Group(); const roda = [];
   for (const x of [-0.75, 0.75]) { const w = new THREE.Group(); w.position.set(x, 0.36, 0); const tire = mesh(new THREE.TorusGeometry(0.28, 0.09, 10, 20), toon('#1d1d1d')); w.add(tire);
@@ -368,16 +376,20 @@ export const SETS = {
     scene.add(box(4.6, 0.08, 0.46, '#8b5a3c', [-0.6, 0.47, -0.85], { round: 0.02 })); for (const x of [-2.7, -0.6, 1.5]) for (const z of [-1.0, -0.7]) scene.add(box(0.07, 0.47, 0.07, '#5a3a24', [x, 0.235, z]));
     const kt = new THREE.Group(); kt.name = 'kantong'; kt.add(box(0.32, 0.3, 0.2, '#f4f4f4', [0, 0.16, 0], { round: 0.05 })); kt.add(box(0.12, 0.08, 0.02, '#e67e22', [0, 0.36, 0])); kt.position.set(1.35, 0.51, -0.85); kt.visible = !!o.kantong; scene.add(kt);
     // dua motor: Aldo (kanan, di bawah atap) & Stefan (sisi kiri warung)
-    const mA = motor('#2d7dd2'); mA.name = 'motorAldo'; mA.position.set(3.0, 0, 0.55); mA.rotation.y = Math.PI; scene.add(mA);
+    const mA = motor('#2d7dd2'); mA.name = 'motorAldo'; mA.position.set(3.0, 0, 0.55); mA.rotation.y = Math.PI; scene.add(mA); const PARKIR = [3.0, 0.55, Math.PI];
     const mS = motor('#c0392b'); mS.name = 'motorStefan'; mS.position.set(-5.2, 0, 0.2); scene.add(mS);
     // hujan: tirai tetesan dari tepi atap + garis hujan di jalan; reda: tetesan sesekali
     const hj = new THREE.Group(); hj.name = 'hujan'; const mat = new THREE.MeshBasicMaterial({ color: '#dfe9f2', transparent: true, opacity: reda ? 0.6 : 0.45 }); const N = reda ? 14 : 420; const R = [];
     for (let i = 0; i < N; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.015, reda ? 0.06 : 0.45, 0.015), mat); const tepi = i < (reda ? 14 : 60); const x = tepi ? -4 + (i % 60) * 0.135 : -14 + Math.random() * 28, z = tepi ? 1.2 : 1.6 + Math.random() * 9; m.userData = { x, z, y0: Math.random() * 4, v: reda ? 3 : 9 + Math.random() * 3, top: tepi ? 2.6 : 6 }; R.push(m); hj.add(m); }
     scene.add(hj);
-    const lalu = [motor('#27ae60'), motor('#f39c12'), motor('#7f8c8d')]; lalu.forEach((m, i) => { m.position.set(-20 + i * 14, 0, 4.6 + (i % 2) * 1.2); m.rotation.y = i % 2 ? Math.PI : 0; scene.add(m); });
+    const lalu = [mobilJalan('#27ae60'), mobilJalan('#f39c12'), mobilJalan('#7f8c8d')]; lalu.forEach((m, i) => { m.position.set(-20 + i * 14, 0, 4.4 + (i % 2) * 1.6); m.rotation.y = i % 2 ? Math.PI : 0; scene.add(m); }); // lalu lintas: mobil (bukan motor tanpa pengendara)
     scene.userData.anim = (t) => {
       for (const m of R) { const y = m.userData.top - ((m.userData.y0 + t * m.userData.v) % m.userData.top); m.position.set(m.userData.x, y, m.userData.z); }
-      lalu.forEach((m, i) => { const dir = i % 2 ? -1 : 1; m.position.x = ((-20 + i * 14 + dir * t * 2.2) % 40 + 40) % 40 - 20; });
+      lalu.forEach((m, i) => { const dir = i % 2 ? -1 : 1; m.position.x = ((-20 + i * 14 + dir * t * 2.2) % 40 + 40) % 40 - 20; for (const w of m.userData.roda) w.rotation.y -= 0.1 * dir; });
+      const dt0 = scene.userData.datang; // Aldo datang dari jalan lalu masuk ke parkiran warung (u 0..1)
+      if (dt0) { const u = Math.max(0, Math.min(1, dt0.u0 + (dt0.u1 - dt0.u0) * Math.max(0, Math.min(1, (t - dt0.a) / (dt0.b - dt0.a)))));
+        const P = (v) => v < 0.65 ? [-16 + (v / 0.65) * 15.5, 4.6] : (() => { const w = (v - 0.65) / 0.35, e = w * w * (3 - 2 * w); return [-0.5 + e * (PARKIR[0] + 0.5), 4.6 + e * (PARKIR[1] - 4.6)]; })();
+        const [x, z] = P(u), [x2, z2] = P(Math.min(1, u + 0.01)); mA.position.set(x, 0, z); if (u < 0.995) mA.rotation.y = Math.atan2(-(z2 - z), x2 - x); else mA.rotation.y = mA.rotation.y; if (u < 0.99) for (const w of mA.userData.roda || []) w.rotation.z -= 0.35; }
       const mel = scene.userData.melaju; if (mel != null && t > mel) { const dt = t - mel, d2 = dt * dt * 0.6 + dt * 1.2; mA.position.x = 3.0 + d2; mS.position.x = -5.2 - d2; mA.position.z = 0.55 + Math.min(1, dt / 2) * 3.8; mS.position.z = 0.2 + Math.min(1, dt / 2) * 4.0; for (const mm of [mA, mS]) for (const w of mm.userData.roda || []) w.rotation.z -= 0.3; }
     };
     return {};

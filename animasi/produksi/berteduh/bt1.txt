@@ -1,8 +1,8 @@
 # judul: BERTEDUH | SORE
 # akhir: BERSAMBUNG... | Bagian 2: Teh Hangat & Gerimis
 [warung] motorAldo=aldo
-NARATOR {lebar} (sfx=hujan@hujan): Hujan sore turun tiba-tiba, tanpa tanda-tanda mendung pekat sebelumnya.
-NARATOR {motorLebar} (aldo=cemas, statis, sfx=motor@memarkirkan): Aldo yang baru saja keluar dari minimarket pinggir jalan, bergegas memarkirkan motornya di bawah atap seng sebuah warung kelontong kecil.
+NARATOR {jalanTiba} (aldo:datang1, sfx=hujan@hujan+motor@sore): Hujan sore turun tiba-tiba, tanpa tanda-tanda mendung pekat sebelumnya.
+NARATOR {parkir} (aldo=cemas, aldo:datang2, statis, sfx=motor@memarkirkan): Aldo yang baru saja keluar dari minimarket pinggir jalan, bergegas memarkirkan motornya di bawah atap seng sebuah warung kelontong kecil.
 [warung] dekatMotor=aldo
 ALDO {motorCu} (pelan, aldo:berhelm, sfx=hujan@deras): "Wah, deras juga... padahal tinggal dua belokan lagi sampai rumah."
 NARATOR {motorCu} (aldo:lepasHelm): Aldo melepas helmnya,

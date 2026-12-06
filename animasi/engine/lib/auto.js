@@ -253,6 +253,7 @@ export function autoShot(d) {
       SETS[L.set](S.scene, L.setOpts || {});
       const pintu = S.scene.getObjectByName('pintu'); let P = null, N = null;
       { const kt = S.scene.getObjectByName('kantong'); if (kt && d.loc === 'warungReda' && d.cast?.dudukKanan !== 'stefan') kt.visible = false; }
+      { const pv = Object.values(d.pose || {}); const A0 = d.tl ? d.tl[0] : d.t0, B0 = d.tl ? d.tl[1] : d.t1; S.scene.userData.datang = pv.includes('datang1') ? { a: A0 + 0.3, b: B0, u0: 0, u1: 0.62 } : pv.includes('datang2') ? { a: A0, b: B0 - 1.2, u0: 0.62, u1: 1 } : null; }
       if (Object.values(d.pose || {}).includes('melaju')) S.scene.userData.melaju = d.tl ? d.tl[0] + (d.tl[1] - d.tl[0]) * 0.3 : d.t0 + 0.6; else if (S.scene.userData) S.scene.userData.melaju = null;
       if (pintu?.userData.leaf && Object.values(d.pose || {}).includes('ketuk')) pintu.userData.leaf.rotation.y = -1.35; // mengetuk pintu yang terbuka
       if (pintu) { P = pintu.position.clone(); N = new THREE.Vector3(Math.sin(pintu.rotation.y), 0, Math.cos(pintu.rotation.y)); }
@@ -384,6 +385,8 @@ export function autoShot(d) {
       else if (kind === 'motorCu') cam = { pos: [3.9, 1.95, 2.5], look: [2.6, 1.75, 0.45], fov: 42 };
       else if (kind === 'stefanMotor') cam = { pos: [-0.6, 2.3, 5.6], look: [-3.0, 1.2, 0.2], fov: 50 };
       else if (kind === 'stefanMotor2') cam = { pos: [-1.6, 1.85, 0.8], look: [-4.1, 1.75, 0.55], fov: 42 };
+      else if (kind === 'parkir') cam = { pos: [6.8, 2.7, 8.0], look: [1.0, 0.9, 2.4], fov: 56 };
+      else if (kind === 'jalanTiba') cam = { pos: [2.6, 1.7, 2.4], look: [-7, 1.0, 4.6], fov: 50 };
       else if (kind === 'etalase') cam = { pos: [0.6, 1.85, 0.7], look: [-1.0, 1.85, -1.6], fov: 50 };
       else if (kind === 'jalanDepan') cam = { pos: [1.6, 1.55, 0.6], look: [-2.5, 1.1, 6.5], fov: 54 };
       else if (kind === 'langit') cam = { pos: [0.4, 1.4, 2.6], look: [-12, 5.5, 22], fov: 54 };
@@ -454,7 +457,8 @@ export function autoShot(d) {
                 if (q < 1) { let fx2, fz2, tx, tz; if (qc < 0.3) { const u = qc / 0.3; px = o.x + (m.x - o.x) * u; pz = o.z + (m.z - o.z) * u; tx = m.x - o.x; tz = m.z - o.z; } else { const u = ease((qc - 0.3) / 0.7); px = m.x + (B.x - m.x) * u; pz = m.z + (B.z - m.z) * u; tx = B.x - m.x; tz = B.z - m.z; }
                   rot = Math.atan2(tx, tz); p = combine(walkPose(t, a.a === 'endap' ? 0.6 : 1), a.a === 'endap' ? { torsoX: 0.35, hipsY: 0.65 } : {}); }
                 if (q < 0) { px = o.x; pz = o.z; }
-              } else if (a.a === 'jalan' || a.a === 'endap') { const dd = (1 - ease(qc)) * 2.6; px = B.x - fx * dd; pz = B.z - fz * dd; if (q < 1) p = combine(walkPose(t, a.a === 'endap' ? 0.6 : 1), a.a === 'endap' ? { torsoX: 0.35, hipsY: 0.65 } : {}); }
+              } else if ((a.a === 'jalan' || a.a === 'endap') && !chars[name].sit) { // berjalan sungguhan: posisi bergeser 2,6 m, langkah kaki sesuai kecepatan (bukan jalan di tempat)
+                const dd = (1 - ease(qc)) * 2.6; px = B.x - fx * dd; pz = B.z - fz * dd; const v = 2.6 / Math.max(0.5, a.dur) * 1.6 * Math.sin(Math.PI * Math.min(1, Math.max(0.15, qc))); if (q < 1 && q > 0) p = combine(walkPose(t, a.a === 'endap' ? 0.6 : Math.max(0.8, v)), a.a === 'endap' ? { torsoX: 0.35, hipsY: 0.65 } : {}); }
               else if (a.a === 'pergi' && P && a.lewat === 'pintu') { // keluar lewat pintu: jalan ke pintu, lalu menghilang di luar
                 if (q > 0) { const m = { x: P.x + N.x * 0.9, z: P.z + N.z * 0.9 }, o = { x: P.x - N.x * 0.9, z: P.z - N.z * 0.9 };
                   const leaf = pintu.userData.leaf; if (leaf) leaf.rotation.y = -1.5 * ease(Math.max(0, Math.min(1, (q - 0.55) / 0.15))) * (q < 1.2 ? 1 : Math.max(0, 1 - (q - 1.2) * 2));

@@ -223,3 +223,7 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 - Slot: `dudukKiri/Kanan` (bangku), `pintu`, `dekatMotor`, `dekatMotorS/S2`, `motorAldo/motorStefan` (naik motor, pakai helm otomatis).
 - Kamera: `{motorLebar}`, `{motorCu}`, `{stefanMotor}`, `{etalase}`, `{jalanDepan}`, `{langit}`, `{pisah}` (dua motor melaju berlawanan arah).
 - Pose: `lepasHelm`/`pakaiHelm`, `berhelm`, `tepukJaket`, `ritsleting`, `duaGelas` & `tehPegang` (gelas teh beruap), `bawaKantong`, `melaju`.
+- Bagian 1: pose `datang1` (motor Aldo melaju di jalan) lalu `datang2` (berbelok masuk parkiran warung); kamera `{jalanTiba}`, `{parkir}`.
+- Lalu lintas di jalan memakai mobil (`mobilJalan`), bukan motor kosong.
+- Berjalan: tokoh yang sedang duduk tidak pernah "jalan di tempat"; langkah kaki mengikuti kecepatan geser; kata *berjalan* yang subjeknya
+  lalu lintas/kendaraan ("lalu lintas ... berjalan pelan") tidak memicu tokoh berjalan.

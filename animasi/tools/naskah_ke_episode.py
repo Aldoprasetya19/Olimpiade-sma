@@ -67,7 +67,8 @@ def detect_actions(L, castnames, hold, last_subj, scene_loc='', scene_berdiri=Fa
     NEG = ('tidak', 'nggak', 'gak', 'belum', 'jangan', 'bukan', 'enggak')
     for i, w in enumerate(toks):
         if i > 0 and toks[i - 1] in NEG and not w in castnames: continue
-        if i > 0 and toks[i - 1] in ('saat', 'terus', 'musik', 'lagu', 'intro') and not w in castnames: continue
+        if i > 0 and toks[i - 1] in ('saat', 'terus', 'musik', 'lagu', 'intro', 'lintas', 'waktu', 'mobil', 'motor', 'kendaraan', 'acara', 'jam', 'hari', 'rencana', 'semuanya') and not w in castnames: continue  # 'lalu lintas berjalan pelan' bukan tokoh berjalan
+        if w in ('berjalan', 'jalan', 'melaju') and any(x in ('lintas', 'kendaraan', 'mobil', 'truk', 'angkot') for x in toks[max(0, i - 4):i]): continue
         if w == 'masuk' and i + 1 < len(toks) and toks[i + 1] == 'dengan': continue
         if w == 'keluar' and not (i + 1 < len(toks) and toks[i + 1] in ('dari', 'studio', 'kelas', 'rumah', 'ruangan')): continue  # 'baris pertama keluar terlalu pelan' bukan pergi  # 'masuk dengan ketukan drum' = mulai bermain, bukan berjalan  # 'musik terus berjalan', 'saat masuk reff'
         if i > 1 and toks[i - 2] in NEG and toks[i - 1] in ('bisa', 'langsung', 'mau', 'sempat', 'pernah', 'kunjung', 'juga', 'jadi') and not w in castnames: continue
@@ -282,7 +283,7 @@ def main():
         flags = {x.strip() for x in (L['ex'] or '').split(',')}
         if 'oleng' in flags: d['oleng'] = True
         if sc['loc'].startswith('jalan'): d['helm'] = [v.split('#')[0] for v in sc['cast'].values()]
-        if sc['loc'].startswith('warung'): d['helm'] = [k_ for k_, v in pose.items() if v in ('lepasHelm', 'pakaiHelm', 'melaju', 'berhelm', 'ritsleting')] + [v.split('#')[0] for s_, v in sc['cast'].items() if s_.startswith('motor') or (s_.startswith('dekatMotor') and sc['loc'] == 'warungReda')]  # semua yang sedang dalam perjalanan motor memakai helm
+        if sc['loc'].startswith('warung'): d['helm'] = [k_ for k_, v in pose.items() if v in ('lepasHelm', 'pakaiHelm', 'melaju', 'berhelm', 'ritsleting', 'datang1', 'datang2')] + [v.split('#')[0] for s_, v in sc['cast'].items() if s_.startswith('motor') or (s_.startswith('dekatMotor') and sc['loc'] == 'warungReda')]  # semua yang sedang dalam perjalanan motor memakai helm
         if sc['loc'] == 'gubuk' and any(v == 'lepasHelm' or v == 'datangMotor' for v in pose.values()): d['helm'] = [k_ for k_, v in pose.items() if v in ('lepasHelm', 'datangMotor')]
         if who == 'NARATOR' and re.search(r'menel[e]?pon|telepon', L['txt'].lower()): state['_telepon'] = sc
         def waktu_kata(kata):

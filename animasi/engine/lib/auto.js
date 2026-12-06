@@ -382,7 +382,8 @@ export function autoShot(d) {
       else if (kind === 'bukaJendela') cam = { pos: [-3.75, 2.05, 1.9], look: [-3.9, 1.95, -1.0], fov: 52 };
       else if (kind === 'motorLebar') cam = { pos: [5.4, 2.3, 4.8], look: [2.4, 1.2, 0.2], fov: 52 };
       else if (kind === 'motorCu') cam = { pos: [3.9, 1.95, 2.5], look: [2.6, 1.75, 0.45], fov: 42 };
-      else if (kind === 'stefanMotor') cam = { pos: [-2.6, 1.95, 2.6], look: [-4.1, 1.75, 0.55], fov: 44 };
+      else if (kind === 'stefanMotor') cam = { pos: [-0.6, 2.3, 5.6], look: [-3.0, 1.2, 0.2], fov: 50 };
+      else if (kind === 'stefanMotor2') cam = { pos: [-1.6, 1.85, 0.8], look: [-4.1, 1.75, 0.55], fov: 42 };
       else if (kind === 'etalase') cam = { pos: [0.6, 1.85, 0.7], look: [-1.0, 1.85, -1.6], fov: 50 };
       else if (kind === 'jalanDepan') cam = { pos: [1.6, 1.55, 0.6], look: [-2.5, 1.1, 6.5], fov: 54 };
       else if (kind === 'langit') cam = { pos: [0.4, 1.4, 2.6], look: [-12, 5.5, 22], fov: 54 };

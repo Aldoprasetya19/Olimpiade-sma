@@ -15,7 +15,7 @@ NARATOR {motorCu} (aldo:ritsleting): dan merapikan ritsleting jaketnya.
 [warungReda] dekatMotor=aldo dekatMotorS=stefan
 NARATOR {stefanMotor} (stefan:bawaKantong): Di saat yang sama, Stefan mengambil kantong belanjaannya dan berjalan menuju sepeda motornya yang terparkir di sisi kiri warung.
 [warungReda] dekatMotor=aldo dekatMotorS2=stefan
-STEFAN {stefanMotor} (ramah, stefan:bawaKantong): "Duluan ya, Do. Hati-hati di jalan, banyak genangan di tikungan depan."
+STEFAN {stefanMotor2} (ramah, stefan:bawaKantong): "Duluan ya, Do. Hati-hati di jalan, banyak genangan di tikungan depan."
 ALDO {motorCu} (santai): "Siap, kamu juga hati-hati, Fan."
 NARATOR {pisah} (aldo:angguk, stefan:angguk): Keduanya saling mengangguk singkat.
 [warungReda] motorAldo=aldo motorStefan=stefan

@@ -72,6 +72,10 @@ export const LOKASI = {
     slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true], pelayan: [0.95, -1.75, -2.5, false] } },
   restoranStruk: { set: 'restoran', setOpts: { kosong: true, struk: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
     slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true], pelayan: [0.95, -1.75, -2.5, false] } },
+  restoranUang: { set: 'restoran', setOpts: { kosong: true, uang: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
+    slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true] } },
+  restoranPulang: { set: 'restoran', setOpts: { kosong: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [-2.2, 2.6, 3.6], look: [3.0, 1.4, -0.4], fov: 54 },
+    slot: { berdiri1: [1.0, -1.4, 1.2, false], berdiri2: [1.9, -1.9, 1.3, false], berdiri3: [1.4, -0.6, 1.3, false], berdiri4: [2.4, -1.0, 1.4, false], pelayan: [-0.6, -1.7, Math.PI, false] } },
   restoranKosong: { set: 'restoran', setOpts: { kosong: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
     slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true], pelayan: [0.95, -1.75, -2.5, false] } },
   warung: { set: 'warung', grade: 'hujan', bounds: [-9, 9, -0.6, 9], lebarCam: { pos: [0.6, 2.2, 6.6], look: [-0.2, 1.3, -1.0], fov: 52 },
@@ -320,6 +324,7 @@ export function autoShot(d) {
         if (/^botol|>botol/.test(d.pose?.[name] || '')) { const b = botol(); c.handOf(-1).add(b); b.position.set(0, -0.14, 0.06); }
         if (/^(menu|bacaMenu)$/.test(d.pose?.[name] || '')) { const mn = new THREE.Group(); mn.add(box(0.34, 0.44, 0.03, '#7a1f1f', [0, 0, 0])); mn.add(box(0.3, 0.4, 0.012, '#fbf3e0', [0, 0, 0.02])); c.handOf(-1).add(mn); mn.position.set(0.1, -0.2, 0.12); mn.rotation.set(-0.5, 0, 0.3); }
         if (/^(catat)$/.test(d.pose?.[name] || '')) { const nb = box(0.16, 0.22, 0.02, '#f4f4f4', [0, -0.15, 0.06]); c.handOf(1).add(nb); const pn = pulpen(); c.handOf(-1).add(pn); pn.position.set(0, -0.12, 0.06); }
+        if (/^(uang|serahUang|terimaUang)$/.test(d.pose?.[name] || '')) { const ug = new THREE.Group(); for (let i = 0; i < 3; i++) ug.add(box(0.16, 0.08, 0.01, ['#4a9be0', '#5bae6b', '#4a9be0'][i], [i * 0.01, i * 0.005, i * 0.004])); c.handOf(-1).add(ug); ug.position.set(0, -0.15, 0.07); }
         if (/^(dompet)$/.test(d.pose?.[name] || '')) { const dp = new THREE.Group(); dp.add(box(0.2, 0.12, 0.04, '#5a3420', [0, 0, 0], { round: 0.01 })); dp.add(box(0.16, 0.06, 0.01, '#5bae6b', [0, 0.06, 0])); c.handOf(-1).add(dp); dp.position.set(0, -0.14, 0.08); }
         if (/^(bukaStruk)$/.test(d.pose?.[name] || '')) { const mp = new THREE.Group(); mp.add(box(0.26, 0.36, 0.015, '#1d1d1d', [0, 0, 0])); mp.add(box(0.2, 0.3, 0.004, '#fbfbf5', [0, 0, 0.01])); c.handOf(-1).add(mp); mp.position.set(0, -0.22, 0.1); mp.rotation.set(-0.9, 0, 0); const ms = S.scene.getObjectByName('mapStruk'); if (ms) ms.visible = false; }
         if (d.pose?.[name] === 'bawaKantong') { const kb = new THREE.Group(); kb.add(box(0.32, 0.3, 0.2, '#f4f4f4', [0, -0.3, 0.02], { round: 0.05 })); c.handOf(-1).add(kb); }
@@ -654,7 +659,7 @@ function phoneShot(S, d) {
         for (let r = 40; r < 160; r += 55) { c.beginPath(); c.arc(cx, cy, r, 0, Math.PI * 2); c.stroke(); }
         return;
       }
-      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton', 'kunci'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
+      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
       if (ph.jenis === 'notif') { const ps = (ph.pesan || ['']).length > 1 ? ph.pesan : [ph.pesan?.[0] || '']; drawLock(c, { time: ph.jam || '19.42', date: ph.hari ? ph.hari + ', 14 Juli' : undefined, notifs: ps.filter((m, i) => i === 0 || lt > (i / ps.length) * dur * 0.7).map(m => ({ title: ph.judul || '', body: m, av })) }); return; }
       drawChat(c, { title: ph.judul || '', subtitle: ph.sub || '', dark: !!ph.gelap, group: !!ph.grup, av, time: ph.jam,
         messages: (ph.pesan || []).map((m, i) => { const [from, text] = m.includes(':') && ph.grup ? m.split(/:(.*)/s) : ['', m];

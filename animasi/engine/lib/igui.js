@@ -108,7 +108,7 @@ function comments(c, list, y0, lt, dur, opt = {}) {
 }
 
 export function drawIG(c, ph, lt, dur) {
-  if (['unggah', 'storyLagu', 'penonton', 'kunci'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
+  if (['unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
   const jepret = (ph.pesan || []).includes('#jepret'), kirim = (ph.pesan || []).includes('#kirim'); const P = (ph.pesan || []).filter(m => !/^#(jepret|kirim)$/.test(m));
   if (ph.jenis === 'story') { // story Nikita (+ tulisan tambahan Kharan, diketik)
     c.fillStyle = '#000'; c.fillRect(0, 0, 540, 1080); videoNikita(c, 0, 90, 540, 900, lt);
@@ -193,6 +193,16 @@ export function drawIG2(c, ph, lt, dur) {
     c.fillStyle = '#fff'; c.font = '800 40px Nunito'; c.textAlign = 'center'; c.fillText('♪', 145, 450); c.textAlign = 'left'; c.fillStyle = '#111'; c.font = '800 22px Nunito'; c.fillText(P[0] || 'Pelan (akustik)', 196, 425);
     c.fillStyle = '#666'; c.font = '600 18px Nunito'; c.fillText(P[1] || 'potongan lagu', 196, 452); for (let i = 0; i < 14; i++) { c.fillStyle = '#e8913a'; const hh = 6 + Math.abs(Math.sin(lt * 5 + i)) * 14; c.fillRect(196 + i * 16, 476 - hh, 8, hh); }
     if (P[2]) { stickerText(c, P[2], 270, 640, 30, 470); } return;
+  }
+  if (ph.jenis === 'kalkulator') { // aplikasi kalkulator: baris hitungan diketik bergantian
+    c.fillStyle = '#111'; c.fillRect(0, 0, 540, 1080); statusBar(c, true, ph.jam);
+    const n = P.length; let y = 200; c.textAlign = 'right';
+    P.forEach((t0, i) => { const k = clamp((lt - i * dur * 0.8 / Math.max(1, n)) / (dur * 0.8 / Math.max(1, n))); if (k <= 0) return; const t = t0.slice(0, Math.max(1, Math.round(t0.length * k)));
+      c.fillStyle = i === n - 1 ? '#fff' : '#9aa0a6'; c.font = `${i === n - 1 ? 700 : 500} ${i === n - 1 ? 46 : 34}px Nunito`; c.fillText(t, 500, y); y += i === n - 1 ? 64 : 52; });
+    c.textAlign = 'center'; const K = [['C', '±', '%', '÷'], ['7', '8', '9', '×'], ['4', '5', '6', '−'], ['1', '2', '3', '+'], ['0', ',', '⌫', '=']];
+    K.forEach((row, r) => row.forEach((kk, j) => { const x = 82 + j * 125, yy = 590 + r * 110; c.fillStyle = j === 3 ? '#f39c12' : r === 0 ? '#a5a5a5' : '#333'; c.beginPath(); c.arc(x, yy, 48, 0, Math.PI * 2); c.fill();
+      c.fillStyle = r === 0 && j < 3 ? '#111' : '#fff'; c.font = '600 38px Nunito'; c.fillText(kk, x, yy + 13); }));
+    c.textAlign = 'left'; return;
   }
   if (ph.jenis === 'kunci') { // daftar penonton lalu layar dikunci: gelap memantulkan wajah
     const k = clamp((lt - dur * 0.4) / 0.25);

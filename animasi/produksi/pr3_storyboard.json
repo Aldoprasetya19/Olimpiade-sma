@@ -1,0 +1,537 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 85.15,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "STEFAN": {
+   "warna": "#FFD84A"
+  },
+  "RIALDI": {
+   "warna": "#8FE3D8"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "GELLY": {
+   "warna": "#FFB3C7"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 85.15,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.84,
+     "teks": "Stefan ikut"
+    },
+    {
+     "start": 0.84,
+     "end": 1.84,
+     "teks": "mengangguk pelan"
+    },
+    {
+     "start": 1.84,
+     "end": 2.72,
+     "teks": "mendukung ucapan"
+    },
+    {
+     "start": 2.72,
+     "end": 3.69,
+     "teks": "Aldo,"
+    },
+    {
+     "start": 3.74,
+     "end": 4.58,
+     "teks": "sementara Gelly"
+    },
+    {
+     "start": 4.58,
+     "end": 5.28,
+     "teks": "mengeluarkan"
+    },
+    {
+     "start": 5.28,
+     "end": 6.26,
+     "teks": "ponselnya dan"
+    },
+    {
+     "start": 6.26,
+     "end": 7.3,
+     "teks": "membuka aplikasi"
+    },
+    {
+     "start": 7.3,
+     "end": 8.44,
+     "teks": "kalkulator di atas"
+    },
+    {
+     "start": 8.44,
+     "end": 9.19,
+     "teks": "meja."
+    },
+    {
+     "start": 9.26,
+     "end": 9.46,
+     "teks": "\"Iya,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 9.46,
+     "end": 10.23,
+     "teks": "Kak.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 10.23,
+     "end": 11.16,
+     "teks": "Punyaku sama Gelly",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 11.16,
+     "end": 11.91,
+     "teks": "juga masing-masing",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 11.91,
+     "end": 12.65,
+     "teks": "nggak sampai empat",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 12.65,
+     "end": 13.88,
+     "teks": "puluh ribu.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 13.88,
+     "end": 14.88,
+     "teks": "Soalnya tadi Kak",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 14.88,
+     "end": 15.88,
+     "teks": "Rialdi pesen steak",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 15.88,
+     "end": 16.84,
+     "teks": "sama ada bungkus",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 16.84,
+     "end": 17.56,
+     "teks": "buat dibawa pulang",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 17.56,
+     "end": 18.15,
+     "teks": "juga.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 18.6,
+     "end": 19.42,
+     "teks": "\"Oh...",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 19.42,
+     "end": 20.7,
+     "teks": "gitu ya.",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 20.7,
+     "end": 21.82,
+     "teks": "Kirain kalian bawa",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 21.82,
+     "end": 22.68,
+     "teks": "uang lebih malam",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 22.68,
+     "end": 23.13,
+     "teks": "ini.\"",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 23.3,
+     "end": 23.94,
+     "teks": "\"Nggak apa-apa,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 23.94,
+     "end": 24.72,
+     "teks": "Kak.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 24.72,
+     "end": 25.66,
+     "teks": "Biar adil,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 25.66,
+     "end": 26.68,
+     "teks": "kita bayar sesuai",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 26.68,
+     "end": 27.26,
+     "teks": "pesanan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 27.26,
+     "end": 27.88,
+     "teks": "masing-masing aja,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 27.88,
+     "end": 29.1,
+     "teks": "terus pajak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 29.1,
+     "end": 30.12,
+     "teks": "restorannya baru",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.12,
+     "end": 30.8,
+     "teks": "kita bagi rata",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.8,
+     "end": 31.52,
+     "teks": "berempat.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 31.52,
+     "end": 32.32,
+     "teks": "Gimana?\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 32.32,
+     "end": 33.16,
+     "teks": "\"Nah,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 33.16,
+     "end": 34.22,
+     "teks": "itu paling pas,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 34.22,
+     "end": 34.58,
+     "teks": "Do.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 34.58,
+     "end": 35.76,
+     "teks": "Aku udah hitungin,"
+    },
+    {
+     "start": 35.76,
+     "end": 36.74,
+     "teks": "punya aku,"
+    },
+    {
+     "start": 36.74,
+     "end": 37.16,
+     "teks": "Aldo,"
+    },
+    {
+     "start": 37.16,
+     "end": 38.12,
+     "teks": "sama Stefan"
+    },
+    {
+     "start": 38.12,
+     "end": 38.46,
+     "teks": "masing-masing"
+    },
+    {
+     "start": 38.46,
+     "end": 39.39,
+     "teks": "sekitar empat puluh"
+    },
+    {
+     "start": 39.39,
+     "end": 40.38,
+     "teks": "dua ribu sudah"
+    },
+    {
+     "start": 40.38,
+     "end": 41.49,
+     "teks": "termasuk pajak.\""
+    },
+    {
+     "start": 41.5,
+     "end": 42.68,
+     "teks": "Kak Rialdi terdiam"
+    },
+    {
+     "start": 42.68,
+     "end": 43.76,
+     "teks": "sejenak,"
+    },
+    {
+     "start": 43.76,
+     "end": 44.74,
+     "teks": "wajahnya tampak"
+    },
+    {
+     "start": 44.74,
+     "end": 46.04,
+     "teks": "sedikit canggung"
+    },
+    {
+     "start": 46.04,
+     "end": 46.44,
+     "teks": "menyadari"
+    },
+    {
+     "start": 46.44,
+     "end": 47.18,
+     "teks": "kesalahannya"
+    },
+    {
+     "start": 47.18,
+     "end": 48.12,
+     "teks": "mengajak patungan"
+    },
+    {
+     "start": 48.12,
+     "end": 49.2,
+     "teks": "rata dengan selisih"
+    },
+    {
+     "start": 49.2,
+     "end": 50.67,
+     "teks": "pesanan sebesar itu."
+    },
+    {
+     "start": 50.99,
+     "end": 51.94,
+     "teks": "\"Ya udah,",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 51.94,
+     "end": 52.64,
+     "teks": "maaf deh kalau",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 52.64,
+     "end": 53.92,
+     "teks": "gitu.",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 53.92,
+     "end": 54.84,
+     "teks": "Bagianku biar aku",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 54.84,
+     "end": 55.26,
+     "teks": "bayar penuh",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 55.26,
+     "end": 55.68,
+     "teks": "sendiri.\"",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 55.68,
+     "end": 56.98,
+     "teks": "\"Santai aja,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 56.98,
+     "end": 57.37,
+     "teks": "Kak,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 57.37,
+     "end": 58.5,
+     "teks": "nggak masalah.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 58.5,
+     "end": 59.46,
+     "teks": "Yang penting",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 59.46,
+     "end": 59.98,
+     "teks": "semuanya tetap",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 59.98,
+     "end": 60.71,
+     "teks": "nyaman.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 61.0,
+     "end": 61.84,
+     "teks": "Mereka bertiga pun"
+    },
+    {
+     "start": 61.84,
+     "end": 62.84,
+     "teks": "mengumpulkan uang"
+    },
+    {
+     "start": 62.84,
+     "end": 63.92,
+     "teks": "pas sesuai hitungan"
+    },
+    {
+     "start": 63.92,
+     "end": 64.52,
+     "teks": "di meja"
+    },
+    {
+     "start": 64.52,
+     "end": 65.62,
+     "teks": "dan menyerahkannya"
+    },
+    {
+     "start": 65.62,
+     "end": 66.72,
+     "teks": "kepada Kak Rialdi"
+    },
+    {
+     "start": 66.72,
+     "end": 67.9,
+     "teks": "untuk dibayarkan ke"
+    },
+    {
+     "start": 67.9,
+     "end": 68.61,
+     "teks": "kasir."
+    },
+    {
+     "start": 68.7,
+     "end": 69.74,
+     "teks": "Malam itu,"
+    },
+    {
+     "start": 69.74,
+     "end": 70.62,
+     "teks": "mereka keluar dari"
+    },
+    {
+     "start": 70.62,
+     "end": 71.52,
+     "teks": "restoran dengan"
+    },
+    {
+     "start": 71.52,
+     "end": 72.7,
+     "teks": "perut kenyang dan"
+    },
+    {
+     "start": 72.7,
+     "end": 74.04,
+     "teks": "suasana yang kembali"
+    },
+    {
+     "start": 74.04,
+     "end": 75.11,
+     "teks": "mencair,"
+    },
+    {
+     "start": 75.24,
+     "end": 76.02,
+     "teks": "membawa pelajaran"
+    },
+    {
+     "start": 76.02,
+     "end": 77.46,
+     "teks": "sederhana bahwa"
+    },
+    {
+     "start": 77.46,
+     "end": 78.42,
+     "teks": "kebersamaan yang"
+    },
+    {
+     "start": 78.42,
+     "end": 79.9,
+     "teks": "baik selalu dimulai"
+    },
+    {
+     "start": 79.9,
+     "end": 81.08,
+     "teks": "dari sikap saling"
+    },
+    {
+     "start": 81.08,
+     "end": 81.85,
+     "teks": "tahu diri."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "SESUAI",
+  "baris2": "PORSI",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 81.85,
+  "end": 85.15,
+  "judul": "TAMAT",
+  "sub": "Dompet Aman"
+ }
+}

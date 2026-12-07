@@ -1,0 +1,20 @@
+# judul: SESUAI | PORSI
+# akhir: TAMAT | Dompet Aman
+[restoranStruk] dudukKiri=aldo dudukKanan=gelly seberangKiri=stefan seberangKanan=rialdi
+NARATOR {mcu:stefan} (stefan:angguk, stefan=serius): Stefan ikut mengangguk pelan mendukung ucapan Aldo,
+NARATOR {mcu:gelly} (gelly:hp, gelly=fokus): sementara Gelly mengeluarkan ponselnya dan membuka aplikasi kalkulator di atas meja.
+STEFAN (santai, gelly:hp): "Iya, Kak. Punyaku sama Gelly juga masing-masing nggak sampai empat puluh ribu. Soalnya tadi Kak Rialdi pesen steak sama ada bungkus buat dibawa pulang juga."
+RIALDI (terdiam, gelly:hp): "Oh... gitu ya. Kirain kalian bawa uang lebih malam ini."
+ALDO (tenang, gelly:hp): "Nggak apa-apa, Kak. Biar adil, kita bayar sesuai pesanan masing-masing aja, terus pajak restorannya baru kita bagi rata berempat. Gimana?"
+GELLY (senang, gelly:hp): "Nah, itu paling pas, Do.
+NARATOR {hp-kalkulator} [Kalkulator@20.45 | 35.000 + 10% layanan = 38.500 | 38.500 + 10% pajak = 42.350 | Aldo / Stefan / Gelly = 42.350]: Aku udah hitungin, punya aku, Aldo, sama Stefan masing-masing sekitar empat puluh dua ribu sudah termasuk pajak."
+NARATOR {cu:rialdi} (rialdi=malu): Kak Rialdi terdiam sejenak, wajahnya tampak sedikit canggung menyadari kesalahannya mengajak patungan rata dengan selisih pesanan sebesar itu.
+RIALDI (sedih): "Ya udah, maaf deh kalau gitu. Bagianku biar aku bayar penuh sendiri."
+ALDO (ramah): "Santai aja, Kak, nggak masalah. Yang penting semuanya tetap nyaman."
+[restoranUang] dudukKiri=aldo dudukKanan=gelly seberangKiri=stefan seberangKanan=rialdi
+NARATOR {mejaMakan} (aldo:uang, gelly:uang, stefan:uang): Mereka bertiga pun mengumpulkan uang pas sesuai hitungan di meja
+NARATOR {cu:rialdi} (rialdi:terimaUang, rialdi=senyum, statis): dan menyerahkannya kepada Kak Rialdi untuk dibayarkan ke kasir.
+[restoranPulang] berdiri1=aldo berdiri2=gelly berdiri3=stefan berdiri4=rialdi pelayan=pelayan
+NARATOR {lebar} (aldo=senang, gelly=senang, stefan=senang, rialdi=senyum, semuaKeluar, sfx=ceklek@keluar): Malam itu, mereka keluar dari restoran dengan perut kenyang dan suasana yang kembali mencair,
+NARATOR {mejaMakan}: membawa pelajaran sederhana bahwa kebersamaan yang baik selalu dimulai dari sikap saling tahu diri.
+NARATOR {akhir}: Tamat.

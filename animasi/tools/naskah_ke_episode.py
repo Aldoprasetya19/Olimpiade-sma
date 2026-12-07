@@ -209,7 +209,7 @@ def main():
         expr, pose, flash, grade = sc['expr'], {}, False, sc.get('grade')
         for o in [x.strip() for x in (L['ex'] or '').split(',') if x.strip()]:
             if o == 'flash': flash = True
-            elif o in ('oleng', 'tanpa', 'ceria', 'diam', 'statis', 'batin') or o.startswith(('sfx=', 'ledakan')): pass
+            elif o in ('oleng', 'tanpa', 'ceria', 'diam', 'statis', 'batin', 'semuaKeluar') or o.startswith(('sfx=', 'ledakan')): pass
             elif o.startswith('grade='): grade = o[6:]
             elif '=' in o: k, v = o.split('='); expr[k.strip().lower()] = ex(v)
             elif ':' in o: k, v = o.split(':'); pose[k.strip().lower()] = v.strip()
@@ -258,7 +258,7 @@ def main():
         if cam == 'kertas': d['kertas'] = (L['hp'] or '').strip(); d['cam'] = 'lebar'
         if cam.startswith('hp'):
             parts = [x.strip() for x in (L['hp'] or '').split('|')]
-            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
+            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
                           'grup': 'grup' in cam, 'gelap': 'gelap' in cam}
         hold0 = dict(sc.setdefault('hold', {}))
         for nm, ps in list(pose.items()):
@@ -267,6 +267,9 @@ def main():
             acts, last_subj = detect_actions(L, castnames, sc['hold'], last_subj if last_scene is sc else None, sc['loc'], sc.get('berdiri'))
         else: acts = []
         if 'statis' in {x.strip() for x in (L['ex'] or '').split(',')}: acts = []  # (statis) = kata kerja di baris ini tidak memicu aksi
+        if 'semuaKeluar' in {x.strip() for x in (L['ex'] or '').split(',')}:  # (semuaKeluar) = semua tokoh berjalan keluar lewat pintu, bergantian
+            tk = next((w[1][0] for w in L['words'] if w[0][1] in ('keluar', 'pergi', 'pulang')), L['start'])
+            acts = [{'who': n_, 'a': 'pergi', 't': round(tk + i_ * 0.45, 2), 'dur': 3.2, 'lewat': 'pintu'} for i_, n_ in enumerate([v.split('#')[0] for k_, v in sc['cast'].items() if not k_.startswith('pelayan')])]
         last_scene = sc
         if any(e['a'] == 'kedepan' for e in acts) and (not (L['cam'] or '').strip() or (L['cam'] or '').strip() in ('lebar', 'dua')): d['cam'] = 'kedepan'
         for e in acts:

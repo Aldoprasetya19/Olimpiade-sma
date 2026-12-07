@@ -376,6 +376,8 @@ export const SETS = {
     if (o.makanan || o.kosong) { const k = !!o.kosong; piring(pos.aldo[0], pos.aldo[1], 'nasi', k); piring(pos.stefan[0], pos.stefan[1], 'nasi', k); piring(pos.gelly[0], pos.gelly[1], 'mie', k); piring(pos.rialdi[0], pos.rialdi[1], 'steak', k);
       gelas(pos.aldo[0] + 0.25, pos.aldo[1] + 0.05, '#8a4b20', k ? 0.25 : 0.85); gelas(pos.gelly[0] + 0.25, pos.gelly[1] + 0.05, '#f39c12', k ? 0.3 : 0.85); gelas(pos.stefan[0] - 0.25, pos.stefan[1] - 0.05, '#dff1ff', k ? 0.4 : 0.9);
       const sty = box(0.3, 0.12, 0.22, '#fbfbfb', [pos.rialdi[0] + 0.32, 1.04, pos.rialdi[1] - 0.12], { round: 0.02 }); sty.name = 'styrofoam'; scene.add(sty); }
+    const pk = door('#5a3424'); pk.position.set(5.94, 0, 1.6); pk.rotation.y = -Math.PI / 2; scene.add(pk); // pintu keluar
+    if (o.uang) { for (let i = 0; i < 3; i++) { const u = box(0.32, 0.01, 0.15, ['#4a9be0', '#5bae6b', '#4a9be0'][i], [-0.6 + (i - 1) * 0.05, 0.99 + i * 0.012, -3.0 + (i - 1) * 0.03], { rot: [0, i * 0.3 - 0.3, 0] }); scene.add(u); } }
     if (o.struk) { const mp = new THREE.Group(); mp.name = 'mapStruk'; mp.add(box(0.26, 0.015, 0.36, '#1d1d1d', [0, 0, 0])); mp.add(box(0.2, 0.004, 0.3, '#fbfbf5', [0, 0.01, 0])); for (let i = 0; i < 7; i++) mp.add(box(0.14, 0.002, 0.01, '#555', [0, 0.014, -0.11 + i * 0.035])); mp.position.set(-0.6, 0.985, -3.0); scene.add(mp); }
     return {};
   },

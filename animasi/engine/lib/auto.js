@@ -66,6 +66,14 @@ export const LOKASI = {
     slot: { kiri: [-0.15, 1.5, 1.15, false], kanan: [1.45, 1.5, -1.15, false], samping: [2.5, 1.15, -1.0, false], dinding: [1.0, -5.2, 0.15, false] }, lebarCam: { pos: [1.1, 2.4, 6.8], look: [1.1, 1.5, 1.2], fov: 46 } },
   tangga: { set: 'sekolahTangga', setOpts: { signText: 'X IPA 1', buku: true }, grade: 'sore', bounds: [-7.6, 7.6, -5.6, 5.6], lebarCam: { pos: [-1.6, 2.6, 2.6], look: [-4.6, 1.1, -2.6], fov: 46 },
     slot: { bawah: [-4.0, -1.45, 0, true, 0, 'pelukLutut'], tengah: [-5.0, -3.5, 0, false, 1.5], atasDua: [-5.05, -2.5, 0, true, 0.6, 'dudukTangga'], lorong: [-3.0, -0.2, -Math.PI / 2, false] } },
+  restoran: { set: 'restoran', grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
+    slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true], pelayan: [0.95, -1.75, -2.5, false] } },
+  restoranMakan: { set: 'restoran', setOpts: { makanan: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
+    slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true], pelayan: [0.95, -1.75, -2.5, false] } },
+  restoranStruk: { set: 'restoran', setOpts: { kosong: true, struk: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
+    slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true], pelayan: [0.95, -1.75, -2.5, false] } },
+  restoranKosong: { set: 'restoran', setOpts: { kosong: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
+    slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true], pelayan: [0.95, -1.75, -2.5, false] } },
   warung: { set: 'warung', grade: 'hujan', bounds: [-9, 9, -0.6, 9], lebarCam: { pos: [0.6, 2.2, 6.6], look: [-0.2, 1.3, -1.0], fov: 52 },
     slot: { dudukKiri: [-1.15, -0.85, 0, true], dudukKanan: [-0.05, -0.85, -0.12, true], pintu: [2.6, -1.05, -0.35, false], dekatMotor: [2.6, 0.0, 0.5, false], dekatMotorS: [-4.2, 0.6, -Math.PI / 2, false],
       motorAldo: { motor: 'motorAldo', lx: 0.05, ly: 0.5, pose: 'naik' }, motorStefan: { motor: 'motorStefan', lx: 0.05, ly: 0.5, pose: 'naik' } } },
@@ -117,6 +125,7 @@ const castMake = (key, loc) => {
   const [k, opt] = key.split('#'); // mis. "dimas#perban"
   if (loc && !SEKOLAH.includes(loc) && TOKOH[k] && opt !== 'seragam') { const o = { ...santai(k), ...(opt === 'jas' ? { jacket: '#e0b020', sleeve: '#e0b020', longSleeve: true } : {}) }; return CAST[k](o); }
   const o = opt === 'jas' ? { jacket: '#e0b020', sleeve: '#e0b020', longSleeve: true } : opt === 'perban' ? { shortLeg: 1 } : opt === 'rumah' ? { shirt: '#2f4b7c', pants: '#3b3b44', badge: false, name: null, collar: false, sleeve: '#2f4b7c' } : {};
+  if (k === 'pelayan') return CAST.siswa(5, { shirt: '#1c1c1c', pants: '#2b2b2b', badge: false, name: null, collar: false, sleeve: '#1c1c1c', ...o, badge: false, name: null });
   if (k === 'misteri') return CAST.siswi(11, { name: null, badge: false }); // siswi tanpa nama (seseorang di koridor)
   if (CAST[k]) return CAST[k](o);
   const nm = k.toUpperCase(), seed = [...k].reduce((a, ch) => a + ch.charCodeAt(0), 0);
@@ -309,6 +318,10 @@ export function autoShot(d) {
           bg.userData = { piv, mode: d.pose[name] }; c.userData = { ...(c.userData || {}), buku: bg }; }
         if (d.pose?.[name] === 'taruhBerkas') { const bk = new THREE.Group(); for (let i = 0; i < 4; i++) bk.add(box(0.34, 0.05, 0.26, ['#f2f2f2', '#f7e08a', '#a8d0f0', '#f2f2f2'][i], [0, i * 0.05, 0])); c.handOf(1).add(bk); bk.position.set(0, -0.2, 0.05); bk.name = 'berkasTangan'; const bb = S.scene.getObjectByName('berkasBangku'); if (bb) bb.visible = false; }
         if (/^botol|>botol/.test(d.pose?.[name] || '')) { const b = botol(); c.handOf(-1).add(b); b.position.set(0, -0.14, 0.06); }
+        if (/^(menu|bacaMenu)$/.test(d.pose?.[name] || '')) { const mn = new THREE.Group(); mn.add(box(0.34, 0.44, 0.03, '#7a1f1f', [0, 0, 0])); mn.add(box(0.3, 0.4, 0.012, '#fbf3e0', [0, 0, 0.02])); c.handOf(-1).add(mn); mn.position.set(0.1, -0.2, 0.12); mn.rotation.set(-0.5, 0, 0.3); }
+        if (/^(catat)$/.test(d.pose?.[name] || '')) { const nb = box(0.16, 0.22, 0.02, '#f4f4f4', [0, -0.15, 0.06]); c.handOf(1).add(nb); const pn = pulpen(); c.handOf(-1).add(pn); pn.position.set(0, -0.12, 0.06); }
+        if (/^(dompet)$/.test(d.pose?.[name] || '')) { const dp = new THREE.Group(); dp.add(box(0.2, 0.12, 0.04, '#5a3420', [0, 0, 0], { round: 0.01 })); dp.add(box(0.16, 0.06, 0.01, '#5bae6b', [0, 0.06, 0])); c.handOf(-1).add(dp); dp.position.set(0, -0.14, 0.08); }
+        if (/^(bukaStruk)$/.test(d.pose?.[name] || '')) { const mp = new THREE.Group(); mp.add(box(0.26, 0.36, 0.015, '#1d1d1d', [0, 0, 0])); mp.add(box(0.2, 0.3, 0.004, '#fbfbf5', [0, 0, 0.01])); c.handOf(-1).add(mp); mp.position.set(0, -0.22, 0.1); mp.rotation.set(-0.9, 0, 0); const ms = S.scene.getObjectByName('mapStruk'); if (ms) ms.visible = false; }
         if (d.pose?.[name] === 'bawaKantong') { const kb = new THREE.Group(); kb.add(box(0.32, 0.3, 0.2, '#f4f4f4', [0, -0.3, 0.02], { round: 0.05 })); c.handOf(-1).add(kb); }
         if (/^(teh|duaGelas|tehPegang)$/.test(d.pose?.[name] || '')) { for (const sd of d.pose[name] === 'duaGelas' ? [-1, 1] : [-1]) { const gl2 = glass('#b5651d'); c.handOf(sd).add(gl2); gl2.position.set(0, -0.2, 0.05);
             for (let i = 0; i < 3; i++) { const uap = new THREE.Mesh(new THREE.SphereGeometry(0.035 + i * 0.012, 8, 6), new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.28 - i * 0.06, depthWrite: false })); uap.position.set(Math.sin(i) * 0.03, 0.18 + i * 0.09, 0); gl2.add(uap); } } }
@@ -356,6 +369,9 @@ export function autoShot(d) {
         const h = heads[who], sg = h.x < 0 ? -1 : 1, depan = h.z < -1;
         cam = { pos: [h.x + sg * 1.1, depan ? 1.95 : 2.0, h.z - (depan ? 2.1 : 2.45)], look: [h.x, h.y - (kind === 'cu' ? 0.2 : 0.4), h.z], fov: kind === 'cu' ? 40 : 52 }; }
       else if (d.cast?.ujian && kind === 'dua' && heads.aldo && heads.gelly) { const cx = (heads.aldo.x + heads.gelly.x) / 2, cz = heads.aldo.z; cam = { pos: [cx + 0.15, 2.75, cz - 2.5], look: [cx, 1.25, cz], fov: 54 }; }
+      else if (d.loc.startsWith('restoran') && (kind === 'cu' || kind === 'mcu') && heads[who] && Math.abs(heads[who].z + 3) < 1) { // meja makan berempat: kamera dari balik bahu teman di seberang
+        const h = heads[who], cx = -0.6, near = h.z > -3; cam = { pos: [cx - (h.x - cx) * 0.4, 2.0, near ? -4.4 : -1.6], look: [h.x, h.y - 0.1, h.z], fov: kind === 'cu' ? 36 : 46 }; }
+      else if (d.loc.startsWith('restoran') && kind === 'dua') cam = L.lebarCam;
       else if (d.cast?.ujian && kind === 'lebar') cam = { pos: [3.3, 3.0, -4.7], look: [-0.2, 1.15, 0.6], fov: 52 };
       else if ((kind === 'cu' || kind === 'mcu') && heads[who]) cam = solveCam(L, heads, who, kind === 'cu' ? { dist: 3.3, fov: 40, obst: extraHeads } : { dist: 4.3, fov: 46, high: 0.05, obst: extraHeads });
       else if (kind === 'masuk' && P && heads[who]) { const h = heads[who]; cam = solveGroup(L, { a: { x: P.x + N.x * 0.6, y: 1.9, z: P.z + N.z * 0.6, rot: Math.atan2(h.x - P.x, h.z - P.z) }, b: { ...h, rot: Math.atan2(P.x - h.x, P.z - h.z) } }, true); }
@@ -387,6 +403,8 @@ export function autoShot(d) {
       else if (kind === 'stefanMotor2') cam = { pos: [-1.6, 1.85, 0.8], look: [-4.1, 1.75, 0.55], fov: 42 };
       else if (kind === 'parkir') cam = { pos: [6.8, 2.7, 8.0], look: [1.0, 0.9, 2.4], fov: 56 };
       else if (kind === 'jalanTiba') cam = { pos: [2.6, 1.7, 2.4], look: [-7, 1.0, 4.6], fov: 50 };
+      else if (kind === 'styrofoam') cam = { pos: [0.95, 1.65, -2.55], look: [0.15, 1.0, -3.5], fov: 40 };
+      else if (kind === 'mejaMakan') cam = { pos: [1.5, 3.0, -3.0], look: [-0.6, 0.97, -3.0], fov: 44 };
       else if (kind === 'etalase') cam = { pos: [0.6, 1.85, 0.7], look: [-1.0, 1.85, -1.6], fov: 50 };
       else if (kind === 'jalanDepan') cam = { pos: [1.6, 1.55, 0.6], look: [-2.5, 1.1, 6.5], fov: 54 };
       else if (kind === 'langit') cam = { pos: [0.4, 1.4, 2.6], look: [-12, 5.5, 22], fov: 54 };
@@ -552,7 +570,7 @@ export function autoShot(d) {
           if ((t * 2 | 0) % 2 === 0) { x.fillStyle = '#111'; x.fillRect(40 + (isi ? 380 - ((isi - 1) % 3) * 50 : 0), isi ? 92 + (isi - 1) * 22 - 6 : 82, 2, 18); }
           LY.tex.needsUpdate = true; }
         if (d.foto) drawFoto(HUD, d.foto, lt);
-        if (['soal', 'jawab', 'coretan', 'pensil', 'jam'].includes(kind)) drawSisip(HUD, kind, who, lt, d.t1 - d.t0);
+        if (['soal', 'jawab', 'coretan', 'pensil', 'jam', 'struk'].includes(kind)) drawSisip(HUD, kind, who, lt, d.t1 - d.t0);
         if (d.kertas) {
           const a = Math.min(1, lt / 0.4), x = HUD; x.save(); x.globalAlpha = a; x.fillStyle = 'rgba(0,0,0,0.35)'; x.fillRect(0, 0, 720, 1280);
           x.translate(360, 560); x.rotate(-0.04); x.fillStyle = '#f7f1e1'; x.shadowColor = 'rgba(0,0,0,0.4)'; x.shadowBlur = 30; x.fillRect(-270, -230, 540, 460); x.shadowBlur = 0;

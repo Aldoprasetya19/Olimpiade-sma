@@ -227,3 +227,10 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 - Lalu lintas di jalan memakai mobil (`mobilJalan`), bukan motor kosong.
 - Berjalan: tokoh yang sedang duduk tidak pernah "jalan di tempat"; langkah kaki mengikuti kecepatan geser; kata *berjalan* yang subjeknya
   lalu lintas/kendaraan ("lalu lintas ... berjalan pelan") tidak memicu tokoh berjalan.
+
+## Seri "Patungan Rata" (pr1–pr3): restoran
+- Lokasi `restoran` (meja sudut berempat, lampu gantung, jendela ke kota malam, papan "RUMAH MAKAN SENJA", kasir), `restoranMakan`
+  (piring nasi goreng/mie/steak, gelas, kotak styrofoam), `restoranKosong` (piring kosong), `restoranStruk` (+ map struk di tengah meja).
+- Slot: `dudukKiri/Kanan` (baris dekat), `seberangKiri/Kanan` (baris jauh), `pelayan`. Close-up di meja otomatis dari balik bahu teman di seberang.
+- Tokoh `pelayan` (kemeja hitam tanpa papan nama). Pose: `menu`, `catat`, `dompet`, `bukaStruk`, `lambai`, `botolMinum`.
+- Kamera `{mejaMakan}`, `{styrofoam}`, sisipan `{struk}` / `{struk:rata}` (struk lengkap: subtotal 397.000, layanan & pajak 10%, total 480.370).

@@ -347,6 +347,38 @@ export const SETS = {
     if (o.buku) for (let i = 0; i < 4; i++) scene.add(box(0.42 - i * 0.03, 0.07, 0.3, ['#c0392b', '#2980b9', '#27ae60', '#f1c40f'][i], [-3.55, 0.34 + i * 0.07, -1.5], { rot: [0, i * 0.15, 0] }));
     return { sign, pivot, board };
   },
+  restoran(scene, o = {}) { // restoran pinggir jalan kota, malam: meja sudut berempat, lampu gantung hangat, jendela ke jalan
+    scene.userData.clear = 0x111111;
+    room(scene, { w: 12, d: 10, h: 4.0, wall: '#e9d6b8', floorMat: toon('#fff', { map: wood('#8a5a3a') }), ceil: '#3a2a20' });
+    lights(scene, { sky: '#fff0dc', ground: '#5a4a40', hemi: 1.7, sun: '#ffe2c0', sunI: 0.8, sunPos: [3, 6, 5] });
+    scene.add(box(12, 1.0, 0.06, '#6b4430', [0, 0.5, -4.97])); // lambri kayu
+    const jc = document.createElement('canvas'); jc.width = 512; jc.height = 200; const j = jc.getContext('2d'); const jg = j.createLinearGradient(0, 0, 0, 200); jg.addColorStop(0, '#101a33'); jg.addColorStop(1, '#2b2440'); j.fillStyle = jg; j.fillRect(0, 0, 512, 200);
+    for (let i = 0; i < 12; i++) { j.fillStyle = ['#1c2236', '#232a40', '#191e30'][i % 3]; j.fillRect(i * 44, 70 - (i % 4) * 14, 40, 130); for (let k = 0; k < 6; k++) { j.fillStyle = (i + k) % 3 ? '#ffd27a' : '#2a3048'; j.fillRect(i * 44 + 6 + (k % 2) * 16, 84 - (i % 4) * 14 + Math.floor(k / 2) * 22, 9, 12); } }
+    j.fillStyle = '#ffeaa0'; for (let i = 0; i < 9; i++) { j.beginPath(); j.arc(20 + i * 58, 182, 6, 0, Math.PI * 2); j.fill(); }
+    const jd = new THREE.Mesh(new THREE.PlaneGeometry(4.6, 1.8), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(jc) })); jd.position.set(-1.6, 2.1, -4.95); scene.add(jd);
+    for (const x of [-3.9, -1.6, 0.7]) scene.add(box(0.08, 1.9, 0.08, '#2a1d14', [x, 2.1, -4.93])); scene.add(box(4.7, 0.1, 0.1, '#2a1d14', [-1.6, 3.02, -4.93])); scene.add(box(4.7, 0.1, 0.1, '#2a1d14', [-1.6, 1.18, -4.93]));
+    const meja = (x, z, lebar = 1.7) => { const dk = desk(lebar, 1.0, 0.92, '#7a4a2a'); dk.position.set(x, 0, z); scene.add(dk); };
+    meja(-0.6, -3.0, 2.0); for (const [x, z, r] of [[-1.25, -2.25, Math.PI], [0.05, -2.25, Math.PI], [-1.25, -3.75, 0], [0.05, -3.75, 0]]) { const ch = chair('#5a3424'); ch.position.set(x, 0, z); ch.rotation.y = r; scene.add(ch); }
+    for (const [x, z] of [[3.6, -3.0], [3.6, 0.4], [-3.6, 0.6]]) { meja(x, z, 1.4); for (const dz of [-0.75, 0.75]) { const ch = chair('#5a3424'); ch.position.set(x, 0, z + dz); ch.rotation.y = dz > 0 ? Math.PI : 0; scene.add(ch); } }
+    for (const [x, z] of [[-0.6, -3.0], [3.6, -3.0], [3.6, 0.4], [-3.6, 0.6]]) { scene.add(box(0.02, 0.9, 0.02, '#222', [x, 3.55, z])); const kap = mesh(new THREE.ConeGeometry(0.32, 0.3, 18, 1, true), toon('#c08a3a', { side: THREE.DoubleSide })); kap.position.set(x, 3.0, z); scene.add(kap);
+      const lm = new THREE.PointLight('#ffd9a8', x === -0.6 ? 2.2 : 2, 5, 1.5); lm.position.set(x, 2.8, z); scene.add(lm); const bl = mesh(new THREE.SphereGeometry(0.08, 10, 8), new THREE.MeshBasicMaterial({ color: '#ffe3a0' })); bl.position.set(x, 2.88, z); scene.add(bl); }
+    scene.add(box(2.6, 1.1, 0.7, '#6b4430', [4.3, 0.55, 3.6], { round: 0.02 })); const ks = box(0.5, 0.3, 0.4, '#d9d9d9', [4.0, 1.25, 3.6], { round: 0.04 }); scene.add(ks); // kasir
+    const papan = textPlane(2.4, 0.55, (c, w, h) => { c.fillStyle = '#3a2416'; c.fillRect(0, 0, w, h); c.fillStyle = '#ffd27a'; c.font = `900 ${h * 0.5}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('RUMAH MAKAN SENJA', w / 2, h / 2 + 2); }); papan.position.set(3.0, 3.2, -4.95); scene.add(papan);
+    const T = [-0.6, 1.0, -3.0]; // pusat meja sudut (tinggi permukaan ±0,97)
+    const pos = { aldo: [-1.25, -2.6], gelly: [0.05, -2.6], stefan: [-1.25, -3.4], rialdi: [0.05, -3.4] };
+    const piring = (x, z, isi, kosong) => { const g = new THREE.Group(); g.add(mesh(new THREE.CylinderGeometry(0.2, 0.17, 0.03, 20), toon('#f4f4f4'))); g.position.set(x, 0.985, z);
+      if (!kosong) { if (isi === 'nasi') { const n = mesh(new THREE.SphereGeometry(0.12, 14, 10), toon('#c8813a')); n.scale.y = 0.55; n.position.y = 0.05; g.add(n); const tl = mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.02, 14), toon('#fff4d0')); tl.position.set(0.07, 0.1, 0.03); g.add(tl); }
+        if (isi === 'mie') { for (let i = 0; i < 6; i++) g.add(box(0.2, 0.02, 0.02, '#e3b04b', [0, 0.04 + i * 0.012, -0.05 + i * 0.02], { rot: [0, i * 0.5, 0] })); }
+        if (isi === 'steak') { g.children[0].material = toon('#2b2b2b'); g.add(box(0.2, 0.05, 0.13, '#6b3a1e', [0, 0.04, 0], { round: 0.03 })); g.add(box(0.06, 0.03, 0.06, '#e3b04b', [0.1, 0.04, 0.05])); } }
+      else { g.add(box(0.1, 0.004, 0.04, '#c8813a', [0.03, 0.017, 0.02])); }
+      scene.add(g); };
+    const gelas = (x, z, warna, isi = 0.8) => { const g = mesh(new THREE.CylinderGeometry(0.045, 0.04, 0.16, 12), new THREE.MeshToonMaterial({ color: '#e8f4ff', transparent: true, opacity: 0.55 })); g.position.set(x, 1.05, z); scene.add(g); const c = mesh(new THREE.CylinderGeometry(0.04, 0.036, 0.15 * isi, 12), toon(warna)); c.position.set(x, 0.975 + 0.075 * isi, z); scene.add(c); };
+    if (o.makanan || o.kosong) { const k = !!o.kosong; piring(pos.aldo[0], pos.aldo[1], 'nasi', k); piring(pos.stefan[0], pos.stefan[1], 'nasi', k); piring(pos.gelly[0], pos.gelly[1], 'mie', k); piring(pos.rialdi[0], pos.rialdi[1], 'steak', k);
+      gelas(pos.aldo[0] + 0.25, pos.aldo[1] + 0.05, '#8a4b20', k ? 0.25 : 0.85); gelas(pos.gelly[0] + 0.25, pos.gelly[1] + 0.05, '#f39c12', k ? 0.3 : 0.85); gelas(pos.stefan[0] - 0.25, pos.stefan[1] - 0.05, '#dff1ff', k ? 0.4 : 0.9);
+      const sty = box(0.3, 0.12, 0.22, '#fbfbfb', [pos.rialdi[0] + 0.32, 1.04, pos.rialdi[1] - 0.12], { round: 0.02 }); sty.name = 'styrofoam'; scene.add(sty); }
+    if (o.struk) { const mp = new THREE.Group(); mp.name = 'mapStruk'; mp.add(box(0.26, 0.015, 0.36, '#1d1d1d', [0, 0, 0])); mp.add(box(0.2, 0.004, 0.3, '#fbfbf5', [0, 0.01, 0])); for (let i = 0; i < 7; i++) mp.add(box(0.14, 0.002, 0.01, '#555', [0, 0.014, -0.11 + i * 0.035])); mp.position.set(-0.6, 0.985, -3.0); scene.add(mp); }
+    return {};
+  },
   warung(scene, o = {}) { // warung kelontong beratap seng di pinggir jalan: hujan deras / reda senja
     scene.userData.clear = 0x222222; const reda = !!o.reda;
     sky(scene, reda ? '#6a4a7a' : '#6b7884', reda ? '#f6a35c' : '#aab4bb');

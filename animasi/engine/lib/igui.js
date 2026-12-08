@@ -108,7 +108,7 @@ function comments(c, list, y0, lt, dur, opt = {}) {
 }
 
 export function drawIG(c, ph, lt, dur) {
-  if (['unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
+  if (['unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
   const jepret = (ph.pesan || []).includes('#jepret'), kirim = (ph.pesan || []).includes('#kirim'); const P = (ph.pesan || []).filter(m => !/^#(jepret|kirim)$/.test(m));
   if (ph.jenis === 'story') { // story Nikita (+ tulisan tambahan Kharan, diketik)
     c.fillStyle = '#000'; c.fillRect(0, 0, 540, 1080); videoNikita(c, 0, 90, 540, 900, lt);
@@ -193,6 +193,34 @@ export function drawIG2(c, ph, lt, dur) {
     c.fillStyle = '#fff'; c.font = '800 40px Nunito'; c.textAlign = 'center'; c.fillText('♪', 145, 450); c.textAlign = 'left'; c.fillStyle = '#111'; c.font = '800 22px Nunito'; c.fillText(P[0] || 'Pelan (akustik)', 196, 425);
     c.fillStyle = '#666'; c.font = '600 18px Nunito'; c.fillText(P[1] || 'potongan lagu', 196, 452); for (let i = 0; i < 14; i++) { c.fillStyle = '#e8913a'; const hh = 6 + Math.abs(Math.sin(lt * 5 + i)) * 14; c.fillRect(196 + i * 16, 476 - hh, 8, hh); }
     if (P[2]) { stickerText(c, P[2], 270, 640, 30, 470); } return;
+  }
+  if (ph.jenis === 'transaksi') { // aplikasi transaksi konter: nomor tujuan diketik, produk, tombol kirim → sukses; mode 'salah' = digit akhir 8 tertekan jadi 9
+    const [nomor, produk, mode] = [P[0] || '0812 3456 7898', P[1] || 'Paket Data 10 GB', P[2] || 'ketik'];
+    c.fillStyle = '#f4f6fa'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam); c.fillStyle = '#c0392b'; c.fillRect(0, 70, 540, 100); c.fillStyle = '#fff'; c.font = '900 32px Nunito'; c.textAlign = 'left'; c.fillText('ALDO CELL • Transaksi', 26, 132);
+    c.fillStyle = '#555'; c.font = '700 22px Nunito'; c.fillText('Nomor tujuan', 30, 222); c.fillStyle = '#fff'; c.beginPath(); c.roundRect(26, 236, 488, 80, 14); c.fill(); c.strokeStyle = '#c0392b'; c.lineWidth = 3; c.stroke();
+    const target = mode === 'salah' ? nomor.slice(0, -1) + '9' : nomor; const pace = mode === 'pelan' ? 0.75 : 0.5; const n = Math.round(target.length * clamp(lt / Math.max(0.6, dur * pace)));
+    const shown = target.slice(0, n); c.font = '800 38px "Courier New", monospace'; c.fillStyle = '#111'; c.fillText(shown, 48, 290);
+    if (mode === 'salah' && n >= target.length) { const w = c.measureText(shown.slice(0, -1)).width; c.fillStyle = 'rgba(231,76,60,0.25)'; c.fillRect(44 + w, 252, 26, 50); }
+    if (n < target.length && Math.floor(lt * 3) % 2) { c.fillStyle = '#111'; c.fillRect(50 + c.measureText(shown).width, 255, 3, 44); }
+    c.fillStyle = '#555'; c.font = '700 22px Nunito'; c.fillText('Produk', 30, 360); c.fillStyle = '#fff'; c.beginPath(); c.roundRect(26, 374, 488, 80, 14); c.fill(); c.fillStyle = '#111'; c.font = '700 28px Nunito'; c.fillText(produk, 48, 424);
+    const tekan = clamp((lt - dur * (pace + 0.15)) / 0.25), ok = clamp((lt - dur * (pace + 0.3)) / 0.3);
+    c.fillStyle = tekan > 0 ? '#962d22' : '#c0392b'; c.beginPath(); c.roundRect(26, 860, 488, 90, 18); c.fill(); c.fillStyle = '#fff'; c.font = '900 34px Nunito'; c.textAlign = 'center'; c.fillText(mode === 'ketik' ? 'Kirim' : 'Konfirmasi', 270, 918);
+    if (ok > 0 && mode !== 'ketik') { c.globalAlpha = ok; c.fillStyle = 'rgba(255,255,255,0.96)'; c.beginPath(); c.roundRect(60, 520, 420, 250, 26); c.fill(); c.fillStyle = '#27ae60'; c.beginPath(); c.arc(270, 600, 44, 0, Math.PI * 2); c.fill(); c.fillStyle = '#fff'; c.font = '900 46px Nunito'; c.fillText('✓', 270, 616);
+      c.fillStyle = '#111'; c.font = '800 30px Nunito'; c.fillText('Transaksi Sukses', 270, 690); c.fillStyle = '#555'; c.font = '600 22px "Courier New", monospace'; c.fillText(target, 270, 732); c.globalAlpha = 1; }
+    c.textAlign = 'left'; return;
+  }
+  if (ph.jenis === 'riwayat') { // riwayat transaksi: nomor terkirim vs kontak, digit terakhir berbeda disorot
+    const kirim = P[0] || '0812 3456 7899', kontak = P[1] || '0812 3456 7898'; c.fillStyle = '#f4f6fa'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam);
+    c.fillStyle = '#c0392b'; c.fillRect(0, 70, 540, 100); c.fillStyle = '#fff'; c.font = '900 32px Nunito'; c.textAlign = 'left'; c.fillText('Riwayat Transaksi', 26, 132);
+    const rows = [['16.42', 'Pulsa 50.000', '0857 2211 4406'], ['16.40', 'Token Listrik 50.000', '1420 8833 5512'], ['16.40', 'Paket Data 10 GB', kirim]];
+    rows.forEach(([j, p, nmr], i) => { const y = 200 + i * 130, hl = i === 2; c.fillStyle = hl ? '#fff4e0' : '#fff'; c.beginPath(); c.roundRect(20, y, 500, 112, 14); c.fill(); if (hl) { c.strokeStyle = '#e67e22'; c.lineWidth = 3; c.stroke(); }
+      c.fillStyle = '#111'; c.font = '800 24px Nunito'; c.fillText(p, 40, y + 40); c.fillStyle = '#666'; c.font = '600 22px "Courier New", monospace'; c.fillText(nmr, 40, y + 80); c.fillStyle = '#27ae60'; c.font = '800 20px Nunito'; c.textAlign = 'right'; c.fillText('SUKSES • ' + j, 500, y + 40); c.textAlign = 'left'; });
+    const k = clamp((lt - dur * 0.35) / 0.4); c.globalAlpha = k;
+    c.fillStyle = '#fff'; c.beginPath(); c.roundRect(20, 640, 500, 260, 18); c.fill(); c.fillStyle = '#111'; c.font = '800 24px Nunito'; c.fillText('Cocokkan nomor', 40, 684);
+    c.font = '700 21px Nunito'; c.fillStyle = '#666'; c.fillText('Terkirim ke', 40, 730); c.fillText('Kontak: Stefan', 40, 820);
+    c.font = '800 36px "Courier New", monospace'; [[kirim, 772], [kontak, 862]].forEach(([nm, y], j) => { c.fillStyle = '#111'; c.fillText(nm.slice(0, -1), 40, y); const w = c.measureText(nm.slice(0, -1)).width; c.fillStyle = j ? '#27ae60' : '#e74c3c'; c.fillText(nm.slice(-1), 40 + w, y);
+      if (lt > dur * 0.6) { c.strokeStyle = j ? '#27ae60' : '#e74c3c'; c.lineWidth = 4; c.beginPath(); c.arc(40 + w + 11, y - 12, 26, 0, Math.PI * 2); c.stroke(); } });
+    c.globalAlpha = 1; return;
   }
   if (ph.jenis === 'kalkulator') { // aplikasi kalkulator: baris hitungan diketik bergantian
     c.fillStyle = '#111'; c.fillRect(0, 0, 540, 1080); statusBar(c, true, ph.jam);

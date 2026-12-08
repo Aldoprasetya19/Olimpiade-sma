@@ -258,7 +258,7 @@ def main():
         if cam == 'kertas': d['kertas'] = (L['hp'] or '').strip(); d['cam'] = 'lebar'
         if cam.startswith('hp'):
             parts = [x.strip() for x in (L['hp'] or '').split('|')]
-            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
+            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
                           'grup': 'grup' in cam, 'gelap': 'gelap' in cam}
         hold0 = dict(sc.setdefault('hold', {}))
         for nm, ps in list(pose.items()):
@@ -267,6 +267,9 @@ def main():
             acts, last_subj = detect_actions(L, castnames, sc['hold'], last_subj if last_scene is sc else None, sc['loc'], sc.get('berdiri'))
         else: acts = []
         if 'statis' in {x.strip() for x in (L['ex'] or '').split(',')}: acts = []  # (statis) = kata kerja di baris ini tidak memicu aksi
+        for nm_, ps_ in list(pose.items()):  # (nama:masuk) / (nama:keluar) = berjalan masuk/keluar lewat pintu/gerbang lokasi di baris ini
+            if ps_ == 'masuk': acts.append({'who': nm_, 'a': 'jalan', 't': round(L['start'] + 0.2, 2), 'dur': 2.4, 'dari': 'pintu'}); del pose[nm_]
+            elif ps_ == 'keluar': acts.append({'who': nm_, 'a': 'pergi', 't': round(L['start'] + max(0.3, (L['end'] - L['start']) * 0.35), 2), 'dur': 3.0, 'lewat': 'pintu'}); del pose[nm_]
         if 'semuaKeluar' in {x.strip() for x in (L['ex'] or '').split(',')}:  # (semuaKeluar) = semua tokoh berjalan keluar lewat pintu, bergantian
             tk = next((w[1][0] for w in L['words'] if w[0][1] in ('keluar', 'pergi', 'pulang')), L['start'])
             acts = [{'who': n_, 'a': 'pergi', 't': round(tk + i_ * 0.45, 2), 'dur': 3.2, 'lewat': 'pintu'} for i_, n_ in enumerate([v.split('#')[0] for k_, v in sc['cast'].items() if not k_.startswith('pelayan')])]

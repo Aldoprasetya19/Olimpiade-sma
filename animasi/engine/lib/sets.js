@@ -347,6 +347,47 @@ export const SETS = {
     if (o.buku) for (let i = 0; i < 4; i++) scene.add(box(0.42 - i * 0.03, 0.07, 0.3, ['#c0392b', '#2980b9', '#27ae60', '#f1c40f'][i], [-3.55, 0.34 + i * 0.07, -1.5], { rot: [0, i * 0.15, 0] }));
     return { sign, pivot, board };
   },
+  konter(scene, o = {}) { // teras konter pulsa keluarga Aldo di desa, sore: etalase kaca, rak voucher, spanduk, pagar depan
+    scene.userData.clear = 0x222222;
+    sky(scene, '#f0a868', '#f9dcae');
+    lights(scene, { sky: '#ffe2bc', ground: '#7a6450', hemi: 1.6, sun: '#ffbe80', sunI: 1.3, sunPos: [-8, 5, 7] });
+    const g0 = mesh(new THREE.PlaneGeometry(40, 40), noOutline(toon('#b7a68a')), { cast: false }); g0.rotation.x = -Math.PI / 2; scene.add(g0);
+    scene.add(box(9, 0.14, 4.6, '#d8cdb8', [0, 0.07, -1.0], { cast: false })); // lantai teras keramik
+    scene.add(box(9, 3.6, 0.3, '#efe3c6', [0, 1.8, -3.35], { cast: true })); scene.add(box(9.4, 0.2, 5.2, '#9a5a3a', [0, 3.7, -0.9], { rot: [0.08, 0, 0] }));
+    for (const x of [-4.2, 4.2]) scene.add(box(0.18, 3.6, 0.18, '#7a5236', [x, 1.8, 1.2]));
+    const dr = door('#7b5236'); dr.name = 'pintuRumah'; dr.position.set(3.2, 0, -3.18); scene.add(dr);
+    const jn = windowPane(1.6, 1.2, '#cfe8f5'); jn.position.set(-3.2, 2.0, -3.18); scene.add(jn);
+    // rak voucher & kartu perdana di dinding belakang
+    scene.add(box(3.6, 1.6, 0.12, '#f4f4f4', [-0.2, 2.1, -3.15]));
+    for (let r = 0; r < 4; r++) for (let i = 0; i < 9; i++) scene.add(box(0.26, 0.3, 0.02, ['#e74c3c', '#f1c40f', '#2d7dd2', '#27ae60', '#e67e22', '#8e44ad'][(i + r) % 6], [-1.75 + i * 0.39, 1.5 + r * 0.38, -3.07]));
+    const sp = textPlane(4.2, 0.7, (c, w, h) => { c.fillStyle = '#c0392b'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = `900 ${h * 0.42}px Oswald`; c.fillText('ALDO CELL', w / 2, h * 0.35); c.font = `700 ${h * 0.22}px Nunito`; c.fillText('PULSA • PAKET DATA • TOKEN LISTRIK', w / 2, h * 0.75); });
+    sp.position.set(-0.2, 3.25, -3.17); scene.add(sp);
+    // etalase kaca + rangka
+    scene.add(box(3.2, 0.12, 0.7, '#5a3a24', [-0.2, 0.06, -1.25])); scene.add(box(3.2, 0.06, 0.72, '#8a6a4a', [-0.2, 1.05, -1.25]));
+    const kaca = mesh(new THREE.BoxGeometry(3.1, 0.9, 0.62), new THREE.MeshToonMaterial({ color: '#cfe8f5', transparent: true, opacity: 0.35 })); kaca.position.set(-0.2, 0.58, -1.25); scene.add(kaca);
+    for (let i = 0; i < 10; i++) scene.add(box(0.22, 0.14, 0.02, ['#e74c3c', '#f1c40f', '#2d7dd2', '#27ae60'][i % 4], [-1.5 + i * 0.28, 0.45 + (i % 2) * 0.25, -1.22], { rot: [-0.3, 0, 0] }));
+    for (const x of [-1.78, 1.38]) scene.add(box(0.06, 1.0, 0.7, '#8a6a4a', [x, 0.55, -1.25]));
+    const bk = new THREE.Group(); bk.name = 'bukuKas'; bk.add(box(0.36, 0.03, 0.26, '#2c3e50', [0, 0, 0])); bk.add(box(0.34, 0.012, 0.24, '#fbf7ea', [0, 0.02, 0])); bk.position.set(0.55, 1.09, -1.3); scene.add(bk);
+    const hpE = phone(); hpE.name = 'hpEtalase'; hpE.position.set(-0.75, 1.1, -1.05); hpE.rotation.set(-Math.PI / 2, 0, 0.3); hpE.visible = !!o.hpEtalase; scene.add(hpE);
+    const isi = new THREE.PointLight('#ffe8c8', 2.4, 6, 1.3); isi.position.set(0.2, 2.9, 0.4); scene.add(isi); // lampu teras: wajah tetap terbaca
+    if (o.hpEtalase) { hpE.draw((x) => { x.fillStyle = '#141a2a'; x.fillRect(0, 0, 540, 1080); x.fillStyle = '#fff'; x.font = '300 110px Nunito'; x.textAlign = 'center'; x.fillText('16.45', 270, 260);
+      x.fillStyle = 'rgba(255,255,255,0.92)'; x.beginPath(); x.roundRect(30, 420, 480, 170, 26); x.fill(); x.fillStyle = '#c0392b'; x.beginPath(); x.arc(90, 480, 30, 0, Math.PI * 2); x.fill();
+      x.fillStyle = '#111'; x.textAlign = 'left'; x.font = '800 30px Nunito'; x.fillText('Operator', 140, 470); x.font = '600 26px Nunito'; x.fillText('Paket Data 10 GB berhasil', 60, 540); x.fillText('diaktifkan. Selamat menikmati!', 60, 575); }); }
+    const kursi = chair('#7a5236'); kursi.position.set(-0.2, 0, -2.25); scene.add(kursi); // kursi Aldo di balik etalase
+    const st = new THREE.Group(); st.add(mesh(new THREE.CylinderGeometry(0.22, 0.2, 0.06, 16), toon('#d63031'))); st.children[0].position.y = 0.45; for (const a of [0, 1.57, 3.14, 4.71]) st.add(box(0.04, 0.45, 0.04, '#d63031', [Math.cos(a) * 0.15, 0.22, Math.sin(a) * 0.15])); st.position.set(0.25, 0, 0.05); scene.add(st); // bangku plastik
+    // pagar depan + gerbang (pintu)
+    for (let i = 0; i < 18; i++) { const x = -6 + i * 0.7; if (x > 1.0 && x < 2.4) continue; scene.add(box(0.06, 1.1, 0.06, '#4a4a4a', [x, 0.55, 4.5])); }
+    scene.add(box(5.6, 0.06, 0.06, '#4a4a4a', [-3.2, 1.05, 4.5])); scene.add(box(3.6, 0.06, 0.06, '#4a4a4a', [4.4, 1.05, 4.5]));
+    const gt = door('#4a4a4a'); gt.position.set(1.7, 0, 4.5); gt.rotation.y = Math.PI; gt.scale.set(1, 0.4, 1); gt.children[0].visible = false; scene.add(gt);
+    // jalan desa + pohon + tiang listrik
+    const road = mesh(new THREE.PlaneGeometry(60, 4), noOutline(toon('#7a7a7a')), { cast: false }); road.rotation.x = -Math.PI / 2; road.position.set(0, 0.01, 7.2); scene.add(road);
+    for (let i = 0; i < 7; i++) { const t = tree(3.2 + (i % 3) * 0.5); t.position.set(-14 + i * 5, 0, 10.5 + (i % 2) * 1.5); scene.add(t); }
+    scene.add(box(0.14, 6, 0.14, '#6a5a4a', [-5.5, 3, 5.6])); scene.add(box(1.6, 0.08, 0.08, '#6a5a4a', [-5.5, 5.6, 5.6]));
+    const sun = new THREE.Mesh(new THREE.SphereGeometry(1.4, 20, 12), new THREE.MeshBasicMaterial({ color: '#ffd28a' })); sun.position.set(-24, 4, 22); scene.add(sun);
+    const lalu = [mobilJalan('#2d7dd2'), mobilJalan('#e8e8e8')]; lalu.forEach((m, i) => { m.position.set(-25, 0, 6.6 + i * 1.2); m.rotation.y = i ? Math.PI : 0; scene.add(m); });
+    scene.userData.anim = (t) => { if (o.hpEtalase) hpE.position.x = -0.75 + Math.sin(t * 60) * 0.006 * (Math.sin(t * 2) > 0 ? 1 : 0); lalu.forEach((m, i) => { const dir = i ? -1 : 1, per = 18 + i * 7, u = ((t + i * 9) % per) / per; m.position.x = dir * (-25 + u * 50); }); };
+    return {};
+  },
   restoran(scene, o = {}) { // restoran pinggir jalan kota, malam: meja sudut berempat, lampu gantung hangat, jendela ke jalan
     scene.userData.clear = 0x111111;
     room(scene, { w: 12, d: 10, h: 4.0, wall: '#e9d6b8', floorMat: toon('#fff', { map: wood('#8a5a3a') }), ceil: '#3a2a20' });

@@ -1,0 +1,17 @@
+# judul: SATU | DIGIT
+# akhir: BERSAMBUNG... | Bagian 3: Angka Delapan
+[konter] dudukKiri=aldo bangku=stefan depanEtalase=gelly
+NARATOR {lebar} (gelly=senang, statis, gelly:keluar): Dua menit berselang, transaksi pulsa milik Gelly sudah berhasil masuk dan Gelly langsung berpamitan pulang.
+[konter] dudukKiri=aldo bangku=stefan
+NARATOR {mcu:stefan} (stefan:hp, stefan=netral, statis): Sementara itu, Stefan masih duduk di bangku plastik depan etalase sambil memandangi layar ponselnya yang sepi dari pesan masuk.
+STEFAN (bingung, stefan:hp): "Kok punyaku belum masuk juga ya, Do? Biasanya hitungan detik langsung ada notifikasi dari operator."
+ALDO (santai, aldo:hp): "Coba kamu matiin dulu mode pesawatnya, Fan, kadang sinyalnya telat masuk."
+NARATOR {cu:stefan} (stefan:hp, stefan=fokus): Stefan mencoba mengikuti saran Aldo,
+NARATOR {hp-status} [Sinyal | 1]: namun ikon sinyal di pojok layar tetap tidak menampilkan pesan masuk apa pun.
+STEFAN (ragu, stefan:hp): "Masih kosong, Do. Token listriknya udah masuk SMS-nya, tapi paket datanya belum."
+ALDO (curiga, aldo:hp): "Lho, masa sih? Padahal di aplikasiku statusnya udah sukses sejak dua menit lalu. Bentar, aku cek riwayat transaksinya."
+NARATOR {cu:aldo} (aldo:hp, aldo=fokus): Aldo membuka menu riwayat transaksi di ponselnya,
+NARATOR {hp-riwayat} [Riwayat@16.42 | 0812 3456 7899 | 0812 3456 7898]: lalu mencocokkan deretan dua belas digit nomor tujuan dengan nomor yang tersimpan di kontaknya.
+ALDO (kaget, aldo:hp): "Astaga, Fan... angka terakhirnya ketukar. Punyamu ujungnya delapan, tadi aku malah ketik sembilan."
+STEFAN (kaget, stefan:hp): "Waduh... terus masuk ke nomor siapa dong itu?"
+NARATOR {akhir}: Bersambung.

@@ -1,0 +1,505 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 81.55,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "STEFAN": {
+   "warna": "#8FE3D8"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 81.55,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.24,
+     "teks": "Aldo menghela napas"
+    },
+    {
+     "start": 1.24,
+     "end": 2.8,
+     "teks": "pelan sambil menatap"
+    },
+    {
+     "start": 2.8,
+     "end": 4.35,
+     "teks": "layar ponselnya."
+    },
+    {
+     "start": 4.44,
+     "end": 5.34,
+     "teks": "Ia tahu persis"
+    },
+    {
+     "start": 5.34,
+     "end": 6.18,
+     "teks": "bahwa transaksi"
+    },
+    {
+     "start": 6.18,
+     "end": 7.1,
+     "teks": "paket data yang"
+    },
+    {
+     "start": 7.1,
+     "end": 7.98,
+     "teks": "sudah berstatus"
+    },
+    {
+     "start": 7.98,
+     "end": 9.3,
+     "teks": "sukses tidak bisa"
+    },
+    {
+     "start": 9.3,
+     "end": 10.1,
+     "teks": "dibatalkan oleh"
+    },
+    {
+     "start": 10.1,
+     "end": 10.77,
+     "teks": "sistem."
+    },
+    {
+     "start": 11.0,
+     "end": 11.93,
+     "teks": "\"Nggak apa-apa,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 11.93,
+     "end": 12.32,
+     "teks": "Fan,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 12.32,
+     "end": 13.78,
+     "teks": "ini murni salahku",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 13.78,
+     "end": 14.68,
+     "teks": "tadi kurang teliti",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 14.68,
+     "end": 15.36,
+     "teks": "pas ngecek ulang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 15.36,
+     "end": 16.3,
+     "teks": "nomornya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.3,
+     "end": 16.84,
+     "teks": "Biar aku kirim",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.84,
+     "end": 17.62,
+     "teks": "ulang ke nomormu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 17.62,
+     "end": 18.02,
+     "teks": "yang bener",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.02,
+     "end": 18.49,
+     "teks": "sekarang.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.7,
+     "end": 19.3,
+     "teks": "\"Eh,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 19.3,
+     "end": 20.16,
+     "teks": "jangan gitu,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 20.16,
+     "end": 20.74,
+     "teks": "Do.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 20.74,
+     "end": 21.48,
+     "teks": "Masa kamu rugi",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 21.48,
+     "end": 22.56,
+     "teks": "dua kali?",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 22.56,
+     "end": 23.02,
+     "teks": "Aku bayar",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 23.02,
+     "end": 23.84,
+     "teks": "setengahnya aja deh",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 23.84,
+     "end": 24.6,
+     "teks": "buat ganti yang",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 24.6,
+     "end": 25.51,
+     "teks": "salah kirim tadi.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 26.18,
+     "end": 27.29,
+     "teks": "\"Nggak usah,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 27.29,
+     "end": 27.5,
+     "teks": "Fan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 27.5,
+     "end": 29.6,
+     "teks": "Namanya juga jualan,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 29.6,
+     "end": 30.42,
+     "teks": "kelalaianku ya",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.42,
+     "end": 31.9,
+     "teks": "tanggung jawabku.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 31.9,
+     "end": 32.86,
+     "teks": "Lagian tadi kamu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 32.86,
+     "end": 33.48,
+     "teks": "kan udah bilang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 33.48,
+     "end": 34.74,
+     "teks": "nomor yang biasa,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 34.74,
+     "end": 35.83,
+     "teks": "aku aja yang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 35.83,
+     "end": 36.23,
+     "teks": "keburu-buru.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 36.32,
+     "end": 37.18,
+     "teks": "Aldo kembali"
+    },
+    {
+     "start": 37.18,
+     "end": 37.96,
+     "teks": "mengetikkan nomor"
+    },
+    {
+     "start": 37.96,
+     "end": 38.72,
+     "teks": "Stefan dengan"
+    },
+    {
+     "start": 38.72,
+     "end": 39.81,
+     "teks": "perlahan,"
+    },
+    {
+     "start": 39.96,
+     "end": 41.16,
+     "teks": "memastikan setiap"
+    },
+    {
+     "start": 41.16,
+     "end": 42.42,
+     "teks": "digit angkanya tepat"
+    },
+    {
+     "start": 42.42,
+     "end": 43.24,
+     "teks": "sebelum menekan"
+    },
+    {
+     "start": 43.24,
+     "end": 44.69,
+     "teks": "tombol kirim."
+    },
+    {
+     "start": 44.8,
+     "end": 45.42,
+     "teks": "Beberapa detik"
+    },
+    {
+     "start": 45.42,
+     "end": 46.46,
+     "teks": "kemudian,"
+    },
+    {
+     "start": 46.46,
+     "end": 47.16,
+     "teks": "ponsel Stefan"
+    },
+    {
+     "start": 47.16,
+     "end": 48.32,
+     "teks": "bergetar pelan di"
+    },
+    {
+     "start": 48.32,
+     "end": 49.55,
+     "teks": "atas etalase kaca."
+    },
+    {
+     "start": 49.82,
+     "end": 50.46,
+     "teks": "\"Nah,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 50.46,
+     "end": 51.06,
+     "teks": "udah masuk",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 51.06,
+     "end": 52.42,
+     "teks": "notifikasinya!",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 52.42,
+     "end": 53.26,
+     "teks": "Makasih banyak ya,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 53.26,
+     "end": 53.76,
+     "teks": "Do.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 53.76,
+     "end": 54.6,
+     "teks": "Besok kalau aku",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 54.6,
+     "end": 55.28,
+     "teks": "mampir lagi,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 55.28,
+     "end": 56.28,
+     "teks": "aku beliin gorengan",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 56.28,
+     "end": 57.18,
+     "teks": "di pertigaan buat",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 57.18,
+     "end": 57.76,
+     "teks": "nemenin jaga",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 57.76,
+     "end": 58.73,
+     "teks": "konter.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 59.44,
+     "end": 60.4,
+     "teks": "\"Siap,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 60.4,
+     "end": 60.72,
+     "teks": "ditunggu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 60.72,
+     "end": 61.71,
+     "teks": "gorengannya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 61.71,
+     "end": 62.5,
+     "teks": "Hati-hati di jalan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 62.5,
+     "end": 63.26,
+     "teks": "pulang,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 63.26,
+     "end": 63.66,
+     "teks": "Fan.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 63.68,
+     "end": 64.52,
+     "teks": "Stefan melambaikan"
+    },
+    {
+     "start": 64.52,
+     "end": 65.88,
+     "teks": "tangan singkat lalu"
+    },
+    {
+     "start": 65.88,
+     "end": 66.78,
+     "teks": "melangkah keluar"
+    },
+    {
+     "start": 66.78,
+     "end": 68.35,
+     "teks": "halaman konter."
+    },
+    {
+     "start": 68.5,
+     "end": 69.46,
+     "teks": "Sore itu Aldo"
+    },
+    {
+     "start": 69.46,
+     "end": 70.44,
+     "teks": "kembali mencatat"
+    },
+    {
+     "start": 70.44,
+     "end": 71.26,
+     "teks": "pengeluaran salah"
+    },
+    {
+     "start": 71.26,
+     "end": 72.06,
+     "teks": "kirim di buku"
+    },
+    {
+     "start": 72.06,
+     "end": 73.53,
+     "teks": "kasnya dengan rapi,"
+    },
+    {
+     "start": 73.54,
+     "end": 74.44,
+     "teks": "sambil mengingat"
+    },
+    {
+     "start": 74.44,
+     "end": 75.56,
+     "teks": "bahwa ketenangan"
+    },
+    {
+     "start": 75.56,
+     "end": 77.0,
+     "teks": "jauh lebih berharga"
+    },
+    {
+     "start": 77.0,
+     "end": 77.89,
+     "teks": "daripada"
+    },
+    {
+     "start": 77.89,
+     "end": 78.29,
+     "teks": "terburu-buru."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "ANGKA",
+  "baris2": "DELAPAN",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 78.25,
+  "end": 81.55,
+  "judul": "TAMAT",
+  "sub": "Catatan Sore"
+ }
+}

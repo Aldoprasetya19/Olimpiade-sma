@@ -72,6 +72,10 @@ export const LOKASI = {
     slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true], pelayan: [0.95, -1.75, -2.5, false] } },
   restoranStruk: { set: 'restoran', setOpts: { kosong: true, struk: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
     slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true], pelayan: [0.95, -1.75, -2.5, false] } },
+  konter: { set: 'konter', grade: 'sore', bounds: [-8, 8, -3.0, 12], lebarCam: { pos: [2.6, 2.1, 2.6], look: [-0.3, 1.1, -1.3], fov: 50 }, masukCam: { pos: [-1.6, 2.0, 0.9], look: [1.6, 1.3, 4.0], fov: 54 },
+    slot: { dudukKiri: [-0.2, -1.95, 0, true], bangku: [0.25, 0.05, Math.PI, true], depanEtalase: [-0.85, -0.35, Math.PI, false], berdiriStefan: [0.25, 0.0, Math.PI, false] } },
+  konterHp: { set: 'konter', setOpts: { hpEtalase: true }, grade: 'sore', bounds: [-8, 8, -3.0, 12], lebarCam: { pos: [2.6, 2.1, 2.6], look: [-0.3, 1.1, -1.3], fov: 50 },
+    slot: { dudukKiri: [-0.2, -1.95, 0, true], bangku: [0.25, 0.05, Math.PI, true], berdiriStefan: [0.25, 0.0, Math.PI, false] } },
   restoranUang: { set: 'restoran', setOpts: { kosong: true, uang: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
     slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true] } },
   restoranPulang: { set: 'restoran', setOpts: { kosong: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [-2.2, 2.6, 3.6], look: [3.0, 1.4, -0.4], fov: 54 },
@@ -408,6 +412,8 @@ export function autoShot(d) {
       else if (kind === 'stefanMotor2') cam = { pos: [-1.6, 1.85, 0.8], look: [-4.1, 1.75, 0.55], fov: 42 };
       else if (kind === 'parkir') cam = { pos: [6.8, 2.7, 8.0], look: [1.0, 0.9, 2.4], fov: 56 };
       else if (kind === 'jalanTiba') cam = { pos: [2.6, 1.7, 2.4], look: [-7, 1.0, 4.6], fov: 50 };
+      else if (kind === 'bukuKas') cam = { pos: [0.75, 1.75, -1.75], look: [0.55, 1.08, -1.3], fov: 36 };
+      else if (kind === 'hpEtalase') cam = { pos: [-0.55, 1.62, -0.75], look: [-0.75, 1.1, -1.05], fov: 34 };
       else if (kind === 'styrofoam') cam = { pos: [0.95, 1.65, -2.55], look: [0.15, 1.0, -3.5], fov: 40 };
       else if (kind === 'mejaMakan') cam = { pos: [1.5, 3.0, -3.0], look: [-0.6, 0.97, -3.0], fov: 44 };
       else if (kind === 'etalase') cam = { pos: [0.6, 1.85, 0.7], look: [-1.0, 1.85, -1.6], fov: 50 };
@@ -575,7 +581,7 @@ export function autoShot(d) {
           if ((t * 2 | 0) % 2 === 0) { x.fillStyle = '#111'; x.fillRect(40 + (isi ? 380 - ((isi - 1) % 3) * 50 : 0), isi ? 92 + (isi - 1) * 22 - 6 : 82, 2, 18); }
           LY.tex.needsUpdate = true; }
         if (d.foto) drawFoto(HUD, d.foto, lt);
-        if (['soal', 'jawab', 'coretan', 'pensil', 'jam', 'struk'].includes(kind)) drawSisip(HUD, kind, who, lt, d.t1 - d.t0);
+        if (['soal', 'jawab', 'coretan', 'pensil', 'jam', 'struk', 'kas'].includes(kind)) drawSisip(HUD, kind, who, lt, d.t1 - d.t0);
         if (d.kertas) {
           const a = Math.min(1, lt / 0.4), x = HUD; x.save(); x.globalAlpha = a; x.fillStyle = 'rgba(0,0,0,0.35)'; x.fillRect(0, 0, 720, 1280);
           x.translate(360, 560); x.rotate(-0.04); x.fillStyle = '#f7f1e1'; x.shadowColor = 'rgba(0,0,0,0.4)'; x.shadowBlur = 30; x.fillRect(-270, -230, 540, 460); x.shadowBlur = 0;
@@ -659,7 +665,7 @@ function phoneShot(S, d) {
         for (let r = 40; r < 160; r += 55) { c.beginPath(); c.arc(cx, cy, r, 0, Math.PI * 2); c.stroke(); }
         return;
       }
-      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
+      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
       if (ph.jenis === 'notif') { const ps = (ph.pesan || ['']).length > 1 ? ph.pesan : [ph.pesan?.[0] || '']; drawLock(c, { time: ph.jam || '19.42', date: ph.hari ? ph.hari + ', 14 Juli' : undefined, notifs: ps.filter((m, i) => i === 0 || lt > (i / ps.length) * dur * 0.7).map(m => ({ title: ph.judul || '', body: m, av })) }); return; }
       drawChat(c, { title: ph.judul || '', subtitle: ph.sub || '', dark: !!ph.gelap, group: !!ph.grup, av, time: ph.jam,
         messages: (ph.pesan || []).map((m, i) => { const [from, text] = m.includes(':') && ph.grup ? m.split(/:(.*)/s) : ['', m];

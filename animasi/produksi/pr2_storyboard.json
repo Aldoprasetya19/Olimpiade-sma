@@ -1,0 +1,487 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 83.03,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "RIALDI": {
+   "warna": "#8FE3D8"
+  },
+  "GELLY": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 83.03,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.83,
+     "teks": "Satu jam berlalu."
+    },
+    {
+     "start": 1.92,
+     "end": 2.89,
+     "teks": "Obrolan ringan"
+    },
+    {
+     "start": 2.89,
+     "end": 3.42,
+     "teks": "mengiringi makan"
+    },
+    {
+     "start": 3.42,
+     "end": 5.01,
+     "teks": "malam mereka hingga"
+    },
+    {
+     "start": 5.01,
+     "end": 5.5,
+     "teks": "piring-piring di"
+    },
+    {
+     "start": 5.5,
+     "end": 6.46,
+     "teks": "atas meja mulai"
+    },
+    {
+     "start": 6.46,
+     "end": 7.61,
+     "teks": "kosong."
+    },
+    {
+     "start": 7.74,
+     "end": 8.18,
+     "teks": "Kak Rialdi"
+    },
+    {
+     "start": 8.18,
+     "end": 9.24,
+     "teks": "melambaikan tangan"
+    },
+    {
+     "start": 9.24,
+     "end": 10.1,
+     "teks": "memanggil pelayan"
+    },
+    {
+     "start": 10.1,
+     "end": 11.16,
+     "teks": "untuk meminta struk"
+    },
+    {
+     "start": 11.16,
+     "end": 12.07,
+     "teks": "pembayaran."
+    },
+    {
+     "start": 12.26,
+     "end": 13.44,
+     "teks": "\"Biar aku hitungin",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 13.44,
+     "end": 14.78,
+     "teks": "bagianku dulu ya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 14.78,
+     "end": 16.04,
+     "teks": "tadi nasi goreng",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.04,
+     "end": 16.94,
+     "teks": "sama es teh",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.94,
+     "end": 18.18,
+     "teks": "paling tiga puluh",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.18,
+     "end": 18.83,
+     "teks": "ribuan.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 19.04,
+     "end": 20.14,
+     "teks": "Kak Rialdi membuka"
+    },
+    {
+     "start": 20.14,
+     "end": 21.24,
+     "teks": "map kecil berisi"
+    },
+    {
+     "start": 21.24,
+     "end": 22.55,
+     "teks": "struk pembayaran,"
+    },
+    {
+     "start": 22.78,
+     "end": 23.86,
+     "teks": "melirik total angka"
+    },
+    {
+     "start": 23.86,
+     "end": 24.56,
+     "teks": "di bagian paling"
+    },
+    {
+     "start": 24.56,
+     "end": 25.48,
+     "teks": "bawah,"
+    },
+    {
+     "start": 25.48,
+     "end": 26.56,
+     "teks": "lalu meletakkannya"
+    },
+    {
+     "start": 26.56,
+     "end": 27.64,
+     "teks": "di tengah meja."
+    },
+    {
+     "start": 27.64,
+     "end": 29.04,
+     "teks": "\"Total semuanya",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 29.04,
+     "end": 29.54,
+     "teks": "empat ratus delapan",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 29.54,
+     "end": 30.16,
+     "teks": "puluh ribu,",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 30.16,
+     "end": 30.51,
+     "teks": "nih.",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 30.88,
+     "end": 31.76,
+     "teks": "Biar gampang dan",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 31.76,
+     "end": 32.34,
+     "teks": "nggak ribet ngitung",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 32.34,
+     "end": 33.22,
+     "teks": "recehan,",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 33.22,
+     "end": 33.76,
+     "teks": "kita bagi rata",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 33.76,
+     "end": 34.38,
+     "teks": "berempat aja,",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 34.38,
+     "end": 35.0,
+     "teks": "ya.",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 35.0,
+     "end": 36.17,
+     "teks": "Jadi satu orang",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 36.17,
+     "end": 36.68,
+     "teks": "seratus dua puluh",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 36.68,
+     "end": 37.57,
+     "teks": "ribu.\"",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 37.66,
+     "end": 38.52,
+     "teks": "Suasana di meja"
+    },
+    {
+     "start": 38.52,
+     "end": 40.21,
+     "teks": "sudut itu mendadak"
+    },
+    {
+     "start": 40.21,
+     "end": 40.61,
+     "teks": "hening."
+    },
+    {
+     "start": 40.78,
+     "end": 41.54,
+     "teks": "Stefan yang baru"
+    },
+    {
+     "start": 41.54,
+     "end": 42.62,
+     "teks": "saja hendak menyesap"
+    },
+    {
+     "start": 42.62,
+     "end": 43.78,
+     "teks": "air mineralnya"
+    },
+    {
+     "start": 43.78,
+     "end": 45.03,
+     "teks": "langsung terhenti,"
+    },
+    {
+     "start": 45.28,
+     "end": 46.18,
+     "teks": "sementara Gelly"
+    },
+    {
+     "start": 46.18,
+     "end": 47.28,
+     "teks": "melirik ke arah"
+    },
+    {
+     "start": 47.28,
+     "end": 48.32,
+     "teks": "kotak bungkusan di"
+    },
+    {
+     "start": 48.32,
+     "end": 49.77,
+     "teks": "samping Kak Rialdi."
+    },
+    {
+     "start": 49.9,
+     "end": 51.28,
+     "teks": "\"Bagi rata berempat,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 51.28,
+     "end": 51.94,
+     "teks": "Kak?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 51.94,
+     "end": 52.9,
+     "teks": "Tapi kan pesanan",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 52.9,
+     "end": 53.78,
+     "teks": "kita beda jauh",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 53.78,
+     "end": 54.75,
+     "teks": "harganya...\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 54.88,
+     "end": 55.9,
+     "teks": "\"Ya namanya juga",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 55.9,
+     "end": 57.42,
+     "teks": "makan bareng-bareng,",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 57.42,
+     "end": 57.66,
+     "teks": "Gel.",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 57.66,
+     "end": 58.89,
+     "teks": "Masa iya kita",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 58.89,
+     "end": 59.26,
+     "teks": "hitung-hitungan",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 59.26,
+     "end": 59.88,
+     "teks": "kayak orang baru",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 59.88,
+     "end": 60.79,
+     "teks": "kenal.\"",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 61.02,
+     "end": 61.94,
+     "teks": "Aldo menatap struk"
+    },
+    {
+     "start": 61.94,
+     "end": 63.31,
+     "teks": "di atas meja,"
+    },
+    {
+     "start": 63.5,
+     "end": 64.7,
+     "teks": "lalu melirik dompet"
+    },
+    {
+     "start": 64.7,
+     "end": 65.92,
+     "teks": "di tangannya yang"
+    },
+    {
+     "start": 65.92,
+     "end": 66.98,
+     "teks": "hanya berisi uang"
+    },
+    {
+     "start": 66.98,
+     "end": 67.84,
+     "teks": "pas untuk makan"
+    },
+    {
+     "start": 67.84,
+     "end": 69.34,
+     "teks": "malamnya sendiri dan"
+    },
+    {
+     "start": 69.34,
+     "end": 70.16,
+     "teks": "ongkos bensin"
+    },
+    {
+     "start": 70.16,
+     "end": 71.0,
+     "teks": "pulang."
+    },
+    {
+     "start": 71.0,
+     "end": 71.7,
+     "teks": "\"Kak,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 71.7,
+     "end": 73.04,
+     "teks": "bukannya mau",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 73.04,
+     "end": 73.86,
+     "teks": "hitung-hitungan...",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 73.86,
+     "end": 74.98,
+     "teks": "tapi punyaku tadi",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 74.98,
+     "end": 75.63,
+     "teks": "cuma tiga puluh",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 75.63,
+     "end": 77.04,
+     "teks": "lima ribu.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 77.04,
+     "end": 77.62,
+     "teks": "Kalau seratus dua",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 77.62,
+     "end": 78.94,
+     "teks": "puluh ribu,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 78.94,
+     "end": 79.86,
+     "teks": "uangku nggak cukup.\"",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "STRUK",
+  "baris2": "PANJANG",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 79.73,
+  "end": 83.03,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 3: Sesuai Porsi"
+ }
+}

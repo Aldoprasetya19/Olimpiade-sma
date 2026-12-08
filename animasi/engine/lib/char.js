@@ -352,6 +352,13 @@ export const POSES = {
   sodorHp: { shR: [-1.45, 0, 0.05], elR: -0.45, headX: 0.05 },
   rebahHp: { shR: [-2.05, 0, 0.32], elR: -1.05, shL: [-2.05, 0, -0.32], elL: -1.05, headX: -0.12 },
   // seri Salah Ucap di Depan Lab
+  kunciHp: { shR: [-0.55, 0, 0.32], elR: -1.45, headX: 0.38 },
+  lambaiPamit: { shR: [-2.6, 0, 0.35], elR: -0.5 }, masuk: {}, keluar: {},
+  uang: { shR: [-0.6, 0, 0.25], elR: -1.5, headX: 0.3 }, serahUang: { shR: [-1.3, 0, 0.1], elR: -0.35 }, terimaUang: { shR: [-1.1, 0, 0.2], elR: -0.6, headX: 0.2 },
+  menu: { shR: [-0.75, 0, 0.3], elR: -1.5, shL: [-0.75, 0, -0.3], elL: -1.5, headX: 0.35 }, catat: { shR: [-0.75, 0, 0.25], elR: -1.6, shL: [-0.8, 0, -0.25], elL: -1.5, headX: 0.35 }, dompet: { shR: [-0.6, 0, 0.25], elR: -1.5, headX: 0.35 },
+  bukaStruk: { shR: [-0.75, 0, 0.25], elR: -1.5, headX: 0.35 },
+  berhelm: {}, datang1: {}, datang2: {}, bawaKantong: { shR: [0.1, 0, 0.18], elR: -0.15 },
+  duaGelas: { shR: [-0.95, 0, 0.3], elR: -1.25, shL: [-0.95, 0, -0.3], elL: -1.25 }, tehPegang: { shR: [-0.6, 0, 0.25], elR: -1.45 }, melaju: {},
   tulis: { shR: [-0.95, 0, 0.12], elR: -0.75, shL: [-0.7, 0, -0.2], elL: -0.95, headX: 0.3, torsoX: 0.1 }, lihatJam: { headX: -0.25, headY: -0.45, torsoY: -0.12 },
   usapMata: { shR: [-1.0, 0, 0.42], elR: -2.4, headX: 0.25, torsoX: 0.1 }, serahPulpen: { shR: [-1.25, 0, -0.25], elR: -0.35, headY: -0.3 },
   roti: { shR: [-0.7, 0, 0.3], elR: -1.45 }, taruhRoti: { shR: [-0.25, 0, 0.2], elR: -0.9, headX: 0.25 }, botolMinum: { shR: [-0.9, 0, 0.3], elR: -2.4, headX: -0.25 }, botolTurun: { shR: [-0.35, 0, 0.2], elR: -1.1, headX: 0.05 },

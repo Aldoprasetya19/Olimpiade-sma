@@ -83,6 +83,26 @@ export function drawSisip(x, jenis, arg, lt, dur) {
     x.fillStyle = '#1b2631'; x.beginPath(); x.roundRect(-255, -95, 510, 210, 30); x.fill();
     [['#f1c40f', -200, 40, 300, 22, 'pensil'], ['#ecf0f1', -60, -40, 150, 50, 'penghapus'], ['#bdc3c7', -230, -60, 380, 26, 'penggaris']].forEach(([c, xx, yy, w, h]) => { x.fillStyle = c; x.fillRect(xx, yy, w, h); });
     x.fillStyle = '#c0392b'; x.save(); x.translate(0, -120); x.scale(1, 1 - op * 0.9); x.beginPath(); x.roundRect(-280, -200, 560, 200, 40); x.fill(); x.restore(); x.restore();
+  } else if (jenis === 'struk') { // struk restoran: daftar pesanan, total disorot; arg 'rata' = bagi rata berempat
+    x.fillStyle = '#3a2618'; x.fillRect(0, 0, 720, 1280); const s2 = 1 + Math.min(1, lt / 6) * 0.03; x.save(); x.translate(360, 540); x.scale(s2, s2); x.rotate(-0.015);
+    x.shadowColor = 'rgba(0,0,0,0.5)'; x.shadowBlur = 25; x.fillStyle = '#fbfaf4'; x.fillRect(-220, -440, 440, 880); x.shadowBlur = 0;
+    x.fillStyle = '#222'; x.textAlign = 'center'; x.font = '800 26px Nunito'; x.fillText('RUMAH MAKAN SENJA', 0, -395); x.font = '500 17px Nunito'; x.fillText('Meja 7  •  Sabtu malam', 0, -368); x.fillText('- - - - - - - - - - - - - - - - - - - - - -', 0, -345);
+    const R = [['Nasi Goreng', '27.000'], ['Es Teh Manis', '8.000'], ['Nasi Goreng', '27.000'], ['Air Mineral', '8.000'], ['Mie Goreng Spesial', '25.000'], ['Es Jeruk', '10.000'], ['Tenderloin Steak B.Pepper', '175.000'], ['Chicken Steak (bungkus)', '117.000']];
+    x.font = '600 21px "Courier New", monospace'; R.forEach(([a, b], i) => { x.textAlign = 'left'; x.fillText(a, -195, -305 + i * 40); x.textAlign = 'right'; x.fillText(b, 195, -305 + i * 40); });
+    let y = -305 + R.length * 40; x.textAlign = 'center'; x.fillText('- - - - - - - - - - - - - - - - - - - - - -', 0, y); y += 36;
+    [['Subtotal', '397.000'], ['Layanan 10%', '39.700'], ['Pajak 10%', '43.670']].forEach(([a, b]) => { x.textAlign = 'left'; x.fillText(a, -195, y); x.textAlign = 'right'; x.fillText(b, 195, y); y += 38; });
+    const hk = clamp((lt - 0.4) / 0.6); x.fillStyle = `rgba(255,224,77,${0.6 * hk})`; x.fillRect(-205, y - 10, 410 * hk, 50); x.fillStyle = '#111'; x.font = '900 28px "Courier New", monospace'; x.textAlign = 'left'; x.fillText('TOTAL', -195, y + 25); x.textAlign = 'right'; x.fillText('480.370', 195, y + 25);
+    if (arg === 'rata') { const k = clamp((lt - 1.0) / 0.5); x.globalAlpha = k; x.fillStyle = '#c0392b'; x.font = 'italic 800 34px Nunito'; x.textAlign = 'center'; x.fillText('÷ 4 = 120.000 / orang ?', 0, y + 100); x.globalAlpha = 1; }
+    x.restore();
+  } else if (jenis === 'kas') { // buku kas konter: baris pengeluaran ditulis rapi
+    const done = kertas(x, lt, -0.012, '#fbf7ea'); x.strokeStyle = '#c9b9a0'; x.lineWidth = 2; for (let i = 0; i < 18; i++) { x.beginPath(); x.moveTo(-320, -380 + i * 50); x.lineTo(320, -380 + i * 50); x.stroke(); }
+    for (const xx of [-220, 120]) { x.beginPath(); x.moveTo(xx, -440); x.lineTo(xx, 500); x.stroke(); }
+    x.fillStyle = '#333'; x.font = '800 26px Nunito'; x.textAlign = 'center'; x.fillText('BUKU KAS — ALDO CELL', 0, -455); x.textAlign = 'left'; x.font = '700 20px Nunito'; x.fillText('Tgl', -300, -395); x.fillText('Keterangan', -200, -395); x.fillText('Jumlah', 140, -395);
+    const L = [['8/12', 'Paket data 10 GB (Stefan)', '+ 65.000'], ['8/12', 'Token listrik 50 rb (Stefan)', '+ 52.500'], ['8/12', 'Pulsa 50 rb (Gelly)', '+ 52.000'], ['8/12', 'Salah kirim paket 10 GB', '− 60.000'], ['8/12', 'Kirim ulang ke nomor Stefan', '(dicek ulang ✓)']];
+    const total = L.length, k = clamp(lt / Math.max(0.8, dur * 0.85)) * total;
+    L.forEach(([a, b, cc], i) => { const y = -345 + i * 50; const f = Math.max(0, Math.min(1, k - i)); if (f <= 0) return; const red = cc.startsWith('−'); x.fillStyle = red ? '#c0392b' : '#1f3a93'; x.font = 'italic 600 22px Nunito';
+      const sl = (t) => t.slice(0, Math.max(0, Math.round(t.length * Math.min(1, i < 3 ? 1 : f)))); x.fillText(i < 3 ? a : sl(a), -300, y); x.fillText(i < 3 ? b : sl(b), -200, y); x.fillText(i < 3 ? cc : sl(cc), 140, y); });
+    done();
   } else if (jenis === 'jam') { // jam dinding
     const [hh, mm] = (arg || '08.25').split('.').map(Number); x.fillStyle = '#efe4c8'; x.fillRect(0, 0, 720, 1280);
     x.save(); x.translate(360, 540); x.scale(1 + lt * 0.01, 1 + lt * 0.01); x.fillStyle = '#fff'; x.strokeStyle = '#333'; x.lineWidth = 14; x.beginPath(); x.arc(0, 0, 260, 0, Math.PI * 2); x.fill(); x.stroke();

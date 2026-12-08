@@ -1,0 +1,732 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 147.85,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {},
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 147.85,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.0,
+     "teks": "Malam itu,"
+    },
+    {
+     "start": 1.0,
+     "end": 2.22,
+     "teks": "hujan turun"
+    },
+    {
+     "start": 2.22,
+     "end": 2.86,
+     "teks": "rintik-rintik di"
+    },
+    {
+     "start": 2.86,
+     "end": 4.49,
+     "teks": "luar jendela kamar."
+    },
+    {
+     "start": 4.7,
+     "end": 5.58,
+     "teks": "Aldo duduk di"
+    },
+    {
+     "start": 5.58,
+     "end": 6.95,
+     "teks": "tepi tempat tidur,"
+    },
+    {
+     "start": 6.98,
+     "end": 7.58,
+     "teks": "menatap layar"
+    },
+    {
+     "start": 7.58,
+     "end": 8.44,
+     "teks": "ponselnya yang"
+    },
+    {
+     "start": 8.44,
+     "end": 9.38,
+     "teks": "menyala redup di"
+    },
+    {
+     "start": 9.38,
+     "end": 10.28,
+     "teks": "tengah ruang yang"
+    },
+    {
+     "start": 10.28,
+     "end": 11.21,
+     "teks": "hening."
+    },
+    {
+     "start": 11.3,
+     "end": 11.92,
+     "teks": "Baru saja,"
+    },
+    {
+     "start": 11.92,
+     "end": 12.82,
+     "teks": "ia mengunggah sebuah"
+    },
+    {
+     "start": 12.82,
+     "end": 13.8,
+     "teks": "foto langit senja"
+    },
+    {
+     "start": 13.8,
+     "end": 14.36,
+     "teks": "di beranda"
+    },
+    {
+     "start": 14.36,
+     "end": 15.36,
+     "teks": "Instagram,"
+    },
+    {
+     "start": 15.36,
+     "end": 16.06,
+     "teks": "lengkap dengan"
+    },
+    {
+     "start": 16.06,
+     "end": 16.96,
+     "teks": "kutipan singkat"
+    },
+    {
+     "start": 16.96,
+     "end": 17.86,
+     "teks": "tentang hari yang"
+    },
+    {
+     "start": 17.86,
+     "end": 18.73,
+     "teks": "melelahkan,"
+    },
+    {
+     "start": 18.96,
+     "end": 20.08,
+     "teks": "lalu membagikannya"
+    },
+    {
+     "start": 20.08,
+     "end": 20.98,
+     "teks": "ulang ke story"
+    },
+    {
+     "start": 20.98,
+     "end": 22.04,
+     "teks": "dengan potongan lagu"
+    },
+    {
+     "start": 22.04,
+     "end": 23.78,
+     "teks": "akustik yang pelan."
+    },
+    {
+     "start": 23.78,
+     "end": 24.62,
+     "teks": "Tidak butuh waktu"
+    },
+    {
+     "start": 24.62,
+     "end": 25.27,
+     "teks": "lama."
+    },
+    {
+     "start": 25.58,
+     "end": 26.56,
+     "teks": "Notifikasi mulai"
+    },
+    {
+     "start": 26.56,
+     "end": 28.51,
+     "teks": "bermunculan satu per"
+    },
+    {
+     "start": 28.51,
+     "end": 28.86,
+     "teks": "satu."
+    },
+    {
+     "start": 28.86,
+     "end": 29.8,
+     "teks": "Gelly menjadi orang"
+    },
+    {
+     "start": 29.8,
+     "end": 31.31,
+     "teks": "pertama yang melihat"
+    },
+    {
+     "start": 31.31,
+     "end": 31.77,
+     "teks": "story-nya,"
+    },
+    {
+     "start": 31.77,
+     "end": 33.24,
+     "teks": "disusul Stefan,"
+    },
+    {
+     "start": 33.24,
+     "end": 33.98,
+     "teks": "Nava,"
+    },
+    {
+     "start": 33.98,
+     "end": 34.78,
+     "teks": "bahkan Kak Dika"
+    },
+    {
+     "start": 34.78,
+     "end": 35.68,
+     "teks": "dan Justin dari"
+    },
+    {
+     "start": 35.68,
+     "end": 36.76,
+     "teks": "kelas sepuluh."
+    },
+    {
+     "start": 36.82,
+     "end": 37.5,
+     "teks": "Dalam hitungan"
+    },
+    {
+     "start": 37.5,
+     "end": 38.62,
+     "teks": "setengah jam,"
+    },
+    {
+     "start": 38.62,
+     "end": 39.52,
+     "teks": "angka penonton story"
+    },
+    {
+     "start": 39.52,
+     "end": 40.76,
+     "teks": "Aldo sudah menyentuh"
+    },
+    {
+     "start": 40.76,
+     "end": 41.95,
+     "teks": "lebih dari delapan"
+    },
+    {
+     "start": 41.95,
+     "end": 42.81,
+     "teks": "puluh orang."
+    },
+    {
+     "start": 43.1,
+     "end": 43.84,
+     "teks": "Beberapa bahkan"
+    },
+    {
+     "start": 43.84,
+     "end": 44.58,
+     "teks": "membalas dengan"
+    },
+    {
+     "start": 44.58,
+     "end": 45.74,
+     "teks": "stiker tawa atau"
+    },
+    {
+     "start": 45.74,
+     "end": 46.58,
+     "teks": "komentar singkat"
+    },
+    {
+     "start": 46.58,
+     "end": 47.08,
+     "teks": "menanyakan"
+    },
+    {
+     "start": 47.08,
+     "end": 47.89,
+     "teks": "keadaannya."
+    },
+    {
+     "start": 48.46,
+     "end": 49.38,
+     "teks": "Namun,"
+    },
+    {
+     "start": 49.38,
+     "end": 50.24,
+     "teks": "setiap kali layar"
+    },
+    {
+     "start": 50.24,
+     "end": 51.88,
+     "teks": "ponselnya bergetar,"
+    },
+    {
+     "start": 51.88,
+     "end": 53.18,
+     "teks": "ekspresi Aldo tetap"
+    },
+    {
+     "start": 53.18,
+     "end": 53.91,
+     "teks": "datar."
+    },
+    {
+     "start": 54.22,
+     "end": 55.26,
+     "teks": "Ibu jarinya terus"
+    },
+    {
+     "start": 55.26,
+     "end": 56.24,
+     "teks": "menggulir daftar"
+    },
+    {
+     "start": 56.24,
+     "end": 57.6,
+     "teks": "penonton dari atas"
+    },
+    {
+     "start": 57.6,
+     "end": 58.3,
+     "teks": "ke bawah,"
+    },
+    {
+     "start": 58.3,
+     "end": 59.86,
+     "teks": "lalu menarik layar"
+    },
+    {
+     "start": 59.86,
+     "end": 60.84,
+     "teks": "ke bawah untuk"
+    },
+    {
+     "start": 60.84,
+     "end": 62.36,
+     "teks": "menyegarkannya"
+    },
+    {
+     "start": 62.36,
+     "end": 62.76,
+     "teks": "berkali-kali."
+    },
+    {
+     "start": 63.16,
+     "end": 64.08,
+     "teks": "Matanya tidak sedang"
+    },
+    {
+     "start": 64.08,
+     "end": 65.0,
+     "teks": "menghitung berapa"
+    },
+    {
+     "start": 65.0,
+     "end": 65.88,
+     "teks": "banyak orang yang"
+    },
+    {
+     "start": 65.88,
+     "end": 66.92,
+     "teks": "peduli,"
+    },
+    {
+     "start": 66.92,
+     "end": 68.18,
+     "teks": "melainkan mencari"
+    },
+    {
+     "start": 68.18,
+     "end": 69.46,
+     "teks": "satu nama yang"
+    },
+    {
+     "start": 69.46,
+     "end": 70.72,
+     "teks": "sejak tadi belum"
+    },
+    {
+     "start": 70.72,
+     "end": 71.99,
+     "teks": "juga muncul."
+    },
+    {
+     "start": 72.1,
+     "end": 73.08,
+     "teks": "Seseorang yang hari"
+    },
+    {
+     "start": 73.08,
+     "end": 74.32,
+     "teks": "ini sempat bertukar"
+    },
+    {
+     "start": 74.32,
+     "end": 75.1,
+     "teks": "senyum singkat"
+    },
+    {
+     "start": 75.1,
+     "end": 75.62,
+     "teks": "dengannya"
+    },
+    {
+     "start": 75.62,
+     "end": 76.8,
+     "teks": "di koridor sebelum"
+    },
+    {
+     "start": 76.8,
+     "end": 77.85,
+     "teks": "pulang."
+    },
+    {
+     "start": 77.96,
+     "end": 79.69,
+     "teks": "Satu jam berlalu,"
+    },
+    {
+     "start": 79.88,
+     "end": 80.48,
+     "teks": "jumlah penonton"
+    },
+    {
+     "start": 80.48,
+     "end": 81.66,
+     "teks": "terus bertambah"
+    },
+    {
+     "start": 81.66,
+     "end": 82.5,
+     "teks": "hingga melewati"
+    },
+    {
+     "start": 82.5,
+     "end": 83.83,
+     "teks": "angka seratus."
+    },
+    {
+     "start": 84.01,
+     "end": 85.05,
+     "teks": "Hissari dan"
+    },
+    {
+     "start": 85.05,
+     "end": 85.66,
+     "teks": "Elisabeth sudah"
+    },
+    {
+     "start": 85.66,
+     "end": 86.48,
+     "teks": "sempat menyukai"
+    },
+    {
+     "start": 86.48,
+     "end": 87.48,
+     "teks": "postingannya di"
+    },
+    {
+     "start": 87.48,
+     "end": 87.72,
+     "teks": "beranda."
+    },
+    {
+     "start": 87.72,
+     "end": 89.42,
+     "teks": "Meski begitu,"
+    },
+    {
+     "start": 89.42,
+     "end": 90.54,
+     "teks": "bagi Aldo,"
+    },
+    {
+     "start": 90.54,
+     "end": 91.57,
+     "teks": "daftar panjang"
+    },
+    {
+     "start": 91.57,
+     "end": 92.48,
+     "teks": "nama-nama itu terasa"
+    },
+    {
+     "start": 92.48,
+     "end": 93.57,
+     "teks": "sunyi."
+    },
+    {
+     "start": 93.8,
+     "end": 94.18,
+     "teks": "Satu-satunya"
+    },
+    {
+     "start": 94.18,
+     "end": 94.8,
+     "teks": "penonton yang"
+    },
+    {
+     "start": 94.8,
+     "end": 95.66,
+     "teks": "sebenarnya menjadi"
+    },
+    {
+     "start": 95.66,
+     "end": 96.56,
+     "teks": "alasan di balik"
+    },
+    {
+     "start": 96.56,
+     "end": 97.6,
+     "teks": "pemilihan foto dan"
+    },
+    {
+     "start": 97.6,
+     "end": 98.48,
+     "teks": "lagu itu"
+    },
+    {
+     "start": 98.48,
+     "end": 99.66,
+     "teks": "justru tidak pernah"
+    },
+    {
+     "start": 99.66,
+     "end": 100.81,
+     "teks": "datang melihatnya."
+    },
+    {
+     "start": 101.32,
+     "end": 102.04,
+     "teks": "Menjelang tengah"
+    },
+    {
+     "start": 102.04,
+     "end": 103.0,
+     "teks": "malam,"
+    },
+    {
+     "start": 103.0,
+     "end": 104.22,
+     "teks": "Aldo menghela napas"
+    },
+    {
+     "start": 104.22,
+     "end": 105.13,
+     "teks": "pelan,"
+    },
+    {
+     "start": 105.26,
+     "end": 106.3,
+     "teks": "lalu mengunci layar"
+    },
+    {
+     "start": 106.3,
+     "end": 107.02,
+     "teks": "ponselnya"
+    },
+    {
+     "start": 107.02,
+     "end": 108.22,
+     "teks": "dan meletakkannya di"
+    },
+    {
+     "start": 108.22,
+     "end": 109.47,
+     "teks": "atas meja belajar."
+    },
+    {
+     "start": 109.9,
+     "end": 110.66,
+     "teks": "Hujan di luar"
+    },
+    {
+     "start": 110.66,
+     "end": 111.75,
+     "teks": "sudah reda,"
+    },
+    {
+     "start": 111.88,
+     "end": 112.68,
+     "teks": "menyisakan udara"
+    },
+    {
+     "start": 112.68,
+     "end": 114.12,
+     "teks": "dingin dan kesadaran"
+    },
+    {
+     "start": 114.12,
+     "end": 115.32,
+     "teks": "yang pelan-pelan ia"
+    },
+    {
+     "start": 115.32,
+     "end": 115.89,
+     "teks": "terima."
+    },
+    {
+     "start": 116.66,
+     "end": 117.58,
+     "teks": "Terkadang,"
+    },
+    {
+     "start": 117.58,
+     "end": 118.62,
+     "teks": "kita sibuk merangkai"
+    },
+    {
+     "start": 118.62,
+     "end": 119.66,
+     "teks": "cerita untuk dilihat"
+    },
+    {
+     "start": 119.66,
+     "end": 120.77,
+     "teks": "banyak orang."
+    },
+    {
+     "start": 121.1,
+     "end": 122.02,
+     "teks": "Padahal,"
+    },
+    {
+     "start": 122.02,
+     "end": 122.78,
+     "teks": "seluruh perhatian"
+    },
+    {
+     "start": 122.78,
+     "end": 124.2,
+     "teks": "kita hanya tertuju"
+    },
+    {
+     "start": 124.2,
+     "end": 125.04,
+     "teks": "pada satu nama"
+    },
+    {
+     "start": 125.04,
+     "end": 126.1,
+     "teks": "yang bahkan tidak"
+    },
+    {
+     "start": 126.1,
+     "end": 127.36,
+     "teks": "tahu bahwa cerita"
+    },
+    {
+     "start": 127.36,
+     "end": 128.87,
+     "teks": "itu dibuat untuknya."
+    },
+    {
+     "start": 129.28,
+     "end": 130.08,
+     "teks": "Dan ketika satu"
+    },
+    {
+     "start": 130.08,
+     "end": 130.84,
+     "teks": "nama itu tidak"
+    },
+    {
+     "start": 130.84,
+     "end": 132.07,
+     "teks": "kunjung hadir,"
+    },
+    {
+     "start": 132.14,
+     "end": 132.72,
+     "teks": "barulah kita"
+    },
+    {
+     "start": 132.72,
+     "end": 133.82,
+     "teks": "mengerti bahwa"
+    },
+    {
+     "start": 133.82,
+     "end": 135.0,
+     "teks": "ketenangan tidak"
+    },
+    {
+     "start": 135.0,
+     "end": 135.96,
+     "teks": "pernah datang dari"
+    },
+    {
+     "start": 135.96,
+     "end": 137.04,
+     "teks": "seberapa ramai layar"
+    },
+    {
+     "start": 137.04,
+     "end": 138.27,
+     "teks": "kita diperhatikan,"
+    },
+    {
+     "start": 138.44,
+     "end": 139.52,
+     "teks": "melainkan dari"
+    },
+    {
+     "start": 139.52,
+     "end": 140.48,
+     "teks": "keberanian untuk"
+    },
+    {
+     "start": 140.48,
+     "end": 141.7,
+     "teks": "berhenti berharap"
+    },
+    {
+     "start": 141.7,
+     "end": 142.72,
+     "teks": "pada sesuatu yang"
+    },
+    {
+     "start": 142.72,
+     "end": 143.48,
+     "teks": "tidak bisa kita"
+    },
+    {
+     "start": 143.48,
+     "end": 144.25,
+     "teks": "kendalikan."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "SATU NAMA DI",
+  "baris2": "DAFTAR PENONTON",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 144.55,
+  "end": 147.85,
+  "judul": "SELESAI",
+  "sub": "Satu Nama di Daftar Penonton"
+ }
+}

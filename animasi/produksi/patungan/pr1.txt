@@ -1,0 +1,18 @@
+# judul: PATUNGAN | RATA
+# akhir: BERSAMBUNG... | Bagian 2: Struk Panjang
+[restoran] dudukKiri=aldo dudukKanan=gelly seberangKiri=stefan seberangKanan=rialdi pelayan=pelayan
+NARATOR {lebar} (aldo:menu, gelly:menu, stefan:menu, rialdi:menu, statis): Malam Minggu itu, lampu hangat restoran di pinggir jalan kota menyinari meja sudut tempat Aldo duduk bersama Gelly, Stefan, dan Kak Rialdi.
+NARATOR {mcu:aldo} (aldo:menu, gelly:menu, stefan:menu, rialdi:menu, statis): Sejak awal masuk, mereka sepakat memesan makanan secukupnya karena uang saku akhir bulan tinggal sedikit.
+ALDO (santai, pelayan:catat, rialdi:menu): "Aku nasi goreng biasa aja sama es teh manis, Mas. Biar hemat."
+STEFAN (senyum, pelayan:catat, rialdi:menu): "Samain aja deh, Do. Aku juga nasi goreng sama air mineral."
+GELLY (ramah, pelayan:catat, rialdi:menu): "Aku mie goreng spesial satu, Mas, minumnya es jeruk."
+NARATOR {cu:rialdi} (pelayan:catat, rialdi:menu): Pelayan mencatat pesanan mereka, lalu menoleh ke arah Kak Rialdi yang masih membolak-balik halaman buku menu paling belakang.
+RIALDI (santai, rialdi:menu, pelayan:catat): "Aku tenderloin steak satu, Mas, saus blackpepper. Terus sekalian minta tolong bungkusin satu porsi chicken steak buat dibawa pulang, ya."
+NARATOR {lebar} (gelly=curiga, stefan=curiga, pelayan:catat): Gelly dan Stefan sempat saling melirik singkat mendengar pesanan itu,
+NARATOR {cu:aldo} (aldo:angguk, aldo=senyum, pelayan:catat): sementara Aldo hanya mengangguk kecil mengira Kak Rialdi memang akan membayarnya sendiri.
+STEFAN (pelan): "Wah, lagi banyak rezeki kayaknya Kak Rialdi malam ini."
+RIALDI (tertawa): "Biasa aja, Fan, mumpung lagi pengin makan daging."
+[restoranMakan] dudukKiri=aldo dudukKanan=gelly seberangKiri=stefan seberangKanan=rialdi pelayan=pelayan
+NARATOR {mejaMakan} (sfx=gelas@hidangan): Tak lama kemudian, hidangan mulai diantar satu per satu ke meja,
+NARATOR {styrofoam} (statis): lengkap dengan satu kotak styrofoam putih yang diletakkan rapi di samping piring Kak Rialdi.
+NARATOR {akhir}: Bersambung.

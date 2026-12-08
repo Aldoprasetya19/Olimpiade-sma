@@ -1,0 +1,39 @@
+# judul: SATU NAMA DI | DAFTAR PENONTON
+# akhir: SELESAI | Satu Nama di Daftar Penonton
+[kamarHujan] pinggirKasur=aldo
+NARATOR {jendela} (sfx=hujan@hujan): Malam itu, hujan turun rintik-rintik di luar jendela kamar.
+NARATOR {lebar} (aldo:hp, aldo=ngantuk): Aldo duduk di tepi tempat tidur,
+NARATOR {cu:aldo} (aldo:hp, aldo=netral): menatap layar ponselnya yang menyala redup di tengah ruang yang hening.
+NARATOR {hp-unggah} (sfx=hujan@baru) [aldo.p@21.40 | Hari ini panjang. Untung langitnya masih mau pelan-pelan.]: Baru saja, ia mengunggah sebuah foto langit senja di beranda Instagram, lengkap dengan kutipan singkat tentang hari yang melelahkan,
+NARATOR {hp-storyLagu} [aldo.p@21.41 | Pelan | potongan lagu akustik | hari yang panjang]: lalu membagikannya ulang ke story dengan potongan lagu akustik yang pelan.
+NARATOR {mcu:aldo} (aldo:hp, aldo=netral, sfx=hujan@tidak): Tidak butuh waktu lama.
+NARATOR {hp-notif} (sfx=getar@notifikasi+ding@satu) [Instagram@21.43 | gelly melihat story kamu | stefan melihat story kamu | nava melihat story kamu]: Notifikasi mulai bermunculan satu per satu.
+NARATOR {hp-penonton} [aldo.p@21.45 | 1 | 5 | gelly | stefan | nava | kak.dika | justin]: Gelly menjadi orang pertama yang melihat story-nya, disusul Stefan, Nava, bahkan Kak Dika dan Justin dari kelas sepuluh.
+NARATOR {hp-penonton} (sfx=hujan@dalam) [aldo.p@22.12 | 30 | 82]: Dalam hitungan setengah jam, angka penonton story Aldo sudah menyentuh lebih dari delapan puluh orang.
+NARATOR {hp-grup} (sfx=ding@stiker+ding@komentar) [Pesan@22.14 | Gelly: 😂😂😂 | Stefan: aman, Do? | Nava: capek banget kayaknya hari ini]: Beberapa bahkan membalas dengan stiker tawa atau komentar singkat menanyakan keadaannya.
+NARATOR {cu:aldo} (aldo:hp, aldo=netral, sfx=getar@bergetar+hujan@namun): Namun, setiap kali layar ponselnya bergetar, ekspresi Aldo tetap datar.
+NARATOR {hp-penonton} [aldo.p@22.16 | 82 | 88]: Ibu jarinya terus menggulir daftar penonton dari atas ke bawah, lalu menarik layar ke bawah untuk menyegarkannya berkali-kali.
+NARATOR {cu:aldo} (aldo:hp, aldo=fokus, sfx=hujan@matanya): Matanya tidak sedang menghitung berapa banyak orang yang peduli, melainkan mencari satu nama yang sejak tadi belum juga muncul.
+[lorong11 grade=senja] kiri=misteri kanan=aldo
+NARATOR {cu:misteri} (misteri=senyum): Seseorang yang hari ini sempat bertukar senyum singkat dengannya
+NARATOR {cu:aldo} (aldo=senyum): di koridor sebelum pulang.
+[kamarHujan] pinggirKasur=aldo
+NARATOR {jam:23.15} (sfx=hujan@satu): Satu jam berlalu,
+NARATOR {hp-penonton} [aldo.p@23.15 | 96 | 104]: jumlah penonton terus bertambah hingga melewati angka seratus.
+NARATOR {hp-notif} (sfx=ding@menyukai) [Instagram@23.18 | hissari menyukai postingan kamu | elisabeth menyukai postingan kamu]: Hissari dan Elisabeth sudah sempat menyukai postingannya di beranda.
+NARATOR {mcu:aldo} (aldo:hp, aldo=sedih, sfx=hujan@meski): Meski begitu, bagi Aldo, daftar panjang nama-nama itu terasa sunyi.
+NARATOR {hp-penonton} [aldo.p@23.30 | 104 | 106]: Satu-satunya penonton yang sebenarnya menjadi alasan di balik pemilihan foto dan lagu itu
+NARATOR {cu:aldo} (aldo:hp, aldo=kecewa): justru tidak pernah datang melihatnya.
+NARATOR {jam:23.52} (sfx=hujan@menjelang): Menjelang tengah malam,
+NARATOR {cu:aldo} (aldo:hela, aldo=sedih, sfx=hela@napas): Aldo menghela napas pelan,
+NARATOR {mcu:aldo} (aldo:kunciHp, aldo=lega, sfx=ceklek@mengunci): lalu mengunci layar ponselnya
+[kamarReda] pinggirKasur=aldo
+NARATOR {mejaKamar} (statis): dan meletakkannya di atas meja belajar.
+NARATOR {panJendela}: Hujan di luar sudah reda,
+NARATOR {jendela}: menyisakan udara dingin dan kesadaran yang pelan-pelan ia terima.
+NARATOR {cu:aldo} (aldo=lega): Terkadang, kita sibuk merangkai cerita untuk dilihat banyak orang.
+NARATOR {lebar} (aldo=netral): Padahal, seluruh perhatian kita hanya tertuju pada satu nama yang bahkan tidak tahu bahwa cerita itu dibuat untuknya.
+NARATOR {mejaKamar}: Dan ketika satu nama itu tidak kunjung hadir,
+NARATOR {cu:aldo} (aldo=lega): barulah kita mengerti bahwa ketenangan tidak pernah datang dari seberapa ramai layar kita diperhatikan,
+NARATOR {jendela}: melainkan dari keberanian untuk berhenti berharap pada sesuatu yang tidak bisa kita kendalikan.
+NARATOR {akhir}: Selesai.

@@ -1,0 +1,20 @@
+# judul: ANGKA | DELAPAN
+# akhir: TAMAT | Catatan Sore
+[konter] dudukKiri=aldo bangku=stefan
+NARATOR {cu:aldo} (aldo:hela, aldo=sedih, sfx=hela@menghela): Aldo menghela napas pelan sambil menatap layar ponselnya.
+NARATOR {mcu:aldo} (aldo:hp, aldo=serius): Ia tahu persis bahwa transaksi paket data yang sudah berstatus sukses tidak bisa dibatalkan oleh sistem.
+ALDO (tenang, aldo:hp): "Nggak apa-apa, Fan, ini murni salahku tadi kurang teliti pas ngecek ulang nomornya. Biar aku kirim ulang ke nomormu yang bener sekarang."
+STEFAN (tidak enak, stefan:hp): "Eh, jangan gitu, Do. Masa kamu rugi dua kali? Aku bayar setengahnya aja deh buat ganti yang salah kirim tadi."
+ALDO (senyum, aldo:hp): "Nggak usah, Fan. Namanya juga jualan, kelalaianku ya tanggung jawabku. Lagian tadi kamu kan udah bilang nomor yang biasa, aku aja yang keburu-buru."
+NARATOR {cu:aldo} (aldo:hp, aldo=fokus): Aldo kembali mengetikkan nomor Stefan dengan perlahan,
+NARATOR {hp-transaksi} [ALDO CELL@16.45 | 0812 3456 7898 | Paket Data 10 GB | pelan]: memastikan setiap digit angkanya tepat sebelum menekan tombol kirim.
+[konterHp] dudukKiri=aldo bangku=stefan
+NARATOR {hpEtalase} (sfx=getar@detik): Beberapa detik kemudian, ponsel Stefan bergetar pelan di atas etalase kaca.
+STEFAN (lega): "Nah, udah masuk notifikasinya! Makasih banyak ya, Do. Besok kalau aku mampir lagi, aku beliin gorengan di pertigaan buat nemenin jaga konter."
+ALDO (senang): "Siap, ditunggu gorengannya. Hati-hati di jalan pulang, Fan."
+[konter] dudukKiri=aldo berdiriStefan=stefan
+NARATOR {lebar} (stefan=senyum, statis, stefan:keluar): Stefan melambaikan tangan singkat lalu melangkah keluar halaman konter.
+[konter] dudukKiri=aldo
+NARATOR {mcu:aldo} (aldo:tulis, aldo=senyum): Sore itu Aldo kembali mencatat pengeluaran salah kirim di buku kasnya dengan rapi,
+NARATOR {kas}: sambil mengingat bahwa ketenangan jauh lebih berharga daripada terburu-buru.
+NARATOR {akhir}: Tamat.

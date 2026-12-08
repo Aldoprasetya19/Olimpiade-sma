@@ -1,0 +1,456 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 76.56,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "STEFAN": {
+   "warna": "#8FE3D8"
+  },
+  "GELLY": {
+   "warna": "#C7A4FF"
+  },
+  "RIALDI": {
+   "warna": "#FFB3C7"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 76.56,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.42,
+     "teks": "Malam Minggu itu,"
+    },
+    {
+     "start": 1.42,
+     "end": 2.04,
+     "teks": "lampu hangat"
+    },
+    {
+     "start": 2.04,
+     "end": 2.94,
+     "teks": "restoran di pinggir"
+    },
+    {
+     "start": 2.94,
+     "end": 4.36,
+     "teks": "jalan kota menyinari"
+    },
+    {
+     "start": 4.36,
+     "end": 5.44,
+     "teks": "meja sudut tempat"
+    },
+    {
+     "start": 5.44,
+     "end": 7.1,
+     "teks": "Aldo duduk bersama"
+    },
+    {
+     "start": 7.1,
+     "end": 7.56,
+     "teks": "Gelly,"
+    },
+    {
+     "start": 7.56,
+     "end": 8.24,
+     "teks": "Stefan,"
+    },
+    {
+     "start": 8.24,
+     "end": 9.71,
+     "teks": "dan Kak Rialdi."
+    },
+    {
+     "start": 9.76,
+     "end": 10.9,
+     "teks": "Sejak awal masuk,"
+    },
+    {
+     "start": 10.9,
+     "end": 11.6,
+     "teks": "mereka sepakat"
+    },
+    {
+     "start": 11.6,
+     "end": 12.42,
+     "teks": "memesan makanan"
+    },
+    {
+     "start": 12.42,
+     "end": 13.6,
+     "teks": "secukupnya karena"
+    },
+    {
+     "start": 13.6,
+     "end": 14.4,
+     "teks": "uang saku akhir"
+    },
+    {
+     "start": 14.4,
+     "end": 15.3,
+     "teks": "bulan tinggal"
+    },
+    {
+     "start": 15.3,
+     "end": 16.37,
+     "teks": "sedikit."
+    },
+    {
+     "start": 16.7,
+     "end": 17.52,
+     "teks": "\"Aku nasi goreng",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 17.52,
+     "end": 18.66,
+     "teks": "biasa aja sama",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.66,
+     "end": 19.58,
+     "teks": "es teh manis,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 19.58,
+     "end": 19.92,
+     "teks": "Mas.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 19.92,
+     "end": 21.17,
+     "teks": "Biar hemat.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 21.28,
+     "end": 22.37,
+     "teks": "\"Samain aja deh,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 22.37,
+     "end": 22.66,
+     "teks": "Do.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 22.66,
+     "end": 23.8,
+     "teks": "Aku juga nasi",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 23.8,
+     "end": 24.54,
+     "teks": "goreng sama air",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 24.54,
+     "end": 25.15,
+     "teks": "mineral.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 25.54,
+     "end": 26.3,
+     "teks": "\"Aku mie goreng",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 26.3,
+     "end": 27.06,
+     "teks": "spesial satu,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 27.06,
+     "end": 27.6,
+     "teks": "Mas,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 27.6,
+     "end": 28.56,
+     "teks": "minumnya es jeruk.\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 28.56,
+     "end": 29.96,
+     "teks": "Pelayan mencatat"
+    },
+    {
+     "start": 29.96,
+     "end": 31.22,
+     "teks": "pesanan mereka,"
+    },
+    {
+     "start": 31.22,
+     "end": 32.38,
+     "teks": "lalu menoleh ke"
+    },
+    {
+     "start": 32.38,
+     "end": 33.2,
+     "teks": "arah Kak Rialdi"
+    },
+    {
+     "start": 33.2,
+     "end": 34.24,
+     "teks": "yang masih"
+    },
+    {
+     "start": 34.24,
+     "end": 34.6,
+     "teks": "membolak-balik"
+    },
+    {
+     "start": 34.6,
+     "end": 35.72,
+     "teks": "halaman buku menu"
+    },
+    {
+     "start": 35.72,
+     "end": 36.91,
+     "teks": "paling belakang."
+    },
+    {
+     "start": 37.0,
+     "end": 37.74,
+     "teks": "\"Aku tenderloin",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 37.74,
+     "end": 38.62,
+     "teks": "steak satu,",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 38.62,
+     "end": 39.13,
+     "teks": "Mas,",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 39.13,
+     "end": 40.14,
+     "teks": "saus blackpepper.",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 40.14,
+     "end": 41.28,
+     "teks": "Terus sekalian minta",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 41.28,
+     "end": 42.18,
+     "teks": "tolong bungkusin",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 42.18,
+     "end": 43.16,
+     "teks": "satu porsi chicken",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 43.16,
+     "end": 44.02,
+     "teks": "steak buat dibawa",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 44.02,
+     "end": 44.65,
+     "teks": "pulang, ya.\"",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 44.87,
+     "end": 45.96,
+     "teks": "Gelly dan Stefan"
+    },
+    {
+     "start": 45.96,
+     "end": 46.64,
+     "teks": "sempat saling"
+    },
+    {
+     "start": 46.64,
+     "end": 47.48,
+     "teks": "melirik singkat"
+    },
+    {
+     "start": 47.48,
+     "end": 48.24,
+     "teks": "mendengar pesanan"
+    },
+    {
+     "start": 48.24,
+     "end": 48.85,
+     "teks": "itu,"
+    },
+    {
+     "start": 49.06,
+     "end": 50.58,
+     "teks": "sementara Aldo hanya"
+    },
+    {
+     "start": 50.58,
+     "end": 51.5,
+     "teks": "mengangguk kecil"
+    },
+    {
+     "start": 51.5,
+     "end": 52.5,
+     "teks": "mengira Kak Rialdi"
+    },
+    {
+     "start": 52.5,
+     "end": 53.28,
+     "teks": "memang akan"
+    },
+    {
+     "start": 53.28,
+     "end": 54.49,
+     "teks": "membayarnya sendiri."
+    },
+    {
+     "start": 54.9,
+     "end": 55.68,
+     "teks": "\"Wah,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 55.68,
+     "end": 56.88,
+     "teks": "lagi banyak rezeki",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 56.88,
+     "end": 57.78,
+     "teks": "kayaknya Kak Rialdi",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 57.78,
+     "end": 58.45,
+     "teks": "malam ini.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 59.3,
+     "end": 60.74,
+     "teks": "\"Biasa aja,",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 60.74,
+     "end": 61.14,
+     "teks": "Fan,",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 61.14,
+     "end": 61.8,
+     "teks": "mumpung lagi pengin",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 61.8,
+     "end": 63.03,
+     "teks": "makan daging.\"",
+     "siapa": "RIALDI"
+    },
+    {
+     "start": 63.1,
+     "end": 64.52,
+     "teks": "Tak lama kemudian,"
+    },
+    {
+     "start": 64.52,
+     "end": 65.16,
+     "teks": "hidangan mulai"
+    },
+    {
+     "start": 65.16,
+     "end": 66.35,
+     "teks": "diantar satu per"
+    },
+    {
+     "start": 66.35,
+     "end": 67.49,
+     "teks": "satu ke meja,"
+    },
+    {
+     "start": 67.54,
+     "end": 68.7,
+     "teks": "lengkap dengan satu"
+    },
+    {
+     "start": 68.7,
+     "end": 69.6,
+     "teks": "kotak styrofoam"
+    },
+    {
+     "start": 69.6,
+     "end": 70.46,
+     "teks": "putih yang"
+    },
+    {
+     "start": 70.46,
+     "end": 71.68,
+     "teks": "diletakkan rapi di"
+    },
+    {
+     "start": 71.68,
+     "end": 72.6,
+     "teks": "samping piring Kak"
+    },
+    {
+     "start": 72.6,
+     "end": 73.21,
+     "teks": "Rialdi."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "PATUNGAN",
+  "baris2": "RATA",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 73.26,
+  "end": 76.56,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 2: Struk Panjang"
+ }
+}

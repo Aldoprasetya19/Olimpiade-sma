@@ -1,0 +1,22 @@
+# judul: STRUK | PANJANG
+# akhir: BERSAMBUNG... | Bagian 3: Sesuai Porsi
+[restoranKosong] dudukKiri=aldo dudukKanan=gelly seberangKiri=stefan seberangKanan=rialdi
+NARATOR {lebar} (aldo=senang, gelly=senang, stefan=senyum, rialdi=senang): Satu jam berlalu.
+NARATOR {mejaMakan}: Obrolan ringan mengiringi makan malam mereka hingga piring-piring di atas meja mulai kosong.
+NARATOR {cu:rialdi} (rialdi:lambai): Kak Rialdi melambaikan tangan memanggil pelayan untuk meminta struk pembayaran.
+ALDO (santai): "Biar aku hitungin bagianku dulu ya, tadi nasi goreng sama es teh paling tiga puluh ribuan."
+[restoranStruk] dudukKiri=aldo dudukKanan=gelly seberangKiri=stefan seberangKanan=rialdi
+NARATOR {cu:rialdi} (rialdi:bukaStruk, statis): Kak Rialdi membuka map kecil berisi struk pembayaran,
+NARATOR {struk}: melirik total angka di bagian paling bawah,
+NARATOR {mejaMakan} (statis): lalu meletakkannya di tengah meja.
+RIALDI (santai): "Total semuanya empat ratus delapan puluh ribu, nih.
+RIALDI (santai): Biar gampang dan nggak ribet ngitung recehan, kita bagi rata berempat aja, ya. Jadi satu orang seratus dua puluh ribu."
+NARATOR {lebar} (aldo=kaget, gelly=kaget, stefan=kaget, rialdi=senyum): Suasana di meja sudut itu mendadak hening.
+NARATOR {cu:stefan} (stefan:botolMinum, stefan=kaget): Stefan yang baru saja hendak menyesap air mineralnya langsung terhenti,
+NARATOR {mcu:gelly} (gelly=curiga): sementara Gelly melirik ke arah kotak bungkusan di samping Kak Rialdi.
+GELLY (ragu): "Bagi rata berempat, Kak? Tapi kan pesanan kita beda jauh harganya..."
+RIALDI (tenang): "Ya namanya juga makan bareng-bareng, Gel. Masa iya kita hitung-hitungan kayak orang baru kenal."
+NARATOR {struk:rata}: Aldo menatap struk di atas meja,
+NARATOR {cu:aldo} (aldo:dompet, aldo=cemas): lalu melirik dompet di tangannya yang hanya berisi uang pas untuk makan malamnya sendiri dan ongkos bensin pulang.
+ALDO (cemas, aldo:dompet): "Kak, bukannya mau hitung-hitungan... tapi punyaku tadi cuma tiga puluh lima ribu. Kalau seratus dua puluh ribu, uangku nggak cukup."
+NARATOR {akhir}: Bersambung.

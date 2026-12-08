@@ -1,0 +1,17 @@
+# judul: TEH HANGAT | & GERIMIS
+# akhir: BERSAMBUNG... | Bagian 3: Langit Senja
+[warungK] dudukKiri=aldo dudukKanan=stefan
+NARATOR {lebar} (aldo:tehPegang, stefan:tehPegang, sfx=hujan@stefan): Stefan ikut duduk di sebelah Aldo.
+NARATOR {jalanDepan} (sfx=hujan@suara): Suara rintik hujan yang menghantam atap seng terdengar berirama, menciptakan suasana sore yang tenang meski lalu lintas di depan mereka berjalan pelan menembus genangan air.
+ALDO (santai, aldo:tehPegang, stefan:tehPegang): "Enak ya sore-sore begini, nggak perlu mikirin tugas atau jadwal rapat apa-apa."
+STEFAN (senang, aldo:tehPegang, stefan:tehPegang): "Setuju. Kadang hujan begini tuh kayak alasan sah buat berhenti sebentar dari rutinitas, Do."
+NARATOR {cu:stefan} (stefan:teh, aldo:tehPegang): Stefan menyesap teh hangatnya pelan,
+NARATOR {mcu:stefan} (stefan:tengok, aldo:tehPegang, statis, sfx=hujan@lalu): lalu melirik ke arah kantong plastik belanjaan yang ia letakkan di atas bangku.
+STEFAN (netral, aldo:tehPegang, stefan:tehPegang): "Eh, ngomong-ngomong, liburan semester besok kamu ada rencana pergi ke mana?"
+ALDO (tenang, aldo:tehPegang, stefan:tehPegang): "Belum ada rencana jauh sih, Fan. Paling di rumah aja, bantu beresin gudang belakang sama sesekali main ke tempat Gelly. Kalau kamu?"
+STEFAN (santai, aldo:tehPegang, stefan:tehPegang): "Paling ikut Bapak mancing di sungai ujung desa kalau cuacanya cerah. Udah lama nggak ikut sejak awal semester."
+NARATOR {cu:aldo} (aldo:hp, stefan:tehPegang, sfx=getar@bergetar): Ponsel Aldo bergetar pelan di saku jaketnya,
+NARATOR {hp} [Ibu@16.48 | Do, kalau masih hujan berteduh dulu ya, jangan diterobos.]: menampilkan pesan singkat dari ibunya.
+ALDO (senyum, aldo:hp, stefan:tehPegang): "Ibu udah nge-chat, nyuruh jangan nerobos hujan."
+STEFAN (ramah, stefan:tunjuk, aldo:hp, sfx=hujan@tenang): "Ibu-ibu emang gitu, Do. Tenang aja, ini awan di sebelah barat udah mulai terang, bentar lagi juga reda."
+NARATOR {akhir}: Bersambung.

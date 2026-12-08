@@ -1,0 +1,21 @@
+# judul: BERTEDUH | SORE
+# akhir: BERSAMBUNG... | Bagian 2: Teh Hangat & Gerimis
+[warung] motorAldo=aldo
+NARATOR {jalanTiba} (aldo:datang1, sfx=hujan@hujan+motor@sore): Hujan sore turun tiba-tiba, tanpa tanda-tanda mendung pekat sebelumnya.
+NARATOR {parkir} (aldo=cemas, aldo:datang2, statis, sfx=motor@memarkirkan): Aldo yang baru saja keluar dari minimarket pinggir jalan, bergegas memarkirkan motornya di bawah atap seng sebuah warung kelontong kecil.
+[warung] dekatMotor=aldo
+ALDO {motorCu} (pelan, aldo:berhelm, sfx=hujan@deras): "Wah, deras juga... padahal tinggal dua belokan lagi sampai rumah."
+NARATOR {motorCu} (aldo:lepasHelm): Aldo melepas helmnya,
+NARATOR {motorCu} (aldo:tepukJaket): menepuk-nepuk bahu jaketnya yang sedikit basah terkena cipratan air,
+[warung] dudukKiri=aldo
+NARATOR {lebar} (sfx=kursi@duduk): lalu duduk di bangku kayu panjang di depan etalase warung.
+NARATOR {etalase} (sfx=hujan@dalam): Di dalam, lampu bohlam kuning temaram menyala hangat, menerangi toples-toples kerupuk dan deretan kopi saset yang tergantung rapi.
+[warung] dudukKiri=aldo pintu=stefan
+STEFAN (heran, stefan:duaGelas): "Lho, Do? Kamu kejebak hujan juga di sini?"
+NARATOR {cu:aldo} (aldo=kaget, stefan:duaGelas): Aldo menoleh ke arah pintu warung.
+NARATOR {mcu:stefan} (stefan:duaGelas, stefan=senyum): Stefan baru saja keluar sambil memegang dua gelas plastik berisi teh hangat yang masih mengepul.
+ALDO (nyengir, stefan:duaGelas): "Eh, Fan. Iya, baru aja sampai. Kamu dari tadi di sini?"
+STEFAN (santai, stefan:duaGelas): "Dari sepuluh menit lalu, pas gerimis mulai turun. Kebetulan tadi disuruh Ibu beli gula sama telur, eh malah ketahan hujan.
+STEFAN (senyum, stefan:duaGelas): Nih, buat kamu satu, tadi aku pesen dua biar nggak dingin."
+ALDO (senang, aldo:tehPegang, stefan:tehPegang, sfx=hujan@kebetulan): "Wah, kebetulan banget. Makasih ya, Fan."
+NARATOR {akhir}: Bersambung.

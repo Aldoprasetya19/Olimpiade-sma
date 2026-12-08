@@ -1,0 +1,69 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lirik,Oswald,32,&H00FFFFFF,&H0030C2F2,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,2,0,2,40,40,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.90,0:00:16.10,Lirik,,0,0,0,,{\fad(200,200)}Hujan mengetuk jendela
+Dialogue: 0,0:00:16.20,0:00:19.20,Lirik,,0,0,0,,{\fad(200,200)}Kamar redup, malam terjaga
+Dialogue: 0,0:00:19.30,0:00:22.30,Lirik,,0,0,0,,{\fad(200,200)}Kukirim senja yang hampir padam
+Dialogue: 0,0:00:22.40,0:00:25.80,Lirik,,0,0,0,,{\fad(200,200)}Dengan lagu yang menyimpan pesan
+Dialogue: 0,0:00:25.90,0:00:29.80,Lirik,,0,0,0,,{\fad(200,200)}Satu per satu mereka datang
+Dialogue: 0,0:00:29.90,0:00:33.50,Lirik,,0,0,0,,{\fad(200,200)}Meninggalkan tanda, bertanya kabar
+Dialogue: 0,0:00:33.60,0:00:36.20,Lirik,,0,0,0,,{\fad(200,200)}Namun mataku terus mencari
+Dialogue: 0,0:00:36.30,0:00:39.20,Lirik,,0,0,0,,{\fad(200,200)}Nama yang tak pernah menghampiri
+Dialogue: 0,0:00:39.30,0:00:42.70,Lirik,,0,0,0,,{\fad(200,200)}Kusegarkan layar berkali-kali
+Dialogue: 0,0:00:42.80,0:00:45.80,Lirik,,0,0,0,,{\fad(200,200)}Seolah kau mungkin muncul nanti
+Dialogue: 0,0:00:45.90,0:00:49.10,Lirik,,0,0,0,,{\fad(200,200)}Padahal sejak awal cerita ini
+Dialogue: 0,0:00:49.20,0:00:51.10,Lirik,,0,0,0,,{\fad(200,200)}Hanya untuk kau sadari
+Dialogue: 0,0:00:51.20,0:00:54.70,Lirik,,0,0,0,,{\fad(200,200)}Seratus nama di daftar penonton
+Dialogue: 0,0:00:54.80,0:00:57.50,Lirik,,0,0,0,,{\fad(200,200)}Tetap terasa sepi tanpa namamu
+Dialogue: 0,0:00:57.60,0:01:01.00,Lirik,,0,0,0,,{\fad(200,200)}Ramai layar, tapi kosong di hati
+Dialogue: 0,0:01:01.10,0:01:04.00,Lirik,,0,0,0,,{\fad(200,200)}Sebab yang kutunggu tak pernah hadir di sini
+Dialogue: 0,0:01:04.10,0:01:07.00,Lirik,,0,0,0,,{\fad(200,200)}Kupilih lagu, kurangkai kata
+Dialogue: 0,0:01:07.10,0:01:09.90,Lirik,,0,0,0,,{\fad(200,200)}Berharap kau mengerti semuanya
+Dialogue: 0,0:01:10.00,0:01:12.40,Lirik,,0,0,0,,{\fad(200,200)}Namun bagimu mungkin hanya senja
+Dialogue: 0,0:01:12.50,0:01:17.20,Lirik,,0,0,0,,{\fad(200,200)}Sedang bagiku, itu cara menyapamu tanpa suara
+Dialogue: 0,0:01:17.30,0:01:20.20,Lirik,,0,0,0,,{\fad(200,200)}Tadi kita bertukar senyum
+Dialogue: 0,0:01:20.30,0:01:23.00,Lirik,,0,0,0,,{\fad(200,200)}Sebentar saja di ujung koridor
+Dialogue: 0,0:01:23.10,0:01:26.70,Lirik,,0,0,0,,{\fad(200,200)}Tapi cukup membuatku percaya
+Dialogue: 0,0:01:26.80,0:01:29.80,Lirik,,0,0,0,,{\fad(200,200)}Mungkin ada arti di baliknya
+Dialogue: 0,0:01:29.90,0:01:33.00,Lirik,,0,0,0,,{\fad(200,200)}Teman-temanku datang bertanya
+Dialogue: 0,0:01:33.10,0:01:36.40,Lirik,,0,0,0,,{\fad(200,200)}Mengapa malam ini aku berbeda
+Dialogue: 0,0:01:36.50,0:01:39.10,Lirik,,0,0,0,,{\fad(200,200)}Bagaimana bisa kujelaskan
+Dialogue: 0,0:01:39.20,0:01:42.50,Lirik,,0,0,0,,{\fad(200,200)}Yang hilang justru tak pernah kugenggam?
+Dialogue: 0,0:01:42.60,0:01:45.90,Lirik,,0,0,0,,{\fad(200,200)}Seratus nama di daftar penonton
+Dialogue: 0,0:01:46.00,0:01:48.80,Lirik,,0,0,0,,{\fad(200,200)}Tetap terasa sepi tanpa namamu
+Dialogue: 0,0:01:48.90,0:01:52.00,Lirik,,0,0,0,,{\fad(200,200)}Ramai layar, tapi kosong di hati
+Dialogue: 0,0:01:52.10,0:01:55.20,Lirik,,0,0,0,,{\fad(200,200)}Sebab yang kutunggu tak pernah hadir di sini
+Dialogue: 0,0:01:55.30,0:01:58.10,Lirik,,0,0,0,,{\fad(200,200)}Kupilih lagu, kurangkai kata
+Dialogue: 0,0:01:58.20,0:02:01.20,Lirik,,0,0,0,,{\fad(200,200)}Berharap kau mengerti semuanya
+Dialogue: 0,0:02:01.30,0:02:03.50,Lirik,,0,0,0,,{\fad(200,200)}Namun bagimu mungkin hanya senja
+Dialogue: 0,0:02:03.60,0:02:07.80,Lirik,,0,0,0,,{\fad(200,200)}Sedang bagiku, itu cara menyapamu tanpa suara
+Dialogue: 0,0:02:07.90,0:02:09.90,Lirik,,0,0,0,,{\fad(200,200)}Mungkin kau tak pernah tahu
+Dialogue: 0,0:02:10.00,0:02:12.00,Lirik,,0,0,0,,{\fad(200,200)}Semua itu kutujukan padamu
+Dialogue: 0,0:02:12.10,0:02:14.50,Lirik,,0,0,0,,{\fad(200,200)}Mungkin aku yang terlalu berharap
+Dialogue: 0,0:02:14.60,0:02:16.30,Lirik,,0,0,0,,{\fad(200,200)}Pada senyum singkat yang tak menetap
+Dialogue: 0,0:02:16.40,0:02:18.10,Lirik,,0,0,0,,{\fad(200,200)}Kini kukunci layar perlahan
+Dialogue: 0,0:02:18.20,0:02:19.60,Lirik,,0,0,0,,{\fad(200,200)}Membiarkan malam menelan pesan
+Dialogue: 0,0:02:19.70,0:02:21.10,Lirik,,0,0,0,,{\fad(200,200)}Tak semua yang kita tunggu
+Dialogue: 0,0:02:21.20,0:02:24.30,Lirik,,0,0,0,,{\fad(200,200)}Harus datang untuk membuat kita sembuh
+Dialogue: 0,0:02:24.40,0:02:27.10,Lirik,,0,0,0,,{\fad(200,200)}Seratus nama di daftar penonton
+Dialogue: 0,0:02:27.20,0:02:30.30,Lirik,,0,0,0,,{\fad(200,200)}Kini tak lagi kucari namamu
+Dialogue: 0,0:02:30.40,0:02:32.80,Lirik,,0,0,0,,{\fad(200,200)}Bukan karena rasa ini menghilang
+Dialogue: 0,0:02:32.90,0:02:36.40,Lirik,,0,0,0,,{\fad(200,200)}Aku hanya lelah menunggu seorang diri terlalu panjang
+Dialogue: 0,0:02:36.50,0:02:37.90,Lirik,,0,0,0,,{\fad(200,200)}Biarlah lagu dan senja berlalu
+Dialogue: 0,0:02:38.00,0:02:39.60,Lirik,,0,0,0,,{\fad(200,200)}Tak perlu lagi sampai kepadamu
+Dialogue: 0,0:02:39.70,0:02:43.00,Lirik,,0,0,0,,{\fad(200,200)}Sebab akhirnya aku mengerti
+Dialogue: 0,0:02:43.10,0:02:46.20,Lirik,,0,0,0,,{\fad(200,200)}Ketenangan bukan saat kau melihatku
+Dialogue: 0,0:02:46.30,0:02:48.00,Lirik,,0,0,0,,{\fad(200,200)}Tapi saat aku berhenti menunggumu
+Dialogue: 0,0:02:48.00,0:02:50.00,Lirik,,0,0,0,,{\fad(200,200)}Hujan telah reda di luar jendela
+Dialogue: 0,0:02:50.10,0:02:52.70,Lirik,,0,0,0,,{\fad(200,200)}Layar pun gelap tanpa cerita
+Dialogue: 0,0:02:52.80,0:02:56.20,Lirik,,0,0,0,,{\fad(200,200)}Dari seratus nama yang pernah datang
+Dialogue: 0,0:02:56.30,0:03:00.00,Lirik,,0,0,0,,{\fad(200,200)}Hanya satu yang harus kulepaskan.

@@ -206,3 +206,40 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
   `{coretan}` pulpen tanpa tinta, `{pensil}` tempat pensil kosong.
 - Pose: `tulis`, `coret`, `tintaHabis` (dengan pulpen), `balikHalaman`, `lihatJam`, `isak`, `usapMata`, `serahPulpen`; kata *pulpen* = barang yang bisa disodorkan.
 - Flag `(batin)` pada dialog = bicara dalam hati (mulut tidak bergerak); tulis "(dalam hati)" di awal teks subtitle.
+
+## "Satu Nama di Daftar Penonton" (sn): kamar hujan, Instagram, kilas balik
+- Lokasi `kamarHujan` (tetesan & garis hujan mengalir di kaca jendela, cahaya layar HP di wajah) dan `kamarReda` (tetesan diam memantulkan lampu,
+  HP tergeletak di meja belajar). Kamera `{jendela}`, `{panJendela}` (geser pelan dari meja ke jendela), `{mejaKamar}`. SFX `hujan` (12,5 dtk).
+- Pose `kunciHp`: layar HP padam di tengah kalimat. Tokoh `misteri` = siswi tanpa nama (kilas balik koridor, `[lorong11 grade=senja]`).
+- Layar HP: `{hp-unggah} [akun | kutipan]` unggah foto senja, `{hp-storyLagu} [akun | judul lagu | keterangan | teks]`,
+  `{hp-penonton} [akun | dari | sampai | nama...]` daftar penonton story yang disegarkan berulang (angka naik, tanpa tangan menutupi layar).
+- Negasi kata kerja juga untuk "tidak pernah/kunjung/juga ..." (mis. "tidak pernah datang" tidak memicu jalan).
+- Jendela kamar (`kamarHujan`/`kamarReda`) berupa daun jendela berengsel: pose `bukaJendela` (slot `diJendela`) = tangan meraih gagang, daun
+  jendela terayun ±35° ke dalam kamar, lalu tangan turun; kamera `{bukaJendela}` dari samping dinding. `kamarRedaBuka` = jendela sudah terbuka.
+
+## Seri "Berteduh" (bt1–bt3): warung beratap seng saat hujan
+- Lokasi `warung` (hujan deras, tirai tetesan dari tepi atap seng, jalan basah & lalu lintas pelan, lampu bohlam kuning, etalase kerupuk,
+  kopi saset tergantung, papan "WARUNG BU SRI"), `warungK` (+ kantong belanja di bangku), `warungReda` (langit senja, matahari, tetesan sisa).
+- Slot: `dudukKiri/Kanan` (bangku), `pintu`, `dekatMotor`, `dekatMotorS/S2`, `motorAldo/motorStefan` (naik motor, pakai helm otomatis).
+- Kamera: `{motorLebar}`, `{motorCu}`, `{stefanMotor}`, `{etalase}`, `{jalanDepan}`, `{langit}`, `{pisah}` (dua motor melaju berlawanan arah).
+- Pose: `lepasHelm`/`pakaiHelm`, `berhelm`, `tepukJaket`, `ritsleting`, `duaGelas` & `tehPegang` (gelas teh beruap), `bawaKantong`, `melaju`.
+- Bagian 1: pose `datang1` (motor Aldo melaju di jalan) lalu `datang2` (berbelok masuk parkiran warung); kamera `{jalanTiba}`, `{parkir}`.
+- Lalu lintas di jalan memakai mobil (`mobilJalan`), bukan motor kosong.
+- Berjalan: tokoh yang sedang duduk tidak pernah "jalan di tempat"; langkah kaki mengikuti kecepatan geser; kata *berjalan* yang subjeknya
+  lalu lintas/kendaraan ("lalu lintas ... berjalan pelan") tidak memicu tokoh berjalan.
+
+## Seri "Patungan Rata" (pr1–pr3): restoran
+- Lokasi `restoran` (meja sudut berempat, lampu gantung, jendela ke kota malam, papan "RUMAH MAKAN SENJA", kasir), `restoranMakan`
+  (piring nasi goreng/mie/steak, gelas, kotak styrofoam), `restoranKosong` (piring kosong), `restoranStruk` (+ map struk di tengah meja).
+- Slot: `dudukKiri/Kanan` (baris dekat), `seberangKiri/Kanan` (baris jauh), `pelayan`. Close-up di meja otomatis dari balik bahu teman di seberang.
+- Tokoh `pelayan` (kemeja hitam tanpa papan nama). Pose: `menu`, `catat`, `dompet`, `bukaStruk`, `lambai`, `botolMinum`.
+- Kamera `{mejaMakan}`, `{styrofoam}`, sisipan `{struk}` / `{struk:rata}` (struk lengkap: subtotal 397.000, layanan & pajak 10%, total 480.370).
+
+## Seri "Salah Nomor" (nm1–nm3): konter pulsa
+- **Kode episode harus unik**: cek `engine/episodes/` sebelum memakai kode baru (sl1–3 milik seri "Satu Lagu").
+- Lokasi `konter` (teras konter "ALDO CELL": etalase kaca, rak voucher, spanduk, bangku plastik, pagar & gerbang depan, jalan desa sore,
+  lampu teras pengisi wajah), `konterHp` (HP Stefan di etalase bergetar dengan notifikasi paket aktif). Slot: `dudukKiri` (Aldo di balik etalase),
+  `bangku` (Stefan), `depanEtalase` (Gelly), `berdiriStefan`. Kamera `{bukuKas}`, `{hpEtalase}`, `{masuk}` ke arah gerbang.
+- Layar HP: `{hp-transaksi} [app | nomor | produk | ketik/salah/pelan]` (mode `salah` = digit akhir 8 → 9 lalu "Transaksi Sukses"),
+  `{hp-riwayat} [judul | nomor terkirim | nomor kontak]` (digit akhir berbeda dilingkari). Sisipan `{kas}` = buku kas ditulis.
+- Flag pose `(nama:masuk)` / `(nama:keluar)` = berjalan masuk / keluar lewat pintu/gerbang lokasi (pakai bersama `statis`).

@@ -383,6 +383,7 @@ export function autoShot(d) {
         if ((a.a === 'bukaTas' || a.a === 'beri' || a.a === 'baca') && !props[a.who]) { props[a.who] = makeProp(a.prop || 'kertas'); props[a.who].userData.kind = a.prop || 'kertas'; props[a.who].visible = false; }
       }
       const base = {}; for (const [n, { c }] of Object.entries(chars)) base[n] = { x: c.root.position.x, z: c.root.position.z, r: c.root.rotation.y };
+      if (/:pelayan$/.test(d.cam || '') && !(d.talk || []).some(x => x[2] === 'pelayan')) d.cam = 'dua'; // figuran yang tidak bicara bukan subjek close-up
       const [kind, who] = (d.cam || 'dua').split(':');
       let cam;
       if (d.cast?.ujian && (kind === 'cu' || kind === 'mcu') && heads[who] && heads[who].z > -3) { // kelas ujian penuh: kamera dari lorong bangku, agak tinggi, tidak terhalang kepala murid lain
@@ -392,6 +393,7 @@ export function autoShot(d) {
       else if (d.loc.startsWith('restoran') && (kind === 'cu' || kind === 'mcu') && heads[who] && Math.abs(heads[who].z + 3) < 1) { // meja makan berempat: kamera dari balik bahu teman di seberang
         const h = heads[who], cx = -0.6, near = h.z > -3; cam = { pos: [cx - (h.x - cx) * 0.4, 2.0, near ? -4.4 : -1.6], look: [h.x, h.y - 0.1, h.z], fov: kind === 'cu' ? 36 : 46 }; }
       else if (d.loc.startsWith('restoran') && kind === 'dua') cam = L.lebarCam;
+      else if (d.loc === 'minimarket' && kind === 'dua') cam = { pos: [-0.9, 2.2, -2.3], look: [1.7, 1.45, 0.8], fov: 52 };
       else if (d.cast?.ujian && kind === 'lebar') cam = { pos: [3.3, 3.0, -4.7], look: [-0.2, 1.15, 0.6], fov: 52 };
       else if ((kind === 'cu' || kind === 'mcu') && heads[who]) cam = solveCam(L, heads, who, kind === 'cu' ? { dist: 3.3, fov: 40, obst: extraHeads } : { dist: 4.3, fov: 46, high: 0.05, obst: extraHeads });
       else if (kind === 'masuk' && P && heads[who]) { const h = heads[who]; cam = solveGroup(L, { a: { x: P.x + N.x * 0.6, y: 1.9, z: P.z + N.z * 0.6, rot: Math.atan2(h.x - P.x, h.z - P.z) }, b: { ...h, rot: Math.atan2(P.x - h.x, P.z - h.z) } }, true); }

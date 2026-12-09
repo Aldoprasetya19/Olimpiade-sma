@@ -76,6 +76,14 @@ export const LOKASI = {
     slot: { dudukKiri: [-0.2, -1.95, 0, true], bangku: [0.25, 0.05, Math.PI, true], depanEtalase: [-0.85, -0.35, Math.PI, false], berdiriStefan: [0.25, 0.0, Math.PI, false] } },
   konterHp: { set: 'konter', setOpts: { hpEtalase: true }, grade: 'sore', bounds: [-8, 8, -3.0, 12], lebarCam: { pos: [2.6, 2.1, 2.6], look: [-0.3, 1.1, -1.3], fov: 50 },
     slot: { dudukKiri: [-0.2, -1.95, 0, true], bangku: [0.25, 0.05, Math.PI, true], berdiriStefan: [0.25, 0.0, Math.PI, false] } },
+  kamarBuku: { set: 'kamar', setOpts: { buku: true, reda: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], tengahKamar: [1.2, 0.2, Math.PI / 2 + 0.6, false], mejaBelajar: [-1.5, -2.45, Math.PI, true] } },
+  kamarMalam: { set: 'kamar', setOpts: { reda: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
+  minimarket: { set: 'minimarket', setOpts: { belanja: true }, grade: 'pagi', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [-0.6, 2.4, 3.6], look: [2.2, 1.2, -0.6], fov: 54 }, masukCam: { pos: [0.6, 2.0, 0.6], look: [4.6, 1.4, 3.0], fov: 56 },
+    slot: { kasir: [2.35, 0.55, Math.PI, false], penjaga: [2.8, -1.25, 0, false], belakang: [1.5, 1.35, Math.PI * 0.85, false], rakCamilan: [-2.4, 0.75, Math.PI / 2 + 0.5, false] } },
+  warungKopi: { set: 'warungKopi', setOpts: { airMineral: true, kantong: true }, grade: 'malam', bounds: [-6, 6, -4, 6], lebarCam: { pos: [0.6, 2.3, 0.9], look: [-1.6, 1.0, -2.4], fov: 52 },
+    slot: { aldo: [-2.15, -1.65, Math.PI, true], gelly: [-1.05, -1.65, Math.PI, true], stefan: [-1.05, -3.15, 0, true] } },
+  warungKopiAwal: { set: 'warungKopi', setOpts: { airMineral: false, kantong: false }, grade: 'malam', bounds: [-6, 6, -4, 6], lebarCam: { pos: [0.6, 2.3, 0.9], look: [-1.6, 1.0, -2.4], fov: 52 },
+    slot: { aldo: [-2.15, -1.65, Math.PI, true], gelly: [-1.05, -1.65, Math.PI, true], stefan: [-1.05, -3.15, 0, true], kursiKosong: [-2.15, -3.15, 0, true] } },
   restoranUang: { set: 'restoran', setOpts: { kosong: true, uang: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [2.3, 3.9, -3.0], look: [-0.9, 0.9, -3.0], fov: 52 },
     slot: { dudukKiri: [-1.25, -2.25, Math.PI, true], dudukKanan: [0.05, -2.25, Math.PI, true], seberangKiri: [-1.25, -3.75, 0, true], seberangKanan: [0.05, -3.75, 0, true] } },
   restoranPulang: { set: 'restoran', setOpts: { kosong: true }, grade: 'hangat', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [-2.2, 2.6, 3.6], look: [3.0, 1.4, -0.4], fov: 54 },
@@ -269,6 +277,7 @@ export function autoShot(d) {
       const L = LOKASI[d.loc] || LOKASI.kelas;
       SETS[L.set](S.scene, L.setOpts || {});
       const pintu = S.scene.getObjectByName('pintu'); let P = null, N = null;
+      { const pr = S.scene.getObjectByName('piringPisang'); if (pr && Object.values(d.pose || {}).includes('geserPiring')) S.scene.userData.geser = d.tl ? d.tl : [d.t0, d.t1]; else if (pr) S.scene.userData.geser = Object.values(d.pose || {}).includes('pisang') || d.piringTengah ? [-1, 0] : null; }
       { const kt = S.scene.getObjectByName('kantong'); if (kt && d.loc === 'warungReda' && d.cast?.dudukKanan !== 'stefan') kt.visible = false; }
       { const pv = Object.values(d.pose || {}); const A0 = d.tl ? d.tl[0] : d.t0, B0 = d.tl ? d.tl[1] : d.t1; S.scene.userData.datang = pv.includes('datang1') ? { a: A0 + 0.3, b: B0, u0: 0, u1: 0.62 } : pv.includes('datang2') ? { a: A0, b: B0 - 1.2, u0: 0.62, u1: 1 } : null; }
       if (Object.values(d.pose || {}).includes('melaju')) S.scene.userData.melaju = d.tl ? d.tl[0] + (d.tl[1] - d.tl[0]) * 0.3 : d.t0 + 0.6; else if (S.scene.userData) S.scene.userData.melaju = null;
@@ -328,6 +337,8 @@ export function autoShot(d) {
         if (/^botol|>botol/.test(d.pose?.[name] || '')) { const b = botol(); c.handOf(-1).add(b); b.position.set(0, -0.14, 0.06); }
         if (/^(menu|bacaMenu)$/.test(d.pose?.[name] || '')) { const mn = new THREE.Group(); mn.add(box(0.34, 0.44, 0.03, '#7a1f1f', [0, 0, 0])); mn.add(box(0.3, 0.4, 0.012, '#fbf3e0', [0, 0, 0.02])); c.handOf(-1).add(mn); mn.position.set(0.1, -0.2, 0.12); mn.rotation.set(-0.5, 0, 0.3); }
         if (/^(catat)$/.test(d.pose?.[name] || '')) { const nb = box(0.16, 0.22, 0.02, '#f4f4f4', [0, -0.15, 0.06]); c.handOf(1).add(nb); const pn = pulpen(); c.handOf(-1).add(pn); pn.position.set(0, -0.12, 0.06); }
+        if (d.pose?.[name] === 'duaBotol') for (const sd of [-1, 1]) { const b = botol(); c.handOf(sd).add(b); b.position.set(0, -0.14, 0.06); }
+        if (d.pose?.[name] === 'pisang') { const p2 = box(0.15, 0.04, 0.06, '#d9902a', [0, -0.15, 0.06], { round: 0.02 }); c.handOf(-1).add(p2); }
         if (/^(uang|serahUang|terimaUang)$/.test(d.pose?.[name] || '')) { const ug = new THREE.Group(); for (let i = 0; i < 3; i++) ug.add(box(0.16, 0.08, 0.01, ['#4a9be0', '#5bae6b', '#4a9be0'][i], [i * 0.01, i * 0.005, i * 0.004])); c.handOf(-1).add(ug); ug.position.set(0, -0.15, 0.07); }
         if (/^(dompet)$/.test(d.pose?.[name] || '')) { const dp = new THREE.Group(); dp.add(box(0.2, 0.12, 0.04, '#5a3420', [0, 0, 0], { round: 0.01 })); dp.add(box(0.16, 0.06, 0.01, '#5bae6b', [0, 0.06, 0])); c.handOf(-1).add(dp); dp.position.set(0, -0.14, 0.08); }
         if (/^(bukaStruk)$/.test(d.pose?.[name] || '')) { const mp = new THREE.Group(); mp.add(box(0.26, 0.36, 0.015, '#1d1d1d', [0, 0, 0])); mp.add(box(0.2, 0.3, 0.004, '#fbfbf5', [0, 0, 0.01])); c.handOf(-1).add(mp); mp.position.set(0, -0.22, 0.1); mp.rotation.set(-0.9, 0, 0); const ms = S.scene.getObjectByName('mapStruk'); if (ms) ms.visible = false; }
@@ -412,6 +423,10 @@ export function autoShot(d) {
       else if (kind === 'stefanMotor2') cam = { pos: [-1.6, 1.85, 0.8], look: [-4.1, 1.75, 0.55], fov: 42 };
       else if (kind === 'parkir') cam = { pos: [6.8, 2.7, 8.0], look: [1.0, 0.9, 2.4], fov: 56 };
       else if (kind === 'jalanTiba') cam = { pos: [2.6, 1.7, 2.4], look: [-7, 1.0, 4.6], fov: 50 };
+      else if (kind === 'mejaBuku') cam = { pos: [-1.0, 1.9, -2.2], look: [-1.4, 0.98, -3.3], fov: 40 };
+      else if (kind === 'kasirMeja') cam = { pos: [1.25, 1.75, 0.35], look: [2.2, 1.08, -0.3], fov: 40 };
+      else if (kind === 'piring') cam = { pos: [-1.85, 1.55, -3.35], look: [-1.45, 0.84, -2.55], fov: 44 };
+      else if (kind === 'kantongKursi') cam = { pos: [-1.6, 1.35, -2.3], look: [-2.15, 0.7, -3.15], fov: 40 };
       else if (kind === 'bukuKas') cam = { pos: [0.75, 1.75, -1.75], look: [0.55, 1.08, -1.3], fov: 36 };
       else if (kind === 'hpEtalase') cam = { pos: [-0.55, 1.62, -0.75], look: [-0.75, 1.1, -1.05], fov: 34 };
       else if (kind === 'styrofoam') cam = { pos: [0.95, 1.65, -2.55], look: [0.15, 1.0, -3.5], fov: 40 };
@@ -557,6 +572,7 @@ export function autoShot(d) {
           c.act(p, d.expr?.[name] || 'netral', t, talking, seed.indexOf(name));
         }
         S.scene.userData.anim?.(t);
+        { const pr = S.scene.getObjectByName('piringPisang'), gz = S.scene.userData.geser; if (pr && gz) { const u = gz[1] <= 0 ? 1 : ease(Math.max(0, Math.min(1, (t - gz[0] - 0.4) / Math.max(0.6, (gz[1] - gz[0]) * 0.5)))); pr.position.x = -1.05 - 0.55 * u; pr.position.z = -2.7 + 0.15 * u; } }
         if (kind === 'bel') { const b = S.scene.getObjectByName('belSekolah'); if (b) { b.rotation.z = Math.sin(t * 70) * 0.04; b.position.x = -3.6 + Math.sin(t * 90) * 0.008; } }
         { const g = S.scene.getObjectByName('gelombangToa'); if (g) { g.visible = kind === 'toa'; if (g.visible) g.children.forEach((r, i) => { const u = (lt * 1.1 + i / 3) % 1; r.scale.setScalar(0.4 + u * 1.8); r.material.opacity = 0.75 * (1 - u); }); } }
         // pemandangan bergerak, roda, hujan, motor tua datang, oleng

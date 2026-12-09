@@ -243,3 +243,10 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 - Layar HP: `{hp-transaksi} [app | nomor | produk | ketik/salah/pelan]` (mode `salah` = digit akhir 8 → 9 lalu "Transaksi Sukses"),
   `{hp-riwayat} [judul | nomor terkirim | nomor kontak]` (digit akhir berbeda dilingkari). Sisipan `{kas}` = buku kas ditulis.
 - Flag pose `(nama:masuk)` / `(nama:keluar)` = berjalan masuk / keluar lewat pintu/gerbang lokasi (pakai bersama `statis`).
+
+## Seri "Katanya Lagi Sibuk" (kl1–kl3)
+- Lokasi: `kamarBuku` (sore, dua buku catatan + buku "STOK TOKO" terbuka di meja belajar; kamera `{mejaBuku}`), `kamarMalam`,
+  `minimarket` (rak, rak "CAMILAN", kulkas minuman, meja kasir dengan dua kotak bohlam & roti, pintu kaca; slot `kasir`, `penjaga`, `belakang`,
+  `rakCamilan`; kamera `{kasirMeja}`), `warungKopi` (malam, "WARKOP MANG ADI", meja sudut, gelas kopi, air mineral, piring pisang goreng;
+  slot `aldo/gelly/stefan`; kamera `{kantongKursi}`, `{piring}`).
+- Pose `duaBotol`, `pisang`, `geserPiring` (piring bergeser ke tengah meja). Flag `(masuk:nama)` / `(keluar:nama)` bisa dipakai bersama pose tokoh itu.

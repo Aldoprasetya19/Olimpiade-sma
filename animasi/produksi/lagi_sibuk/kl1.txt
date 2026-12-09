@@ -1,0 +1,15 @@
+# judul: KATANYA | LAGI SIBUK
+# akhir: BERSAMBUNG... | Bagian 2: Kantong Belanjaan
+[kamarBuku] pinggirKasur=aldo
+NARATOR {jendela} (statis): Sore itu hujan rintik baru saja reda.
+NARATOR {lebar} (aldo:hp, aldo=netral, sfx=ding@notifikasi+ding@berkali): Aldo duduk di tepi kasur sambil menggulir layar ponselnya, ketika notifikasi dari grup obrolan teman-temannya berbunyi berkali-kali.
+NARATOR {hp-grup} (sfx=ding@setuju) [Nongkrong Malam@16.12 | Stefan: Malam ini jadi kumpul di warung kopi biasa, ya. Jam delapan. | Gelly: gas 🔥 | Nava: setuju, aku dateng]: Stefan mengirimkan pesan ajakan yang langsung dibalas setuju oleh Gelly dan Nava.
+ALDO (ragu, aldo:hp, batin): (dalam hati) Wah, malam ini...
+NARATOR {cu:aldo} (aldo:hp, aldo=cemas, statis): Aldo melirik ke arah meja belajarnya,
+NARATOR {mejaBuku}: tempat dua buku catatan sekolah dan buku rekap stok barang toko milik keluarganya masih terbuka.
+NARATOR {mcu:aldo} (aldo:hp, aldo=lelah): Ditambah lagi, ayahnya baru saja berpesan agar ia membantu menata tumpukan kardus barang baru di gudang belakang sebelum tidur.
+NARATOR {hp-grup} [Nongkrong Malam@16.14 | Stefan: Malam ini jadi kumpul di warung kopi biasa, ya. Jam delapan. | Gelly: gas 🔥 | > Kayaknya aku skip dulu malam ini, lagi banyak kerjaan di rumah.]: Aldo mengetik balasan singkat,
+[kamarBuku] tengahKamar=aldo
+NARATOR {lebar} (aldo:keluar, aldo=netral, statis): lalu meletakkan ponselnya dan berjalan keluar kamar untuk membantu ayahnya.
+NARATOR {hp-notif} (sfx=ding@pesan) [Gelly@16.15 | Yah, alasan terus. Sekali-sekali keluar bentar aja, Do.]: Pesan dari Gelly masuk beberapa detik kemudian, hanya sempat dibaca sekilas oleh Aldo dari layar kunci.
+NARATOR {akhir}: Bersambung.

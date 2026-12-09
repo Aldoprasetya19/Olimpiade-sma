@@ -1,0 +1,380 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 64.35,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "GELLY": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "STEFAN": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 64.35,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.84,
+     "teks": "Pukul setengah"
+    },
+    {
+     "start": 0.84,
+     "end": 2.38,
+     "teks": "sembilan malam,"
+    },
+    {
+     "start": 2.38,
+     "end": 3.04,
+     "teks": "Aldo baru saja"
+    },
+    {
+     "start": 3.04,
+     "end": 4.08,
+     "teks": "selesai merapikan"
+    },
+    {
+     "start": 4.08,
+     "end": 5.24,
+     "teks": "tumpukan kardus di"
+    },
+    {
+     "start": 5.24,
+     "end": 6.47,
+     "teks": "gudang toko."
+    },
+    {
+     "start": 6.6,
+     "end": 7.38,
+     "teks": "Karena lampu teras"
+    },
+    {
+     "start": 7.38,
+     "end": 8.66,
+     "teks": "toko tiba-tiba mati"
+    },
+    {
+     "start": 8.66,
+     "end": 9.62,
+     "teks": "dan stok bohlam"
+    },
+    {
+     "start": 9.62,
+     "end": 10.72,
+     "teks": "ukuran besar di"
+    },
+    {
+     "start": 10.72,
+     "end": 11.32,
+     "teks": "etalase sedang"
+    },
+    {
+     "start": 11.32,
+     "end": 12.38,
+     "teks": "kosong,"
+    },
+    {
+     "start": 12.38,
+     "end": 13.52,
+     "teks": "ibunya meminta Aldo"
+    },
+    {
+     "start": 13.52,
+     "end": 14.62,
+     "teks": "mampir sebentar ke"
+    },
+    {
+     "start": 14.62,
+     "end": 15.56,
+     "teks": "minimarket di ujung"
+    },
+    {
+     "start": 15.56,
+     "end": 16.27,
+     "teks": "jalan."
+    },
+    {
+     "start": 16.58,
+     "end": 17.64,
+     "teks": "Baru saja Aldo"
+    },
+    {
+     "start": 17.64,
+     "end": 18.86,
+     "teks": "meletakkan dua kotak"
+    },
+    {
+     "start": 18.86,
+     "end": 19.9,
+     "teks": "bohlam lampu dan"
+    },
+    {
+     "start": 19.9,
+     "end": 20.88,
+     "teks": "sebungkus roti di"
+    },
+    {
+     "start": 20.88,
+     "end": 22.09,
+     "teks": "meja kasir,"
+    },
+    {
+     "start": 22.16,
+     "end": 23.04,
+     "teks": "suara tawa kecil"
+    },
+    {
+     "start": 23.04,
+     "end": 24.24,
+     "teks": "terdengar dari arah"
+    },
+    {
+     "start": 24.24,
+     "end": 24.95,
+     "teks": "pintu masuk."
+    },
+    {
+     "start": 25.28,
+     "end": 25.76,
+     "teks": "\"Lho,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 25.76,
+     "end": 26.33,
+     "teks": "Do?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 26.33,
+     "end": 27.16,
+     "teks": "Katanya lagi sibuk",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 27.16,
+     "end": 28.36,
+     "teks": "kerjaan di rumah?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 28.36,
+     "end": 29.77,
+     "teks": "Kok malah keluyuran",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 29.77,
+     "end": 30.17,
+     "teks": "malam-malam.\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 30.29,
+     "end": 31.52,
+     "teks": "Gelly berdiri di"
+    },
+    {
+     "start": 31.52,
+     "end": 32.48,
+     "teks": "belakangnya sambil"
+    },
+    {
+     "start": 32.48,
+     "end": 33.72,
+     "teks": "memegang dua botol"
+    },
+    {
+     "start": 33.72,
+     "end": 34.89,
+     "teks": "minuman dingin,"
+    },
+    {
+     "start": 34.9,
+     "end": 35.78,
+     "teks": "sementara Stefan"
+    },
+    {
+     "start": 35.78,
+     "end": 36.78,
+     "teks": "menunggu di dekat"
+    },
+    {
+     "start": 36.78,
+     "end": 38.24,
+     "teks": "rak camilan sambil"
+    },
+    {
+     "start": 38.24,
+     "end": 38.94,
+     "teks": "melirik ke arah"
+    },
+    {
+     "start": 38.94,
+     "end": 39.75,
+     "teks": "Aldo."
+    },
+    {
+     "start": 40.11,
+     "end": 40.62,
+     "teks": "\"Iya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 40.62,
+     "end": 41.76,
+     "teks": "ini barusan selesai",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 41.76,
+     "end": 42.74,
+     "teks": "bantu Bapak beresin",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 42.74,
+     "end": 43.94,
+     "teks": "barang toko,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 43.94,
+     "end": 44.94,
+     "teks": "terus disuruh Ibu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 44.94,
+     "end": 46.0,
+     "teks": "cari lampu teras",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 46.0,
+     "end": 46.76,
+     "teks": "karena stok di",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 46.76,
+     "end": 48.19,
+     "teks": "depan lagi habis.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 48.22,
+     "end": 49.86,
+     "teks": "\"Alasan aja kamu.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 49.86,
+     "end": 50.96,
+     "teks": "Udah sekalian aja",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 50.96,
+     "end": 51.46,
+     "teks": "ikut ke warung",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 51.46,
+     "end": 52.48,
+     "teks": "kopi di sebelah,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 52.48,
+     "end": 53.38,
+     "teks": "cuma duduk bentar",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 53.38,
+     "end": 53.6,
+     "teks": "kok.\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 53.6,
+     "end": 55.46,
+     "teks": "\"Bentar aja ya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 55.46,
+     "end": 56.8,
+     "teks": "soalnya lampu teras",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 56.8,
+     "end": 57.26,
+     "teks": "toko belum",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 57.26,
+     "end": 58.35,
+     "teks": "dipasang.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 58.48,
+     "end": 59.09,
+     "teks": "\"Iya,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 59.09,
+     "end": 59.78,
+     "teks": "sepuluh menit juga",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 59.78,
+     "end": 60.64,
+     "teks": "cukup.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 60.64,
+     "end": 61.01,
+     "teks": "Ayo.\"",
+     "siapa": "GELLY"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "KANTONG",
+  "baris2": "BELANJAAN",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 61.05,
+  "end": 64.35,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 3: Pesan Tengah Malam"
+ }
+}

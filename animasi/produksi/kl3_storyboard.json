@@ -1,0 +1,468 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 85.82,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "STEFAN": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "GELLY": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 85.82,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.73,
+     "teks": "Akhirnya Aldo"
+    },
+    {
+     "start": 1.73,
+     "end": 2.4,
+     "teks": "benar-benar ikut"
+    },
+    {
+     "start": 2.4,
+     "end": 3.22,
+     "teks": "duduk di meja"
+    },
+    {
+     "start": 3.22,
+     "end": 4.83,
+     "teks": "sudut warung kopi."
+    },
+    {
+     "start": 4.86,
+     "end": 5.6,
+     "teks": "Ia meletakkan"
+    },
+    {
+     "start": 5.6,
+     "end": 6.3,
+     "teks": "kantong plastik"
+    },
+    {
+     "start": 6.3,
+     "end": 7.56,
+     "teks": "belanjaannya di atas"
+    },
+    {
+     "start": 7.56,
+     "end": 8.5,
+     "teks": "kursi kosong di"
+    },
+    {
+     "start": 8.5,
+     "end": 9.44,
+     "teks": "sebelahnya,"
+    },
+    {
+     "start": 9.44,
+     "end": 10.8,
+     "teks": "lalu memesan segelas"
+    },
+    {
+     "start": 10.8,
+     "end": 12.36,
+     "teks": "air mineral biasa,"
+    },
+    {
+     "start": 12.36,
+     "end": 13.36,
+     "teks": "sementara Gelly dan"
+    },
+    {
+     "start": 13.36,
+     "end": 14.7,
+     "teks": "Stefan sudah hampir"
+    },
+    {
+     "start": 14.7,
+     "end": 15.54,
+     "teks": "menghabiskan minuman"
+    },
+    {
+     "start": 15.54,
+     "end": 16.23,
+     "teks": "mereka."
+    },
+    {
+     "start": 16.42,
+     "end": 17.32,
+     "teks": "\"Nggak pesen kopi",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 17.32,
+     "end": 18.14,
+     "teks": "atau gorengan",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 18.14,
+     "end": 18.93,
+     "teks": "sekalian, Do?\"",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 19.22,
+     "end": 20.37,
+     "teks": "\"Nggak usah,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 20.37,
+     "end": 20.74,
+     "teks": "Fan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 20.74,
+     "end": 21.98,
+     "teks": "Ini aja cukup,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 21.98,
+     "end": 22.56,
+     "teks": "habis ini mau",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 22.56,
+     "end": 23.16,
+     "teks": "langsung pulang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 23.16,
+     "end": 24.53,
+     "teks": "pasang lampu toko.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 24.61,
+     "end": 25.54,
+     "teks": "Gelly memperhatikan"
+    },
+    {
+     "start": 25.54,
+     "end": 26.62,
+     "teks": "tangan Aldo yang"
+    },
+    {
+     "start": 26.62,
+     "end": 27.44,
+     "teks": "tampak sedikit"
+    },
+    {
+     "start": 27.44,
+     "end": 28.38,
+     "teks": "berdebu di bagian"
+    },
+    {
+     "start": 28.38,
+     "end": 29.02,
+     "teks": "pergelangan,"
+    },
+    {
+     "start": 29.02,
+     "end": 30.44,
+     "teks": "lalu melirik ke"
+    },
+    {
+     "start": 30.44,
+     "end": 30.98,
+     "teks": "arah kantong"
+    },
+    {
+     "start": 30.98,
+     "end": 31.94,
+     "teks": "belanjaan berisi"
+    },
+    {
+     "start": 31.94,
+     "end": 32.86,
+     "teks": "bohlam lampu di"
+    },
+    {
+     "start": 32.86,
+     "end": 33.59,
+     "teks": "sampingnya."
+    },
+    {
+     "start": 33.92,
+     "end": 34.88,
+     "teks": "Gelly terdiam"
+    },
+    {
+     "start": 34.88,
+     "end": 35.94,
+     "teks": "sejenak tanpa"
+    },
+    {
+     "start": 35.94,
+     "end": 37.34,
+     "teks": "berkomentar apa-apa."
+    },
+    {
+     "start": 37.42,
+     "end": 38.14,
+     "teks": "\"Nih,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 38.14,
+     "end": 38.68,
+     "teks": "habisin pisang",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 38.68,
+     "end": 39.48,
+     "teks": "gorengnya,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 39.48,
+     "end": 40.7,
+     "teks": "masih hangat.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 40.7,
+     "end": 41.44,
+     "teks": "Aku sama Stefan",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 41.44,
+     "end": 42.38,
+     "teks": "udah kenyang dari",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 42.38,
+     "end": 42.89,
+     "teks": "tadi.\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 43.13,
+     "end": 44.04,
+     "teks": "Gelly menggeser"
+    },
+    {
+     "start": 44.04,
+     "end": 45.18,
+     "teks": "piring kecil berisi"
+    },
+    {
+     "start": 45.18,
+     "end": 46.2,
+     "teks": "dua potong pisang"
+    },
+    {
+     "start": 46.2,
+     "end": 47.0,
+     "teks": "goreng ke tengah"
+    },
+    {
+     "start": 47.0,
+     "end": 47.91,
+     "teks": "meja."
+    },
+    {
+     "start": 48.22,
+     "end": 49.58,
+     "teks": "Aldo mengambil satu,"
+    },
+    {
+     "start": 49.58,
+     "end": 50.46,
+     "teks": "lalu mengangguk"
+    },
+    {
+     "start": 50.46,
+     "end": 51.29,
+     "teks": "pelan."
+    },
+    {
+     "start": 51.48,
+     "end": 52.28,
+     "teks": "Tidak ada lagi"
+    },
+    {
+     "start": 52.28,
+     "end": 53.62,
+     "teks": "candaan soal alasan"
+    },
+    {
+     "start": 53.62,
+     "end": 54.84,
+     "teks": "atau ejekan sibuk"
+    },
+    {
+     "start": 54.84,
+     "end": 55.58,
+     "teks": "setelah itu."
+    },
+    {
+     "start": 55.58,
+     "end": 56.9,
+     "teks": "Mereka hanya"
+    },
+    {
+     "start": 56.9,
+     "end": 57.82,
+     "teks": "mengobrol ringan"
+    },
+    {
+     "start": 57.82,
+     "end": 58.62,
+     "teks": "tentang rencana"
+    },
+    {
+     "start": 58.62,
+     "end": 60.11,
+     "teks": "akhir pekan selama"
+    },
+    {
+     "start": 60.11,
+     "end": 60.66,
+     "teks": "sepuluh menit"
+    },
+    {
+     "start": 60.66,
+     "end": 61.74,
+     "teks": "sebelum Aldo pamit"
+    },
+    {
+     "start": 61.74,
+     "end": 62.49,
+     "teks": "pulang."
+    },
+    {
+     "start": 62.6,
+     "end": 63.8,
+     "teks": "Malam harinya,"
+    },
+    {
+     "start": 63.8,
+     "end": 64.72,
+     "teks": "saat Aldo baru"
+    },
+    {
+     "start": 64.72,
+     "end": 65.52,
+     "teks": "saja selesai"
+    },
+    {
+     "start": 65.52,
+     "end": 66.62,
+     "teks": "memasang lampu teras"
+    },
+    {
+     "start": 66.62,
+     "end": 67.64,
+     "teks": "toko dan duduk"
+    },
+    {
+     "start": 67.64,
+     "end": 69.18,
+     "teks": "kembali di kamar,"
+    },
+    {
+     "start": 69.18,
+     "end": 70.2,
+     "teks": "sebuah pesan pribadi"
+    },
+    {
+     "start": 70.2,
+     "end": 71.64,
+     "teks": "masuk dari Gelly."
+    },
+    {
+     "start": 71.64,
+     "end": 72.8,
+     "teks": "Aldo membaca pesan"
+    },
+    {
+     "start": 72.8,
+     "end": 74.26,
+     "teks": "itu sambil tersenyum"
+    },
+    {
+     "start": 74.26,
+     "end": 74.87,
+     "teks": "kecil."
+    },
+    {
+     "start": 75.08,
+     "end": 76.77,
+     "teks": "Aldo membalas cepat,"
+    },
+    {
+     "start": 76.88,
+     "end": 77.9,
+     "teks": "menyadari bahwa"
+    },
+    {
+     "start": 77.9,
+     "end": 78.86,
+     "teks": "teman yang"
+    },
+    {
+     "start": 78.86,
+     "end": 79.94,
+     "teks": "benar-benar mengerti"
+    },
+    {
+     "start": 79.94,
+     "end": 80.9,
+     "teks": "tidak pernah butuh"
+    },
+    {
+     "start": 80.9,
+     "end": 81.94,
+     "teks": "penjelasan panjang"
+    },
+    {
+     "start": 81.94,
+     "end": 82.47,
+     "teks": "lebar."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "PESAN",
+  "baris2": "TENGAH MALAM",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 82.52,
+  "end": 85.82,
+  "judul": "TAMAT",
+  "sub": "Minggu Depan"
+ }
+}

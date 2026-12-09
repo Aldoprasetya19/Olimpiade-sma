@@ -267,6 +267,8 @@ def main():
             acts, last_subj = detect_actions(L, castnames, sc['hold'], last_subj if last_scene is sc else None, sc['loc'], sc.get('berdiri'))
         else: acts = []
         if 'statis' in {x.strip() for x in (L['ex'] or '').split(',')}: acts = []  # (statis) = kata kerja di baris ini tidak memicu aksi
+        for k_ in ('masuk', 'keluar'):  # (masuk:nama) / (keluar:nama) = bentuk lain, bisa dipakai bersama pose lain tokoh itu
+            if k_ in pose and pose[k_] in castnames: acts.append({'who': pose[k_], 'a': 'jalan', 't': round(L['start'] + 0.2, 2), 'dur': 2.4, 'dari': 'pintu'} if k_ == 'masuk' else {'who': pose[k_], 'a': 'pergi', 't': round(L['start'] + max(0.3, (L['end'] - L['start']) * 0.35), 2), 'dur': 3.0, 'lewat': 'pintu'}); del pose[k_]
         for nm_, ps_ in list(pose.items()):  # (nama:masuk) / (nama:keluar) = berjalan masuk/keluar lewat pintu/gerbang lokasi di baris ini
             if ps_ == 'masuk': acts.append({'who': nm_, 'a': 'jalan', 't': round(L['start'] + 0.2, 2), 'dur': 2.4, 'dari': 'pintu'}); del pose[nm_]
             elif ps_ == 'keluar': acts.append({'who': nm_, 'a': 'pergi', 't': round(L['start'] + max(0.3, (L['end'] - L['start']) * 0.35), 2), 'dur': 3.0, 'lewat': 'pintu'}); del pose[nm_]

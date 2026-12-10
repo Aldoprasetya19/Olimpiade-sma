@@ -1,0 +1,427 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 69.39,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "FEBRI": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "GABRIEL": {
+   "warna": "#C7A4FF"
+  },
+  "NAVA": {
+   "warna": "#FFB3C7"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 69.39,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.36,
+     "teks": "Minggu sore itu,"
+    },
+    {
+     "start": 1.36,
+     "end": 2.04,
+     "teks": "udara di taman"
+    },
+    {
+     "start": 2.04,
+     "end": 3.32,
+     "teks": "kota terasa sejuk"
+    },
+    {
+     "start": 3.32,
+     "end": 4.4,
+     "teks": "setelah angin sore"
+    },
+    {
+     "start": 4.4,
+     "end": 5.26,
+     "teks": "mulai berembus"
+    },
+    {
+     "start": 5.26,
+     "end": 5.75,
+     "teks": "pelan."
+    },
+    {
+     "start": 6.64,
+     "end": 7.3,
+     "teks": "Aldo duduk di"
+    },
+    {
+     "start": 7.3,
+     "end": 8.26,
+     "teks": "bangku batu dekat"
+    },
+    {
+     "start": 8.26,
+     "end": 9.18,
+     "teks": "kolam sambil"
+    },
+    {
+     "start": 9.18,
+     "end": 10.65,
+     "teks": "memegang ponselnya,"
+    },
+    {
+     "start": 10.68,
+     "end": 11.66,
+     "teks": "baru saja memotret"
+    },
+    {
+     "start": 11.66,
+     "end": 12.58,
+     "teks": "Nava,"
+    },
+    {
+     "start": 12.58,
+     "end": 12.92,
+     "teks": "Febri,"
+    },
+    {
+     "start": 12.92,
+     "end": 14.08,
+     "teks": "dan Gabriel yang"
+    },
+    {
+     "start": 14.08,
+     "end": 15.22,
+     "teks": "sedang tertawa di"
+    },
+    {
+     "start": 15.22,
+     "end": 16.16,
+     "teks": "depan deretan lampu"
+    },
+    {
+     "start": 16.16,
+     "end": 16.63,
+     "teks": "taman."
+    },
+    {
+     "start": 16.88,
+     "end": 17.32,
+     "teks": "\"Coba lihat",
+     "siapa": "FEBRI"
+    },
+    {
+     "start": 17.32,
+     "end": 17.9,
+     "teks": "hasilnya,",
+     "siapa": "FEBRI"
+    },
+    {
+     "start": 17.9,
+     "end": 18.32,
+     "teks": "Do!",
+     "siapa": "FEBRI"
+    },
+    {
+     "start": 18.32,
+     "end": 18.92,
+     "teks": "Bagus nggak",
+     "siapa": "FEBRI"
+    },
+    {
+     "start": 18.92,
+     "end": 19.59,
+     "teks": "posenya?\"",
+     "siapa": "FEBRI"
+    },
+    {
+     "start": 19.86,
+     "end": 21.18,
+     "teks": "\"Aman,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 21.18,
+     "end": 21.82,
+     "teks": "Feb.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 21.82,
+     "end": 22.96,
+     "teks": "Pencahayaannya pas",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 22.96,
+     "end": 23.58,
+     "teks": "banget,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 23.58,
+     "end": 24.86,
+     "teks": "tinggal diatur dikit",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 24.86,
+     "end": 25.58,
+     "teks": "warnanya udah kayak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 25.58,
+     "end": 26.53,
+     "teks": "foto studio.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 28.06,
+     "end": 29.02,
+     "teks": "\"Emang paling bener",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 29.02,
+     "end": 29.76,
+     "teks": "kalau pergi bareng",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 29.76,
+     "end": 30.81,
+     "teks": "Aldo,",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 30.81,
+     "end": 31.76,
+     "teks": "pulang-pulang pasti",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 31.76,
+     "end": 32.48,
+     "teks": "stok foto buat",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 32.48,
+     "end": 33.4,
+     "teks": "dipasang di profil",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 33.4,
+     "end": 34.34,
+     "teks": "aman sampai bulan",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 34.34,
+     "end": 35.13,
+     "teks": "depan.\"",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 35.24,
+     "end": 36.12,
+     "teks": "\"Setuju!",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 36.12,
+     "end": 37.08,
+     "teks": "Nanti langsung kirim",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 37.08,
+     "end": 37.7,
+     "teks": "ke grup ya,",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 37.7,
+     "end": 38.06,
+     "teks": "Do,",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 38.06,
+     "end": 38.9,
+     "teks": "jangan dikompres",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 38.9,
+     "end": 39.69,
+     "teks": "ukurannya.\"",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 40.0,
+     "end": 40.98,
+     "teks": "Aldo mengangguk"
+    },
+    {
+     "start": 40.98,
+     "end": 41.82,
+     "teks": "sambil tersenyum"
+    },
+    {
+     "start": 41.82,
+     "end": 42.77,
+     "teks": "tipis."
+    },
+    {
+     "start": 42.94,
+     "end": 43.6,
+     "teks": "Ia kembali"
+    },
+    {
+     "start": 43.6,
+     "end": 44.52,
+     "teks": "mengarahkan kamera"
+    },
+    {
+     "start": 44.52,
+     "end": 45.64,
+     "teks": "ponselnya setiap"
+    },
+    {
+     "start": 45.64,
+     "end": 46.7,
+     "teks": "kali ketiga temannya"
+    },
+    {
+     "start": 46.7,
+     "end": 47.84,
+     "teks": "berganti gaya di"
+    },
+    {
+     "start": 47.84,
+     "end": 48.82,
+     "teks": "depan bangunan tua"
+    },
+    {
+     "start": 48.82,
+     "end": 49.87,
+     "teks": "di sudut taman."
+    },
+    {
+     "start": 50.18,
+     "end": 51.3,
+     "teks": "\"Siap,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 51.3,
+     "end": 51.98,
+     "teks": "satu...",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 51.98,
+     "end": 52.92,
+     "teks": "dua...",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 52.92,
+     "end": 53.88,
+     "teks": "tiga.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 53.88,
+     "end": 54.52,
+     "teks": "Nah,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 54.52,
+     "end": 55.22,
+     "teks": "dapet lagi.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 55.22,
+     "end": 57.54,
+     "teks": "Sepanjang sore itu,"
+    },
+    {
+     "start": 57.54,
+     "end": 58.64,
+     "teks": "Aldo terus berjalan"
+    },
+    {
+     "start": 58.64,
+     "end": 59.8,
+     "teks": "mundur mencari sudut"
+    },
+    {
+     "start": 59.8,
+     "end": 60.74,
+     "teks": "terbaik,"
+    },
+    {
+     "start": 60.74,
+     "end": 61.44,
+     "teks": "memotret dari"
+    },
+    {
+     "start": 61.44,
+     "end": 62.48,
+     "teks": "samping hingga"
+    },
+    {
+     "start": 62.48,
+     "end": 63.42,
+     "teks": "jongkok demi"
+    },
+    {
+     "start": 63.42,
+     "end": 64.46,
+     "teks": "mendapatkan hasil"
+    },
+    {
+     "start": 64.46,
+     "end": 65.73,
+     "teks": "yang rapi untuk"
+    },
+    {
+     "start": 65.73,
+     "end": 66.13,
+     "teks": "teman-temannya."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "YANG SELALU",
+  "baris2": "MEMOTRET",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 66.09,
+  "end": 69.39,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 2: Galeri Sendiri"
+ }
+}

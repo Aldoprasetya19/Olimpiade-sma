@@ -353,6 +353,7 @@ export const POSES = {
   rebahHp: { shR: [-2.05, 0, 0.32], elR: -1.05, shL: [-2.05, 0, -0.32], elL: -1.05, headX: -0.12 },
   // seri Salah Ucap di Depan Lab
   kunciHp: { shR: [-0.55, 0, 0.32], elR: -1.45, headX: 0.38 },
+  potret: { shR: [-1.45, 0, 0.12], elR: -0.9, shL: [-1.35, 0, -0.18], elL: -1.05, headX: 0.05 }, sandarKursi: { torsoX: -0.18, headX: -0.06, shR: [0.1, 0, 0.25], elR: -0.3, shL: [0.1, 0, -0.25], elL: -0.3 },
   duaBotol: { shR: [-0.5, 0, 0.3], elR: -1.0, shL: [-0.5, 0, -0.3], elL: -1.0 }, pisang: { shR: [-0.8, 0, 0.3], elR: -1.8, headX: 0.15 }, geserPiring: { shR: [-1.0, 0, -0.1], elR: -0.4, torsoX: 0.12, headX: 0.25 },
   lambaiPamit: { shR: [-2.6, 0, 0.35], elR: -0.5 }, masuk: {}, keluar: {},
   uang: { shR: [-0.6, 0, 0.25], elR: -1.5, headX: 0.3 }, serahUang: { shR: [-1.3, 0, 0.1], elR: -0.35 }, terimaUang: { shR: [-1.1, 0, 0.2], elR: -0.6, headX: 0.2 },

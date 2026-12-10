@@ -250,3 +250,11 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
   `rakCamilan`; kamera `{kasirMeja}`), `warungKopi` (malam, "WARKOP MANG ADI", meja sudut, gelas kopi, air mineral, piring pisang goreng;
   slot `aldo/gelly/stefan`; kamera `{kantongKursi}`, `{piring}`).
 - Pose `duaBotol`, `pisang`, `geserPiring` (piring bergeser ke tengah meja). Flag `(masuk:nama)` / `(keluar:nama)` bisa dipakai bersama pose tokoh itu.
+
+## Seri "Yang Selalu Memotret" (ym1–ym3)
+- Lokasi `taman` (taman kota sore: kolam, bangku batu, deretan lampu taman, bangunan tua, jembatan kayu; slot `bangkuBatu`, `fotoBerdiri`,
+  `fotoJongkok`, `nava/febri/gabriel`), `terasToko` / `terasTokoMotor` (teras "TOKO SEMBAKO BAROKAH" keluarga Aldo saat senja: etalase toples,
+  rak sembako, pintu, kursi kayu, meja teh, jalan; slot `bangkuToko`, `kursiPintu`, `nava`, `gabriel`; varian motor parkir di tepi jalan).
+- Pose `potret` (memotret dengan HP dua tangan), `fotoJongkok`, `sandarKursi`.
+- Layar HP: `{hp-kamera} [judul | nama...]` jendela bidik + jepret, `{hp-galeri} [judul | pilih/cari/bulanLalu]` (kisi foto teman; `cari` = gulir,
+  "Aldo: 0"; `bulanLalu` = Aldo kecil buram di pojok), `{hp-fotoKirim} [pengirim | teks]` foto Aldo di bawah senja di chat pribadi.

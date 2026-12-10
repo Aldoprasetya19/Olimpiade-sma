@@ -1,0 +1,417 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 79.27,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 79.27,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.38,
+     "teks": "Malam harinya,"
+    },
+    {
+     "start": 1.38,
+     "end": 2.02,
+     "teks": "setelah selesai"
+    },
+    {
+     "start": 2.02,
+     "end": 2.86,
+     "teks": "makan malam dan"
+    },
+    {
+     "start": 2.86,
+     "end": 3.8,
+     "teks": "membantu merapikan"
+    },
+    {
+     "start": 3.8,
+     "end": 4.72,
+     "teks": "meja kasir toko"
+    },
+    {
+     "start": 4.72,
+     "end": 6.04,
+     "teks": "di depan,"
+    },
+    {
+     "start": 6.04,
+     "end": 6.7,
+     "teks": "Aldo duduk di"
+    },
+    {
+     "start": 6.7,
+     "end": 7.76,
+     "teks": "tepi kasur sambil"
+    },
+    {
+     "start": 7.76,
+     "end": 8.86,
+     "teks": "membuka aplikasi"
+    },
+    {
+     "start": 8.86,
+     "end": 9.99,
+     "teks": "galeri di ponselnya."
+    },
+    {
+     "start": 10.38,
+     "end": 11.42,
+     "teks": "Satu per satu"
+    },
+    {
+     "start": 11.42,
+     "end": 12.42,
+     "teks": "ia memilih puluhan"
+    },
+    {
+     "start": 12.42,
+     "end": 13.48,
+     "teks": "foto sore tadi"
+    },
+    {
+     "start": 13.48,
+     "end": 14.62,
+     "teks": "untuk dikirimkan ke"
+    },
+    {
+     "start": 14.62,
+     "end": 16.0,
+     "teks": "grup obrolan."
+    },
+    {
+     "start": 16.0,
+     "end": 16.8,
+     "teks": "Ada foto Nava"
+    },
+    {
+     "start": 16.8,
+     "end": 17.64,
+     "teks": "yang sedang tertawa"
+    },
+    {
+     "start": 17.64,
+     "end": 18.78,
+     "teks": "lebar,"
+    },
+    {
+     "start": 18.78,
+     "end": 19.76,
+     "teks": "Febri yang bergaya"
+    },
+    {
+     "start": 19.76,
+     "end": 20.6,
+     "teks": "di dekat jembatan"
+    },
+    {
+     "start": 20.6,
+     "end": 21.44,
+     "teks": "kayu,"
+    },
+    {
+     "start": 21.44,
+     "end": 22.48,
+     "teks": "hingga Gabriel yang"
+    },
+    {
+     "start": 22.48,
+     "end": 23.4,
+     "teks": "tampak keren di"
+    },
+    {
+     "start": 23.4,
+     "end": 24.28,
+     "teks": "bawah lampu jalan."
+    },
+    {
+     "start": 24.28,
+     "end": 25.68,
+     "teks": "Pesan itu langsung"
+    },
+    {
+     "start": 25.68,
+     "end": 26.88,
+     "teks": "disambut antusias"
+    },
+    {
+     "start": 26.88,
+     "end": 27.68,
+     "teks": "dengan berbagai"
+    },
+    {
+     "start": 27.68,
+     "end": 28.82,
+     "teks": "balasan terima kasih"
+    },
+    {
+     "start": 28.82,
+     "end": 30.07,
+     "teks": "dari teman-temannya."
+    },
+    {
+     "start": 30.28,
+     "end": 31.04,
+     "teks": "\"Loh...\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 31.04,
+     "end": 32.2,
+     "teks": "Namun ketika Aldo"
+    },
+    {
+     "start": 32.2,
+     "end": 33.08,
+     "teks": "menggulir layar"
+    },
+    {
+     "start": 33.08,
+     "end": 34.04,
+     "teks": "galerinya lebih ke"
+    },
+    {
+     "start": 34.04,
+     "end": 35.04,
+     "teks": "atas untuk mencari"
+    },
+    {
+     "start": 35.04,
+     "end": 36.18,
+     "teks": "foto dirinya sendiri"
+    },
+    {
+     "start": 36.18,
+     "end": 37.3,
+     "teks": "yang sekiranya bagus"
+    },
+    {
+     "start": 37.3,
+     "end": 38.9,
+     "teks": "untuk disimpan,"
+    },
+    {
+     "start": 38.9,
+     "end": 39.54,
+     "teks": "jari telunjuknya"
+    },
+    {
+     "start": 39.54,
+     "end": 40.61,
+     "teks": "mendadak berhenti."
+    },
+    {
+     "start": 40.88,
+     "end": 41.95,
+     "teks": "Dari lebih dari"
+    },
+    {
+     "start": 41.95,
+     "end": 42.66,
+     "teks": "enam puluh foto"
+    },
+    {
+     "start": 42.66,
+     "end": 43.6,
+     "teks": "yang diambil sore"
+    },
+    {
+     "start": 43.6,
+     "end": 44.6,
+     "teks": "itu,"
+    },
+    {
+     "start": 44.6,
+     "end": 45.97,
+     "teks": "ternyata tidak ada"
+    },
+    {
+     "start": 45.97,
+     "end": 46.58,
+     "teks": "satu pun foto"
+    },
+    {
+     "start": 46.58,
+     "end": 47.28,
+     "teks": "dirinya."
+    },
+    {
+     "start": 47.28,
+     "end": 49.16,
+     "teks": "Bahkan ketika ia"
+    },
+    {
+     "start": 49.16,
+     "end": 50.18,
+     "teks": "mengecek foto-foto"
+    },
+    {
+     "start": 50.18,
+     "end": 51.41,
+     "teks": "bulan lalu saat"
+    },
+    {
+     "start": 51.41,
+     "end": 52.08,
+     "teks": "jalan-jalan ke luar"
+    },
+    {
+     "start": 52.08,
+     "end": 53.12,
+     "teks": "kota bersama Kak"
+    },
+    {
+     "start": 53.12,
+     "end": 54.06,
+     "teks": "Dika dan Aldo"
+    },
+    {
+     "start": 54.06,
+     "end": 54.9,
+     "teks": "S,"
+    },
+    {
+     "start": 54.9,
+     "end": 55.64,
+     "teks": "wajahnya hanya"
+    },
+    {
+     "start": 55.64,
+     "end": 56.86,
+     "teks": "muncul sekilas di"
+    },
+    {
+     "start": 56.86,
+     "end": 58.13,
+     "teks": "pojok belakang,"
+    },
+    {
+     "start": 58.13,
+     "end": 58.92,
+     "teks": "itu pun agak"
+    },
+    {
+     "start": 58.92,
+     "end": 59.74,
+     "teks": "buram."
+    },
+    {
+     "start": 59.74,
+     "end": 60.54,
+     "teks": "\"Ternyata dari",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 60.54,
+     "end": 61.48,
+     "teks": "kemarin aku cuma",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 61.48,
+     "end": 62.44,
+     "teks": "sibuk ngerekam momen",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 62.44,
+     "end": 63.16,
+     "teks": "orang lain,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 63.16,
+     "end": 63.57,
+     "teks": "ya...\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 63.88,
+     "end": 65.06,
+     "teks": "Aldo menghela napas"
+    },
+    {
+     "start": 65.06,
+     "end": 65.83,
+     "teks": "pelan,"
+    },
+    {
+     "start": 66.06,
+     "end": 67.24,
+     "teks": "merasa sedikit aneh"
+    },
+    {
+     "start": 67.24,
+     "end": 68.7,
+     "teks": "menyadari bahwa di"
+    },
+    {
+     "start": 68.7,
+     "end": 69.82,
+     "teks": "balik ratusan foto"
+    },
+    {
+     "start": 69.82,
+     "end": 70.82,
+     "teks": "rapi yang pernah"
+    },
+    {
+     "start": 70.82,
+     "end": 72.2,
+     "teks": "ia ambil,"
+    },
+    {
+     "start": 72.2,
+     "end": 72.9,
+     "teks": "dirinya sendiri"
+    },
+    {
+     "start": 72.9,
+     "end": 74.45,
+     "teks": "hampir tidak pernah"
+    },
+    {
+     "start": 74.45,
+     "end": 75.36,
+     "teks": "benar-benar tercatat"
+    },
+    {
+     "start": 75.36,
+     "end": 75.91,
+     "teks": "di sana."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "GALERI",
+  "baris2": "SENDIRI",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 75.97,
+  "end": 79.27,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 3: Giliran Difoto"
+ }
+}

@@ -76,6 +76,13 @@ export const LOKASI = {
     slot: { dudukKiri: [-0.2, -1.95, 0, true], bangku: [0.25, 0.05, Math.PI, true], depanEtalase: [-0.85, -0.35, Math.PI, false], berdiriStefan: [0.25, 0.0, Math.PI, false] } },
   konterHp: { set: 'konter', setOpts: { hpEtalase: true }, grade: 'sore', bounds: [-8, 8, -3.0, 12], lebarCam: { pos: [2.6, 2.1, 2.6], look: [-0.3, 1.1, -1.3], fov: 50 },
     slot: { dudukKiri: [-0.2, -1.95, 0, true], bangku: [0.25, 0.05, Math.PI, true], berdiriStefan: [0.25, 0.0, Math.PI, false] } },
+  taman: { set: 'taman', grade: 'sore', bounds: [-12, 12, -8, 10], lebarCam: { pos: [3.2, 2.2, 4.4], look: [-0.2, 1.3, -1.2], fov: 54 },
+    slot: { bangkuBatu: [0, 1.25, Math.PI, true, 0.0], fotoBerdiri: [0.1, 1.9, Math.PI, false], fotoJongkok: [0.9, 1.4, Math.PI - 0.35, false], nava: [-1.0, -2.0, 0.15, false], febri: [0.05, -2.25, 0, false], gabriel: [1.1, -2.0, -0.15, false],
+      febriJembatan: [-3.6, -1.6, 0.6, false], gabrielLampu: [1.2, -2.8, -0.2, false] } },
+  terasToko: { set: 'terasToko', grade: 'senja', bounds: [-8, 8, -2.4, 10], lebarCam: { pos: [1.9, 2.0, 3.0], look: [0.2, 1.1, -0.8], fov: 56 },
+    slot: { bangkuToko: [-0.8, -1.6, 0, true], kursiPintu: [2.2, -1.6, 0, true], nava: [0.5, 1.1, Math.PI - 0.2, false], gabriel: [1.6, 1.3, Math.PI + 0.3, false] } },
+  terasTokoMotor: { set: 'terasToko', setOpts: { motor: true }, grade: 'senja', bounds: [-8, 8, -2.4, 10], lebarCam: { pos: [3.6, 2.3, 5.6], look: [-0.2, 1.0, -0.6], fov: 56 },
+    slot: { bangkuToko: [-0.8, -1.6, 0, true], kursiPintu: [2.2, -1.6, 0, true], nava: [0.6, 2.6, Math.PI - 0.4, false], gabriel: [2.2, 2.7, Math.PI + 0.3, false] } },
   kamarBuku: { set: 'kamar', setOpts: { buku: true, reda: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], tengahKamar: [1.2, 0.2, Math.PI / 2 + 0.6, false], mejaBelajar: [-1.5, -2.45, Math.PI, true] } },
   kamarMalam: { set: 'kamar', setOpts: { reda: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
   minimarket: { set: 'minimarket', setOpts: { belanja: true }, grade: 'pagi', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [-0.6, 2.4, 3.6], look: [2.2, 1.2, -0.6], fov: 54 }, masukCam: { pos: [0.6, 2.0, 0.6], look: [4.6, 1.4, 3.0], fov: 56 },
@@ -337,6 +344,7 @@ export function autoShot(d) {
         if (/^botol|>botol/.test(d.pose?.[name] || '')) { const b = botol(); c.handOf(-1).add(b); b.position.set(0, -0.14, 0.06); }
         if (/^(menu|bacaMenu)$/.test(d.pose?.[name] || '')) { const mn = new THREE.Group(); mn.add(box(0.34, 0.44, 0.03, '#7a1f1f', [0, 0, 0])); mn.add(box(0.3, 0.4, 0.012, '#fbf3e0', [0, 0, 0.02])); c.handOf(-1).add(mn); mn.position.set(0.1, -0.2, 0.12); mn.rotation.set(-0.5, 0, 0.3); }
         if (/^(catat)$/.test(d.pose?.[name] || '')) { const nb = box(0.16, 0.22, 0.02, '#f4f4f4', [0, -0.15, 0.06]); c.handOf(1).add(nb); const pn = pulpen(); c.handOf(-1).add(pn); pn.position.set(0, -0.12, 0.06); }
+        if (d.pose?.[name] === 'fotoJongkok' || d.pose?.[name] === 'potret') { const ph = phone(); c.handOf(-1).add(ph); ph.position.set(0, -0.12, 0.1); ph.rotation.set(0, Math.PI, Math.PI); }
         if (d.pose?.[name] === 'duaBotol') for (const sd of [-1, 1]) { const b = botol(); c.handOf(sd).add(b); b.position.set(0, -0.14, 0.06); }
         if (d.pose?.[name] === 'pisang') { const p2 = box(0.15, 0.04, 0.06, '#d9902a', [0, -0.15, 0.06], { round: 0.02 }); c.handOf(-1).add(p2); }
         if (/^(uang|serahUang|terimaUang)$/.test(d.pose?.[name] || '')) { const ug = new THREE.Group(); for (let i = 0; i < 3; i++) ug.add(box(0.16, 0.08, 0.01, ['#4a9be0', '#5bae6b', '#4a9be0'][i], [i * 0.01, i * 0.005, i * 0.004])); c.handOf(-1).add(ug); ug.position.set(0, -0.15, 0.07); }
@@ -462,6 +470,7 @@ export function autoShot(d) {
           if (ps0 === 'pinggang') p = combine(p, POSES.pinggang);
           const ANIM0 = ['gitar', 'akustikBerdiri', 'gitarBerdiri', 'bass', 'drum', 'keyboard', 'vokal'];
           if (ps0 === 'gitar') p = combine(POSES.gitar, { elR: -1.25 + Math.sin(t * (d.ceria ? 14 : 5)) * 0.18 });
+          if (ps0 === 'fotoJongkok') p = combine(POSES.jongkok, { shR: [-1.45, 0, 0.15], elR: -0.9, shL: [-1.3, 0, -0.2], elL: -1.1, headX: 0.05, torsoX: 0.15 });
           if (ps0 === 'tulis') p = combine(POSES.duduk, POSES.tulis, { elR: POSES.tulis.elR + Math.sin(t * 7 + 1) * 0.12, shR: [POSES.tulis.shR[0] + Math.sin(t * 3.1) * 0.05, 0, POSES.tulis.shR[2] + Math.sin(t * 5.3) * 0.08], headX: 0.3 + Math.sin(t * 0.9) * 0.04 });
           if (ps0 === 'coret') p = combine(POSES.duduk, POSES.tulis, { elR: POSES.tulis.elR + Math.sin(t * 16) * 0.2, shR: [POSES.tulis.shR[0], 0, POSES.tulis.shR[2] + Math.sin(t * 16) * 0.18], headX: 0.45 });
           if (ps0 === 'tintaHabis') p = combine(POSES.duduk, POSES.tulis, { elR: POSES.tulis.elR + Math.sin(t * 11) * 0.22, shR: [POSES.tulis.shR[0] + Math.sin(t * 11) * 0.06, 0, POSES.tulis.shR[2] + Math.sin(t * 11) * 0.15], headX: 0.5 });
@@ -488,7 +497,7 @@ export function autoShot(d) {
           if (ps0 === 'ritsleting') { const u = (t * 0.8) % 1; p = combine(p, { shR: [-0.7 - u * 0.5, 0, 0.15], elR: -1.6, shL: [-0.5, 0, -0.15], elL: -1.4, headX: 0.35 }); }
           if (ps0 === 'lepasHelm' && c.userData?.helm) { const kl2 = d.tl ? Math.max(0, Math.min(1, (t - d.tl[0]) / Math.max(0.5, d.tl[1] - d.tl[0]))) : k; const q = Math.max(0, Math.min(1, (kl2 - 0.2) / 0.6)); c.userData.helm.position.y = 0.42 + q * 0.9; c.userData.helm.visible = q < 0.98; p = combine(p, { shR: [-2.6 * Math.min(1, q * 2), 0, 0.3], elR: -0.6, shL: [-2.6 * Math.min(1, q * 2), 0, -0.3], elL: -0.6 }); }
           if (d.diam && ANIM0.includes(ps0)) p = combine(POSES[ps0 === 'bass' ? 'gitarBerdiri' : ps0], ps0 === 'drum' ? {} : {});
-          const ANIM_POSE = ['tulis', 'coret', 'tintaHabis', 'isak', 'balikHalaman', 'ukulele', 'gitar', 'akustikBerdiri', 'gitarBerdiri', 'bass', 'drum', 'keyboard', 'vokal', 'micDua', 'gemetar', 'senter'];
+          const ANIM_POSE = ['fotoJongkok', 'tulis', 'coret', 'tintaHabis', 'isak', 'balikHalaman', 'ukulele', 'gitar', 'akustikBerdiri', 'gitarBerdiri', 'bass', 'drum', 'keyboard', 'vokal', 'micDua', 'gemetar', 'senter'];
           const extra = ANIM_POSE.includes(d.pose?.[name]) ? null : d.pose?.[name] === 'game' ? AKSI_POSE.game : /^(piala|cat)$/.test(d.pose?.[name]) ? POSES.bawa : d.pose?.[name] === 'telepon' ? { shR: [-0.35, 0, 0.55], elR: -2.5, headZ: -0.1 } : POSES[d.pose?.[name]]; if (extra) p = combine(p, extra);
           if (d.pose?.[name] === 'angguk') p = combine(p, { headX: lt < 1 ? Math.max(0, Math.sin(lt * 9)) * 0.3 : 0 });
           if (props[name]?.parent === c.handOf(-1) && props[name].visible !== false) p = combine(p, props[name].userData.kind === 'kertas' ? AKSI_POSE.baca : props[name].userData.kind === 'hp' ? POSES.hp : AKSI_POSE.bawa);
@@ -683,7 +692,7 @@ function phoneShot(S, d) {
         for (let r = 40; r < 160; r += 55) { c.beginPath(); c.arc(cx, cy, r, 0, Math.PI * 2); c.stroke(); }
         return;
       }
-      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
+      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
       if (ph.jenis === 'notif') { const ps = (ph.pesan || ['']).length > 1 ? ph.pesan : [ph.pesan?.[0] || '']; drawLock(c, { time: ph.jam || '19.42', date: ph.hari ? ph.hari + ', 14 Juli' : undefined, notifs: ps.filter((m, i) => i === 0 || lt > (i / ps.length) * dur * 0.7).map(m => ({ title: ph.judul || '', body: m, av })) }); return; }
       drawChat(c, { title: ph.judul || '', subtitle: ph.sub || '', dark: !!ph.gelap, group: !!ph.grup, av, time: ph.jam,
         messages: (ph.pesan || []).map((m, i) => { const [from, text] = m.includes(':') && ph.grup ? m.split(/:(.*)/s) : ['', m];

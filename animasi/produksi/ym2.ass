@@ -1,0 +1,103 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narasi,Oswald,74,&H00FFFFFF,&H00FFFFFF,&H402A1E1E,&H90000000,-1,0,0,0,100,100,0,0,1,2,4,5,10,10,10,1
+Style: Chip,Oswald,28,&H002A1E1E,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,3,0,3,4,0,5,10,10,10,1
+Style: Judul,Oswald,112,&H00FFFFFF,&H00FFFFFF,&H302A1E1E,&H90000000,-1,0,0,0,100,100,1,0,1,2,3,5,10,10,10,1
+Style: Logo,Oswald,32,&H00FFFFFF,&H00FFFFFF,&H80000000,&H00000000,-1,0,0,0,100,100,2,0,1,1,0,7,10,10,10,1
+Style: Handle,Oswald,34,&H60FFFFFF,&H60FFFFFF,&HA0000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,10,10,10,1
+Style: Bersambung,Oswald,96,&H004AD8FF,&H00FFFFFF,&H60000000,&H00000000,-1,0,0,0,100,100,1,0,1,2,2,5,10,10,10,1
+Style: SubJudul,Oswald,44,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,5,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.70,0:00:01.38,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MALAM HARINYA,
+Dialogue: 2,0:00:01.38,0:00:02.02,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SETELAH SELESAI
+Dialogue: 2,0:00:02.02,0:00:02.86,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MAKAN MALAM DAN
+Dialogue: 2,0:00:02.86,0:00:03.80,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MEMBANTU MERAPIKAN
+Dialogue: 2,0:00:03.80,0:00:04.72,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MEJA KASIR TOKO
+Dialogue: 2,0:00:04.72,0:00:06.04,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DI DEPAN,
+Dialogue: 2,0:00:06.04,0:00:06.70,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ALDO DUDUK DI
+Dialogue: 2,0:00:06.70,0:00:07.76,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TEPI KASUR SAMBIL
+Dialogue: 2,0:00:07.76,0:00:08.86,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MEMBUKA APLIKASI
+Dialogue: 2,0:00:08.86,0:00:09.99,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GALERI DI PONSELNYA.
+Dialogue: 2,0:00:10.38,0:00:11.42,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SATU PER SATU
+Dialogue: 2,0:00:11.42,0:00:12.42,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IA MEMILIH PULUHAN
+Dialogue: 2,0:00:12.42,0:00:13.48,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FOTO SORE TADI
+Dialogue: 2,0:00:13.48,0:00:14.62,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}UNTUK DIKIRIMKAN KE
+Dialogue: 2,0:00:14.62,0:00:16.00,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GRUP OBROLAN.
+Dialogue: 2,0:00:16.00,0:00:16.80,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ADA FOTO NAVA
+Dialogue: 2,0:00:16.80,0:00:17.64,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YANG SEDANG TERTAWA
+Dialogue: 2,0:00:17.64,0:00:18.78,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LEBAR,
+Dialogue: 2,0:00:18.78,0:00:19.76,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FEBRI YANG BERGAYA
+Dialogue: 2,0:00:19.76,0:00:20.60,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DI DEKAT JEMBATAN
+Dialogue: 2,0:00:20.60,0:00:21.44,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KAYU,
+Dialogue: 2,0:00:21.44,0:00:22.48,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HINGGA GABRIEL YANG
+Dialogue: 2,0:00:22.48,0:00:23.40,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TAMPAK KEREN DI
+Dialogue: 2,0:00:23.40,0:00:24.28,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BAWAH LAMPU JALAN.
+Dialogue: 2,0:00:24.28,0:00:25.68,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PESAN ITU LANGSUNG
+Dialogue: 2,0:00:25.68,0:00:26.88,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DISAMBUT ANTUSIAS
+Dialogue: 2,0:00:26.88,0:00:27.68,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DENGAN BERBAGAI
+Dialogue: 2,0:00:27.68,0:00:28.82,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BALASAN TERIMA KASIH
+Dialogue: 2,0:00:28.82,0:00:30.07,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DARI TEMAN-TEMANNYA.
+Dialogue: 2,0:00:30.28,0:00:31.04,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"LOH..."
+Dialogue: 3,0:00:30.28,0:00:31.04,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:00:31.04,0:00:32.20,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}NAMUN KETIKA ALDO
+Dialogue: 2,0:00:32.20,0:00:33.08,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENGGULIR LAYAR
+Dialogue: 2,0:00:33.08,0:00:34.04,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GALERINYA LEBIH KE
+Dialogue: 2,0:00:34.04,0:00:35.04,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ATAS UNTUK MENCARI
+Dialogue: 2,0:00:35.04,0:00:36.18,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FOTO DIRINYA SENDIRI
+Dialogue: 2,0:00:36.18,0:00:37.30,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YANG SEKIRANYA BAGUS
+Dialogue: 2,0:00:37.30,0:00:38.90,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}UNTUK DISIMPAN,
+Dialogue: 2,0:00:38.90,0:00:39.54,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}JARI TELUNJUKNYA
+Dialogue: 2,0:00:39.54,0:00:40.61,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENDADAK BERHENTI.
+Dialogue: 2,0:00:40.88,0:00:41.95,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DARI LEBIH DARI
+Dialogue: 2,0:00:41.95,0:00:42.66,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ENAM PULUH FOTO
+Dialogue: 2,0:00:42.66,0:00:43.60,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YANG DIAMBIL SORE
+Dialogue: 2,0:00:43.60,0:00:44.60,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ITU,
+Dialogue: 2,0:00:44.60,0:00:45.97,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TERNYATA TIDAK ADA
+Dialogue: 2,0:00:45.97,0:00:46.58,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SATU PUN FOTO
+Dialogue: 2,0:00:46.58,0:00:47.28,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DIRINYA.
+Dialogue: 2,0:00:47.28,0:00:49.16,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BAHKAN KETIKA IA
+Dialogue: 2,0:00:49.16,0:00:50.18,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENGECEK FOTO-FOTO
+Dialogue: 2,0:00:50.18,0:00:51.41,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BULAN LALU SAAT
+Dialogue: 2,0:00:51.41,0:00:52.08,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}JALAN-JALAN KE LUAR
+Dialogue: 2,0:00:52.08,0:00:53.12,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KOTA BERSAMA KAK
+Dialogue: 2,0:00:53.12,0:00:54.06,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DIKA DAN ALDO
+Dialogue: 2,0:00:54.06,0:00:54.90,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}S,
+Dialogue: 2,0:00:54.90,0:00:55.64,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WAJAHNYA HANYA
+Dialogue: 2,0:00:55.64,0:00:56.86,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MUNCUL SEKILAS DI
+Dialogue: 2,0:00:56.86,0:00:58.13,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}POJOK BELAKANG,
+Dialogue: 2,0:00:58.13,0:00:58.92,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ITU PUN AGAK
+Dialogue: 2,0:00:58.92,0:00:59.74,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BURAM.
+Dialogue: 2,0:00:59.74,0:01:00.54,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"TERNYATA DARI
+Dialogue: 3,0:00:59.74,0:01:00.54,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:01:00.54,0:01:01.48,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KEMARIN AKU CUMA
+Dialogue: 3,0:01:00.54,0:01:01.48,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:01:01.48,0:01:02.44,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SIBUK NGEREKAM MOMEN
+Dialogue: 3,0:01:01.48,0:01:02.44,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:01:02.44,0:01:03.16,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ORANG LAIN,
+Dialogue: 3,0:01:02.44,0:01:03.16,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:01:03.16,0:01:03.57,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YA..."
+Dialogue: 3,0:01:03.16,0:01:03.57,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:01:03.88,0:01:05.06,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ALDO MENGHELA NAPAS
+Dialogue: 2,0:01:05.06,0:01:05.83,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PELAN,
+Dialogue: 2,0:01:06.06,0:01:07.24,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MERASA SEDIKIT ANEH
+Dialogue: 2,0:01:07.24,0:01:08.70,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MENYADARI BAHWA DI
+Dialogue: 2,0:01:08.70,0:01:09.82,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BALIK RATUSAN FOTO
+Dialogue: 2,0:01:09.82,0:01:10.82,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}RAPI YANG PERNAH
+Dialogue: 2,0:01:10.82,0:01:12.20,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IA AMBIL,
+Dialogue: 2,0:01:12.20,0:01:12.90,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DIRINYA SENDIRI
+Dialogue: 2,0:01:12.90,0:01:14.45,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HAMPIR TIDAK PERNAH
+Dialogue: 2,0:01:14.45,0:01:15.36,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BENAR-BENAR TERCATAT
+Dialogue: 2,0:01:15.36,0:01:15.91,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DI SANA.
+Dialogue: 4,0:00:00.00,0:00:00.70,Judul,,0,0,0,,{\pos(360,422)}GALERI
+Dialogue: 4,0:00:00.00,0:00:00.70,Judul,,0,0,0,,{\pos(360,506)\1c&H004AD8FF}SENDIRI
+Dialogue: 6,0:01:15.97,0:01:19.27,Bersambung,,0,0,0,,{\pos(360,602)\fad(250,0)}BERSAMBUNG...
+Dialogue: 6,0:01:16.17,0:01:19.27,SubJudul,,0,0,0,,{\pos(360,682)\fad(250,0)}Bagian 3: Giliran Difoto

@@ -1,0 +1,20 @@
+# judul: GILIRAN | DIFOTO
+# akhir: TAMAT | Bingkai Sederhana
+[terasToko] bangkuToko=aldo
+NARATOR {lebar} (aldo:tehPegang, aldo=senyum, statis): Keesokan sorenya, saat Aldo sedang duduk santai di bangku depan toko keluarganya sambil meminum teh hangat,
+[terasTokoMotor] bangkuToko=aldo nava=nava gabriel=gabriel
+NARATOR {lebar} (aldo:tehPegang, nava:bawaKantong, gabriel:bawaKantong, statis, sfx=motor@motor): suara motor berhenti pelan di tepi jalan. Nava dan Gabriel turun sambil membawa dua bungkus gorengan hangat.
+NAVA (ramah, nava:bawaKantong, gabriel:bawaKantong): "Sore, Do! Kebetulan lewat depan toko, sekalian mampir bentar."
+[terasToko] bangkuToko=aldo nava=nava gabriel=gabriel
+GABRIEL (santai, gabriel:tunjuk): "Eh, Do, duduk di sebelah pintu toko situ bentar deh. Cahaya sorenya lagi bagus banget kena tembok depan."
+ALDO (bingung, aldo:tehPegang): "Lho, mau ngapain, Gab?"
+NAVA (senyum): "Semalam pas aku milih-milih foto dari tautanmu, aku baru sadar nggak ada satu pun foto kamu di situ. Padahal kamu yang paling capek motretin kita dari sore sampai gelap."
+GABRIEL (senang, gabriel:potret): "Nah, makanya sekarang giliran kamu yang duduk diam. Nggak usah gaya kaku gitu, santai aja kayak biasa."
+[terasToko] kursiPintu=aldo nava=nava gabriel=gabriel
+NARATOR {cu:aldo} (aldo=kaget, gabriel:potret, statis): Aldo sempat tertegun sejenak,
+NARATOR {cu:aldo} (aldo=senang, gabriel:potret, sfx=tawa@tertawa): lalu tertawa kecil mendengar ucapan kedua temannya itu.
+NARATOR {mcu:aldo} (aldo:sandarKursi, aldo=senyum, gabriel:potret, nava=senang): Ia menyandarkan punggungnya ke kursi kayu dengan ekspresi yang jauh lebih lepas.
+NAVA (senang, nava:potret, aldo:sandarKursi, sfx=jepret@tiga): "Satu... dua... tiga! Nah, cakep banget hasilnya! Langsung aku kirim ke chat pribadi kamu sekarang."
+NARATOR {hp-fotoKirim} (sfx=getar@bergetar) [Nava@17.32 | Cakep banget! 📸 Giliran kamu masuk galeri]: Ponsel Aldo bergetar pelan menampilkan sebuah foto dirinya yang tersenyum natural di bawah cahaya senja.
+NARATOR {cu:aldo} (aldo:hp, aldo=senang): Sore itu Aldo belajar bahwa sesekali berhenti menjadi pengamat dan membiarkan orang lain mengabadikan kehadiran kita adalah cara sederhana untuk merasa benar-benar dianggap ada.
+NARATOR {akhir}: Tamat.

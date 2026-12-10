@@ -1,0 +1,517 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 86.3,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "NAVA": {
+   "warna": "#FFD84A"
+  },
+  "GABRIEL": {
+   "warna": "#8FE3D8"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 86.3,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.5,
+     "teks": "Keesokan sorenya,"
+    },
+    {
+     "start": 1.5,
+     "end": 2.42,
+     "teks": "saat Aldo sedang"
+    },
+    {
+     "start": 2.42,
+     "end": 3.38,
+     "teks": "duduk santai di"
+    },
+    {
+     "start": 3.38,
+     "end": 4.3,
+     "teks": "bangku depan toko"
+    },
+    {
+     "start": 4.3,
+     "end": 5.48,
+     "teks": "keluarganya sambil"
+    },
+    {
+     "start": 5.48,
+     "end": 6.9,
+     "teks": "meminum teh hangat,"
+    },
+    {
+     "start": 6.9,
+     "end": 7.94,
+     "teks": "suara motor berhenti"
+    },
+    {
+     "start": 7.94,
+     "end": 8.68,
+     "teks": "pelan di tepi"
+    },
+    {
+     "start": 8.68,
+     "end": 9.69,
+     "teks": "jalan."
+    },
+    {
+     "start": 9.69,
+     "end": 10.64,
+     "teks": "Nava dan Gabriel"
+    },
+    {
+     "start": 10.64,
+     "end": 12.02,
+     "teks": "turun sambil membawa"
+    },
+    {
+     "start": 12.02,
+     "end": 13.26,
+     "teks": "dua bungkus gorengan"
+    },
+    {
+     "start": 13.26,
+     "end": 13.88,
+     "teks": "hangat."
+    },
+    {
+     "start": 13.88,
+     "end": 14.46,
+     "teks": "\"Sore,",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 14.46,
+     "end": 15.0,
+     "teks": "Do!",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 15.0,
+     "end": 15.78,
+     "teks": "Kebetulan lewat",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 15.78,
+     "end": 16.84,
+     "teks": "depan toko,",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 16.84,
+     "end": 17.38,
+     "teks": "sekalian mampir",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 17.38,
+     "end": 18.17,
+     "teks": "bentar.\"",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 18.18,
+     "end": 18.5,
+     "teks": "\"Eh,",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 18.5,
+     "end": 19.16,
+     "teks": "Do,",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 19.16,
+     "end": 19.76,
+     "teks": "duduk di sebelah",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 19.76,
+     "end": 20.4,
+     "teks": "pintu toko situ",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 20.4,
+     "end": 21.42,
+     "teks": "bentar deh.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 21.42,
+     "end": 22.28,
+     "teks": "Cahaya sorenya lagi",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 22.28,
+     "end": 23.28,
+     "teks": "bagus banget kena",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 23.28,
+     "end": 24.33,
+     "teks": "tembok depan.\"",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 24.53,
+     "end": 24.88,
+     "teks": "\"Lho,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 24.88,
+     "end": 25.7,
+     "teks": "mau ngapain,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 25.7,
+     "end": 26.0,
+     "teks": "Gab?\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 26.34,
+     "end": 27.59,
+     "teks": "\"Semalam pas aku",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 27.59,
+     "end": 28.16,
+     "teks": "milih-milih foto",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 28.16,
+     "end": 29.52,
+     "teks": "dari tautanmu,",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 29.52,
+     "end": 30.64,
+     "teks": "aku baru sadar",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 30.64,
+     "end": 31.53,
+     "teks": "nggak ada satu",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 31.53,
+     "end": 32.26,
+     "teks": "pun foto kamu",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 32.26,
+     "end": 33.2,
+     "teks": "di situ.",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 33.2,
+     "end": 34.42,
+     "teks": "Padahal kamu yang",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 34.42,
+     "end": 35.1,
+     "teks": "paling capek",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 35.1,
+     "end": 36.14,
+     "teks": "motretin kita dari",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 36.14,
+     "end": 37.55,
+     "teks": "sore sampai gelap.\"",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 37.56,
+     "end": 38.24,
+     "teks": "\"Nah,",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 38.24,
+     "end": 39.6,
+     "teks": "makanya sekarang",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 39.6,
+     "end": 40.48,
+     "teks": "giliran kamu yang",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 40.48,
+     "end": 41.46,
+     "teks": "duduk diam.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 41.46,
+     "end": 42.07,
+     "teks": "Nggak usah gaya",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 42.07,
+     "end": 43.1,
+     "teks": "kaku gitu,",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 43.1,
+     "end": 43.94,
+     "teks": "santai aja kayak",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 43.94,
+     "end": 44.67,
+     "teks": "biasa.\"",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 44.98,
+     "end": 46.2,
+     "teks": "Aldo sempat tertegun"
+    },
+    {
+     "start": 46.2,
+     "end": 47.13,
+     "teks": "sejenak,"
+    },
+    {
+     "start": 47.18,
+     "end": 48.34,
+     "teks": "lalu tertawa kecil"
+    },
+    {
+     "start": 48.34,
+     "end": 49.26,
+     "teks": "mendengar ucapan"
+    },
+    {
+     "start": 49.26,
+     "end": 50.45,
+     "teks": "kedua temannya itu."
+    },
+    {
+     "start": 50.82,
+     "end": 51.62,
+     "teks": "Ia menyandarkan"
+    },
+    {
+     "start": 51.62,
+     "end": 52.72,
+     "teks": "punggungnya ke kursi"
+    },
+    {
+     "start": 52.72,
+     "end": 55.34,
+     "teks": "kayu dengan ekspresi"
+    },
+    {
+     "start": 55.34,
+     "end": 56.3,
+     "teks": "yang jauh lebih"
+    },
+    {
+     "start": 56.3,
+     "end": 56.97,
+     "teks": "lepas."
+    },
+    {
+     "start": 57.28,
+     "end": 58.06,
+     "teks": "\"Satu...",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 58.06,
+     "end": 58.92,
+     "teks": "dua...",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 58.92,
+     "end": 59.9,
+     "teks": "tiga!",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 59.9,
+     "end": 60.64,
+     "teks": "Nah,",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 60.64,
+     "end": 61.4,
+     "teks": "cakep banget",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 61.4,
+     "end": 62.36,
+     "teks": "hasilnya!",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 62.36,
+     "end": 63.26,
+     "teks": "Langsung aku kirim",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 63.26,
+     "end": 64.0,
+     "teks": "ke chat pribadi",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 64.0,
+     "end": 64.85,
+     "teks": "kamu sekarang.\"",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 65.06,
+     "end": 66.36,
+     "teks": "Ponsel Aldo bergetar"
+    },
+    {
+     "start": 66.36,
+     "end": 67.52,
+     "teks": "pelan menampilkan"
+    },
+    {
+     "start": 67.52,
+     "end": 68.64,
+     "teks": "sebuah foto dirinya"
+    },
+    {
+     "start": 68.64,
+     "end": 69.34,
+     "teks": "yang tersenyum"
+    },
+    {
+     "start": 69.34,
+     "end": 70.36,
+     "teks": "natural di bawah"
+    },
+    {
+     "start": 70.36,
+     "end": 71.71,
+     "teks": "cahaya senja."
+    },
+    {
+     "start": 71.84,
+     "end": 72.82,
+     "teks": "Sore itu Aldo"
+    },
+    {
+     "start": 72.82,
+     "end": 74.08,
+     "teks": "belajar bahwa"
+    },
+    {
+     "start": 74.08,
+     "end": 75.0,
+     "teks": "sesekali berhenti"
+    },
+    {
+     "start": 75.0,
+     "end": 76.14,
+     "teks": "menjadi pengamat dan"
+    },
+    {
+     "start": 76.14,
+     "end": 76.96,
+     "teks": "membiarkan orang"
+    },
+    {
+     "start": 76.96,
+     "end": 77.78,
+     "teks": "lain mengabadikan"
+    },
+    {
+     "start": 77.78,
+     "end": 78.82,
+     "teks": "kehadiran kita"
+    },
+    {
+     "start": 78.82,
+     "end": 79.76,
+     "teks": "adalah cara"
+    },
+    {
+     "start": 79.76,
+     "end": 80.78,
+     "teks": "sederhana untuk"
+    },
+    {
+     "start": 80.78,
+     "end": 82.02,
+     "teks": "merasa benar-benar"
+    },
+    {
+     "start": 82.02,
+     "end": 82.97,
+     "teks": "dianggap ada."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "GILIRAN",
+  "baris2": "DIFOTO",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 83.0,
+  "end": 86.3,
+  "judul": "TAMAT",
+  "sub": "Bingkai Sederhana"
+ }
+}

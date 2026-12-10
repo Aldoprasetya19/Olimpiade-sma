@@ -1,0 +1,17 @@
+# judul: YANG SELALU | MEMOTRET
+# akhir: BERSAMBUNG... | Bagian 2: Galeri Sendiri
+[taman] bangkuBatu=aldo nava=nava febri=febri gabriel=gabriel
+NARATOR {lebar} (aldo:hp, nava=senang, febri=senang, gabriel=senang, statis): Minggu sore itu, udara di taman kota terasa sejuk setelah angin sore mulai berembus pelan.
+NARATOR {mcu:aldo} (aldo:hp, aldo=senyum, statis): Aldo duduk di bangku batu dekat kolam sambil memegang ponselnya,
+NARATOR {hp-kamera} (sfx=jepret@memotret) [Kamera@16.20 | nava | febri | gabriel]: baru saja memotret Nava, Febri, dan Gabriel yang sedang tertawa di depan deretan lampu taman.
+FEBRI (senang, aldo:hp): "Coba lihat hasilnya, Do! Bagus nggak posenya?"
+ALDO (santai, aldo:hp): "Aman, Feb. Pencahayaannya pas banget, tinggal diatur dikit warnanya udah kayak foto studio."
+GABRIEL (senang, aldo:hp): "Emang paling bener kalau pergi bareng Aldo, pulang-pulang pasti stok foto buat dipasang di profil aman sampai bulan depan."
+NAVA (ramah, aldo:hp): "Setuju! Nanti langsung kirim ke grup ya, Do, jangan dikompres ukurannya."
+[taman] fotoBerdiri=aldo nava=nava febri=febri gabriel=gabriel
+NARATOR {cu:aldo} (aldo:potret, aldo=senyum, aldo:angguk): Aldo mengangguk sambil tersenyum tipis.
+NARATOR {lebar} (aldo:potret, nava=senang, febri=senang, gabriel:jempol, statis): Ia kembali mengarahkan kamera ponselnya setiap kali ketiga temannya berganti gaya di depan bangunan tua di sudut taman.
+ALDO (senyum, aldo:potret, sfx=jepret@tiga): "Siap, satu... dua... tiga. Nah, dapet lagi."
+[taman] fotoJongkok=aldo nava=nava febri=febri gabriel=gabriel
+NARATOR {lebar} (aldo:fotoJongkok, statis, sfx=jepret@jongkok): Sepanjang sore itu, Aldo terus berjalan mundur mencari sudut terbaik, memotret dari samping hingga jongkok demi mendapatkan hasil yang rapi untuk teman-temannya.
+NARATOR {akhir}: Bersambung.

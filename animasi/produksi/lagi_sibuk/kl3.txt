@@ -1,0 +1,21 @@
+# judul: PESAN | TENGAH MALAM
+# akhir: TAMAT | Minggu Depan
+[warungKopi] aldo=aldo gelly=gelly stefan=stefan
+NARATOR {lebar} (statis): Akhirnya Aldo benar-benar ikut duduk di meja sudut warung kopi.
+NARATOR {kantongKursi} (statis): Ia meletakkan kantong plastik belanjaannya di atas kursi kosong di sebelahnya,
+NARATOR {mcu:aldo} (aldo=netral, statis): lalu memesan segelas air mineral biasa, sementara Gelly dan Stefan sudah hampir menghabiskan minuman mereka.
+STEFAN (curiga): "Nggak pesen kopi atau gorengan sekalian, Do?"
+ALDO (santai): "Nggak usah, Fan. Ini aja cukup, habis ini mau langsung pulang pasang lampu toko."
+NARATOR {cu:gelly} (gelly=curiga, statis): Gelly memperhatikan tangan Aldo yang tampak sedikit berdebu di bagian pergelangan,
+NARATOR {kantongKursi} (statis): lalu melirik ke arah kantong belanjaan berisi bohlam lampu di sampingnya.
+NARATOR {cu:gelly} (gelly=netral): Gelly terdiam sejenak tanpa berkomentar apa-apa.
+GELLY (tenang): "Nih, habisin pisang gorengnya, masih hangat. Aku sama Stefan udah kenyang dari tadi."
+NARATOR {piring} (gelly:geserPiring, statis): Gelly menggeser piring kecil berisi dua potong pisang goreng ke tengah meja.
+NARATOR {mcu:aldo} (aldo:pisang, aldo:angguk, aldo=senyum, statis): Aldo mengambil satu, lalu mengangguk pelan.
+NARATOR {lebar} (aldo:pisang, aldo=senang, gelly=senang, stefan=senang, statis): Tidak ada lagi candaan soal alasan atau ejekan sibuk setelah itu. Mereka hanya mengobrol ringan tentang rencana akhir pekan selama sepuluh menit sebelum Aldo pamit pulang.
+[kamarMalam] pinggirKasur=aldo
+NARATOR {mcu:aldo} (aldo:hp, aldo=lelah, statis, sfx=ding@pesan): Malam harinya, saat Aldo baru saja selesai memasang lampu teras toko dan duduk kembali di kamar, sebuah pesan pribadi masuk dari Gelly.
+NARATOR {hp} [Gelly@22.41 | Minggu depan kumpulnya di teras rumahmu aja, biar kamu nggak usah keluar. Nanti aku sama Stefan bawa camilan.]: Aldo membaca pesan itu sambil tersenyum kecil.
+NARATOR {hp} [Gelly@22.42 | Minggu depan kumpulnya di teras rumahmu aja, biar kamu nggak usah keluar. Nanti aku sama Stefan bawa camilan. | > Nah, kalau itu gas.]: Aldo membalas cepat,
+NARATOR {cu:aldo} (aldo:hp, aldo=senang): menyadari bahwa teman yang benar-benar mengerti tidak pernah butuh penjelasan panjang lebar.
+NARATOR {akhir}: Tamat.

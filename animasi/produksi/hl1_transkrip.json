@@ -1,0 +1,1224 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.72,
+  "text": " Pesor itu Aldo menutup buku catatannya, Geli yang baru datang langsung melirik.",
+  "words": [
+   {
+    "w": " Pesor",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": " itu",
+    "s": 0.44,
+    "e": 1.04
+   },
+   {
+    "w": " Aldo",
+    "s": 1.04,
+    "e": 1.52
+   },
+   {
+    "w": " menutup",
+    "s": 1.52,
+    "e": 1.98
+   },
+   {
+    "w": " buku",
+    "s": 1.98,
+    "e": 2.32
+   },
+   {
+    "w": " catatannya,",
+    "s": 2.32,
+    "e": 3.12
+   },
+   {
+    "w": " Geli",
+    "s": 3.74,
+    "e": 3.82
+   },
+   {
+    "w": " yang",
+    "s": 3.82,
+    "e": 4.02
+   },
+   {
+    "w": " baru",
+    "s": 4.02,
+    "e": 4.26
+   },
+   {
+    "w": " datang",
+    "s": 4.26,
+    "e": 4.58
+   },
+   {
+    "w": " langsung",
+    "s": 4.58,
+    "e": 4.98
+   },
+   {
+    "w": " melirik.",
+    "s": 4.98,
+    "e": 5.72
+   }
+  ]
+ },
+ {
+  "start": 5.82,
+  "end": 8.4,
+  "text": " Duh cerita Harita berikutnya tentang apa?",
+  "words": [
+   {
+    "w": " Duh",
+    "s": 5.82,
+    "e": 6.52
+   },
+   {
+    "w": " cerita",
+    "s": 6.52,
+    "e": 7.08
+   },
+   {
+    "w": " Harita",
+    "s": 7.08,
+    "e": 7.38
+   },
+   {
+    "w": " berikutnya",
+    "s": 7.38,
+    "e": 7.84
+   },
+   {
+    "w": " tentang",
+    "s": 7.84,
+    "e": 8.02
+   },
+   {
+    "w": " apa?",
+    "s": 8.02,
+    "e": 8.4
+   }
+  ]
+ },
+ {
+  "start": 8.84,
+  "end": 11.02,
+  "text": " Tentang adminnya yang mau libur.",
+  "words": [
+   {
+    "w": " Tentang",
+    "s": 8.84,
+    "e": 9.22
+   },
+   {
+    "w": " adminnya",
+    "s": 9.22,
+    "e": 10.12
+   },
+   {
+    "w": " yang",
+    "s": 10.12,
+    "e": 10.3
+   },
+   {
+    "w": " mau",
+    "s": 10.3,
+    "e": 10.5
+   },
+   {
+    "w": " libur.",
+    "s": 10.5,
+    "e": 11.02
+   }
+  ]
+ },
+ {
+  "start": 11.26,
+  "end": 13.9,
+  "text": " Lah sekolah libur adminnya ikut?",
+  "words": [
+   {
+    "w": " Lah",
+    "s": 11.26,
+    "e": 11.8
+   },
+   {
+    "w": " sekolah",
+    "s": 11.8,
+    "e": 12.14
+   },
+   {
+    "w": " libur",
+    "s": 12.14,
+    "e": 12.82
+   },
+   {
+    "w": " adminnya",
+    "s": 12.82,
+    "e": 13.36
+   },
+   {
+    "w": " ikut?",
+    "s": 13.36,
+    "e": 13.9
+   }
+  ]
+ },
+ {
+  "start": 14.18,
+  "end": 19.54,
+  "text": " Iya masa kalian libur aku masih nyuruh kalian masuk kelas di setiap cerita.",
+  "words": [
+   {
+    "w": " Iya",
+    "s": 14.18,
+    "e": 14.48
+   },
+   {
+    "w": " masa",
+    "s": 14.48,
+    "e": 15.38
+   },
+   {
+    "w": " kalian",
+    "s": 15.38,
+    "e": 15.66
+   },
+   {
+    "w": " libur",
+    "s": 15.66,
+    "e": 16.6
+   },
+   {
+    "w": " aku",
+    "s": 16.6,
+    "e": 17.02
+   },
+   {
+    "w": " masih",
+    "s": 17.02,
+    "e": 17.26
+   },
+   {
+    "w": " nyuruh",
+    "s": 17.26,
+    "e": 17.48
+   },
+   {
+    "w": " kalian",
+    "s": 17.48,
+    "e": 17.74
+   },
+   {
+    "w": " masuk",
+    "s": 17.74,
+    "e": 18.06
+   },
+   {
+    "w": " kelas",
+    "s": 18.06,
+    "e": 18.38
+   },
+   {
+    "w": " di",
+    "s": 18.38,
+    "e": 18.62
+   },
+   {
+    "w": " setiap",
+    "s": 18.62,
+    "e": 18.86
+   },
+   {
+    "w": " cerita.",
+    "s": 18.86,
+    "e": 19.54
+   }
+  ]
+ },
+ {
+  "start": 19.76,
+  "end": 23.2,
+  "text": " Geli tertawa kecil, Aldo lalu menghadap kamera.",
+  "words": [
+   {
+    "w": " Geli",
+    "s": 19.76,
+    "e": 20.02
+   },
+   {
+    "w": " tertawa",
+    "s": 20.02,
+    "e": 20.44
+   },
+   {
+    "w": " kecil,",
+    "s": 20.44,
+    "e": 21.18
+   },
+   {
+    "w": " Aldo",
+    "s": 21.4,
+    "e": 22.06
+   },
+   {
+    "w": " lalu",
+    "s": 22.06,
+    "e": 22.32
+   },
+   {
+    "w": " menghadap",
+    "s": 22.32,
+    "e": 22.72
+   },
+   {
+    "w": " kamera.",
+    "s": 22.72,
+    "e": 23.2
+   }
+  ]
+ },
+ {
+  "start": 23.52,
+  "end": 29.3,
+  "text": " Halo teman-teman aku admin Harita mau izin istirahat dulu selama libur sekolah ini.",
+  "words": [
+   {
+    "w": " Halo",
+    "s": 23.52,
+    "e": 23.88
+   },
+   {
+    "w": " teman",
+    "s": 23.88,
+    "e": 24.26
+   },
+   {
+    "w": "-teman",
+    "s": 24.26,
+    "e": 24.7
+   },
+   {
+    "w": " aku",
+    "s": 24.7,
+    "e": 25.36
+   },
+   {
+    "w": " admin",
+    "s": 25.36,
+    "e": 25.7
+   },
+   {
+    "w": " Harita",
+    "s": 25.7,
+    "e": 26.28
+   },
+   {
+    "w": " mau",
+    "s": 26.28,
+    "e": 26.74
+   },
+   {
+    "w": " izin",
+    "s": 26.74,
+    "e": 27.12
+   },
+   {
+    "w": " istirahat",
+    "s": 27.12,
+    "e": 27.6
+   },
+   {
+    "w": " dulu",
+    "s": 27.6,
+    "e": 27.94
+   },
+   {
+    "w": " selama",
+    "s": 27.94,
+    "e": 28.34
+   },
+   {
+    "w": " libur",
+    "s": 28.34,
+    "e": 28.66
+   },
+   {
+    "w": " sekolah",
+    "s": 28.66,
+    "e": 29.1
+   },
+   {
+    "w": " ini.",
+    "s": 29.1,
+    "e": 29.3
+   }
+  ]
+ },
+ {
+  "start": 29.3,
+  "end": 32.54,
+  "text": " Jadi cerita baru di Harita akan jeda sementara.",
+  "words": [
+   {
+    "w": " Jadi",
+    "s": 29.3,
+    "e": 30.04
+   },
+   {
+    "w": " cerita",
+    "s": 30.04,
+    "e": 30.54
+   },
+   {
+    "w": " baru",
+    "s": 30.54,
+    "e": 30.76
+   },
+   {
+    "w": " di",
+    "s": 30.76,
+    "e": 30.94
+   },
+   {
+    "w": " Harita",
+    "s": 30.94,
+    "e": 31.26
+   },
+   {
+    "w": " akan",
+    "s": 31.26,
+    "e": 31.62
+   },
+   {
+    "w": " jeda",
+    "s": 31.62,
+    "e": 31.92
+   },
+   {
+    "w": " sementara.",
+    "s": 31.92,
+    "e": 32.54
+   }
+  ]
+ },
+ {
+  "start": 32.72,
+  "end": 35.82,
+  "text": " Terima kasih sudah nemenin Aldo dan teman-temannya sejauh ini.",
+  "words": [
+   {
+    "w": " Terima",
+    "s": 32.72,
+    "e": 33.04
+   },
+   {
+    "w": " kasih",
+    "s": 33.04,
+    "e": 33.3
+   },
+   {
+    "w": " sudah",
+    "s": 33.3,
+    "e": 33.58
+   },
+   {
+    "w": " nemenin",
+    "s": 33.58,
+    "e": 34.04
+   },
+   {
+    "w": " Aldo",
+    "s": 34.04,
+    "e": 34.34
+   },
+   {
+    "w": " dan",
+    "s": 34.34,
+    "e": 34.56
+   },
+   {
+    "w": " teman",
+    "s": 34.56,
+    "e": 34.82
+   },
+   {
+    "w": "-temannya",
+    "s": 34.82,
+    "e": 35.2
+   },
+   {
+    "w": " sejauh",
+    "s": 35.2,
+    "e": 35.46
+   },
+   {
+    "w": " ini.",
+    "s": 35.46,
+    "e": 35.82
+   }
+  ]
+ },
+ {
+  "start": 36.1,
+  "end": 40.76,
+  "text": " Sudah ikut ketawa, ikut kesal sampai cerita pengalaman kalian sendiri di komentar.",
+  "words": [
+   {
+    "w": " Sudah",
+    "s": 36.1,
+    "e": 36.18
+   },
+   {
+    "w": " ikut",
+    "s": 36.18,
+    "e": 36.44
+   },
+   {
+    "w": " ketawa,",
+    "s": 36.44,
+    "e": 36.96
+   },
+   {
+    "w": " ikut",
+    "s": 37.24,
+    "e": 37.46
+   },
+   {
+    "w": " kesal",
+    "s": 37.46,
+    "e": 37.84
+   },
+   {
+    "w": " sampai",
+    "s": 37.84,
+    "e": 38.24
+   },
+   {
+    "w": " cerita",
+    "s": 38.24,
+    "e": 38.64
+   },
+   {
+    "w": " pengalaman",
+    "s": 38.64,
+    "e": 39.22
+   },
+   {
+    "w": " kalian",
+    "s": 39.22,
+    "e": 39.52
+   },
+   {
+    "w": " sendiri",
+    "s": 39.52,
+    "e": 39.98
+   },
+   {
+    "w": " di",
+    "s": 39.98,
+    "e": 40.24
+   },
+   {
+    "w": " komentar.",
+    "s": 40.24,
+    "e": 40.76
+   }
+  ]
+ },
+ {
+  "start": 41.1,
+  "end": 42.26,
+  "text": " Terus akun lainnya gimana?",
+  "words": [
+   {
+    "w": " Terus",
+    "s": 41.1,
+    "e": 41.36
+   },
+   {
+    "w": " akun",
+    "s": 41.36,
+    "e": 41.64
+   },
+   {
+    "w": " lainnya",
+    "s": 41.64,
+    "e": 41.9
+   },
+   {
+    "w": " gimana?",
+    "s": 41.9,
+    "e": 42.26
+   }
+  ]
+ },
+ {
+  "start": 42.76,
+  "end": 45.78,
+  "text": " Oh iya aku belum pernah kenalin akun yang lain.",
+  "words": [
+   {
+    "w": " Oh",
+    "s": 42.76,
+    "e": 42.96
+   },
+   {
+    "w": " iya",
+    "s": 42.96,
+    "e": 43.56
+   },
+   {
+    "w": " aku",
+    "s": 43.56,
+    "e": 44.04
+   },
+   {
+    "w": " belum",
+    "s": 44.04,
+    "e": 44.28
+   },
+   {
+    "w": " pernah",
+    "s": 44.28,
+    "e": 44.58
+   },
+   {
+    "w": " kenalin",
+    "s": 44.58,
+    "e": 44.92
+   },
+   {
+    "w": " akun",
+    "s": 44.92,
+    "e": 45.24
+   },
+   {
+    "w": " yang",
+    "s": 45.24,
+    "e": 45.46
+   },
+   {
+    "w": " lain.",
+    "s": 45.46,
+    "e": 45.78
+   }
+  ]
+ },
+ {
+  "start": 46.34,
+  "end": 50.2,
+  "text": " Selain Harita aku juga punya kok begini verse atau kok begini.",
+  "words": [
+   {
+    "w": " Selain",
+    "s": 46.34,
+    "e": 46.6
+   },
+   {
+    "w": " Harita",
+    "s": 46.6,
+    "e": 47.0
+   },
+   {
+    "w": " aku",
+    "s": 47.0,
+    "e": 47.22
+   },
+   {
+    "w": " juga",
+    "s": 47.22,
+    "e": 47.54
+   },
+   {
+    "w": " punya",
+    "s": 47.54,
+    "e": 47.76
+   },
+   {
+    "w": " kok",
+    "s": 47.76,
+    "e": 47.98
+   },
+   {
+    "w": " begini",
+    "s": 47.98,
+    "e": 48.44
+   },
+   {
+    "w": " verse",
+    "s": 48.44,
+    "e": 48.72
+   },
+   {
+    "w": " atau",
+    "s": 48.72,
+    "e": 49.0
+   },
+   {
+    "w": " kok",
+    "s": 49.0,
+    "e": 49.2
+   },
+   {
+    "w": " begini.",
+    "s": 49.2,
+    "e": 50.2
+   }
+  ]
+ },
+ {
+  "start": 50.34,
+  "end": 54.14,
+  "text": " Disana isinya cerita POV dengan kejadian-kejadiannya leneh.",
+  "words": [
+   {
+    "w": " Disana",
+    "s": 50.34,
+    "e": 50.66
+   },
+   {
+    "w": " isinya",
+    "s": 50.66,
+    "e": 51.02
+   },
+   {
+    "w": " cerita",
+    "s": 51.02,
+    "e": 51.42
+   },
+   {
+    "w": " POV",
+    "s": 51.42,
+    "e": 51.98
+   },
+   {
+    "w": " dengan",
+    "s": 51.98,
+    "e": 52.3
+   },
+   {
+    "w": " kejadian",
+    "s": 52.3,
+    "e": 52.72
+   },
+   {
+    "w": "-kejadiannya",
+    "s": 52.72,
+    "e": 53.5
+   },
+   {
+    "w": " leneh.",
+    "s": 53.5,
+    "e": 54.14
+   }
+  ]
+ },
+ {
+  "start": 54.2,
+  "end": 56.94,
+  "text": " Terus ada yuk cari tahu.",
+  "words": [
+   {
+    "w": " Terus",
+    "s": 54.2,
+    "e": 54.46
+   },
+   {
+    "w": " ada",
+    "s": 54.46,
+    "e": 55.02
+   },
+   {
+    "w": " yuk",
+    "s": 55.02,
+    "e": 56.3
+   },
+   {
+    "w": " cari",
+    "s": 56.3,
+    "e": 56.66
+   },
+   {
+    "w": " tahu.",
+    "s": 56.66,
+    "e": 56.94
+   }
+  ]
+ },
+ {
+  "start": 56.94,
+  "end": 62.42,
+  "text": " Kalau yang ini membahas ilmu pengetahuan dan hal-hal yang bikin penasaran dalam kehidupan sehari-hari.",
+  "words": [
+   {
+    "w": " Kalau",
+    "s": 56.94,
+    "e": 57.5
+   },
+   {
+    "w": " yang",
+    "s": 57.5,
+    "e": 57.74
+   },
+   {
+    "w": " ini",
+    "s": 57.74,
+    "e": 57.94
+   },
+   {
+    "w": " membahas",
+    "s": 57.94,
+    "e": 58.32
+   },
+   {
+    "w": " ilmu",
+    "s": 58.32,
+    "e": 58.6
+   },
+   {
+    "w": " pengetahuan",
+    "s": 58.6,
+    "e": 59.24
+   },
+   {
+    "w": " dan",
+    "s": 59.24,
+    "e": 59.52
+   },
+   {
+    "w": " hal",
+    "s": 59.52,
+    "e": 59.72
+   },
+   {
+    "w": "-hal",
+    "s": 59.72,
+    "e": 59.86
+   },
+   {
+    "w": " yang",
+    "s": 59.86,
+    "e": 60.02
+   },
+   {
+    "w": " bikin",
+    "s": 60.02,
+    "e": 60.32
+   },
+   {
+    "w": " penasaran",
+    "s": 60.32,
+    "e": 60.88
+   },
+   {
+    "w": " dalam",
+    "s": 60.88,
+    "e": 61.14
+   },
+   {
+    "w": " kehidupan",
+    "s": 61.14,
+    "e": 61.6
+   },
+   {
+    "w": " sehari",
+    "s": 61.6,
+    "e": 61.9
+   },
+   {
+    "w": "-hari.",
+    "s": 61.9,
+    "e": 62.42
+   }
+  ]
+ },
+ {
+  "start": 62.68,
+  "end": 65.36,
+  "text": " Aldo menunjukkan kedua nama akun itu.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 62.68,
+    "e": 63.0
+   },
+   {
+    "w": " menunjukkan",
+    "s": 63.0,
+    "e": 63.92
+   },
+   {
+    "w": " kedua",
+    "s": 63.92,
+    "e": 64.4
+   },
+   {
+    "w": " nama",
+    "s": 64.4,
+    "e": 64.7
+   },
+   {
+    "w": " akun",
+    "s": 64.7,
+    "e": 64.96
+   },
+   {
+    "w": " itu.",
+    "s": 64.96,
+    "e": 65.36
+   }
+  ]
+ },
+ {
+  "start": 65.74,
+  "end": 68.42,
+  "text": " Dua akun itu tetap upload seperti biasa selama liburan.",
+  "words": [
+   {
+    "w": " Dua",
+    "s": 65.74,
+    "e": 65.84
+   },
+   {
+    "w": " akun",
+    "s": 65.84,
+    "e": 66.14
+   },
+   {
+    "w": " itu",
+    "s": 66.14,
+    "e": 66.28
+   },
+   {
+    "w": " tetap",
+    "s": 66.28,
+    "e": 66.52
+   },
+   {
+    "w": " upload",
+    "s": 66.52,
+    "e": 66.84
+   },
+   {
+    "w": " seperti",
+    "s": 66.84,
+    "e": 67.2
+   },
+   {
+    "w": " biasa",
+    "s": 67.2,
+    "e": 67.58
+   },
+   {
+    "w": " selama",
+    "s": 67.58,
+    "e": 67.92
+   },
+   {
+    "w": " liburan.",
+    "s": 67.92,
+    "e": 68.42
+   }
+  ]
+ },
+ {
+  "start": 69.2,
+  "end": 71.78,
+  "text": " Jadi kalian masih bisa mampir kesana.",
+  "words": [
+   {
+    "w": " Jadi",
+    "s": 69.2,
+    "e": 69.5
+   },
+   {
+    "w": " kalian",
+    "s": 69.5,
+    "e": 70.04
+   },
+   {
+    "w": " masih",
+    "s": 70.04,
+    "e": 70.32
+   },
+   {
+    "w": " bisa",
+    "s": 70.32,
+    "e": 70.56
+   },
+   {
+    "w": " mampir",
+    "s": 70.56,
+    "e": 70.82
+   },
+   {
+    "w": " kesana.",
+    "s": 70.82,
+    "e": 71.78
+   }
+  ]
+ },
+ {
+  "start": 72.04,
+  "end": 74.1,
+  "text": " Yang libur sementara cuma cerita Harita.",
+  "words": [
+   {
+    "w": " Yang",
+    "s": 72.04,
+    "e": 72.12
+   },
+   {
+    "w": " libur",
+    "s": 72.12,
+    "e": 72.38
+   },
+   {
+    "w": " sementara",
+    "s": 72.38,
+    "e": 72.82
+   },
+   {
+    "w": " cuma",
+    "s": 72.82,
+    "e": 73.08
+   },
+   {
+    "w": " cerita",
+    "s": 73.08,
+    "e": 73.42
+   },
+   {
+    "w": " Harita.",
+    "s": 73.42,
+    "e": 74.1
+   }
+  ]
+ },
+ {
+  "start": 74.56,
+  "end": 79.34,
+  "text": " Elah selamat liburan ya, semoga ada waktu untuk istirahat dan menikmati hari-hari kalian.",
+  "words": [
+   {
+    "w": " Elah",
+    "s": 74.56,
+    "e": 75.18
+   },
+   {
+    "w": " selamat",
+    "s": 75.18,
+    "e": 75.62
+   },
+   {
+    "w": " liburan",
+    "s": 75.62,
+    "e": 76.04
+   },
+   {
+    "w": " ya,",
+    "s": 76.04,
+    "e": 76.3
+   },
+   {
+    "w": " semoga",
+    "s": 76.42,
+    "e": 76.72
+   },
+   {
+    "w": " ada",
+    "s": 76.72,
+    "e": 76.92
+   },
+   {
+    "w": " waktu",
+    "s": 76.92,
+    "e": 77.14
+   },
+   {
+    "w": " untuk",
+    "s": 77.14,
+    "e": 77.38
+   },
+   {
+    "w": " istirahat",
+    "s": 77.38,
+    "e": 77.88
+   },
+   {
+    "w": " dan",
+    "s": 77.88,
+    "e": 78.1
+   },
+   {
+    "w": " menikmati",
+    "s": 78.1,
+    "e": 78.5
+   },
+   {
+    "w": " hari",
+    "s": 78.5,
+    "e": 78.76
+   },
+   {
+    "w": "-hari",
+    "s": 78.76,
+    "e": 78.94
+   },
+   {
+    "w": " kalian.",
+    "s": 78.94,
+    "e": 79.34
+   }
+  ]
+ },
+ {
+  "start": 79.72,
+  "end": 82.8,
+  "text": " Sampai ketemu lagi di cerita Harita berikutnya.",
+  "words": [
+   {
+    "w": " Sampai",
+    "s": 79.72,
+    "e": 79.98
+   },
+   {
+    "w": " ketemu",
+    "s": 79.98,
+    "e": 80.28
+   },
+   {
+    "w": " lagi",
+    "s": 80.28,
+    "e": 80.68
+   },
+   {
+    "w": " di",
+    "s": 80.68,
+    "e": 81.18
+   },
+   {
+    "w": " cerita",
+    "s": 81.18,
+    "e": 81.66
+   },
+   {
+    "w": " Harita",
+    "s": 81.66,
+    "e": 82.12
+   },
+   {
+    "w": " berikutnya.",
+    "s": 82.12,
+    "e": 82.8
+   }
+  ]
+ },
+ {
+  "start": 83.16,
+  "end": 85.2,
+  "text": " Sekarang bukunya boleh ditutup beneran?",
+  "words": [
+   {
+    "w": " Sekarang",
+    "s": 83.16,
+    "e": 83.5
+   },
+   {
+    "w": " bukunya",
+    "s": 83.5,
+    "e": 83.86
+   },
+   {
+    "w": " boleh",
+    "s": 83.86,
+    "e": 84.08
+   },
+   {
+    "w": " ditutup",
+    "s": 84.08,
+    "e": 84.4
+   },
+   {
+    "w": " beneran?",
+    "s": 84.4,
+    "e": 85.2
+   }
+  ]
+ },
+ {
+  "start": 85.2,
+  "end": 86.0,
+  "text": " Boleh, Gel.",
+  "words": [
+   {
+    "w": " Boleh,",
+    "s": 85.2,
+    "e": 85.72
+   },
+   {
+    "w": " Gel.",
+    "s": 85.76,
+    "e": 86.0
+   }
+  ]
+ },
+ {
+  "start": 86.68,
+  "end": 88.02,
+  "text": " Hari ini nggak ada tugas tambahan.",
+  "words": [
+   {
+    "w": " Hari",
+    "s": 86.68,
+    "e": 86.84
+   },
+   {
+    "w": " ini",
+    "s": 86.84,
+    "e": 87.0
+   },
+   {
+    "w": " nggak",
+    "s": 87.0,
+    "e": 87.16
+   },
+   {
+    "w": " ada",
+    "s": 87.16,
+    "e": 87.3
+   },
+   {
+    "w": " tugas",
+    "s": 87.3,
+    "e": 87.52
+   },
+   {
+    "w": " tambahan.",
+    "s": 87.52,
+    "e": 88.02
+   }
+  ]
+ },
+ {
+  "start": 88.4,
+  "end": 89.12,
+  "text": " Selamat liburan!",
+  "words": [
+   {
+    "w": " Selamat",
+    "s": 88.4,
+    "e": 88.58
+   },
+   {
+    "w": " liburan!",
+    "s": 88.58,
+    "e": 89.12
+   }
+  ]
+ }
+]

@@ -243,3 +243,42 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 - Layar HP: `{hp-transaksi} [app | nomor | produk | ketik/salah/pelan]` (mode `salah` = digit akhir 8 → 9 lalu "Transaksi Sukses"),
   `{hp-riwayat} [judul | nomor terkirim | nomor kontak]` (digit akhir berbeda dilingkari). Sisipan `{kas}` = buku kas ditulis.
 - Flag pose `(nama:masuk)` / `(nama:keluar)` = berjalan masuk / keluar lewat pintu/gerbang lokasi (pakai bersama `statis`).
+
+## Seri "Katanya Lagi Sibuk" (kl1–kl3)
+- Lokasi: `kamarBuku` (sore, dua buku catatan + buku "STOK TOKO" terbuka di meja belajar; kamera `{mejaBuku}`), `kamarMalam`,
+  `minimarket` (rak, rak "CAMILAN", kulkas minuman, meja kasir dengan dua kotak bohlam & roti, pintu kaca; slot `kasir`, `penjaga`, `belakang`,
+  `rakCamilan`; kamera `{kasirMeja}`), `warungKopi` (malam, "WARKOP MANG ADI", meja sudut, gelas kopi, air mineral, piring pisang goreng;
+  slot `aldo/gelly/stefan`; kamera `{kantongKursi}`, `{piring}`).
+- Pose `duaBotol`, `pisang`, `geserPiring` (piring bergeser ke tengah meja). Flag `(masuk:nama)` / `(keluar:nama)` bisa dipakai bersama pose tokoh itu.
+
+## Seri "Yang Selalu Memotret" (ym1–ym3)
+- Lokasi `taman` (taman kota sore: kolam, bangku batu, deretan lampu taman, bangunan tua, jembatan kayu; slot `bangkuBatu`, `fotoBerdiri`,
+  `fotoJongkok`, `nava/febri/gabriel`), `terasToko` / `terasTokoMotor` (teras "TOKO SEMBAKO BAROKAH" keluarga Aldo saat senja: etalase toples,
+  rak sembako, pintu, kursi kayu, meja teh, jalan; slot `bangkuToko`, `kursiPintu`, `nava`, `gabriel`; varian motor parkir di tepi jalan).
+- Pose `potret` (memotret dengan HP dua tangan), `fotoJongkok`, `sandarKursi`.
+- Layar HP: `{hp-kamera} [judul | nama...]` jendela bidik + jepret, `{hp-galeri} [judul | pilih/cari/bulanLalu]` (kisi foto teman; `cari` = gulir,
+  "Aldo: 0"; `bulanLalu` = Aldo kecil buram di pojok), `{hp-fotoKirim} [pengirim | teks]` foto Aldo di bawah senja di chat pribadi.
+
+## Seri Harita "Ikut Libur" (hl1)
+- Lokasi `kamarHarita` (kamar sore, jendela jingga; slot `dudukKiri` di kursi meja belajar, `depanMeja` berdiri) dan `kamarHaritaHadap` (kursi diputar menghadap kamar, setOpts `kursiBalik`).
+- Pose `hadapKamera`: tokoh bicara langsung ke penonton, tidak menoleh otomatis ke lawan bicara.
+- Kamera khusus: cu/mcu Aldo di meja dari samping meja (wajah 3/4), `dua` samping; `masukDulu` di LOKASI memaksa `masukCam` untuk shot tokoh masuk.
+- Layar ponsel `{hp-akun}`: profil Instagram kokbegini.verse lalu bergeser ke hmmyukcaritau (logo asli `engine/aset/logo_*.png`, jumlah postingan/pengikut, bio, tombol Ikuti, grid video).
+
+## Gaya karakter 2,5D (default sejak "Ikut Libur")
+Arahan pengguna: tokoh Harita = **karakter 2,5D di dalam lingkungan 3D**. Identitas tokoh (TOKOH di `lib/cast.js`) tidak berubah; yang berubah gaya gambarnya (`lib/char.js`, `GAYA = '25d'`):
+- Material tokoh `cel()`: bayangan sederhana 2 nada + sedikit emisif, garis tinta tebal (lebih tebal dari lingkungan); tokoh tidak menerima bayangan jatuh agar wajah bersih seperti ilustrasi. Lingkungan & properti tetap 3D toon biasa.
+- Kepala tabung pendek bersudut lebih bulat + telinga kecil; wajah: mata kecil, alis tebal ekspresif, hidung kecil, mulut sederhana yang bergerak saat bicara.
+- Badan lonjong membulat, lengan/kaki kapsul dengan bola sendi di bahu, siku, pinggul, lutut (menekuk halus); tangan = telapak + ibu jari; sepatu membulat.
+- Rambut bongkah besar yang lebih membulat (bentuk rambut per tokoh tetap). Rok tokoh perempuan selutut, betis & sepatu terlihat.
+- Lembar tampilan: `episodes/lembar_tokoh.js` → `LAND=1 node render.cjs lembar_tokoh --still 0.5,1.5,2.5,3.5,4.5,5.5,6.5 <dir>`; hasil `engine/lembar_tokoh_25d.jpg`. Pakai desain ini konsisten di semua adegan.
+- Gaya bata lama masih bisa dipanggil dengan `?gaya=blok` di URL halaman render (untuk merender ulang video lama apa adanya).
+
+## Animasi luwes (prioritas utama, arahan pengguna)
+Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tubuh membeku. Alat di `lib/luwes.js`:
+- `track([[t, pose, ease], ...])`: keyframe per bagian tubuh (badan, kepala, mata, lengan kiri/kanan) dengan easing `out` (reaktif), `in` (dorongan), `io`, `back` (melewati sedikit lalu kembali = follow-through). Jalur terpisah per bagian → gerak bertumpuk (overlap): mata dulu, lalu kepala, lalu bahu.
+- `denyut(t, t0, naik, turun)`: impuls cepat-naik pelan-turun; `gesturBicara(t, ketukan)` (angguk di kata bertekanan, tangan terangkat sebelum kata lalu turun, alis/kepala miring di akhir pertanyaan); `gesturDengar(t, ujungFrasa)` (angguk pelan).
+- Rig 2,5D baru (`applyPose`): `hipsXp` (pindah tumpuan), `bahu`/`bahuR`/`bahuL` (bahu naik/turun), `stretch` (badan memanjang/memendek ringan), `gripR`/`gripL` (jari menggenggam 0..1). Mata: `act(..., { look, lookY })`; kedip tak beraturan otomatis + `blink: true` saat menoleh.
+- Mulut ikut volume audio: set `char.amp` (0..1, amplop RMS 30 fps dari VO) saat bicara.
+- Idle 2,5D hanya napas pelan (tanpa goyang terus-menerus).
+- Adegan uji: `episodes/uji_luwes.js` (kamera diam) → `output/Uji Luwes - Aldo Gelly (kamera diam).mp4`.

@@ -36,5 +36,7 @@ Di luar sekolah tiap tokoh memakai baju santai dengan warna tetap (`BAJU` di `li
 | pakgelly | Bapak Gelly (pemilik bengkel) | L | – | kemeja hijau zaitun, celemek bengkel, rambut abu-abu, kumis |
 | crispin | Pak Crispin (guru Bahasa Indonesia) | L | – | kemeja hijau, rambut belah samping abu-abu |
 
+**Latar keluarga Aldo (permintaan pengguna):** usaha keluarga Aldo adalah **toko kelontong/sembako** (ada etalase, gudang belakang, buku rekap stok, lampu teras toko), **bukan konter pulsa**.
+
 Tokoh lama di luar daftar (dimas, reno, bagas, ibu, wali, pekerja) tetap ada untuk seri sebelumnya.
 Nama yang tidak ada di daftar akan jadi figuran laki-laki generik; tambahkan dulu ke `TOKOH` bila tokoh itu penting.

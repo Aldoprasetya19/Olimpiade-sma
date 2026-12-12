@@ -4,6 +4,19 @@ import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.j
 import { toon, flat, lerp, clamp, noise1 } from './core.js';
 
 const HEAD_R = 0.42, HEAD_H = 0.74;
+// Gaya karakter: '25d' (default) = ilustrasi kartun bervolume (cel 2 nada + garis tinta tebal) di lingkungan 3D; ?gaya=blok = gaya bata lama
+export const GAYA = (typeof location !== 'undefined' && new URLSearchParams(location.search).get('gaya')) || '25d';
+const G25 = GAYA === '25d';
+const celGrad = (() => { const d = new Uint8Array([168, 168, 168, 255, 255, 255, 255, 255]); const t = new THREE.DataTexture(d, 2, 1, THREE.RGBAFormat); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+const celCache = new Map();
+function cel(color, opts = {}) { // material tokoh: bayangan sederhana 2 nada, garis tepi tinta lebih tebal dari lingkungan
+  if (!G25) return toon(color, opts);
+  const key = color + JSON.stringify(opts); if (!opts.map && celCache.has(key)) return celCache.get(key);
+  const c = new THREE.Color(color); const m = new THREE.MeshToonMaterial({ color: c, gradientMap: celGrad, emissive: c.clone().multiplyScalar(0.16), ...opts });
+  m.userData.outlineParameters = { thickness: 0.0085, color: [0.13, 0.08, 0.06], alpha: 1 };
+  if (!opts.map) celCache.set(key, m); return m;
+}
+const cap = (r, len, seg = 14) => new THREE.CapsuleGeometry(r, Math.max(0.001, len), 6, seg);
 export const HIP = 0.75;
 
 function roundedCyl(r, h, rr, seg = 32) {
@@ -14,8 +27,9 @@ function roundedCyl(r, h, rr, seg = 32) {
   return new THREE.LatheGeometry(pts, seg);
 }
 export const rbox = (w, h, d, r = 0.05) => new RoundedBoxGeometry(w, h, d, 2, Math.min(r, w / 2.01, h / 2.01, d / 2.01));
+const rboxH = (w, h, d, r = 0.05) => G25 ? new RoundedBoxGeometry(w, h, d, 5, Math.min(r * 2.2 + 0.02, w / 2.01, h / 2.01, d / 2.01)) : rbox(w, h, d, r); // bongkah rambut membulat rapi
 
-function mesh(geo, mat, cast = true) { const m = new THREE.Mesh(geo, mat); m.castShadow = cast; m.receiveShadow = true; return m; }
+function mesh(geo, mat, cast = true) { const m = new THREE.Mesh(geo, mat); m.castShadow = cast; m.receiveShadow = !G25; return m; } // 2,5D: tokoh tidak menerima bayangan jatuh (wajah tetap bersih seperti ilustrasi)
 
 // ---------------- wajah
 const FACE_W = 512, FACE_H = 400;
@@ -60,13 +74,13 @@ function drawFace(ctx, f, opt) {
     if (e === 'closed') { ctx.beginPath(); ctx.arc(x, ey - 4, 22, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke(); }
     else if (e === 'happy') { ctx.beginPath(); ctx.arc(x, ey + 10, 22, 1.15 * Math.PI, 1.85 * Math.PI); ctx.stroke(); }
     else {
-      let rx = 17, ry = 25, ox = lx, oy = ly;
-      if (e === 'wide') { rx = 20; ry = 29; }
+      let rx = opt.g25 ? 13 : 17, ry = opt.g25 ? 19 : 25, ox = lx, oy = ly;
+      if (e === 'wide') { rx = opt.g25 ? 16 : 20; ry = opt.g25 ? 23 : 29; }
       if (e === 'side') ox = s * 0 + 9 * (f.sideDir || 1);
       if (e === 'down') oy = 9;
       ctx.beginPath(); ctx.ellipse(x + ox, ey + oy, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = '#fff';
-      ctx.beginPath(); ctx.ellipse(x + ox + 6, ey + oy - 9, 6, 7, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(x + ox + (opt.g25 ? 4 : 6), ey + oy - (opt.g25 ? 7 : 9), opt.g25 ? 4.5 : 6, opt.g25 ? 5 : 7, 0, 0, Math.PI * 2); ctx.fill();
       if (e === 'wide') { ctx.beginPath(); ctx.arc(x + ox - 5, ey + oy + 8, 3, 0, Math.PI * 2); ctx.fill(); }
       // kelopak setengah
       if (e === 'half' || e === 'down' || e === 'side') {
@@ -77,14 +91,15 @@ function drawFace(ctx, f, opt) {
       }
     }
     // alis
-    ctx.strokeStyle = ink; ctx.lineWidth = 10;
-    const by = ey - 58 - (f.brows === 'raised' ? 12 : 0);
+    ctx.strokeStyle = ink; ctx.lineWidth = opt.g25 ? 13 : 10;
+    const by = ey - (opt.g25 ? 52 : 58) - (f.brows === 'raised' ? (opt.g25 ? 16 : 12) : 0); // alis tebal & ekspresif
     ctx.beginPath();
     if (f.brows === 'worried' || f.brows === 'sad') { ctx.moveTo(x - s * 24, by - 8); ctx.lineTo(x + s * 24, by + 10 * (f.brows === 'sad' ? 1.2 : 1)); }
     else if (f.brows === 'angry') { ctx.moveTo(x - s * 24, by + 12); ctx.lineTo(x + s * 24, by - 6); }
     else { ctx.moveTo(x - 24, by + 2); ctx.quadraticCurveTo(x, by - 8, x + 24, by + 2); }
     ctx.stroke();
   }
+  if (opt.g25) { ctx.strokeStyle = 'rgba(120,60,35,0.55)'; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(cx, 236, 10, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke(); } // hidung kecil
   // mulut
   ctx.strokeStyle = ink; ctx.fillStyle = ink; ctx.lineWidth = 8; ctx.lineCap = 'round';
   const my = 288; let m = f.mouth;
@@ -116,58 +131,58 @@ function drawFace(ctx, f, opt) {
 // ---------------- rambut / penutup kepala
 function buildHair(style, color, head) {
   const g = new THREE.Group();
-  const m = toon(color);
+  const m = cel(color);
   const top = HEAD_H / 2;
   if (style === 'spiky') {
-    const cap = mesh(rbox(0.9, 0.16, 0.88, 0.07), m); cap.position.set(0, top + 0.02, -0.03); g.add(cap);
-    for (let i = -1; i <= 1; i++) { const b = mesh(rbox(0.2, 0.12, 0.22, 0.05), m); b.position.set(i * 0.24 + 0.05, top + 0.1, 0.16); b.rotation.set(-0.6, 0, i * 0.2); g.add(b); }
-    const fr = mesh(rbox(0.84, 0.12, 0.14, 0.05), m); fr.position.set(0.03, top - 0.08, 0.37); fr.rotation.set(0.35, 0, -0.08); g.add(fr);
-    const back = mesh(rbox(0.88, 0.46, 0.26, 0.08), m); back.position.set(0, top - 0.2, -0.3); g.add(back);
-    for (const s of [-1, 1]) { const sd = mesh(rbox(0.1, 0.3, 0.5, 0.04), m); sd.position.set(s * 0.43, top - 0.12, -0.06); g.add(sd); }
+    const cap = mesh(rboxH(0.9, 0.16, 0.88, 0.07), m); cap.position.set(0, top + 0.02, -0.03); g.add(cap);
+    for (let i = -1; i <= 1; i++) { const b = mesh(rboxH(0.2, 0.12, 0.22, 0.05), m); b.position.set(i * 0.24 + 0.05, top + 0.1, 0.16); b.rotation.set(-0.6, 0, i * 0.2); g.add(b); }
+    const fr = mesh(rboxH(0.84, 0.12, 0.14, 0.05), m); fr.position.set(0.03, top - 0.08, 0.37); fr.rotation.set(0.35, 0, -0.08); g.add(fr);
+    const back = mesh(rboxH(0.88, 0.46, 0.26, 0.08), m); back.position.set(0, top - 0.2, -0.3); g.add(back);
+    for (const s of [-1, 1]) { const sd = mesh(rboxH(0.1, 0.3, 0.5, 0.04), m); sd.position.set(s * 0.43, top - 0.12, -0.06); g.add(sd); }
   } else if (style === 'bowl') {
     const c = mesh(new THREE.SphereGeometry(0.47, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), m); c.scale.set(1, 0.8, 1); c.position.y = top - 0.12; g.add(c);
     const rim = mesh(new THREE.CylinderGeometry(0.47, 0.47, 0.22, 24), m); rim.position.set(0, top - 0.2, -0.0); g.add(rim);
-    const back = mesh(rbox(0.88, 0.4, 0.3, 0.12), m); back.position.set(0, top - 0.36, -0.28); g.add(back);
+    const back = mesh(rboxH(0.88, 0.4, 0.3, 0.12), m); back.position.set(0, top - 0.36, -0.28); g.add(back);
   } else if (style === 'curly') {
-    const base = mesh(rbox(0.9, 0.2, 0.9, 0.08), m); base.position.set(0, top + 0.02, 0); g.add(base);
+    const base = mesh(rboxH(0.9, 0.2, 0.9, 0.08), m); base.position.set(0, top + 0.02, 0); g.add(base);
     let k = 0;
     for (let x = -1; x <= 1; x++) for (let z = -1; z <= 1; z++) {
-      const b = mesh(rbox(0.26, 0.24, 0.26, 0.1), m); b.position.set(x * 0.28 + ((k * 37) % 5) * 0.01, top + 0.16 + ((k * 13) % 3) * 0.03, z * 0.28); b.rotation.y = k * 0.7; g.add(b); k++;
+      const b = mesh(rboxH(0.26, 0.24, 0.26, 0.1), m); b.position.set(x * 0.28 + ((k * 37) % 5) * 0.01, top + 0.16 + ((k * 13) % 3) * 0.03, z * 0.28); b.rotation.y = k * 0.7; g.add(b); k++;
     }
-    const back = mesh(rbox(0.9, 0.46, 0.3, 0.12), m); back.position.set(0, top - 0.2, -0.3); g.add(back);
-    for (const s of [-1, 1]) { const sd = mesh(rbox(0.14, 0.36, 0.5, 0.06), m); sd.position.set(s * 0.42, top - 0.1, -0.05); g.add(sd); }
+    const back = mesh(rboxH(0.9, 0.46, 0.3, 0.12), m); back.position.set(0, top - 0.2, -0.3); g.add(back);
+    for (const s of [-1, 1]) { const sd = mesh(rboxH(0.14, 0.36, 0.5, 0.06), m); sd.position.set(s * 0.42, top - 0.1, -0.05); g.add(sd); }
   } else if (style === 'sidepart') {
-    const cap = mesh(rbox(0.94, 0.3, 0.92, 0.12), m); cap.position.set(0, top + 0.08, -0.02); g.add(cap);
-    const sw = mesh(rbox(0.7, 0.22, 0.42, 0.1), m); sw.position.set(0.12, top + 0.2, 0.22); sw.rotation.set(-0.2, 0, -0.18); g.add(sw);
-    const back = mesh(rbox(0.9, 0.44, 0.3, 0.1), m); back.position.set(0, top - 0.2, -0.3); g.add(back);
-    for (const s of [-1, 1]) { const sd = mesh(rbox(0.1, 0.3, 0.5, 0.04), m); sd.position.set(s * 0.43, top - 0.1, -0.06); g.add(sd); }
+    const cap = mesh(rboxH(0.94, 0.3, 0.92, 0.12), m); cap.position.set(0, top + 0.08, -0.02); g.add(cap);
+    const sw = mesh(rboxH(0.7, 0.22, 0.42, 0.1), m); sw.position.set(0.12, top + 0.2, 0.22); sw.rotation.set(-0.2, 0, -0.18); g.add(sw);
+    const back = mesh(rboxH(0.9, 0.44, 0.3, 0.1), m); back.position.set(0, top - 0.2, -0.3); g.add(back);
+    for (const s of [-1, 1]) { const sd = mesh(rboxH(0.1, 0.3, 0.5, 0.04), m); sd.position.set(s * 0.43, top - 0.1, -0.06); g.add(sd); }
   } else if (style === 'teacher') {
-    const cap = mesh(rbox(0.92, 0.14, 0.9, 0.07), m); cap.position.set(0, top + 0.02, -0.03); g.add(cap);
-    const back = mesh(rbox(0.9, 0.4, 0.3, 0.1), m); back.position.set(0, top - 0.24, -0.3); g.add(back);
-    for (const s of [-1, 1]) { const sd = mesh(rbox(0.1, 0.32, 0.46, 0.04), m); sd.position.set(s * 0.43, top - 0.16, -0.07); g.add(sd); }
+    const cap = mesh(rboxH(0.92, 0.14, 0.9, 0.07), m); cap.position.set(0, top + 0.02, -0.03); g.add(cap);
+    const back = mesh(rboxH(0.9, 0.4, 0.3, 0.1), m); back.position.set(0, top - 0.24, -0.3); g.add(back);
+    for (const s of [-1, 1]) { const sd = mesh(rboxH(0.1, 0.32, 0.46, 0.04), m); sd.position.set(s * 0.43, top - 0.16, -0.07); g.add(sd); }
   } else if (style === 'helmet') {
-    const hm = toon('#f2c230');
+    const hm = cel('#f2c230');
     const c = mesh(new THREE.SphereGeometry(0.49, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), hm); c.scale.set(1, 0.85, 1); c.position.y = top - 0.06; g.add(c);
     const brim = mesh(new THREE.CylinderGeometry(0.56, 0.56, 0.05, 24), hm); brim.position.y = top - 0.05; brim.scale.z = 1.1; g.add(brim);
   } else if (style === 'kuncir') { // rambut dikuncir ke belakang
-    const cap = mesh(rbox(0.93, 0.18, 0.91, 0.08), m); cap.position.set(0, top + 0.02, -0.02); g.add(cap);
-    const fr = mesh(rbox(0.84, 0.12, 0.14, 0.05), m); fr.position.set(0.05, top - 0.07, 0.37); fr.rotation.set(0.3, 0, -0.08); g.add(fr);
-    const back = mesh(rbox(0.88, 0.42, 0.26, 0.08), m); back.position.set(0, top - 0.2, -0.3); g.add(back);
-    for (const s of [-1, 1]) { const sd = mesh(rbox(0.1, 0.3, 0.48, 0.04), m); sd.position.set(s * 0.43, top - 0.12, -0.06); g.add(sd); }
-    const tie = mesh(new THREE.TorusGeometry(0.06, 0.025, 6, 12), toon('#e74c3c')); tie.position.set(0, top - 0.05, -0.47); g.add(tie);
-    const tail = mesh(rbox(0.2, 0.55, 0.18, 0.08), m); tail.position.set(0, top - 0.35, -0.52); tail.rotation.x = 0.25; g.add(tail);
+    const cap = mesh(rboxH(0.93, 0.18, 0.91, 0.08), m); cap.position.set(0, top + 0.02, -0.02); g.add(cap);
+    const fr = mesh(rboxH(0.84, 0.12, 0.14, 0.05), m); fr.position.set(0.05, top - 0.07, 0.37); fr.rotation.set(0.3, 0, -0.08); g.add(fr);
+    const back = mesh(rboxH(0.88, 0.42, 0.26, 0.08), m); back.position.set(0, top - 0.2, -0.3); g.add(back);
+    for (const s of [-1, 1]) { const sd = mesh(rboxH(0.1, 0.3, 0.48, 0.04), m); sd.position.set(s * 0.43, top - 0.12, -0.06); g.add(sd); }
+    const tie = mesh(new THREE.TorusGeometry(0.06, 0.025, 6, 12), cel('#e74c3c')); tie.position.set(0, top - 0.05, -0.47); g.add(tie);
+    const tail = mesh(rboxH(0.2, 0.55, 0.18, 0.08), m); tail.position.set(0, top - 0.35, -0.52); tail.rotation.x = 0.25; g.add(tail);
   } else if (style === 'bob') { // rambut bob sebatas dagu
-    const cap = mesh(rbox(0.96, 0.22, 0.94, 0.1), m); cap.position.set(0, top + 0.04, -0.02); g.add(cap);
-    const fr = mesh(rbox(0.88, 0.16, 0.16, 0.06), m); fr.position.set(0, top - 0.08, 0.38); g.add(fr);
-    const back = mesh(rbox(0.94, 0.62, 0.3, 0.1), m); back.position.set(0, top - 0.3, -0.3); g.add(back);
-    for (const s of [-1, 1]) { const sd = mesh(rbox(0.15, 0.6, 0.62, 0.07), m); sd.position.set(s * 0.45, top - 0.3, -0.02); g.add(sd); }
+    const cap = mesh(rboxH(0.96, 0.22, 0.94, 0.1), m); cap.position.set(0, top + 0.04, -0.02); g.add(cap);
+    const fr = mesh(rboxH(0.88, 0.16, 0.16, 0.06), m); fr.position.set(0, top - 0.08, 0.38); g.add(fr);
+    const back = mesh(rboxH(0.94, 0.62, 0.3, 0.1), m); back.position.set(0, top - 0.3, -0.3); g.add(back);
+    for (const s of [-1, 1]) { const sd = mesh(rboxH(0.15, 0.6, 0.62, 0.07), m); sd.position.set(s * 0.45, top - 0.3, -0.02); g.add(sd); }
   } else if (style === 'panjang') { // rambut panjang sebahu (pengganti kerudung)
-    const cap = mesh(rbox(0.94, 0.2, 0.92, 0.09), m); cap.position.set(0, top + 0.03, -0.02); g.add(cap);
-    const fr = mesh(rbox(0.86, 0.14, 0.16, 0.06), m); fr.position.set(-0.05, top - 0.07, 0.37); fr.rotation.set(0.3, 0, 0.1); g.add(fr);
-    const back = mesh(rbox(0.92, 0.95, 0.3, 0.1), m); back.position.set(0, top - 0.42, -0.3); g.add(back);
-    for (const s of [-1, 1]) { const sd = mesh(rbox(0.14, 0.85, 0.5, 0.06), m); sd.position.set(s * 0.45, top - 0.4, -0.06); g.add(sd); }
+    const cap = mesh(rboxH(0.94, 0.2, 0.92, 0.09), m); cap.position.set(0, top + 0.03, -0.02); g.add(cap);
+    const fr = mesh(rboxH(0.86, 0.14, 0.16, 0.06), m); fr.position.set(-0.05, top - 0.07, 0.37); fr.rotation.set(0.3, 0, 0.1); g.add(fr);
+    const back = mesh(rboxH(0.92, 0.95, 0.3, 0.1), m); back.position.set(0, top - 0.42, -0.3); g.add(back);
+    for (const s of [-1, 1]) { const sd = mesh(rboxH(0.14, 0.85, 0.5, 0.06), m); sd.position.set(s * 0.45, top - 0.4, -0.06); g.add(sd); }
   } else if (style === 'hijab') {
-    const hm = toon(color);
+    const hm = cel(color);
     const shell = mesh(new THREE.CylinderGeometry(0.49, 0.5, HEAD_H + 0.08, 28, 1, false, Math.PI * 0.32, Math.PI * 1.36), hm);
     shell.position.y = 0.02; g.add(shell);
     const cap = mesh(new THREE.SphereGeometry(0.5, 28, 12, 0, Math.PI * 2, 0, Math.PI / 2), hm); cap.scale.set(1, 0.5, 1); cap.position.y = top + 0.04; g.add(cap);
@@ -178,6 +193,12 @@ function buildHair(style, color, head) {
   return g;
 }
 
+// kedipan tak beraturan (interval 2–5 dtk, kadang kedip ganda)
+function kedipan(t, seed) {
+  let x = -1 + (seed * 0.37) % 1.5, i = 0; const h = (n) => { const v = Math.sin(n * 127.1 + seed * 311.7) * 43758.5453; return v - Math.floor(v); };
+  while (x < t + 0.2 && i < 400) { if (t >= x && t < x + 0.11) return true; if (h(i) < 0.18 && t >= x + 0.2 && t < x + 0.31) return true; x += 2.0 + h(i + 50) * 3.0; i++; }
+  return false;
+}
 // ---------------- karakter
 export class Char {
   constructor(o) {
@@ -187,58 +208,61 @@ export class Char {
     };
     const root = this.root = new THREE.Group();
     const s = o.scale; root.scale.setScalar(s);
-    const skin = toon(o.skin), shirt = o.shirtTex ? toon('#ffffff', { map: o.shirtTex }) : toon(o.shirt), pants = toon(o.pants);
+    const skin = cel(o.skin), shirt = o.shirtTex ? cel('#ffffff', { map: o.shirtTex }) : cel(o.shirt), pants = cel(o.pants);
     const hips = this.hips = new THREE.Group(); hips.position.y = HIP; root.add(hips);
     // kaki
     this.legs = [];
     for (const sd of [-1, 1]) {
       const leg = new THREE.Group(); leg.position.set(sd * 0.18, 0, 0); hips.add(leg);
-      const th = mesh(rbox(0.32, 0.44, 0.36, 0.06), pants); th.position.y = -0.19; leg.add(th);
+      const th = mesh(G25 ? cap(0.158, 0.3) : rbox(0.32, 0.44, 0.36, 0.06), pants); th.position.y = -0.19; leg.add(th); if (G25) { const hj = mesh(new THREE.SphereGeometry(0.165, 16, 12), pants); hj.position.y = -0.02; leg.add(hj); }
       const knee = new THREE.Group(); knee.position.y = -0.38; leg.add(knee);
-      const sh = mesh(rbox(0.3, 0.36, 0.34, 0.06), o.shortLeg === sd ? skin : pants); sh.position.y = -0.16; knee.add(sh);
-      if (o.shortLeg === sd) { const band = mesh(rbox(0.33, 0.14, 0.37, 0.04), toon('#f5f5f0')); band.position.y = -0.04; knee.add(band); }
-      const shoe = mesh(rbox(0.32, 0.12, 0.44, 0.05), toon(o.shoes)); shoe.position.set(0, -0.32, 0.04); knee.add(shoe);
+      const sh = mesh(G25 ? cap(0.148, 0.24) : rbox(0.3, 0.36, 0.34, 0.06), o.shortLeg === sd ? skin : pants); sh.position.y = -0.16; knee.add(sh); if (G25) knee.add(mesh(new THREE.SphereGeometry(0.152, 16, 12), o.shortLeg === sd ? skin : pants)); // lutut membulat
+      if (o.shortLeg === sd) { const band = mesh(rbox(0.33, 0.14, 0.37, 0.04), cel('#f5f5f0')); band.position.y = -0.04; knee.add(band); }
+      const shoe = mesh(G25 ? new RoundedBoxGeometry(0.31, 0.15, 0.46, 5, 0.07) : rbox(0.32, 0.12, 0.44, 0.05), cel(o.shoes)); shoe.position.set(0, -0.32, 0.05); knee.add(shoe);
       this.legs.push({ leg, knee });
     }
     if (o.skirt) {
-      const sk = mesh(new THREE.CylinderGeometry(0.42, 0.56, 0.76, 20), toon(o.skirt)); sk.position.y = -0.36; hips.add(sk); this.skirtMesh = sk;
-      this.legs.forEach(l => l.leg.visible = false);
+      const sk = mesh(G25 ? new THREE.CylinderGeometry(0.4, 0.54, 0.56, 24) : new THREE.CylinderGeometry(0.42, 0.56, 0.76, 20), cel(o.skirt)); sk.position.y = G25 ? -0.25 : -0.36; hips.add(sk); this.skirtMesh = sk;
+      if (!G25) this.legs.forEach(l => l.leg.visible = false); // 2,5D: rok selutut, betis & sepatu tetap terlihat
     }
     // badan
     const torso = this.torso = new THREE.Group(); hips.add(torso);
-    const body = mesh(rbox(0.82, 0.82, 0.46, 0.1), shirt); body.position.y = 0.42; torso.add(body);
+    const body = mesh(G25 ? roundedCyl(0.41, 0.86, 0.17, 28) : rbox(0.82, 0.82, 0.46, 0.1), shirt); body.position.y = 0.42; if (G25) body.scale.z = 0.58; torso.add(body); // badan lonjong membulat
     if (o.collar && !o.hijab) {
-      for (const sd of [-1, 1]) { const c = mesh(rbox(0.22, 0.05, 0.16, 0.02), toon(o.collarColor || o.shirt)); c.position.set(sd * 0.11, 0.82, 0.17); c.rotation.set(0.5, 0, sd * 0.5); torso.add(c); }
+      for (const sd of [-1, 1]) { const c = mesh(rbox(0.22, 0.05, 0.16, 0.02), cel(o.collarColor || o.shirt)); c.position.set(sd * 0.11, 0.82, 0.17); c.rotation.set(0.5, 0, sd * 0.5); torso.add(c); }
     }
-    if (o.vest) { const v = mesh(rbox(0.86, 0.6, 0.5, 0.1), toon(o.vest)); v.position.y = 0.5; torso.add(v); }
-    if (o.apron) { const a = mesh(rbox(0.6, 0.7, 0.04, 0.02), toon(o.apron)); a.position.set(0, 0.32, 0.24); torso.add(a); }
-    if (o.jacket) { for (const sd of [-1, 1]) { const j = mesh(rbox(0.3, 0.8, 0.5, 0.08), toon(o.jacket)); j.position.set(sd * 0.27, 0.42, 0); torso.add(j); } }
+    if (o.vest) { const v = mesh(rbox(0.86, 0.6, 0.5, 0.1), cel(o.vest)); v.position.y = 0.5; torso.add(v); }
+    if (o.apron) { const a = mesh(rbox(0.6, 0.7, 0.04, 0.02), cel(o.apron)); a.position.set(0, 0.32, 0.24); torso.add(a); }
+    if (o.jacket) { for (const sd of [-1, 1]) { const j = mesh(rbox(0.3, 0.8, 0.5, 0.08), cel(o.jacket)); j.position.set(sd * 0.27, 0.42, 0); torso.add(j); } }
     if (o.name) {
       const c = document.createElement('canvas'); c.width = 256; c.height = 64; const x = c.getContext('2d');
       x.fillStyle = '#1d1d1d'; x.fillRect(0, 0, 256, 64); x.fillStyle = '#fff'; x.font = 'bold 40px Oswald'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(o.name, 128, 34);
       const t = new THREE.CanvasTexture(c);
-      const tag = new THREE.Mesh(new THREE.PlaneGeometry(0.26, 0.065), flat('#fff', { map: t })); tag.position.set(0.2, 0.6, 0.232); torso.add(tag);
+      const tag = new THREE.Mesh(new THREE.PlaneGeometry(0.26, 0.065), flat('#fff', { map: t })); tag.position.set(0.2, 0.6, G25 ? 0.212 : 0.232); torso.add(tag);
     }
     if (o.badge) {
-      const b = new THREE.Mesh(new THREE.CircleGeometry(0.055, 5), flat(o.badgeColor || '#2f5fb3')); b.position.set(-0.2, 0.6, 0.232); b.rotation.z = Math.PI / 2 / 5 * 0; torso.add(b);
-      const b2 = new THREE.Mesh(new THREE.CircleGeometry(0.025, 5), flat('#f0c419')); b2.position.set(-0.2, 0.6, 0.234); torso.add(b2);
+      const b = new THREE.Mesh(new THREE.CircleGeometry(0.055, 5), flat(o.badgeColor || '#2f5fb3')); b.position.set(-0.2, 0.6, G25 ? 0.212 : 0.232); b.rotation.z = Math.PI / 2 / 5 * 0; torso.add(b);
+      const b2 = new THREE.Mesh(new THREE.CircleGeometry(0.025, 5), flat('#f0c419')); b2.position.set(-0.2, 0.6, G25 ? 0.214 : 0.234); torso.add(b2);
     }
     // lengan
     this.arms = [];
     for (const sd of [-1, 1]) {
       const sh = new THREE.Group(); sh.position.set(sd * 0.5, 0.74, 0); torso.add(sh);
-      const up = mesh(new THREE.CylinderGeometry(0.13, 0.12, 0.42, 12), o.longSleeve ? toon(o.sleeve || o.shirt) : toon(o.sleeve || o.shirt)); up.position.y = -0.18; sh.add(up);
+      const slv = cel(o.sleeve || o.shirt); const up = mesh(G25 ? cap(0.125, 0.22) : new THREE.CylinderGeometry(0.13, 0.12, 0.42, 12), slv); up.position.y = -0.18; sh.add(up); if (G25) { const bh = mesh(new THREE.SphereGeometry(0.128, 16, 12), slv); bh.position.y = -0.03; sh.add(bh); } // bahu membulat
       const el = new THREE.Group(); el.position.y = -0.38; sh.add(el);
-      const fa = mesh(new THREE.CylinderGeometry(0.11, 0.105, 0.38, 12), o.longSleeve ? toon(o.sleeve || o.shirt) : skin); fa.position.y = -0.18; el.add(fa);
+      const fam = o.longSleeve ? slv : skin; const fa = mesh(G25 ? cap(0.108, 0.22) : new THREE.CylinderGeometry(0.11, 0.105, 0.38, 12), fam); fa.position.y = -0.18; el.add(fa); if (G25) el.add(mesh(new THREE.SphereGeometry(0.116, 14, 10), fam)); // siku menekuk halus
       const hand = new THREE.Group(); hand.position.y = -0.42; el.add(hand);
       const hm = mesh(new THREE.SphereGeometry(0.14, 16, 12), skin); hm.scale.set(1, 1.1, 0.9); hand.add(hm);
-      if (o.wristband && sd === -1) { const wb = mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.08, 12), toon(o.wristband)); wb.position.y = -0.34; el.add(wb); }
+      if (G25) { hm.scale.set(0.92, 1.08, 0.78); const ib = mesh(cap(0.045, 0.08, 10), skin); ib.position.set(-sd * 0.085, 0.02, 0.07); ib.rotation.set(0.5, 0, -sd * 0.6); hand.add(ib);
+        const jari = new THREE.Group(); jari.position.set(0, -0.06, 0.06); hand.add(jari); for (let q = -1; q <= 1; q++) { const jf = mesh(cap(0.034, 0.07, 8), skin); jf.position.set(q * 0.055, -0.05, 0); jari.add(jf); } hand.userData.jari = jari; hand.userData.ib = ib; } // telapak + ibu jari + jari yang bisa menggenggam
+      if (o.wristband && sd === -1) { const wb = mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.08, 12), cel(o.wristband)); wb.position.y = -0.34; el.add(wb); }
       this.arms.push({ sh, el, hand });
     }
     // kepala
     const neck = this.neck = new THREE.Group(); neck.position.y = 0.84; torso.add(neck);
     const head = this.head = new THREE.Group(); head.position.y = HEAD_H / 2 + 0.02; neck.add(head);
-    head.add(mesh(roundedCyl(HEAD_R, HEAD_H, 0.12), skin));
+    head.add(mesh(roundedCyl(HEAD_R, HEAD_H, G25 ? 0.17 : 0.12), skin));
+    if (G25) for (const sd of [-1, 1]) { const ear = mesh(new THREE.SphereGeometry(0.085, 14, 10), skin); ear.scale.set(0.55, 1, 0.8); ear.position.set(sd * 0.415, -0.03, -0.02); head.add(ear); } // telinga kecil
     // wajah
     this.faceCanvas = document.createElement('canvas'); this.faceCanvas.width = FACE_W; this.faceCanvas.height = FACE_H;
     this.faceCtx = this.faceCanvas.getContext('2d');
@@ -261,9 +285,11 @@ export class Char {
     let f = typeof expr === 'string' ? { ...PRESETS[expr] } : { ...expr };
     Object.assign(f, extra);
     // kedip
-    const blinkPhase = (t + (this.o.blinkSeed || 0)) % 3.3;
-    if (f.eyes !== 'closed' && f.eyes !== 'happy' && blinkPhase < 0.1 && !f.noBlink) f.eyes = 'closed';
-    if (this.talking) {
+    const kedip = G25 ? kedipan(t, this.o.blinkSeed || 0) : ((t + (this.o.blinkSeed || 0)) % 3.3) < 0.1;
+    if (f.eyes !== 'closed' && f.eyes !== 'happy' && (kedip || f.blink) && !f.noBlink) f.eyes = 'closed';
+    if (this.talking && this.amp !== undefined && this.amp !== null) { // mulut mengikuti volume audio
+      const a = this.amp; const keep = f.mouth === 'open_smile' && a > 0.2; f.talk = keep ? 'open_smile' : a > 0.55 ? 'open' : a > 0.32 ? (Math.floor(t * 7) % 3 === 0 ? 'o' : 'open') : a > 0.14 ? 'open_s' : null; if (!f.talk) delete f.talk;
+    } else if (this.talking) {
       const k = Math.sin(t * 22) + Math.sin(t * 13.7) * 0.6;
       f.talk = k > 0.5 ? 'open' : k > -0.3 ? 'open_s' : null;
       if (!f.talk) delete f.talk;
@@ -271,7 +297,7 @@ export class Char {
     const key = JSON.stringify(f);
     if (key === this.faceKey) return;
     this.faceKey = key;
-    drawFace(this.faceCtx, f, { skin: this.o.skin, glasses: this.o.glasses, mustache: this.o.mustache, blush: this.o.blush });
+    drawFace(this.faceCtx, f, { skin: this.o.skin, glasses: this.o.glasses, mustache: this.o.mustache, blush: this.o.blush, g25: G25 });
     this.faceTex.needsUpdate = true;
   }
 
@@ -288,6 +314,10 @@ export class Char {
     const sR = p.shR || [0, 0, -0.08], sL = p.shL || [0, 0, 0.08];
     R.sh.rotation.set(...sR); L.sh.rotation.set(...sL);
     R.el.rotation.set(d('elR', -0.1), 0, 0); L.el.rotation.set(d('elL', -0.1), 0, 0);
+    if (G25) { // tumpuan pinggul, bahu naik/turun, squash-stretch ringan, genggaman jari
+      this.hips.position.x = d('hipsXp'); const st = d('stretch'); this.torso.scale.set(1 - st * 0.5, 1 + st, 1 - st * 0.5);
+      R.sh.position.y = 0.74 + d('bahuR', d('bahu')); L.sh.position.y = 0.74 + d('bahuL', d('bahu'));
+      for (const [A, g] of [[R, d('gripR', 0.15)], [L, d('gripL', 0.15)]]) { const j = A.hand.userData.jari; if (j) j.rotation.x = 0.2 + g * 1.5; const ib = A.hand.userData.ib; if (ib) ib.rotation.x = 0.5 + g * 0.6; } }
     const [lr, ll] = [this.legs[0], this.legs[1]];
     lr.leg.rotation.set(d('legR'), 0, d('legRz')); lr.knee.rotation.set(d('kneeR'), 0, 0);
     ll.leg.rotation.set(d('legL'), 0, d('legLz')); ll.knee.rotation.set(d('kneeL'), 0, 0);
@@ -353,6 +383,8 @@ export const POSES = {
   rebahHp: { shR: [-2.05, 0, 0.32], elR: -1.05, shL: [-2.05, 0, -0.32], elL: -1.05, headX: -0.12 },
   // seri Salah Ucap di Depan Lab
   kunciHp: { shR: [-0.55, 0, 0.32], elR: -1.45, headX: 0.38 },
+  potret: { shR: [-1.45, 0, 0.12], elR: -0.9, shL: [-1.35, 0, -0.18], elL: -1.05, headX: 0.05 }, sandarKursi: { torsoX: -0.18, headX: -0.06, shR: [0.1, 0, 0.25], elR: -0.3, shL: [0.1, 0, -0.25], elL: -0.3 },
+  duaBotol: { shR: [-0.5, 0, 0.3], elR: -1.0, shL: [-0.5, 0, -0.3], elL: -1.0 }, pisang: { shR: [-0.8, 0, 0.3], elR: -1.8, headX: 0.15 }, geserPiring: { shR: [-1.0, 0, -0.1], elR: -0.4, torsoX: 0.12, headX: 0.25 },
   lambaiPamit: { shR: [-2.6, 0, 0.35], elR: -0.5 }, masuk: {}, keluar: {},
   uang: { shR: [-0.6, 0, 0.25], elR: -1.5, headX: 0.3 }, serahUang: { shR: [-1.3, 0, 0.1], elR: -0.35 }, terimaUang: { shR: [-1.1, 0, 0.2], elR: -0.6, headX: 0.2 },
   menu: { shR: [-0.75, 0, 0.3], elR: -1.5, shL: [-0.75, 0, -0.3], elL: -1.5, headX: 0.35 }, catat: { shR: [-0.75, 0, 0.25], elR: -1.6, shL: [-0.8, 0, -0.25], elL: -1.5, headX: 0.35 }, dompet: { shR: [-0.6, 0, 0.25], elR: -1.5, headX: 0.35 },
@@ -364,6 +396,7 @@ export const POSES = {
   roti: { shR: [-0.7, 0, 0.3], elR: -1.45 }, taruhRoti: { shR: [-0.25, 0, 0.2], elR: -0.9, headX: 0.25 }, botolMinum: { shR: [-0.9, 0, 0.3], elR: -2.4, headX: -0.25 }, botolTurun: { shR: [-0.35, 0, 0.2], elR: -1.1, headX: 0.05 },
   jam: { shL: [-1.0, 0, -0.45], elL: -1.6, shR: [-0.7, 0, 0.4], elR: -1.2, headX: 0.5, headY: 0.25 }, tegak: { headX: -0.05, torsoX: -0.06 }, hela: { torsoX: 0.12, headX: 0.2, shR: [0.05, 0, 0.1], shL: [0.05, 0, -0.1] },
   tanganKeLaptop: { shR: [-0.95, 0, 0.15], elR: -0.5, torsoX: 0.12 }, bukaRoti: { shR: [-0.95, 0, 0.35], elR: -1.5, shL: [-0.95, 0, -0.35], elL: -1.5, headX: 0.32 },
+  hadapKamera: { shR: [-0.25, 0, 0.12], elR: -0.5, shL: [-0.25, 0, -0.12], elL: -0.5 },
   bukuTerbuka: { shR: [-0.75, 0, 0.18], elR: -0.9, shL: [-0.75, 0, -0.18], elL: -0.9, headX: 0.2 }, tutupBuku: { shR: [-0.85, 0, 0.1], elR: -0.8, shL: [-0.75, 0, -0.18], elL: -0.9, headX: 0.25 }, bukuTutup: { shR: [-0.75, 0, 0.18], elR: -0.9, shL: [-0.75, 0, -0.18], elL: -0.9 },
   taruhBerkas: { shL: [-0.55, 0, -0.75], elL: -0.35, torsoZ: 0.12, headY: 0.45, headX: 0.25 }, rotiMakan: { shR: [-0.75, 0, 0.32], elR: -2.25, headX: 0.02 }, botol: { shR: [-0.55, 0, 0.25], elR: -1.55 },
   tutupMulut: { shR: [-0.85, 0, 0.35], elR: -2.35, headX: 0.12 }, dongak: { headX: -0.5, torsoX: -0.08 }, ketuk: { shR: [-1.35, 0, 0.2], elR: -1.5 },
@@ -393,6 +426,11 @@ export function combine(...ps) { return Object.assign({}, ...ps); }
 
 // siklus jalan/lari prosedural (t detik)
 export function walkPose(t, speed = 1, run = false) {
+  if (G25 && !run) { const f = t * 5.4 * speed, sn = Math.sin(f), cs = Math.cos(f);
+    const a = sn * 0.46; // paha
+    const lutR = Math.max(0, Math.sin(f - 1.1)) * 0.95 + 0.12 * Math.max(0, cs), lutL = Math.max(0, Math.sin(f + Math.PI - 1.1)) * 0.95 + 0.12 * Math.max(0, -cs);
+    return { hipsY: HIP - 0.025 + Math.abs(cs) * 0.035, hipsZ_rot: sn * 0.045, hipsXp: sn * 0.025, hipsY_rot: sn * 0.08, torsoY: -sn * 0.14, torsoX: 0.05, torsoZ: -sn * 0.02, headY: sn * 0.05, headX: -0.02 + Math.abs(cs) * 0.015,
+      legR: a, legL: -a, kneeR: lutR, kneeL: lutL, shR: [-a * 0.85, 0, -0.1], shL: [a * 0.85, 0, 0.1], elR: -0.25 - Math.max(0, -a) * 0.9, elL: -0.25 - Math.max(0, a) * 0.9, gripR: 0.35, gripL: 0.35 }; }
   const f = t * (run ? 9 : 6) * speed;
   const a = Math.sin(f) * (run ? 0.9 : 0.5);
   return {
@@ -403,6 +441,7 @@ export function walkPose(t, speed = 1, run = false) {
 }
 // napas & goyang idle
 export function idle(t, seed = 0) {
+  if (G25) { const br = Math.sin(t * 1.55 + seed); return { torsoX: br * 0.007, bahu: br * 0.005, headX: -br * 0.004, headZ: noise1(t * 0.18, seed + 3) * 0.008 }; } // 2,5D: napas pelan, tanpa goyang terus-menerus
   return { torsoZ: noise1(t * 0.6, seed) * 0.015, headZ: noise1(t * 0.5, seed + 3) * 0.03, headY: noise1(t * 0.4, seed + 7) * 0.05 };
 }
 export function addPose(base, add) {

@@ -258,7 +258,7 @@ def main():
         if cam == 'kertas': d['kertas'] = (L['hp'] or '').strip(); d['cam'] = 'lebar'
         if cam.startswith('hp'):
             parts = [x.strip() for x in (L['hp'] or '').split('|')]
-            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
+            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akunDaftar', 'akun') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akunDaftar', 'akun')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
                           'grup': 'grup' in cam, 'gelap': 'gelap' in cam}
         hold0 = dict(sc.setdefault('hold', {}))
         for nm, ps in list(pose.items()):
@@ -267,6 +267,8 @@ def main():
             acts, last_subj = detect_actions(L, castnames, sc['hold'], last_subj if last_scene is sc else None, sc['loc'], sc.get('berdiri'))
         else: acts = []
         if 'statis' in {x.strip() for x in (L['ex'] or '').split(',')}: acts = []  # (statis) = kata kerja di baris ini tidak memicu aksi
+        for k_ in ('masuk', 'keluar'):  # (masuk:nama) / (keluar:nama) = bentuk lain, bisa dipakai bersama pose lain tokoh itu
+            if k_ in pose and pose[k_] in castnames: acts.append({'who': pose[k_], 'a': 'jalan', 't': round(L['start'] + 0.2, 2), 'dur': 2.4, 'dari': 'pintu'} if k_ == 'masuk' else {'who': pose[k_], 'a': 'pergi', 't': round(L['start'] + max(0.3, (L['end'] - L['start']) * 0.35), 2), 'dur': 3.0, 'lewat': 'pintu'}); del pose[k_]
         for nm_, ps_ in list(pose.items()):  # (nama:masuk) / (nama:keluar) = berjalan masuk/keluar lewat pintu/gerbang lokasi di baris ini
             if ps_ == 'masuk': acts.append({'who': nm_, 'a': 'jalan', 't': round(L['start'] + 0.2, 2), 'dur': 2.4, 'dari': 'pintu'}); del pose[nm_]
             elif ps_ == 'keluar': acts.append({'who': nm_, 'a': 'pergi', 't': round(L['start'] + max(0.3, (L['end'] - L['start']) * 0.35), 2), 'dur': 3.0, 'lewat': 'pintu'}); del pose[nm_]
@@ -389,6 +391,28 @@ def main():
             e['cam'] = cyc[k % len(cyc)]; e['flash'] = d['flash'] and k == 0; out.append(e)
     shots = out
     data = {'duration': duration, 'endcard': akhir and round(akhir - 0.05, 2), 'shots': shots}
+    # animasi luwes: ketukan kata per pembicara, amplop volume VO (30 fps) untuk gerak mulut, cue sfx (tawa)
+    allw = [w for seg in tr for w in seg.get('words', [])]; ketukan = {}
+    for L in lines:
+        if L['who'].strip().upper() == 'NARATOR' or 'batin' in (L['ex'] or ''): continue
+        ws = [w for w in allw if L['start'] - 0.05 <= w['s'] < L['end']]; last_h = -9; out_b = []
+        for i, w in enumerate(ws):
+            txt = w['w'].strip(); bare = txt.strip('.,?!"\'')
+            if not (i == 0 or len(bare) >= 6 or txt[-1:] in '.,?!'): continue
+            b_ = {'t': round(w['s'], 2), 'k': 0.8 if (i == 0 or txt[-1:] in '?!') else 0.5}
+            if w['s'] - last_h > 2.2 and len(bare) >= 5: b_['h'] = 1; last_h = w['s']
+            if txt.endswith('?'): b_['q'] = 1
+            out_b.append(b_)
+        ketukan.setdefault(key(L['who']), []).extend(out_b)
+    for k_ in ketukan: ketukan[k_].sort(key=lambda b_: b_['t'])
+    data['ketukan'] = ketukan; data['sfx'] = sfx_cues
+    try:
+        import numpy as np
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', a.vo, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], capture_output=True).stdout
+        x = np.frombuffer(raw, dtype=np.float32); hop = 16000 // 30; n_ = len(x) // hop
+        rms = np.sqrt(np.mean(x[:n_ * hop].reshape(n_, hop) ** 2, axis=1)); ref = np.percentile(rms[rms > 1e-4], 95) if (rms > 1e-4).any() else 1
+        data['amp'] = [round(float(min(1, v / ref)), 2) for v in rms]
+    except Exception as e: print('amplop audio gagal:', e)
     js = os.path.join(root, 'engine', 'episodes', f'{a.ep}.js')
     open(js, 'w').write("// Dibuat otomatis oleh tools/naskah_ke_episode.py — boleh diedit/ditambah shot khusus.\n"
                         "import { autoEpisode } from '../lib/auto.js';\n"

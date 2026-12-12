@@ -1,0 +1,288 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 52.55,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 52.55,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.14,
+     "teks": "Sore itu hujan"
+    },
+    {
+     "start": 1.14,
+     "end": 2.38,
+     "teks": "rintik baru saja"
+    },
+    {
+     "start": 2.38,
+     "end": 3.43,
+     "teks": "reda."
+    },
+    {
+     "start": 3.62,
+     "end": 4.16,
+     "teks": "Aldo duduk di"
+    },
+    {
+     "start": 4.16,
+     "end": 5.28,
+     "teks": "tepi kasur sambil"
+    },
+    {
+     "start": 5.28,
+     "end": 6.18,
+     "teks": "menggulir layar"
+    },
+    {
+     "start": 6.18,
+     "end": 7.24,
+     "teks": "ponselnya,"
+    },
+    {
+     "start": 7.24,
+     "end": 8.14,
+     "teks": "ketika notifikasi"
+    },
+    {
+     "start": 8.14,
+     "end": 9.48,
+     "teks": "dari grup obrolan"
+    },
+    {
+     "start": 9.48,
+     "end": 9.88,
+     "teks": "teman-temannya"
+    },
+    {
+     "start": 9.88,
+     "end": 11.17,
+     "teks": "berbunyi"
+    },
+    {
+     "start": 11.17,
+     "end": 11.57,
+     "teks": "berkali-kali."
+    },
+    {
+     "start": 11.78,
+     "end": 12.7,
+     "teks": "Stefan mengirimkan"
+    },
+    {
+     "start": 12.7,
+     "end": 14.0,
+     "teks": "pesan ajakan yang"
+    },
+    {
+     "start": 14.0,
+     "end": 14.88,
+     "teks": "langsung dibalas"
+    },
+    {
+     "start": 14.88,
+     "end": 16.18,
+     "teks": "setuju oleh Gelly"
+    },
+    {
+     "start": 16.18,
+     "end": 16.94,
+     "teks": "dan Nava."
+    },
+    {
+     "start": 16.94,
+     "end": 18.12,
+     "teks": "(dalam hati) Wah,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.12,
+     "end": 19.36,
+     "teks": "malam ini...",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 19.36,
+     "end": 20.42,
+     "teks": "Aldo melirik ke"
+    },
+    {
+     "start": 20.42,
+     "end": 20.86,
+     "teks": "arah meja"
+    },
+    {
+     "start": 20.86,
+     "end": 21.71,
+     "teks": "belajarnya,"
+    },
+    {
+     "start": 22.06,
+     "end": 22.82,
+     "teks": "tempat dua buku"
+    },
+    {
+     "start": 22.82,
+     "end": 24.08,
+     "teks": "catatan sekolah dan"
+    },
+    {
+     "start": 24.08,
+     "end": 25.0,
+     "teks": "buku rekap stok"
+    },
+    {
+     "start": 25.0,
+     "end": 25.9,
+     "teks": "barang toko milik"
+    },
+    {
+     "start": 25.9,
+     "end": 26.94,
+     "teks": "keluarganya masih"
+    },
+    {
+     "start": 26.94,
+     "end": 27.52,
+     "teks": "terbuka."
+    },
+    {
+     "start": 27.52,
+     "end": 29.32,
+     "teks": "Ditambah lagi,"
+    },
+    {
+     "start": 29.32,
+     "end": 30.04,
+     "teks": "ayahnya baru saja"
+    },
+    {
+     "start": 30.04,
+     "end": 31.26,
+     "teks": "berpesan agar ia"
+    },
+    {
+     "start": 31.26,
+     "end": 32.16,
+     "teks": "membantu menata"
+    },
+    {
+     "start": 32.16,
+     "end": 33.06,
+     "teks": "tumpukan kardus"
+    },
+    {
+     "start": 33.06,
+     "end": 33.92,
+     "teks": "barang baru di"
+    },
+    {
+     "start": 33.92,
+     "end": 34.72,
+     "teks": "gudang belakang"
+    },
+    {
+     "start": 34.72,
+     "end": 35.85,
+     "teks": "sebelum tidur."
+    },
+    {
+     "start": 36.02,
+     "end": 36.58,
+     "teks": "Aldo mengetik"
+    },
+    {
+     "start": 36.58,
+     "end": 37.77,
+     "teks": "balasan singkat,"
+    },
+    {
+     "start": 37.98,
+     "end": 38.76,
+     "teks": "lalu meletakkan"
+    },
+    {
+     "start": 38.76,
+     "end": 39.72,
+     "teks": "ponselnya dan"
+    },
+    {
+     "start": 39.72,
+     "end": 40.6,
+     "teks": "berjalan keluar"
+    },
+    {
+     "start": 40.6,
+     "end": 41.92,
+     "teks": "kamar untuk membantu"
+    },
+    {
+     "start": 41.92,
+     "end": 42.63,
+     "teks": "ayahnya."
+    },
+    {
+     "start": 42.88,
+     "end": 43.78,
+     "teks": "Pesan dari Gelly"
+    },
+    {
+     "start": 43.78,
+     "end": 45.0,
+     "teks": "masuk beberapa detik"
+    },
+    {
+     "start": 45.0,
+     "end": 46.08,
+     "teks": "kemudian,"
+    },
+    {
+     "start": 46.08,
+     "end": 46.88,
+     "teks": "hanya sempat dibaca"
+    },
+    {
+     "start": 46.88,
+     "end": 48.12,
+     "teks": "sekilas oleh Aldo"
+    },
+    {
+     "start": 48.12,
+     "end": 49.21,
+     "teks": "dari layar kunci."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "KATANYA",
+  "baris2": "LAGI SIBUK",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 49.25,
+  "end": 52.55,
+  "judul": "BERSAMBUNG...",
+  "sub": "Bagian 2: Kantong Belanjaan"
+ }
+}

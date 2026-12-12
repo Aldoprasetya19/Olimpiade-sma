@@ -1,0 +1,16 @@
+# judul: KANTONG | BELANJAAN
+# akhir: BERSAMBUNG... | Bagian 3: Pesan Tengah Malam
+[minimarket] kasir=aldo penjaga=pelayan
+NARATOR {mcu:aldo} (aldo=lelah, statis): Pukul setengah sembilan malam, Aldo baru saja selesai merapikan tumpukan kardus di gudang toko.
+NARATOR {lebar} (aldo=netral, statis): Karena lampu teras toko tiba-tiba mati dan stok bohlam ukuran besar di etalase sedang kosong, ibunya meminta Aldo mampir sebentar ke minimarket di ujung jalan.
+NARATOR {kasirMeja} (statis): Baru saja Aldo meletakkan dua kotak bohlam lampu dan sebungkus roti di meja kasir,
+[minimarket] kasir=aldo penjaga=pelayan belakang=gelly rakCamilan=stefan
+NARATOR {masuk} (masuk:gelly, gelly:duaBotol, statis, sfx=tawa@tawa): suara tawa kecil terdengar dari arah pintu masuk.
+GELLY (senang, gelly:duaBotol): "Lho, Do? Katanya lagi sibuk kerjaan di rumah? Kok malah keluyuran malam-malam."
+NARATOR {mcu:gelly} (gelly:duaBotol, gelly=senyum, statis): Gelly berdiri di belakangnya sambil memegang dua botol minuman dingin,
+NARATOR {mcu:stefan} (stefan=curiga, gelly:duaBotol, statis): sementara Stefan menunggu di dekat rak camilan sambil melirik ke arah Aldo.
+ALDO (senyum, gelly:duaBotol): "Iya, ini barusan selesai bantu Bapak beresin barang toko, terus disuruh Ibu cari lampu teras karena stok di depan lagi habis."
+STEFAN (santai, gelly:duaBotol): "Alasan aja kamu. Udah sekalian aja ikut ke warung kopi di sebelah, cuma duduk bentar kok."
+ALDO (ragu, gelly:duaBotol): "Bentar aja ya, soalnya lampu teras toko belum dipasang."
+GELLY (ramah, gelly:duaBotol): "Iya, sepuluh menit juga cukup. Ayo."
+NARATOR {akhir}: Bersambung.

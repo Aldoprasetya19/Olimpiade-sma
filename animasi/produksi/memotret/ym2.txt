@@ -1,0 +1,14 @@
+# judul: GALERI | SENDIRI
+# akhir: BERSAMBUNG... | Bagian 3: Giliran Difoto
+[kamarMalam] pinggirKasur=aldo
+NARATOR {mcu:aldo} (aldo:hp, aldo=lelah, statis): Malam harinya, setelah selesai makan malam dan membantu merapikan meja kasir toko di depan, Aldo duduk di tepi kasur sambil membuka aplikasi galeri di ponselnya.
+NARATOR {hp-galeri} (statis) [Galeri@21.05 | pilih]: Satu per satu ia memilih puluhan foto sore tadi untuk dikirimkan ke grup obrolan. Ada foto Nava yang sedang tertawa lebar, Febri yang bergaya di dekat jembatan kayu, hingga Gabriel yang tampak keren di bawah lampu jalan.
+NARATOR {hp-grup} (sfx=ding@pesan+ding@terima) [Jalan Sore@21.12 | > Nih ya, semua foto sore tadi udah aku kirim lewat tautan biar kualitasnya nggak pecah. | Nava: makasih Do!! 😍 | Febri: mantap fotografer kita | Gabriel: thanks bro 🙏]: Pesan itu langsung disambut antusias dengan berbagai balasan terima kasih dari teman-temannya.
+ALDO (bingung, aldo:hp): "Loh..."
+NARATOR {hp-galeri} [Galeri@21.15 | cari]: Namun ketika Aldo menggulir layar galerinya lebih ke atas untuk mencari foto dirinya sendiri yang sekiranya bagus untuk disimpan, jari telunjuknya mendadak berhenti.
+NARATOR {cu:aldo} (aldo:hp, aldo=kaget, statis): Dari lebih dari enam puluh foto yang diambil sore itu, ternyata tidak ada satu pun foto dirinya.
+NARATOR {hp-galeri} [Galeri@21.17 | bulanLalu]: Bahkan ketika ia mengecek foto-foto bulan lalu saat jalan-jalan ke luar kota bersama Kak Dika dan Aldo S, wajahnya hanya muncul sekilas di pojok belakang, itu pun agak buram.
+ALDO (senyum, aldo:hp): "Ternyata dari kemarin aku cuma sibuk ngerekam momen orang lain, ya..."
+NARATOR {cu:aldo} (aldo:hela, aldo=sedih, sfx=hela@menghela): Aldo menghela napas pelan,
+NARATOR {mcu:aldo} (aldo:hp, aldo=sedih): merasa sedikit aneh menyadari bahwa di balik ratusan foto rapi yang pernah ia ambil, dirinya sendiri hampir tidak pernah benar-benar tercatat di sana.
+NARATOR {akhir}: Bersambung.

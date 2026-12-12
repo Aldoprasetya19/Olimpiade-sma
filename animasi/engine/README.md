@@ -258,3 +258,9 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 - Pose `potret` (memotret dengan HP dua tangan), `fotoJongkok`, `sandarKursi`.
 - Layar HP: `{hp-kamera} [judul | nama...]` jendela bidik + jepret, `{hp-galeri} [judul | pilih/cari/bulanLalu]` (kisi foto teman; `cari` = gulir,
   "Aldo: 0"; `bulanLalu` = Aldo kecil buram di pojok), `{hp-fotoKirim} [pengirim | teks]` foto Aldo di bawah senja di chat pribadi.
+
+## Seri Harita "Ikut Libur" (hl1)
+- Lokasi `kamarHarita` (kamar sore, jendela jingga; slot `dudukKiri` di kursi meja belajar, `depanMeja` berdiri) dan `kamarHaritaHadap` (kursi diputar menghadap kamar, setOpts `kursiBalik`).
+- Pose `hadapKamera`: tokoh bicara langsung ke penonton, tidak menoleh otomatis ke lawan bicara.
+- Kamera khusus: cu/mcu Aldo di meja dari samping meja (wajah 3/4), `dua` samping; `masukDulu` di LOKASI memaksa `masukCam` untuk shot tokoh masuk.
+- Layar ponsel `{hp-akun}` [judul | akun1 • akun2]: kartu kokbegini.verse dan Hmm, Yuk Cari Tau! dengan logo asli (`engine/aset/logo_*.png`), plus Harita "libur sementara".

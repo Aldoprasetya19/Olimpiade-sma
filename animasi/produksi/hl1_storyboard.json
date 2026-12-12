@@ -1,0 +1,602 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 91.7,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "GELLY": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 91.7,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.04,
+     "teks": "Sore itu,"
+    },
+    {
+     "start": 1.04,
+     "end": 2.32,
+     "teks": "Aldo menutup buku"
+    },
+    {
+     "start": 2.32,
+     "end": 3.27,
+     "teks": "catatannya."
+    },
+    {
+     "start": 3.47,
+     "end": 4.26,
+     "teks": "Gelly yang baru"
+    },
+    {
+     "start": 4.26,
+     "end": 4.98,
+     "teks": "datang langsung"
+    },
+    {
+     "start": 4.98,
+     "end": 5.87,
+     "teks": "melirik."
+    },
+    {
+     "start": 6.12,
+     "end": 6.52,
+     "teks": "\"Do,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 6.52,
+     "end": 7.38,
+     "teks": "cerita Harita",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 7.38,
+     "end": 8.02,
+     "teks": "berikutnya tentang",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 8.02,
+     "end": 8.55,
+     "teks": "apa?\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 8.84,
+     "end": 10.12,
+     "teks": "\"Tentang adminnya",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 10.12,
+     "end": 11.17,
+     "teks": "yang mau libur.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 11.26,
+     "end": 11.8,
+     "teks": "\"Lah,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 11.8,
+     "end": 12.82,
+     "teks": "sekolah libur,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 12.82,
+     "end": 14.05,
+     "teks": "adminnya ikut?\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 14.18,
+     "end": 14.48,
+     "teks": "\"Iya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 14.48,
+     "end": 16.6,
+     "teks": "Masa kalian libur,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.6,
+     "end": 17.48,
+     "teks": "aku masih nyuruh",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 17.48,
+     "end": 18.38,
+     "teks": "kalian masuk kelas",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.38,
+     "end": 19.69,
+     "teks": "di setiap cerita?\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 19.78,
+     "end": 21.33,
+     "teks": "Gelly tertawa kecil."
+    },
+    {
+     "start": 21.4,
+     "end": 22.72,
+     "teks": "Aldo lalu menghadap"
+    },
+    {
+     "start": 22.72,
+     "end": 23.35,
+     "teks": "kamera."
+    },
+    {
+     "start": 23.52,
+     "end": 24.29,
+     "teks": "\"Halo,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 24.29,
+     "end": 24.7,
+     "teks": "teman-teman.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 24.7,
+     "end": 25.36,
+     "teks": "Aku,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 25.36,
+     "end": 26.28,
+     "teks": "admin Harita,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 26.28,
+     "end": 27.6,
+     "teks": "mau izin istirahat",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 27.6,
+     "end": 28.66,
+     "teks": "dulu selama libur",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 28.66,
+     "end": 29.3,
+     "teks": "sekolah ini.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 29.3,
+     "end": 30.04,
+     "teks": "Jadi,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.04,
+     "end": 30.94,
+     "teks": "cerita baru di",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.94,
+     "end": 31.92,
+     "teks": "Harita akan jeda",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 31.92,
+     "end": 32.69,
+     "teks": "sementara.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 32.72,
+     "end": 33.58,
+     "teks": "\"Terima kasih sudah",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 33.58,
+     "end": 34.88,
+     "teks": "nemenin Aldo dan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 34.88,
+     "end": 35.2,
+     "teks": "teman-temannya",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 35.2,
+     "end": 36.1,
+     "teks": "sejauh ini.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 36.1,
+     "end": 37.24,
+     "teks": "Sudah ikut ketawa,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 37.24,
+     "end": 37.84,
+     "teks": "ikut kesal,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 37.84,
+     "end": 38.64,
+     "teks": "sampai cerita",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 38.64,
+     "end": 39.52,
+     "teks": "pengalaman kalian",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 39.52,
+     "end": 40.24,
+     "teks": "sendiri di",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 40.24,
+     "end": 40.91,
+     "teks": "komentar.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 41.1,
+     "end": 41.9,
+     "teks": "\"Terus akun lainnya",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 41.9,
+     "end": 42.41,
+     "teks": "gimana?\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 42.76,
+     "end": 43.56,
+     "teks": "\"Oh iya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 43.56,
+     "end": 44.58,
+     "teks": "aku belum pernah",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 44.58,
+     "end": 45.46,
+     "teks": "kenalin akun yang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 45.46,
+     "end": 45.93,
+     "teks": "lain!\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 46.34,
+     "end": 47.0,
+     "teks": "\"Selain Harita,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 47.0,
+     "end": 48.24,
+     "teks": "aku juga punya",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 48.24,
+     "end": 48.72,
+     "teks": "Kokbeginiverse,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 48.72,
+     "end": 50.35,
+     "teks": "atau Kok Begini.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 50.35,
+     "end": 51.02,
+     "teks": "Di sana isinya",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 51.02,
+     "end": 52.93,
+     "teks": "cerita POV dengan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 52.93,
+     "end": 53.57,
+     "teks": "kejadian-kejadian",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 53.57,
+     "end": 53.97,
+     "teks": "nyeleneh.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 54.2,
+     "end": 55.02,
+     "teks": "\"Terus ada Hmm,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 55.02,
+     "end": 56.94,
+     "teks": "Yuk Cari Tau!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 56.94,
+     "end": 57.94,
+     "teks": "Kalau yang ini",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 57.94,
+     "end": 58.6,
+     "teks": "membahas ilmu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 58.6,
+     "end": 59.69,
+     "teks": "pengetahuan dan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 59.69,
+     "end": 60.32,
+     "teks": "hal-hal yang bikin",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 60.32,
+     "end": 61.14,
+     "teks": "penasaran dalam",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 61.14,
+     "end": 62.14,
+     "teks": "kehidupan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 62.14,
+     "end": 62.54,
+     "teks": "sehari-hari.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 62.68,
+     "end": 63.92,
+     "teks": "Aldo menunjukkan"
+    },
+    {
+     "start": 63.92,
+     "end": 64.96,
+     "teks": "kedua nama akun"
+    },
+    {
+     "start": 64.96,
+     "end": 65.51,
+     "teks": "itu."
+    },
+    {
+     "start": 65.74,
+     "end": 66.28,
+     "teks": "\"Dua akun itu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 66.28,
+     "end": 67.2,
+     "teks": "tetap upload seperti",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 67.2,
+     "end": 67.92,
+     "teks": "biasa selama",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 67.92,
+     "end": 69.2,
+     "teks": "liburan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 69.2,
+     "end": 69.5,
+     "teks": "Jadi,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 69.5,
+     "end": 70.56,
+     "teks": "kalian masih bisa",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 70.56,
+     "end": 72.04,
+     "teks": "mampir ke sana.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 72.04,
+     "end": 72.82,
+     "teks": "Yang libur sementara",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 72.82,
+     "end": 74.25,
+     "teks": "cuma cerita Harita.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 75.18,
+     "end": 76.04,
+     "teks": "\"Selamat liburan,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 76.04,
+     "end": 76.42,
+     "teks": "ya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 76.42,
+     "end": 77.26,
+     "teks": "Semoga ada waktu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 77.26,
+     "end": 78.1,
+     "teks": "buat istirahat dan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 78.1,
+     "end": 78.94,
+     "teks": "menikmati hari-hari",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 78.94,
+     "end": 79.72,
+     "teks": "kalian.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 79.72,
+     "end": 80.68,
+     "teks": "Sampai ketemu lagi",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 80.68,
+     "end": 82.12,
+     "teks": "di cerita Harita",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 82.12,
+     "end": 82.95,
+     "teks": "berikutnya.\"",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 83.16,
+     "end": 83.86,
+     "teks": "\"Sekarang bukunya",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 83.86,
+     "end": 84.4,
+     "teks": "boleh ditutup",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 84.4,
+     "end": 85.2,
+     "teks": "beneran?\"",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 85.2,
+     "end": 85.76,
+     "teks": "\"Boleh,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 85.76,
+     "end": 86.68,
+     "teks": "Gel.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 86.68,
+     "end": 87.16,
+     "teks": "Hari ini nggak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 87.16,
+     "end": 88.17,
+     "teks": "ada tugas tambahan.\"",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "HARITA",
+  "baris2": "IKUT LIBUR",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 88.4,
+  "end": 91.7,
+  "judul": "SAMPAI JUMPA",
+  "sub": "Selamat Liburan"
+ }
+}

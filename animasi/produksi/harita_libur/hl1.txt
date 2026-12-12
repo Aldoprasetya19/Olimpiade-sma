@@ -3,7 +3,7 @@
 [kamarHarita] dudukKiri=aldo
 NARATOR {mcu:aldo} (aldo:tutupBuku, aldo=senyum, sfx=kertas@menutup): Sore itu, Aldo menutup buku catatannya.
 [kamarHarita] dudukKiri=aldo depanMeja=gelly
-NARATOR {lebar} (gelly:masuk, aldo:bukuTutup): Gelly yang baru datang langsung melirik.
+NARATOR (aldo:bukuTutup): Gelly yang baru datang langsung melirik.
 GELLY (penasaran, aldo:bukuTutup): "Do, cerita Harita berikutnya tentang apa?"
 ALDO (santai, aldo:bukuTutup): "Tentang adminnya yang mau libur."
 GELLY (heran, aldo:bukuTutup): "Lah, sekolah libur, adminnya ikut?"

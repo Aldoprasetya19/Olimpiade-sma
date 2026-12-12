@@ -83,7 +83,7 @@ export const LOKASI = {
     slot: { bangkuToko: [-0.8, -1.6, 0, true], kursiPintu: [2.2, -1.6, 0, true], nava: [0.5, 1.1, Math.PI - 0.2, false], gabriel: [1.6, 1.3, Math.PI + 0.3, false] } },
   terasTokoMotor: { set: 'terasToko', setOpts: { motor: true }, grade: 'senja', bounds: [-8, 8, -2.4, 10], lebarCam: { pos: [3.6, 2.3, 5.6], look: [-0.2, 1.0, -0.6], fov: 56 },
     slot: { bangkuToko: [-0.8, -1.6, 0, true], kursiPintu: [2.2, -1.6, 0, true], nava: [0.6, 2.6, Math.PI - 0.4, false], gabriel: [2.2, 2.7, Math.PI + 0.3, false] } },
-  kamarHarita: { set: 'kamar', setOpts: { sore: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], lebarCam: { pos: [1.6, 2.3, 1.6], look: [-1.3, 1.1, -2.6], fov: 56 }, slot: { dudukKiri: [-1.5, -2.45, Math.PI, true], depanMeja: [-0.25, -1.95, -Math.PI / 2 - 0.5, false] } },
+  kamarHarita: { set: 'kamar', setOpts: { sore: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], lebarCam: { pos: [1.6, 2.3, 1.6], look: [-1.3, 1.1, -2.6], fov: 56 }, masukCam: { pos: [-2.6, 2.2, -2.2], look: [1.8, 1.2, 0.0], fov: 66 }, masukDulu: true, slot: { dudukKiri: [-1.5, -2.45, Math.PI, true], depanMeja: [-0.25, -1.95, -Math.PI / 2 - 0.5, false] } },
   kamarHaritaHadap: { set: 'kamar', setOpts: { sore: true, kursiBalik: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], lebarCam: { pos: [1.6, 2.3, 1.6], look: [-1.3, 1.1, -2.2], fov: 56 }, slot: { dudukKiri: [-1.5, -2.2, 0, true], depanMeja: [0.2, -1.0, -Math.PI / 2 - 0.3, false] } },
   kamarBuku: { set: 'kamar', setOpts: { buku: true, reda: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], tengahKamar: [1.2, 0.2, Math.PI / 2 + 0.6, false], mejaBelajar: [-1.5, -2.45, Math.PI, true] } },
   kamarMalam: { set: 'kamar', setOpts: { reda: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
@@ -403,9 +403,13 @@ export function autoShot(d) {
       else if (d.loc.startsWith('restoran') && (kind === 'cu' || kind === 'mcu') && heads[who] && Math.abs(heads[who].z + 3) < 1) { // meja makan berempat: kamera dari balik bahu teman di seberang
         const h = heads[who], cx = -0.6, near = h.z > -3; cam = { pos: [cx - (h.x - cx) * 0.4, 2.0, near ? -4.4 : -1.6], look: [h.x, h.y - 0.1, h.z], fov: kind === 'cu' ? 36 : 46 }; }
       else if (d.loc.startsWith('restoran') && kind === 'dua') cam = L.lebarCam;
+      else if (d.loc === 'kamarHarita' && (kind === 'cu' || kind === 'mcu') && who === 'aldo') cam = kind === 'cu' ? { pos: [0.6, 1.6, -3.6], look: [-1.45, 1.35, -2.35], fov: 52 } : { pos: [0.9, 1.7, -3.8], look: [-1.45, 1.1, -2.35], fov: 64 }; // meja belajar menempel dinding: kamera dari samping meja, wajah 3/4
+      else if (d.loc === 'kamarHarita' && kind === 'dua') cam = { pos: [0.7, 1.8, -3.4], look: [-0.9, 1.15, -2.2], fov: 58 };
+      else if (d.loc === 'kamarHaritaHadap' && kind === 'dua') cam = { pos: [-3.4, 1.75, 0.6], look: [-0.6, 1.1, -1.6], fov: 54 };
       else if (d.loc === 'minimarket' && kind === 'dua') cam = { pos: [-0.9, 2.2, -2.3], look: [1.7, 1.45, 0.8], fov: 52 };
       else if (d.cast?.ujian && kind === 'lebar') cam = { pos: [3.3, 3.0, -4.7], look: [-0.2, 1.15, 0.6], fov: 52 };
       else if ((kind === 'cu' || kind === 'mcu') && heads[who]) cam = solveCam(L, heads, who, kind === 'cu' ? { dist: 3.3, fov: 40, obst: extraHeads } : { dist: 4.3, fov: 46, high: 0.05, obst: extraHeads });
+      else if (kind === 'masuk' && L.masukCam && L.masukDulu) cam = L.masukCam;
       else if (kind === 'masuk' && P && heads[who]) { const h = heads[who]; cam = solveGroup(L, { a: { x: P.x + N.x * 0.6, y: 1.9, z: P.z + N.z * 0.6, rot: Math.atan2(h.x - P.x, h.z - P.z) }, b: { ...h, rot: Math.atan2(P.x - h.x, P.z - h.z) } }, true); }
       else if (kind === 'ban') { const m = S.scene.getObjectByName('motor1'); const w = new THREE.Vector3(); (m?.userData.roda[0] || m)?.getWorldPosition(w); cam = { pos: [w.x + 1.4, 1.25, w.z - 2.0], look: [w.x, 0.45, w.z + 0.2], fov: 40 }; }
       else if (kind === 'pengendara') { const m = S.scene.getObjectByName('motorTua'); cam = { pos: [m.position.x - 2.4, 2.05, m.position.z + 1.0], look: [m.position.x, 1.85, m.position.z], fov: 38 }; }
@@ -694,7 +698,7 @@ function phoneShot(S, d) {
         for (let r = 40; r < 160; r += 55) { c.beginPath(); c.arc(cx, cy, r, 0, Math.PI * 2); c.stroke(); }
         return;
       }
-      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
+      if (['story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akun'].includes(ph.jenis)) { drawIG(c, ph, lt, dur); return; }
       if (ph.jenis === 'notif') { const ps = (ph.pesan || ['']).length > 1 ? ph.pesan : [ph.pesan?.[0] || '']; drawLock(c, { time: ph.jam || '19.42', date: ph.hari ? ph.hari + ', 14 Juli' : undefined, notifs: ps.filter((m, i) => i === 0 || lt > (i / ps.length) * dur * 0.7).map(m => ({ title: ph.judul || '', body: m, av })) }); return; }
       drawChat(c, { title: ph.judul || '', subtitle: ph.sub || '', dark: !!ph.gelap, group: !!ph.grup, av, time: ph.jam,
         messages: (ph.pesan || []).map((m, i) => { const [from, text] = m.includes(':') && ph.grup ? m.split(/:(.*)/s) : ['', m];

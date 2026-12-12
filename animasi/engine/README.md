@@ -264,6 +264,12 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 - Pose `hadapKamera`: tokoh bicara langsung ke penonton, tidak menoleh otomatis ke lawan bicara.
 - Kamera khusus: cu/mcu Aldo di meja dari samping meja (wajah 3/4), `dua` samping; `masukDulu` di LOKASI memaksa `masukCam` untuk shot tokoh masuk.
 - Layar ponsel `{hp-akun}`: profil Instagram kokbegini.verse lalu bergeser ke hmmyukcaritau (logo asli `engine/aset/logo_*.png`, jumlah postingan/pengikut, bio, tombol Ikuti, grid video).
+- **hl2 = versi akhir** (ending diganti): VO lama dipotong di 74,6 dtk (setelah "...cuma cerita Harita.") + VO baru `produksi/harita_libur2/vo.mp3` → `vo_gabung.mp3`; transkrip gabungan `produksi/hl2_transkrip.json`. Naskah `produksi/harita_libur2/hl2.txt`.
+- Lokasi `panggungSekolah` (set `sets.panggungSekolah`): aula, 3 tingkat risers merah, spanduk "SELAMAT LIBURAN" + "SMAN 1 NYUATAN • SELAMAT NATAL & TAHUN BARU 2027", pohon Natal, angka 2027, balon. Slot `b<baris>_<1..7>` (baris 1 depan → 4 belakang; jarak 1,1 m, tiap baris naik 0,62 m). Aldo `b1_4`, Gelly `b1_5`, guru di baris 4.
+- Kamera panggung: `lebar` = semua 28 orang + spanduk dalam satu frame, `baris` = geser kiri→kanan menyusuri baris, `dua` = Aldo & Gelly di depan, cu/mcu dari depan (baris belakang jadi latar). Shot `lebar`/`baris` di lokasi ini tidak dipecah otomatis.
+- `tanpaTatap` di LOKASI: kerumunan tetap menghadap kamera (hanya Aldo, Gelly, dan pembicara yang menoleh); ekspresi bawaan kerumunan `senyum`.
+- Pembicara `SEMUA`: semua tokoh bicara bersama + melambai di depan dada (fase acak per tokoh). Lambaian di atas kepala tidak terlihat pada tokoh 2,5D (lengan pendek, kepala besar), jadi pakai lambaian setinggi dagu.
+- Header naskah `# akhir_setelah: 0.8` = kartu akhir muncul 0,8 dtk setelah VO selesai tanpa baris `{akhir}`, supaya adegan terakhir (semua melambai) tetap terlihat.
 
 ## Gaya karakter 2,5D (default sejak "Ikut Libur")
 Arahan pengguna: tokoh Harita = **karakter 2,5D di dalam lingkungan 3D**. Identitas tokoh (TOKOH di `lib/cast.js`) tidak berubah; yang berubah gaya gambarnya (`lib/char.js`, `GAYA = '25d'`):

@@ -1,0 +1,657 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.8,
+  "text": " Eh, sebelum pamit, yang lain juga mau ngucapin.",
+  "words": [
+   {
+    "w": " Eh,",
+    "s": 0.0,
+    "e": 0.28
+   },
+   {
+    "w": " sebelum",
+    "s": 0.52,
+    "e": 0.76
+   },
+   {
+    "w": " pamit,",
+    "s": 0.76,
+    "e": 1.22
+   },
+   {
+    "w": " yang",
+    "s": 1.44,
+    "e": 1.54
+   },
+   {
+    "w": " lain",
+    "s": 1.54,
+    "e": 1.66
+   },
+   {
+    "w": " juga",
+    "s": 1.66,
+    "e": 1.94
+   },
+   {
+    "w": " mau",
+    "s": 1.94,
+    "e": 2.04
+   },
+   {
+    "w": " ngucapin.",
+    "s": 2.04,
+    "e": 2.8
+   }
+  ]
+ },
+ {
+  "start": 3.48,
+  "end": 5.92,
+  "text": " Adegan berpindah ke panggung sekolah.",
+  "words": [
+   {
+    "w": " Adegan",
+    "s": 3.48,
+    "e": 3.78
+   },
+   {
+    "w": " berpindah",
+    "s": 3.78,
+    "e": 4.44
+   },
+   {
+    "w": " ke",
+    "s": 4.44,
+    "e": 4.62
+   },
+   {
+    "w": " panggung",
+    "s": 4.62,
+    "e": 5.0
+   },
+   {
+    "w": " sekolah.",
+    "s": 5.0,
+    "e": 5.92
+   }
+  ]
+ },
+ {
+  "start": 6.1,
+  "end": 10.56,
+  "text": " Aldo dan Geli sudah berdiri bersama seluruh teman serta guru Harita.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 6.1,
+    "e": 6.36
+   },
+   {
+    "w": " dan",
+    "s": 6.36,
+    "e": 6.58
+   },
+   {
+    "w": " Geli",
+    "s": 6.58,
+    "e": 7.04
+   },
+   {
+    "w": " sudah",
+    "s": 7.04,
+    "e": 7.4
+   },
+   {
+    "w": " berdiri",
+    "s": 7.4,
+    "e": 7.9
+   },
+   {
+    "w": " bersama",
+    "s": 7.9,
+    "e": 8.34
+   },
+   {
+    "w": " seluruh",
+    "s": 8.34,
+    "e": 8.8
+   },
+   {
+    "w": " teman",
+    "s": 8.8,
+    "e": 9.3
+   },
+   {
+    "w": " serta",
+    "s": 9.3,
+    "e": 9.76
+   },
+   {
+    "w": " guru",
+    "s": 9.76,
+    "e": 10.04
+   },
+   {
+    "w": " Harita.",
+    "s": 10.04,
+    "e": 10.56
+   }
+  ]
+ },
+ {
+  "start": 11.04,
+  "end": 13.86,
+  "text": " Mereka berdiri dalam empat baris bertingkat.",
+  "words": [
+   {
+    "w": " Mereka",
+    "s": 11.04,
+    "e": 11.32
+   },
+   {
+    "w": " berdiri",
+    "s": 11.32,
+    "e": 11.86
+   },
+   {
+    "w": " dalam",
+    "s": 11.86,
+    "e": 12.16
+   },
+   {
+    "w": " empat",
+    "s": 12.16,
+    "e": 12.64
+   },
+   {
+    "w": " baris",
+    "s": 12.64,
+    "e": 12.96
+   },
+   {
+    "w": " bertingkat.",
+    "s": 12.96,
+    "e": 13.86
+   }
+  ]
+ },
+ {
+  "start": 14.04,
+  "end": 17.96,
+  "text": " Kamera memperlihatkan semuanya dalam satu frame dengan tulisan,",
+  "words": [
+   {
+    "w": " Kamera",
+    "s": 14.04,
+    "e": 14.48
+   },
+   {
+    "w": " memperlihatkan",
+    "s": 14.48,
+    "e": 15.36
+   },
+   {
+    "w": " semuanya",
+    "s": 15.36,
+    "e": 15.88
+   },
+   {
+    "w": " dalam",
+    "s": 15.88,
+    "e": 16.16
+   },
+   {
+    "w": " satu",
+    "s": 16.16,
+    "e": 16.52
+   },
+   {
+    "w": " frame",
+    "s": 16.52,
+    "e": 16.86
+   },
+   {
+    "w": " dengan",
+    "s": 16.86,
+    "e": 17.46
+   },
+   {
+    "w": " tulisan,",
+    "s": 17.46,
+    "e": 17.96
+   }
+  ]
+ },
+ {
+  "start": 18.3,
+  "end": 20.8,
+  "text": " Selamat Liburan di belakang panggung.",
+  "words": [
+   {
+    "w": " Selamat",
+    "s": 18.3,
+    "e": 18.54
+   },
+   {
+    "w": " Liburan",
+    "s": 18.54,
+    "e": 19.1
+   },
+   {
+    "w": " di",
+    "s": 19.1,
+    "e": 19.42
+   },
+   {
+    "w": " belakang",
+    "s": 19.42,
+    "e": 19.86
+   },
+   {
+    "w": " panggung.",
+    "s": 19.86,
+    "e": 20.8
+   }
+  ]
+ },
+ {
+  "start": 21.0,
+  "end": 24.38,
+  "text": " Oh iya, Selamat Hari Natal buat teman-teman yang merayakan.",
+  "words": [
+   {
+    "w": " Oh",
+    "s": 21.0,
+    "e": 21.22
+   },
+   {
+    "w": " iya,",
+    "s": 21.22,
+    "e": 21.68
+   },
+   {
+    "w": " Selamat",
+    "s": 21.88,
+    "e": 22.14
+   },
+   {
+    "w": " Hari",
+    "s": 22.14,
+    "e": 22.4
+   },
+   {
+    "w": " Natal",
+    "s": 22.4,
+    "e": 22.76
+   },
+   {
+    "w": " buat",
+    "s": 22.76,
+    "e": 22.94
+   },
+   {
+    "w": " teman",
+    "s": 22.94,
+    "e": 23.2
+   },
+   {
+    "w": "-teman",
+    "s": 23.2,
+    "e": 23.4
+   },
+   {
+    "w": " yang",
+    "s": 23.4,
+    "e": 23.56
+   },
+   {
+    "w": " merayakan.",
+    "s": 23.56,
+    "e": 24.38
+   }
+  ]
+ },
+ {
+  "start": 24.66,
+  "end": 29.18,
+  "text": " Semoga Natal ini membawa damai dan kehangatan untuk kalian dan keluarga.",
+  "words": [
+   {
+    "w": " Semoga",
+    "s": 24.66,
+    "e": 25.14
+   },
+   {
+    "w": " Natal",
+    "s": 25.14,
+    "e": 25.48
+   },
+   {
+    "w": " ini",
+    "s": 25.48,
+    "e": 25.7
+   },
+   {
+    "w": " membawa",
+    "s": 25.7,
+    "e": 26.1
+   },
+   {
+    "w": " damai",
+    "s": 26.1,
+    "e": 26.64
+   },
+   {
+    "w": " dan",
+    "s": 26.64,
+    "e": 26.86
+   },
+   {
+    "w": " kehangatan",
+    "s": 26.86,
+    "e": 27.5
+   },
+   {
+    "w": " untuk",
+    "s": 27.5,
+    "e": 27.78
+   },
+   {
+    "w": " kalian",
+    "s": 27.78,
+    "e": 28.24
+   },
+   {
+    "w": " dan",
+    "s": 28.24,
+    "e": 28.62
+   },
+   {
+    "w": " keluarga.",
+    "s": 28.62,
+    "e": 29.18
+   }
+  ]
+ },
+ {
+  "start": 29.18,
+  "end": 32.72,
+  "text": " Dan selamat menyambut tahun baru 2027.",
+  "words": [
+   {
+    "w": " Dan",
+    "s": 29.18,
+    "e": 29.82
+   },
+   {
+    "w": " selamat",
+    "s": 29.82,
+    "e": 30.26
+   },
+   {
+    "w": " menyambut",
+    "s": 30.26,
+    "e": 30.68
+   },
+   {
+    "w": " tahun",
+    "s": 30.68,
+    "e": 30.98
+   },
+   {
+    "w": " baru",
+    "s": 30.98,
+    "e": 31.38
+   },
+   {
+    "w": " 2027.",
+    "s": 31.38,
+    "e": 32.72
+   }
+  ]
+ },
+ {
+  "start": 33.38,
+  "end": 36.58,
+  "text": " Semoga di tahun yang baru kita diberi kesehatan,",
+  "words": [
+   {
+    "w": " Semoga",
+    "s": 33.38,
+    "e": 33.72
+   },
+   {
+    "w": " di",
+    "s": 33.72,
+    "e": 33.92
+   },
+   {
+    "w": " tahun",
+    "s": 33.92,
+    "e": 34.1
+   },
+   {
+    "w": " yang",
+    "s": 34.1,
+    "e": 34.4
+   },
+   {
+    "w": " baru",
+    "s": 34.4,
+    "e": 34.88
+   },
+   {
+    "w": " kita",
+    "s": 34.88,
+    "e": 35.26
+   },
+   {
+    "w": " diberi",
+    "s": 35.26,
+    "e": 35.62
+   },
+   {
+    "w": " kesehatan,",
+    "s": 35.62,
+    "e": 36.58
+   }
+  ]
+ },
+ {
+  "start": 36.74,
+  "end": 41.92,
+  "text": " bertemu orang-orang baik, dan punya keberanian buat mencoba hal yang selama ini ditunda.",
+  "words": [
+   {
+    "w": " bertemu",
+    "s": 36.74,
+    "e": 37.08
+   },
+   {
+    "w": " orang",
+    "s": 37.08,
+    "e": 37.4
+   },
+   {
+    "w": "-orang",
+    "s": 37.4,
+    "e": 37.64
+   },
+   {
+    "w": " baik,",
+    "s": 37.64,
+    "e": 38.0
+   },
+   {
+    "w": " dan",
+    "s": 38.34,
+    "e": 38.54
+   },
+   {
+    "w": " punya",
+    "s": 38.54,
+    "e": 38.86
+   },
+   {
+    "w": " keberanian",
+    "s": 38.86,
+    "e": 39.58
+   },
+   {
+    "w": " buat",
+    "s": 39.58,
+    "e": 39.78
+   },
+   {
+    "w": " mencoba",
+    "s": 39.78,
+    "e": 40.28
+   },
+   {
+    "w": " hal",
+    "s": 40.28,
+    "e": 40.58
+   },
+   {
+    "w": " yang",
+    "s": 40.58,
+    "e": 40.88
+   },
+   {
+    "w": " selama",
+    "s": 40.88,
+    "e": 41.22
+   },
+   {
+    "w": " ini",
+    "s": 41.22,
+    "e": 41.42
+   },
+   {
+    "w": " ditunda.",
+    "s": 41.42,
+    "e": 41.92
+   }
+  ]
+ },
+ {
+  "start": 42.64,
+  "end": 45.08,
+  "text": " Sekarang bukunya boleh ditutup beneran.",
+  "words": [
+   {
+    "w": " Sekarang",
+    "s": 42.64,
+    "e": 43.14
+   },
+   {
+    "w": " bukunya",
+    "s": 43.14,
+    "e": 43.56
+   },
+   {
+    "w": " boleh",
+    "s": 43.56,
+    "e": 43.78
+   },
+   {
+    "w": " ditutup",
+    "s": 43.78,
+    "e": 44.16
+   },
+   {
+    "w": " beneran.",
+    "s": 44.16,
+    "e": 45.08
+   }
+  ]
+ },
+ {
+  "start": 45.48,
+  "end": 47.22,
+  "text": " Hehehe, boleh gel.",
+  "words": [
+   {
+    "w": " Hehehe,",
+    "s": 45.48,
+    "e": 46.14
+   },
+   {
+    "w": " boleh",
+    "s": 46.54,
+    "e": 46.86
+   },
+   {
+    "w": " gel.",
+    "s": 46.86,
+    "e": 47.22
+   }
+  ]
+ },
+ {
+  "start": 47.78,
+  "end": 49.42,
+  "text": " Hari ini nggak ada tugas tambahan.",
+  "words": [
+   {
+    "w": " Hari",
+    "s": 47.78,
+    "e": 47.92
+   },
+   {
+    "w": " ini",
+    "s": 47.92,
+    "e": 48.3
+   },
+   {
+    "w": " nggak",
+    "s": 48.3,
+    "e": 48.5
+   },
+   {
+    "w": " ada",
+    "s": 48.5,
+    "e": 48.62
+   },
+   {
+    "w": " tugas",
+    "s": 48.62,
+    "e": 48.86
+   },
+   {
+    "w": " tambahan.",
+    "s": 48.86,
+    "e": 49.42
+   }
+  ]
+ },
+ {
+  "start": 50.32,
+  "end": 52.76,
+  "text": " Selamat liburan, sampai jumpa.",
+  "words": [
+   {
+    "w": " Selamat",
+    "s": 50.32,
+    "e": 50.64
+   },
+   {
+    "w": " liburan,",
+    "s": 50.64,
+    "e": 51.48
+   },
+   {
+    "w": " sampai",
+    "s": 51.96,
+    "e": 52.06
+   },
+   {
+    "w": " jumpa.",
+    "s": 52.06,
+    "e": 52.76
+   }
+  ]
+ }
+]

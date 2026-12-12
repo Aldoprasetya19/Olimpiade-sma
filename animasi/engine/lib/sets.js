@@ -1032,6 +1032,31 @@ export const SETS = {
     for (const [x, z] of [[-7, 7], [6, 8]]) { const t = tree(4); t.position.set(x, 0, z); scene.add(t); }
     return {};
   },
+  panggungSekolah(scene, o = {}) { // aula sekolah siang: panggung dengan 4 baris bertingkat (risers), latar "SELAMAT LIBURAN", dekorasi Natal & tahun baru
+    scene.userData.clear = 0x2a2420;
+    const lantai = mesh(new THREE.PlaneGeometry(16, 7), toon('#fff', { map: wood('#b98a5a') }), { cast: false }); lantai.rotation.x = -Math.PI / 2; lantai.position.set(0, 0, 0.2); scene.add(lantai);
+    scene.add(box(16, 1.0, 0.25, '#5a3a24', [0, -0.5, 3.7])); // tepi depan panggung
+    const aula = mesh(new THREE.PlaneGeometry(40, 30), noOutline(toon('#6d6258')), { cast: false }); aula.rotation.x = -Math.PI / 2; aula.position.set(0, -1, 18); scene.add(aula);
+    for (let k = 1; k <= 3; k++) { const h = 0.62 * k, zf = 1.3 - 0.8 * k + 0.4; scene.add(box(8.8, h, zf + 2.4, k % 2 ? '#8e3b46' : '#7a2e3a', [0, h / 2, (zf - 2.4) / 2])); scene.add(box(8.84, 0.04, 0.06, '#e8c76a', [0, h + 0.01, zf])); }
+    scene.add(box(16, 7, 0.2, '#efe2c4', [0, 3.5, -2.5])); // dinding belakang
+    const ban = textPlane(7.2, 1.25, (x, w, h) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#b3202a'); g.addColorStop(1, '#8c1621'); x.fillStyle = g; x.fillRect(0, 0, w, h);
+      x.strokeStyle = '#f2c94c'; x.lineWidth = h * 0.05; x.strokeRect(h * 0.05, h * 0.05, w - h * 0.1, h - h * 0.1); x.fillStyle = '#ffe7a0'; x.font = `bold ${h * 0.5}px Oswald`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('SELAMAT LIBURAN', w / 2, h * 0.43);
+      x.fillStyle = '#fff'; x.font = `800 ${h * 0.17}px Nunito`; x.fillText('SMAN 1 NYUATAN  •  SELAMAT NATAL & TAHUN BARU 2027', w / 2, h * 0.8); }, 1400);
+    ban.position.set(0, 5.3, -2.38); scene.add(ban);
+    for (let i = 0; i < 26; i++) { const tr = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.32, 3), noOutline(flat(['#e74c3c', '#f1c40f', '#2ecc71', '#3498db'][i % 4]))); tr.rotation.z = Math.PI; tr.position.set(-6.5 + i * 0.52, 6.45 - Math.sin(i / 25 * Math.PI) * 0.35, -2.35); scene.add(tr); } // bendera segitiga
+    for (const sx of [-1, 1]) { const tirai = box(1.6, 7, 0.3, '#9c1f2b', [sx * 6.0, 3.5, -1.6], { round: 0.05 }); scene.add(tirai); scene.add(box(1.7, 0.6, 0.4, '#7c1622', [sx * 6.0, 6.7, -1.6])); }
+    scene.add(box(16, 0.7, 0.4, '#7c1622', [0, 6.9, -1.6])); // valans atas
+    // pohon Natal kecil (kiri) & angka 2027 (kanan)
+    const pn = new THREE.Group(); [[0.75, 0.9, 0.0], [0.58, 0.75, 0.55], [0.4, 0.6, 1.0]].forEach(([r, h, y]) => { const c = mesh(new THREE.ConeGeometry(r, h, 10), toon('#2e7d4f')); c.position.y = 0.45 + y; pn.add(c); });
+    const bt = mesh(new THREE.OctahedronGeometry(0.16), toon('#f2c94c')); bt.position.y = 1.85; pn.add(bt); for (let i = 0; i < 9; i++) { const bl = mesh(new THREE.SphereGeometry(0.06, 8, 6), toon(['#e74c3c', '#f1c40f', '#3498db'][i % 3])); const a = i * 2.1, y = 0.5 + (i % 3) * 0.4; bl.position.set(Math.cos(a) * (0.6 - (i % 3) * 0.17), y, Math.sin(a) * (0.6 - (i % 3) * 0.17)); pn.add(bl); }
+    pn.add(box(0.25, 0.3, 0.25, '#7a4a2a', [0, 0.15, 0])); pn.position.set(-5.0, 0, 0.9); scene.add(pn);
+    const angka = textPlane(1.8, 0.8, (x, w, h) => { x.font = `bold ${h * 0.85}px Oswald`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineWidth = h * 0.08; x.strokeStyle = '#7a5a10'; x.strokeText('2027', w / 2, h / 2); x.fillStyle = '#f2c94c'; x.fillText('2027', w / 2, h / 2); });
+    angka.position.set(5.0, 2.4, -1.3); scene.add(angka);
+    for (let i = 0; i < 5; i++) { const bal = mesh(new THREE.SphereGeometry(0.2, 12, 10), toon(['#e74c3c', '#f1c40f', '#3498db', '#9b59b6', '#2ecc71'][i])); bal.scale.y = 1.2; bal.position.set(4.5 + (i % 3) * 0.45, 3.3 + Math.floor(i / 3) * 0.45 + (i % 2) * 0.1, -2.2); scene.add(bal); }
+    lights(scene, { sky: '#fff4e2', ground: '#7a6a5a', hemi: 1.5, sunI: 1.5, sunPos: [3, 9, 8], shadowSize: 9 });
+    for (const sx of [-3, 0, 3]) { const sp = new THREE.SpotLight('#fff0d0', 1.2, 18, 0.5, 0.6); sp.position.set(sx, 7, 5); sp.target.position.set(sx * 0.6, 1, -0.5); scene.add(sp); scene.add(sp.target); }
+    return {};
+  },
   kosong(scene, o = {}) { // studio polos untuk kenangan / insert
     scene.userData.clear = 0xffffff;
     scene.background = new THREE.Color(o.bg || '#f2efe9');

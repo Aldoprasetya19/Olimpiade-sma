@@ -85,6 +85,8 @@ export const LOKASI = {
   terasTokoMotor: { set: 'terasToko', setOpts: { motor: true }, grade: 'senja', bounds: [-8, 8, -2.4, 10], lebarCam: { pos: [3.6, 2.3, 5.6], look: [-0.2, 1.0, -0.6], fov: 56 },
     slot: { bangkuToko: [-0.8, -1.6, 0, true], kursiPintu: [2.2, -1.6, 0, true], nava: [0.6, 2.6, Math.PI - 0.4, false], gabriel: [2.2, 2.7, Math.PI + 0.3, false] } },
   kamarHarita: { set: 'kamar', setOpts: { sore: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], lebarCam: { pos: [1.6, 2.3, 1.6], look: [-1.3, 1.1, -2.6], fov: 56 }, masukCam: { pos: [-2.6, 2.2, -2.2], look: [1.8, 1.2, 0.0], fov: 66 }, masukDulu: true, slot: { dudukKiri: [-1.5, -2.45, Math.PI, true], depanMeja: [-0.25, -1.95, -Math.PI / 2 - 0.5, false] } },
+  panggungSekolah: { set: 'panggungSekolah', grade: 'pagi', bounds: [-8, 8, -2.4, 24], lebarCam: { pos: [0, 3.2, 21.5], look: [0, 2.75, -0.5], fov: 42 }, tanpaTatap: true, // 4 baris bertingkat x 7 orang (lihat sets.panggungSekolah)
+    slot: Object.fromEntries([0, 1, 2, 3].flatMap(r => [0, 1, 2, 3, 4, 5, 6].map(i => ['b' + (r + 1) + '_' + (i + 1), [(i - 3) * 1.1 + (r % 2 ? 0 : -0.55), 1.3 - r * 0.8, 0, false, r * 0.62]]))) },
   kamarHaritaHadap: { set: 'kamar', setOpts: { sore: true, kursiBalik: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], lebarCam: { pos: [1.6, 2.3, 1.6], look: [-1.3, 1.1, -2.2], fov: 56 }, slot: { dudukKiri: [-1.5, -2.2, 0, true], depanMeja: [0.2, -1.0, -Math.PI / 2 - 0.3, false] } },
   kamarBuku: { set: 'kamar', setOpts: { buku: true, reda: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], tengahKamar: [1.2, 0.2, Math.PI / 2 + 0.6, false], mejaBelajar: [-1.5, -2.45, Math.PI, true] } },
   kamarMalam: { set: 'kamar', setOpts: { reda: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
@@ -145,7 +147,7 @@ LOKASI.belakangPanggung = { set: 'belakangPanggung', grade: 'panggung', bounds: 
 const blocked = (L, x, z) => (L.blocks || []).some(([a, b, c, d]) => x > a && x < b && z > c && z < d);
 const headY = (sit) => (sit ? 1.73 : 1.98);
 const PEREMPUAN = []; // tokoh tetap ada di TOKOH (cast.js); nama asing dianggap figuran laki-laki
-const SEKOLAH = ['balkon', 'lorong11', 'terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
+const SEKOLAH = ['panggungSekolah', 'balkon', 'lorong11', 'terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
 const castMake = (key, loc) => {
   if (/#syal$/.test(key)) { const c = castMake(key.replace(/#syal$/, ''), loc); syal(c); return c; }
   const [k, opt] = key.split('#'); // mis. "dimas#perban"
@@ -407,6 +409,9 @@ export function autoShot(d) {
       else if (d.loc === 'kamarHarita' && (kind === 'cu' || kind === 'mcu') && who === 'aldo') cam = kind === 'cu' ? { pos: [0.6, 1.6, -3.6], look: [-1.45, 1.35, -2.35], fov: 52 } : { pos: [0.9, 1.7, -3.8], look: [-1.45, 1.1, -2.35], fov: 64 }; // meja belajar menempel dinding: kamera dari samping meja, wajah 3/4
       else if (d.loc === 'kamarHarita' && kind === 'dua') cam = { pos: [-3.3, 1.95, 0.9], look: [-0.85, 1.1, -2.2], fov: 56 };
       else if (d.loc === 'kamarHaritaHadap' && kind === 'dua') cam = { pos: [-3.4, 1.75, 0.6], look: [-0.6, 1.1, -1.6], fov: 54 };
+      else if (d.loc === 'panggungSekolah' && kind === 'dua') cam = { pos: [0, 1.85, 6.2], look: [0, 1.6, 1.3], fov: 44 };
+      else if (d.loc === 'panggungSekolah' && (kind === 'cu' || kind === 'mcu') && heads[who]) { const h = heads[who]; cam = { pos: [h.x * 0.6, h.y + 0.05, h.z + (kind === 'cu' ? 5.2 : 6.6)], look: [h.x, h.y - (kind === 'cu' ? 0.25 : 0.5), h.z], fov: kind === 'cu' ? 34 : 40 }; }
+      else if (d.loc === 'panggungSekolah' && kind === 'baris') { cam = { pos: [-2.6, 3.3, 9.0], look: [-1.8, 2.7, -0.4], fov: 44 }; d.camEnd = { pos: [2.6, 3.3, 9.0], look: [1.8, 2.7, -0.4], fov: 44 }; }
       else if (d.loc === 'minimarket' && kind === 'dua') cam = { pos: [-0.9, 2.2, -2.3], look: [1.7, 1.45, 0.8], fov: 52 };
       else if (d.cast?.ujian && kind === 'lebar') cam = { pos: [3.3, 3.0, -4.7], look: [-0.2, 1.15, 0.6], fov: 52 };
       else if ((kind === 'cu' || kind === 'mcu') && heads[who]) cam = solveCam(L, heads, who, kind === 'cu' ? { dist: 3.3, fov: 40, obst: extraHeads } : { dist: 4.3, fov: 46, high: 0.05, obst: extraHeads });
@@ -567,7 +572,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.talk || []).some(x => x[2] === name) && !['aldo', 'gelly'].includes(name)) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
@@ -591,10 +596,10 @@ export function autoShot(d) {
             const talking = (d.talk || []).some(([a, b, w]) => w === name && t >= a && t <= b); c.act(combine(POSES.rebahHp, { elR: POSES.rebahHp.elR + Math.sin(t * 1.3) * 0.04 }), d.expr?.[name] || 'senyum', t, talking, 0); continue; }
           if (d.pose?.[name] === 'tidur') { const sl = S.scene.getObjectByName('selimut'); if (sl) sl.position.y = 1.02; c.root.position.set(B.x, 0.8, B.z + 0.05); c.root.rotation.set(-Math.PI / 2, 0, 0); c.applyPose({}); c.talking = false; c.setFace('merem', t); continue; }
           c.root.position.x = px; c.root.position.z = pz; c.root.rotation.y = rot;
-          const talking = (d.talk || []).some(([a, b, w]) => w === name && t >= a && t <= b);
+          const talking = (d.talk || []).some(([a, b, w]) => (w === name || w === 'semua') && t >= a && t <= b);
           if (G25) p = gerakLuwes(p, { d, name, t, talking, chars, faceX, sit: !!chars[name]?.sit, jalan: (d.acts || []).some(a => a.who === name && /jalan|pergi|kedepan/.test(a.a) && t >= a.t && t <= a.t + a.dur) });
           c.amp = G25 && talking && d.amp ? ampAt(d.amp, t) : null;
-          c.act(p, d.expr?.[name] || 'netral', t, talking, seed.indexOf(name), faceX);
+          c.act(p, d.expr?.[name] || d.expr?.semua || (L.tanpaTatap ? 'senyum' : 'netral'), t, talking, seed.indexOf(name), faceX);
         }
         S.scene.userData.anim?.(t);
         { const pr = S.scene.getObjectByName('piringPisang'), gz = S.scene.userData.geser; if (pr && gz) { const u = gz[1] <= 0 ? 1 : ease(Math.max(0, Math.min(1, (t - gz[0] - 0.4) / Math.max(0.6, (gz[1] - gz[0]) * 0.5)))); pr.position.x = -1.05 - 0.55 * u; pr.position.z = -2.7 + 0.15 * u; } }
@@ -738,6 +743,10 @@ function gerakLuwes(p, { d, name, t, talking, chars, faceX, sit, jalan }) {
   if (kt) { const bt = []; for (const b of kt) { if (b.t > t + 1.2) break; if (b.t > t - 1.6) bt.push({ t: b.t, kuat: b.k, tangan: bebas && b.h, tanya: b.q }); }
     if (bt.length) p = tambah(p, gesturBicara(t, bt, { tangan: (Math.round(bt[0].t * 3) % 3 === 0 && !sit) ? 'L' : 'R' }), 1);
     if (!sit) { const mulai = (d.talk || []).find(([a, b, w]) => w === name && t >= a - 0.6 && t <= b + 0.8); if (mulai) { const kw = EZ.io(Math.max(0, Math.min(1, (t - mulai[0] + 0.5) / 0.6))) * (1 - EZ.io(Math.max(0, Math.min(1, (t - mulai[1]) / 0.8)))); const sd = (Math.round(mulai[0] * 7) % 2) ? 1 : -1; p = tambah(p, { hipsXp: 0.03 * sd, hipsZ_rot: 0.03 * sd, torsoZ: -0.025 * sd }, kw); } } }
+  // SEMUA: semua tokoh mengucap bersama sambil melambai (fase berbeda per tokoh)
+  const sm = (d.talk || []).find(([a, b, w]) => w === 'semua' && t >= a - 0.5 && t <= b + 2.5);
+  if (sm && !sit) { const ph = (name.length * 1.7 + name.charCodeAt(0)) % 6.28, k = EZ.out(Math.max(0, Math.min(1, (t - sm[0] + 0.5) / 0.5))), osc = Math.sin(t * 7.5 + ph);
+    p = tambah(p, { shR: [-1.25, 0, -0.5 + osc * 0.22], elR: -1.25 + osc * 0.1, headX: -0.04, torsoZ: osc * 0.015 }, k); }
   // pendengar: angguk pelan di ujung frasa lawan bicara
   if (!talking) { const ujung = (d.talk || []).filter(([a, b, w]) => w !== name && chars[w] && b > t - 1.2 && b < t + 0.2).map(x => x[1]); if (ujung.length) p = tambah(p, gesturDengar(t, ujung), 0.8); }
   // tawa: guncangan badan yang mereda setelah cue sfx tawa (untuk tokoh yang senang)

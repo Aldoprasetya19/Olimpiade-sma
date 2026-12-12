@@ -8,6 +8,7 @@ Pemakaian:
 Format naskah (satu baris = satu kalimat VO, urutan sama dengan rekaman):
   # judul: BARIS 1 | BARIS 2            (judul hook 0,7 dtk; opsional)
   # akhir: BERSAMBUNG... | Bagian 2: X  (teks kartu akhir; opsional)
+  # akhir_setelah: 1.8  (tanpa baris {akhir}: kartu akhir muncul 1,8 dtk setelah VO selesai)
   [kelas] dudukKiri=aldo depanMeja=bagas        <- ganti lokasi + tokoh (lihat LOKASI di engine/lib/auto.js)
   [kantin grade=kenangan] kiri=aldo kanan=reno   <- grade opsional: hangat malam tegang kenangan pagi sore ancaman
   NARATOR: Kalimat narasi.
@@ -197,6 +198,7 @@ def main():
 
     # --- shot & subtitle
     akhir = next((L['start'] for L in lines if (L['cam'] or '') == 'akhir'), None)
+    if akhir is None and meta.get('akhir_setelah'): akhir = round(audio + float(meta['akhir_setelah'][0]), 2)  # kartu akhir muncul sekian detik setelah VO selesai (adegan terakhir tetap terlihat)
     duration = round(max(audio + 0.3, (akhir or audio) + 3.3), 2)
     jd = 0.7 if meta.get('judul') else 0
     shots, caps, karakter, ci = [], [], {}, 0
@@ -377,8 +379,9 @@ def main():
     for d in shots:
         dur = d['t1'] - d['t0']; cam = d['cam']
         if cam == 'hp' or dur <= 4.5: out.append(d); continue
-        names = [v.split('#')[0] for v in d['cast'].values()]
-        if cam.startswith(('cu:', 'mcu:')):
+        names = sorted([v.split('#')[0] for v in d['cast'].values()], key=lambda x: x not in ('aldo', 'gelly'))  # tokoh utama didahulukan sebagai lawan bicara/potongan
+        if cam in ('lebar', 'baris') and d.get('loc') == 'panggungSekolah': cyc = [cam]  # foto bersama: tetap satu frame
+        elif cam.startswith(('cu:', 'mcu:')):
             who = cam.split(':')[1]; others = [x for x in names if x != who]
             cyc = [cam, 'dua' if len(names) >= 2 else ('mcu:' + who if cam.startswith('cu') else 'cu:' + who)] + ([f'cu:{others[0]}'] if others else []) + [cam]
         elif cam in ('penonton', 'sorot'): cyc = [cam, 'lebar']

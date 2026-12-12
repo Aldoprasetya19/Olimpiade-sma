@@ -1,0 +1,34 @@
+# judul: HARITA | IKUT LIBUR
+# akhir: SAMPAI JUMPA | Selamat Liburan
+# akhir_setelah: 0.8
+[kamarHarita] dudukKiri=aldo
+NARATOR {mcu:aldo} (aldo:tutupBuku, aldo=senyum, sfx=kertas@menutup): Sore itu, Aldo menutup buku catatannya.
+[kamarHarita] dudukKiri=aldo depanMeja=gelly
+NARATOR (aldo:bukuTutup): Gelly yang baru datang langsung melirik.
+GELLY (penasaran, aldo:bukuTutup): "Do, cerita Harita berikutnya tentang apa?"
+ALDO (santai, aldo:bukuTutup): "Tentang adminnya yang mau libur."
+GELLY (heran, aldo:bukuTutup): "Lah, sekolah libur, adminnya ikut?"
+ALDO (senang, aldo:bukuTutup): "Iya. Masa kalian libur, aku masih nyuruh kalian masuk kelas di setiap cerita?"
+NARATOR {dua} (gelly=senang, aldo:bukuTutup, statis, sfx=tawa@tertawa): Gelly tertawa kecil.
+[kamarHaritaHadap] dudukKiri=aldo depanMeja=gelly
+NARATOR {mcu:aldo} (aldo:hadapKamera, aldo=senyum, statis): Aldo lalu menghadap kamera.
+ALDO {mcu:aldo} (senyum, aldo:hadapKamera, statis): "Halo, teman-teman. Aku, admin Harita, mau izin istirahat dulu selama libur sekolah ini. Jadi, cerita baru di Harita akan jeda sementara."
+ALDO {cu:aldo} (senyum, aldo:hadapKamera, statis): "Terima kasih sudah nemenin Aldo dan teman-temannya sejauh ini. Sudah ikut ketawa, ikut kesal, sampai cerita pengalaman kalian sendiri di komentar."
+GELLY (penasaran): "Terus akun lainnya gimana?"
+ALDO (kaget): "Oh iya, aku belum pernah kenalin akun yang lain!"
+ALDO {mcu:aldo} (senang, aldo:hadapKamera, statis): "Selain Harita, aku juga punya Kokbeginiverse, atau Kok Begini. Di sana isinya cerita POV dengan kejadian-kejadian nyeleneh."
+ALDO {mcu:aldo} (senyum, aldo:hadapKamera, statis): "Terus ada Hmm, Yuk Cari Tau! Kalau yang ini membahas ilmu pengetahuan dan hal-hal yang bikin penasaran dalam kehidupan sehari-hari."
+NARATOR {hp-akun} [Tetap Upload | kokbegini.verse • Hmm, Yuk Cari Tau!]: Aldo menunjukkan kedua nama akun itu.
+ALDO {mcu:aldo} (senang, aldo:hadapKamera, statis): "Dua akun itu tetap upload seperti biasa selama liburan."
+ALDO {hp-akunDaftar} [Tetap Upload | kokbegini.verse • Hmm, Yuk Cari Tau!]: "Jadi, kalian masih bisa mampir ke sana. Yang libur sementara cuma cerita Harita."
+GELLY {dua} (kaget): "Eh, sebelum pamit, yang lain juga mau ngucapin!"
+[panggungSekolah] b1_1=stefan b1_2=febri b1_3=gabriel b1_4=aldo b1_5=gelly b1_6=nava b1_7=aldos b2_1=hissari b2_2=misel b2_3=aulia b2_4=dayinta b2_5=elisabeth b2_6=manohara b2_7=septi b3_1=kharan b3_2=justin b3_3=nikita b3_4=naura b3_5=sisil b3_6=mila b3_7=sera b4_1=rialdi b4_2=dika b4_3=palsya b4_4=eko b4_5=agus b4_6=crispin b4_7=almis
+NARATOR {lebar} (flash): Adegan berpindah ke panggung sekolah. Aldo dan Gelly sudah berdiri bersama seluruh teman serta guru Harita.
+NARATOR {baris}: Mereka berdiri dalam empat baris bertingkat.
+NARATOR {lebar}: Kamera memperlihatkan semuanya dalam satu frame, dengan tulisan "Selamat Liburan" di belakang panggung.
+ALDO {cu:aldo} (hangat): "Oh iya, selamat Hari Natal buat teman-teman yang merayakan. Semoga Natal ini membawa damai dan kehangatan untuk kalian dan keluarga."
+GELLY {cu:gelly} (ramah): "Dan selamat menyambut tahun baru dua ribu dua puluh tujuh!"
+ALDO {mcu:aldo} (lembut): "Semoga di tahun yang baru, kita diberi kesehatan, bertemu orang-orang baik, dan punya keberanian buat mencoba hal yang selama ini ditunda."
+GELLY {dua} (senang): "Sekarang bukunya boleh ditutup beneran?"
+ALDO {dua} (senang, gelly=senang, sfx=tawa@Boleh): "Boleh, Gel. Hari ini nggak ada tugas tambahan."
+SEMUA {lebar} (senang): "Selamat liburan! Sampai jumpa!"

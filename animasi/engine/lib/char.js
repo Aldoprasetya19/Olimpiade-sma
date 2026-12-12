@@ -193,6 +193,12 @@ function buildHair(style, color, head) {
   return g;
 }
 
+// kedipan tak beraturan (interval 2–5 dtk, kadang kedip ganda)
+function kedipan(t, seed) {
+  let x = -1 + (seed * 0.37) % 1.5, i = 0; const h = (n) => { const v = Math.sin(n * 127.1 + seed * 311.7) * 43758.5453; return v - Math.floor(v); };
+  while (x < t + 0.2 && i < 400) { if (t >= x && t < x + 0.11) return true; if (h(i) < 0.18 && t >= x + 0.2 && t < x + 0.31) return true; x += 2.0 + h(i + 50) * 3.0; i++; }
+  return false;
+}
 // ---------------- karakter
 export class Char {
   constructor(o) {
@@ -247,7 +253,8 @@ export class Char {
       const fam = o.longSleeve ? slv : skin; const fa = mesh(G25 ? cap(0.108, 0.22) : new THREE.CylinderGeometry(0.11, 0.105, 0.38, 12), fam); fa.position.y = -0.18; el.add(fa); if (G25) el.add(mesh(new THREE.SphereGeometry(0.116, 14, 10), fam)); // siku menekuk halus
       const hand = new THREE.Group(); hand.position.y = -0.42; el.add(hand);
       const hm = mesh(new THREE.SphereGeometry(0.14, 16, 12), skin); hm.scale.set(1, 1.1, 0.9); hand.add(hm);
-      if (G25) { hm.scale.set(0.92, 1.08, 0.78); const ib = mesh(cap(0.045, 0.08, 10), skin); ib.position.set(-sd * 0.085, 0.02, 0.07); ib.rotation.set(0.5, 0, -sd * 0.6); hand.add(ib); } // telapak + ibu jari agar jelas memegang barang
+      if (G25) { hm.scale.set(0.92, 1.08, 0.78); const ib = mesh(cap(0.045, 0.08, 10), skin); ib.position.set(-sd * 0.085, 0.02, 0.07); ib.rotation.set(0.5, 0, -sd * 0.6); hand.add(ib);
+        const jari = new THREE.Group(); jari.position.set(0, -0.06, 0.06); hand.add(jari); for (let q = -1; q <= 1; q++) { const jf = mesh(cap(0.034, 0.07, 8), skin); jf.position.set(q * 0.055, -0.05, 0); jari.add(jf); } hand.userData.jari = jari; hand.userData.ib = ib; } // telapak + ibu jari + jari yang bisa menggenggam
       if (o.wristband && sd === -1) { const wb = mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.08, 12), cel(o.wristband)); wb.position.y = -0.34; el.add(wb); }
       this.arms.push({ sh, el, hand });
     }
@@ -278,9 +285,11 @@ export class Char {
     let f = typeof expr === 'string' ? { ...PRESETS[expr] } : { ...expr };
     Object.assign(f, extra);
     // kedip
-    const blinkPhase = (t + (this.o.blinkSeed || 0)) % 3.3;
-    if (f.eyes !== 'closed' && f.eyes !== 'happy' && blinkPhase < 0.1 && !f.noBlink) f.eyes = 'closed';
-    if (this.talking) {
+    const kedip = G25 ? kedipan(t, this.o.blinkSeed || 0) : ((t + (this.o.blinkSeed || 0)) % 3.3) < 0.1;
+    if (f.eyes !== 'closed' && f.eyes !== 'happy' && (kedip || f.blink) && !f.noBlink) f.eyes = 'closed';
+    if (this.talking && this.amp !== undefined && this.amp !== null) { // mulut mengikuti volume audio
+      const a = this.amp; const keep = f.mouth === 'open_smile' && a > 0.2; f.talk = keep ? 'open_smile' : a > 0.55 ? 'open' : a > 0.32 ? (Math.floor(t * 7) % 3 === 0 ? 'o' : 'open') : a > 0.14 ? 'open_s' : null; if (!f.talk) delete f.talk;
+    } else if (this.talking) {
       const k = Math.sin(t * 22) + Math.sin(t * 13.7) * 0.6;
       f.talk = k > 0.5 ? 'open' : k > -0.3 ? 'open_s' : null;
       if (!f.talk) delete f.talk;
@@ -305,6 +314,10 @@ export class Char {
     const sR = p.shR || [0, 0, -0.08], sL = p.shL || [0, 0, 0.08];
     R.sh.rotation.set(...sR); L.sh.rotation.set(...sL);
     R.el.rotation.set(d('elR', -0.1), 0, 0); L.el.rotation.set(d('elL', -0.1), 0, 0);
+    if (G25) { // tumpuan pinggul, bahu naik/turun, squash-stretch ringan, genggaman jari
+      this.hips.position.x = d('hipsXp'); const st = d('stretch'); this.torso.scale.set(1 - st * 0.5, 1 + st, 1 - st * 0.5);
+      R.sh.position.y = 0.74 + d('bahuR', d('bahu')); L.sh.position.y = 0.74 + d('bahuL', d('bahu'));
+      for (const [A, g] of [[R, d('gripR', 0.15)], [L, d('gripL', 0.15)]]) { const j = A.hand.userData.jari; if (j) j.rotation.x = 0.2 + g * 1.5; const ib = A.hand.userData.ib; if (ib) ib.rotation.x = 0.5 + g * 0.6; } }
     const [lr, ll] = [this.legs[0], this.legs[1]];
     lr.leg.rotation.set(d('legR'), 0, d('legRz')); lr.knee.rotation.set(d('kneeR'), 0, 0);
     ll.leg.rotation.set(d('legL'), 0, d('legLz')); ll.knee.rotation.set(d('kneeL'), 0, 0);
@@ -423,6 +436,7 @@ export function walkPose(t, speed = 1, run = false) {
 }
 // napas & goyang idle
 export function idle(t, seed = 0) {
+  if (G25) { const br = Math.sin(t * 1.55 + seed); return { torsoX: br * 0.007, bahu: br * 0.005, headX: -br * 0.004, headZ: noise1(t * 0.18, seed + 3) * 0.008 }; } // 2,5D: napas pelan, tanpa goyang terus-menerus
   return { torsoZ: noise1(t * 0.6, seed) * 0.015, headZ: noise1(t * 0.5, seed + 3) * 0.03, headY: noise1(t * 0.4, seed + 7) * 0.05 };
 }
 export function addPose(base, add) {

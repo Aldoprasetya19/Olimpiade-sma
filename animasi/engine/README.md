@@ -273,3 +273,12 @@ Arahan pengguna: tokoh Harita = **karakter 2,5D di dalam lingkungan 3D**. Identi
 - Rambut bongkah besar yang lebih membulat (bentuk rambut per tokoh tetap). Rok tokoh perempuan selutut, betis & sepatu terlihat.
 - Lembar tampilan: `episodes/lembar_tokoh.js` → `LAND=1 node render.cjs lembar_tokoh --still 0.5,1.5,2.5,3.5,4.5,5.5,6.5 <dir>`; hasil `engine/lembar_tokoh_25d.jpg`. Pakai desain ini konsisten di semua adegan.
 - Gaya bata lama masih bisa dipanggil dengan `?gaya=blok` di URL halaman render (untuk merender ulang video lama apa adanya).
+
+## Animasi luwes (prioritas utama, arahan pengguna)
+Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tubuh membeku. Alat di `lib/luwes.js`:
+- `track([[t, pose, ease], ...])`: keyframe per bagian tubuh (badan, kepala, mata, lengan kiri/kanan) dengan easing `out` (reaktif), `in` (dorongan), `io`, `back` (melewati sedikit lalu kembali = follow-through). Jalur terpisah per bagian → gerak bertumpuk (overlap): mata dulu, lalu kepala, lalu bahu.
+- `denyut(t, t0, naik, turun)`: impuls cepat-naik pelan-turun; `gesturBicara(t, ketukan)` (angguk di kata bertekanan, tangan terangkat sebelum kata lalu turun, alis/kepala miring di akhir pertanyaan); `gesturDengar(t, ujungFrasa)` (angguk pelan).
+- Rig 2,5D baru (`applyPose`): `hipsXp` (pindah tumpuan), `bahu`/`bahuR`/`bahuL` (bahu naik/turun), `stretch` (badan memanjang/memendek ringan), `gripR`/`gripL` (jari menggenggam 0..1). Mata: `act(..., { look, lookY })`; kedip tak beraturan otomatis + `blink: true` saat menoleh.
+- Mulut ikut volume audio: set `char.amp` (0..1, amplop RMS 30 fps dari VO) saat bicara.
+- Idle 2,5D hanya napas pelan (tanpa goyang terus-menerus).
+- Adegan uji: `episodes/uji_luwes.js` (kamera diam) → `output/Uji Luwes - Aldo Gelly (kamera diam).mp4`.

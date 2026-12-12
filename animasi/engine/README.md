@@ -264,3 +264,12 @@ Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render s
 - Pose `hadapKamera`: tokoh bicara langsung ke penonton, tidak menoleh otomatis ke lawan bicara.
 - Kamera khusus: cu/mcu Aldo di meja dari samping meja (wajah 3/4), `dua` samping; `masukDulu` di LOKASI memaksa `masukCam` untuk shot tokoh masuk.
 - Layar ponsel `{hp-akun}`: profil Instagram kokbegini.verse lalu bergeser ke hmmyukcaritau (logo asli `engine/aset/logo_*.png`, jumlah postingan/pengikut, bio, tombol Ikuti, grid video).
+
+## Gaya karakter 2,5D (default sejak "Ikut Libur")
+Arahan pengguna: tokoh Harita = **karakter 2,5D di dalam lingkungan 3D**. Identitas tokoh (TOKOH di `lib/cast.js`) tidak berubah; yang berubah gaya gambarnya (`lib/char.js`, `GAYA = '25d'`):
+- Material tokoh `cel()`: bayangan sederhana 2 nada + sedikit emisif, garis tinta tebal (lebih tebal dari lingkungan); tokoh tidak menerima bayangan jatuh agar wajah bersih seperti ilustrasi. Lingkungan & properti tetap 3D toon biasa.
+- Kepala tabung pendek bersudut lebih bulat + telinga kecil; wajah: mata kecil, alis tebal ekspresif, hidung kecil, mulut sederhana yang bergerak saat bicara.
+- Badan lonjong membulat, lengan/kaki kapsul dengan bola sendi di bahu, siku, pinggul, lutut (menekuk halus); tangan = telapak + ibu jari; sepatu membulat.
+- Rambut bongkah besar yang lebih membulat (bentuk rambut per tokoh tetap). Rok tokoh perempuan selutut, betis & sepatu terlihat.
+- Lembar tampilan: `episodes/lembar_tokoh.js` → `LAND=1 node render.cjs lembar_tokoh --still 0.5,1.5,2.5,3.5,4.5,5.5,6.5 <dir>`; hasil `engine/lembar_tokoh_25d.jpg`. Pakai desain ini konsisten di semua adegan.
+- Gaya bata lama masih bisa dipanggil dengan `?gaya=blok` di URL halaman render (untuk merender ulang video lama apa adanya).

@@ -29,6 +29,6 @@ NARATOR {lebar}: Kamera memperlihatkan semuanya dalam satu frame, dengan tulisan
 ALDO {cu:aldo} (hangat): "Oh iya, selamat Hari Natal buat teman-teman yang merayakan. Semoga Natal ini membawa damai dan kehangatan untuk kalian dan keluarga."
 GELLY {cu:gelly} (ramah): "Dan selamat menyambut tahun baru dua ribu dua puluh tujuh!"
 ALDO {mcu:aldo} (lembut): "Semoga di tahun yang baru, kita diberi kesehatan, bertemu orang-orang baik, dan punya keberanian buat mencoba hal yang selama ini ditunda."
-GELLY {dua} (senang): "Sekarang bukunya boleh ditutup beneran?"
+GELLY {dua} (senang, lirik): "Sekarang bukunya boleh ditutup beneran?"
 ALDO {dua} (senang, gelly=senang, sfx=tawa@Boleh): "Boleh, Gel. Hari ini nggak ada tugas tambahan."
 SEMUA {lebar} (senang): "Selamat liburan! Sampai jumpa!"

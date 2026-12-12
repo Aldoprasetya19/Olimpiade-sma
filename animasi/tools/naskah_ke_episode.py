@@ -211,7 +211,7 @@ def main():
         expr, pose, flash, grade = sc['expr'], {}, False, sc.get('grade')
         for o in [x.strip() for x in (L['ex'] or '').split(',') if x.strip()]:
             if o == 'flash': flash = True
-            elif o in ('oleng', 'tanpa', 'ceria', 'diam', 'statis', 'batin', 'semuaKeluar') or o.startswith(('sfx=', 'ledakan')): pass
+            elif o in ('oleng', 'tanpa', 'ceria', 'lirik', 'diam', 'statis', 'batin', 'semuaKeluar') or o.startswith(('sfx=', 'ledakan')): pass
             elif o.startswith('grade='): grade = o[6:]
             elif '=' in o: k, v = o.split('='); expr[k.strip().lower()] = ex(v)
             elif ':' in o: k, v = o.split(':'); pose[k.strip().lower()] = v.strip()
@@ -301,6 +301,7 @@ def main():
                 if tk[1].startswith(norm(kata)): return round(tm[0], 2)
             return round(L['start'], 2)
         if 'ceria' in flags: d['ceria'] = True
+        if 'lirik' in flags: d['lirik'] = True  # (lirik) = di lokasi tanpaTatap, tokoh boleh saling menoleh di baris ini
         if 'diam' in flags: d['diam'] = True
         for fl in flags:
             if fl.startswith('ledakan'): d['ledakan'] = waktu_kata(fl.split('@')[1]) if '@' in fl else round(L['start'], 2)

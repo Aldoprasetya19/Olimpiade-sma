@@ -181,17 +181,25 @@ const NAMA = ['gelly', 'stefan', 'nava', 'kak.dika', 'justin', 'febri.g', 'raka_
 const LOGO = {}; if (typeof Image !== 'undefined') for (const [k, f] of [['kb', 'aset/logo_kokbegini.png'], ['hm', 'aset/logo_hmm.png']]) { const im = new Image(); im.src = f; LOGO[k] = im; }
 export function drawIG2(c, ph, lt, dur) {
   const P = ph.pesan || [];
-  if (ph.jenis === 'akun') { // daftar akun admin: dua akun tetap upload, Harita libur sementara
-    const nm = (P[0] || 'kokbegini.verse • Hmm, Yuk Cari Tau!').split('•').map(x => x.trim());
-    c.fillStyle = '#f4f6fa'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam); c.fillStyle = '#111'; c.font = '900 34px Nunito'; c.textAlign = 'left'; c.fillText(ph.judul || 'Tetap Upload', 32, 140);
-    c.fillStyle = '#666'; c.font = '600 21px Nunito'; c.fillText('Akun yang tetap aktif selama liburan', 32, 176);
-    const kartu = [[nm[0], 'Cerita POV kejadian nyeleneh', '#4b0f6e', 'kb', true], [nm[1] || 'Hmm, Yuk Cari Tau!', 'Ilmu pengetahuan sehari-hari', '#0b1450', 'hm', true], ['Harita', 'Cerita sekolah • istirahat dulu', '#e8913a', 'H', false]];
-    kartu.forEach(([n, ket, warna, ini, aktif], i) => { const k = clamp((lt - 0.2 - i * 0.45) / 0.4); if (k <= 0) return; const y = 220 + i * 210 + (1 - k) * 40; c.globalAlpha = k * (aktif ? 1 : 0.6);
-      c.fillStyle = '#fff'; c.beginPath(); c.roundRect(28, y, 484, 180, 22); c.fill(); c.strokeStyle = aktif ? warna : '#ccc'; c.lineWidth = 4; c.stroke();
-      const lg = LOGO[ini]; if (lg && lg.complete && lg.naturalWidth) { c.save(); c.beginPath(); if (ini === 'kb') c.arc(100, y + 90, 54, 0, Math.PI * 2); else c.roundRect(46, y + 36, 108, 108, 20); c.clip(); c.drawImage(lg, 46, y + 36, 108, 108); c.restore(); }
-      else { c.fillStyle = warna; c.beginPath(); c.arc(100, y + 90, 50, 0, Math.PI * 2); c.fill(); c.fillStyle = '#fff'; c.font = '900 34px Nunito'; c.textAlign = 'center'; c.fillText(ini.toUpperCase(), 100, y + 102); c.textAlign = 'left'; }
-      c.fillStyle = '#111'; c.font = '900 ' + (n.length > 15 ? 26 : 30) + 'px Nunito'; c.fillText(n, 170, y + 70); c.fillStyle = '#555'; c.font = '600 19px Nunito'; c.fillText(ket, 170, y + 102);
-      c.fillStyle = aktif ? '#e6f7ee' : '#fdeee0'; c.beginPath(); c.roundRect(170, y + 120, aktif ? 210 : 220, 38, 19); c.fill(); c.fillStyle = aktif ? '#1e8e4f' : '#c0601a'; c.font = '800 19px Nunito'; c.fillText(aktif ? '● Upload seperti biasa' : '⏸ Libur sementara', 184, y + 146); c.globalAlpha = 1; });
+  if (ph.jenis === 'akun') { // profil Instagram dua akun lain (kokbegini.verse lalu hmmyukcaritau), digeser seperti berpindah akun
+    const prof = (x0, A) => { c.save(); c.translate(x0, 0); c.fillStyle = '#fff'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam);
+      c.fillStyle = '#111'; c.textAlign = 'center'; c.font = '800 30px Nunito'; c.fillText(A.user, 270, 128); c.textAlign = 'left'; c.font = '700 34px Nunito'; c.fillText('‹', 22, 130);
+      const lg = LOGO[A.logo]; c.save(); c.beginPath(); c.arc(100, 250, 70, 0, Math.PI * 2); c.clip(); if (lg && lg.complete && lg.naturalWidth) c.drawImage(lg, 30, 180, 140, 140); else { c.fillStyle = A.warna; c.fillRect(30, 180, 140, 140); } c.restore();
+      c.font = '800 24px Nunito'; c.fillStyle = '#111'; c.fillText(A.nama, 200, 210); [[A.post, 'postingan'], [A.ikut, 'pengikut'], [A.mengikuti, 'mengikuti']].forEach(([n, l], k) => { c.font = '800 28px Nunito'; c.fillText(n, 200 + k * 112, 258); c.font = '500 19px Nunito'; c.fillText(l, 200 + k * 112, 286); });
+      c.font = '500 21px Nunito'; c.fillStyle = '#222'; A.bio.forEach((b, k) => c.fillText(b, 30, 362 + k * 29));
+      const by = 362 + A.bio.length * 29 + 20; c.fillStyle = '#0095f6'; c.beginPath(); c.roundRect(30, by, 230, 52, 12); c.fill(); c.fillStyle = '#efefef'; c.beginPath(); c.roundRect(274, by, 236, 52, 12); c.fill();
+      c.textAlign = 'center'; c.font = '800 22px Nunito'; c.fillStyle = '#fff'; c.fillText('Ikuti', 145, by + 34); c.fillStyle = '#111'; c.fillText('Kirim pesan', 392, by + 34);
+      const ty = by + 80; c.fillStyle = '#111'; c.fillRect(0, ty + 52, 135, 3); c.font = '700 26px Nunito'; ['▦', '▷', '⟳', '☺'].forEach((g, k) => { c.fillStyle = k ? '#888' : '#111'; c.fillText(g, 67 + k * 135, ty + 36); }); c.textAlign = 'left';
+      const gy = ty + 58, tw = 178, th = 236; for (let k = 0; k < 6; k++) { const gx = (k % 3) * 181, yy = gy + Math.floor(k / 3) * 239; A.tile(gx, yy, tw, th, k);
+        c.fillStyle = '#fff'; c.beginPath(); c.roundRect(gx + tw - 34, yy + 10, 24, 24, 6); c.fill(); c.fillStyle = '#111'; c.beginPath(); c.moveTo(gx + tw - 26, yy + 15); c.lineTo(gx + tw - 26, yy + 29); c.lineTo(gx + tw - 15, yy + 22); c.fill();
+        if (A.views) { c.fillStyle = '#fff'; c.font = '700 20px Nunito'; c.fillText('▷ ' + A.views[k], gx + 10, yy + th - 12); } }
+      c.restore(); };
+    const KB = { user: 'kokbegini.verse', nama: 'KOKBEGINI?', logo: 'kb', warna: '#4b0f6e', post: '6', ikut: '27', mengikuti: '3', bio: ['Selamat datang di semesta yang serba', '"kok begini?"', 'POV aneh, absurd, dan tidak sesuai naskah.'],
+      tile: (x, y, w, h, k) => { c.fillStyle = ['#cfc3ea', '#d8cdef', '#c9bfe6', '#d3c8ee', '#cdc2ea', '#d6ccef'][k]; c.fillRect(x, y, w, h); c.fillStyle = '#b3a6dc'; c.fillRect(x, y + h * 0.62, w, h * 0.38); c.fillStyle = ['#f2c14e', '#7b5cc9', '#5b8def', '#f2c14e', '#7b5cc9', '#5b8def'][k]; c.fillRect(x + w * 0.15, y + h * 0.2, w * 0.3, h * 0.28);
+        for (let q = 0; q < 2; q++) { const fx = x + w * (0.4 + q * 0.28), fy = y + h * 0.48; c.fillStyle = '#e9b48a'; c.beginPath(); c.arc(fx, fy, 14, 0, Math.PI * 2); c.fill(); c.fillStyle = '#222'; c.beginPath(); c.arc(fx, fy - 7, 14, Math.PI, 0); c.fill(); c.fillStyle = ['#fff', '#2fb5a3', '#f2c14e'][(k + q) % 3]; c.fillRect(fx - 13, fy + 14, 26, 40); } } };
+    const HM = { user: 'hmmyukcaritau', nama: 'Hmm yuk cari tau', logo: 'hm', warna: '#0b1450', post: '38', ikut: '11', mengikuti: '5', bio: ['Membahas seputar info dan fakta unik', 'setiap hari'], views: ['144', '163', '9', '87', '120', '56'],
+      tile: (x, y, w, h, k) => { c.fillStyle = '#0a0d14'; c.fillRect(x, y, w, h); c.strokeStyle = '#f5c400'; c.lineWidth = 4; c.beginPath(); c.arc(x + w / 2, y + h * 0.42, 26, 0, Math.PI * 2); c.stroke(); c.fillStyle = '#f5c400'; c.font = '900 30px Nunito'; c.textAlign = 'center'; c.fillText('?', x + w / 2, y + h * 0.42 + 11); c.textAlign = 'left'; } };
+    const sw0 = clamp((lt - dur * 0.5) / 0.45), sw = sw0 * sw0 * (3 - 2 * sw0); prof(-540 * sw, KB); if (sw > 0) prof(540 * (1 - sw), HM);
     return;
   }
   if (ph.jenis === 'unggah') { // unggah foto senja ke beranda + kutipan

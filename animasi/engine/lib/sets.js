@@ -754,6 +754,8 @@ export const SETS = {
     const lamp = new THREE.PointLight('#ffd9a0', 2.0, 6, 1.6); lamp.position.set(-1.0, 1.9, -3.2); scene.add(lamp);
     const dk = desk(1.8, 0.9, 0.92, '#a0704c'); dk.position.set(-1.5, 0, -3.3); scene.add(dk);
     const ch = chair('#3b5b8a'); ch.position.set(-1.5, 0, -2.45); ch.rotation.y = Math.PI; scene.add(ch);
+    if (o.kursiBalik) { ch.rotation.y = 0; ch.position.z = -2.2; } // kursi diputar menghadap ke kamar (bicara ke kamera)
+    if (o.sore) { const sl = new THREE.PointLight('#ffb36b', 1.6, 7, 1.4); sl.position.set(-3.6, 2.4, -1); scene.add(sl); }
     // laptop (layar = canvas)
     const lp = new THREE.Group(); lp.add(box(0.7, 0.03, 0.48, '#9aa0a6', [0, 0.015, 0]));
     const c = document.createElement('canvas'); c.width = 512; c.height = 320; const tex = new THREE.CanvasTexture(c);
@@ -773,8 +775,8 @@ export const SETS = {
     scene.add(box(1.6, 0.4, 3.0, '#6b4430', [2.4, 0.2, -1.6], { round: 0.03 })); scene.add(box(1.5, 0.18, 2.9, '#f4f1ea', [2.4, 0.49, -1.6], { round: 0.06 }));
     scene.add(box(0.9, 0.16, 0.45, '#ffffff', [2.4, 0.66, -2.75], { round: 0.07 })); scene.add(box(1.6, 1.0, 0.12, '#6b4430', [2.4, 0.9, -3.15]));
     const sel = box(1.55, 0.1, 1.9, '#4a76b8', [2.4, 0.62, -0.95], { round: 0.04 }); sel.name = 'selimut'; scene.add(sel);
-    const win = windowPane(1.8, 1.4, '#1d2b4f'); win.position.set(-4.45, 2.3, -1); win.rotation.y = Math.PI / 2; scene.add(win);
-    const moon = mesh(new THREE.SphereGeometry(0.15, 12, 8), flat('#f4f1c8')); moon.position.set(-4.43, 2.6, -1.3); scene.add(moon);
+    const win = windowPane(1.8, 1.4, o.sore ? '#f2b37a' : '#1d2b4f'); win.position.set(-4.45, 2.3, -1); win.rotation.y = Math.PI / 2; scene.add(win);
+    const moon = mesh(new THREE.SphereGeometry(0.15, 12, 8), flat('#f4f1c8')); moon.position.set(-4.43, 2.6, -1.3); if (!o.sore) scene.add(moon);
     const pr = door('#6b4430'); pr.position.set(4.44, 0, 1.8); pr.rotation.y = -Math.PI / 2; scene.add(pr);
     if (o.hujan || o.reda) { // jendela malam: hujan (tetesan mengalir) atau reda (tetesan diam memantulkan lampu)
       const cv = document.createElement('canvas'); cv.width = 256; cv.height = 200; const x = cv.getContext('2d'); const tex = new THREE.CanvasTexture(cv);

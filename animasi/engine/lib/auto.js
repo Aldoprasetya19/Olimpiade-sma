@@ -83,6 +83,8 @@ export const LOKASI = {
     slot: { bangkuToko: [-0.8, -1.6, 0, true], kursiPintu: [2.2, -1.6, 0, true], nava: [0.5, 1.1, Math.PI - 0.2, false], gabriel: [1.6, 1.3, Math.PI + 0.3, false] } },
   terasTokoMotor: { set: 'terasToko', setOpts: { motor: true }, grade: 'senja', bounds: [-8, 8, -2.4, 10], lebarCam: { pos: [3.6, 2.3, 5.6], look: [-0.2, 1.0, -0.6], fov: 56 },
     slot: { bangkuToko: [-0.8, -1.6, 0, true], kursiPintu: [2.2, -1.6, 0, true], nava: [0.6, 2.6, Math.PI - 0.4, false], gabriel: [2.2, 2.7, Math.PI + 0.3, false] } },
+  kamarHarita: { set: 'kamar', setOpts: { sore: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], lebarCam: { pos: [1.6, 2.3, 1.6], look: [-1.3, 1.1, -2.6], fov: 56 }, slot: { dudukKiri: [-1.5, -2.45, Math.PI, true], depanMeja: [-0.25, -1.95, -Math.PI / 2 - 0.5, false] } },
+  kamarHaritaHadap: { set: 'kamar', setOpts: { sore: true, kursiBalik: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], lebarCam: { pos: [1.6, 2.3, 1.6], look: [-1.3, 1.1, -2.2], fov: 56 }, slot: { dudukKiri: [-1.5, -2.2, 0, true], depanMeja: [0.2, -1.0, -Math.PI / 2 - 0.3, false] } },
   kamarBuku: { set: 'kamar', setOpts: { buku: true, reda: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12], tengahKamar: [1.2, 0.2, Math.PI / 2 + 0.6, false], mejaBelajar: [-1.5, -2.45, Math.PI, true] } },
   kamarMalam: { set: 'kamar', setOpts: { reda: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
   minimarket: { set: 'minimarket', setOpts: { belanja: true }, grade: 'pagi', bounds: [-5.6, 5.6, -4.6, 4.6], lebarCam: { pos: [-0.6, 2.4, 3.6], look: [2.2, 1.2, -0.6], fov: 54 }, masukCam: { pos: [0.6, 2.0, 0.6], look: [4.6, 1.4, 3.0], fov: 56 },
@@ -559,7 +561,7 @@ export function autoShot(d) {
             const kk = ease(Math.max(0, Math.min(1, (LT - a0) / len))); const PA = pa === 'duduk' ? POSES.duduk : (POSES[pa] || {}), PB = pb === 'berdiri' && pa === 'duduk' ? POSES.berdiri : (POSES[pb] || {});
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }

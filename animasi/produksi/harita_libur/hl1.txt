@@ -1,0 +1,26 @@
+# judul: HARITA | IKUT LIBUR
+# akhir: SAMPAI JUMPA | Selamat Liburan
+[kamarHarita] dudukKiri=aldo
+NARATOR {mcu:aldo} (aldo:tutupBuku, aldo=senyum, sfx=kertas@menutup): Sore itu, Aldo menutup buku catatannya.
+[kamarHarita] dudukKiri=aldo depanMeja=gelly
+NARATOR {lebar} (gelly:masuk, aldo:bukuTutup): Gelly yang baru datang langsung melirik.
+GELLY (penasaran, aldo:bukuTutup): "Do, cerita Harita berikutnya tentang apa?"
+ALDO (santai, aldo:bukuTutup): "Tentang adminnya yang mau libur."
+GELLY (heran, aldo:bukuTutup): "Lah, sekolah libur, adminnya ikut?"
+ALDO (senang, aldo:bukuTutup): "Iya. Masa kalian libur, aku masih nyuruh kalian masuk kelas di setiap cerita?"
+NARATOR {dua} (gelly=senang, aldo:bukuTutup, statis, sfx=tawa@tertawa): Gelly tertawa kecil.
+[kamarHaritaHadap] dudukKiri=aldo depanMeja=gelly
+NARATOR {mcu:aldo} (aldo:hadapKamera, aldo=senyum, statis): Aldo lalu menghadap kamera.
+ALDO {mcu:aldo} (senyum, aldo:hadapKamera, statis): "Halo, teman-teman. Aku, admin Harita, mau izin istirahat dulu selama libur sekolah ini. Jadi, cerita baru di Harita akan jeda sementara."
+ALDO {cu:aldo} (senyum, aldo:hadapKamera, statis): "Terima kasih sudah nemenin Aldo dan teman-temannya sejauh ini. Sudah ikut ketawa, ikut kesal, sampai cerita pengalaman kalian sendiri di komentar."
+GELLY (penasaran): "Terus akun lainnya gimana?"
+ALDO (kaget): "Oh iya, aku belum pernah kenalin akun yang lain!"
+ALDO {mcu:aldo} (senang, aldo:hadapKamera, statis): "Selain Harita, aku juga punya Kokbeginiverse, atau Kok Begini. Di sana isinya cerita POV dengan kejadian-kejadian nyeleneh."
+ALDO {mcu:aldo} (senyum, aldo:hadapKamera, statis): "Terus ada Hmm, Yuk Cari Tau! Kalau yang ini membahas ilmu pengetahuan dan hal-hal yang bikin penasaran dalam kehidupan sehari-hari."
+NARATOR {hp-akun} [Tetap Upload | kokbegini.verse • Hmm, Yuk Cari Tau!]: Aldo menunjukkan kedua nama akun itu.
+ALDO {mcu:aldo} (senang, aldo:hadapKamera, statis): "Dua akun itu tetap upload seperti biasa selama liburan. Jadi, kalian masih bisa mampir ke sana. Yang libur sementara cuma cerita Harita."
+ALDO {cu:aldo} (senyum, aldo:hadapKamera, statis): "Selamat liburan, ya. Semoga ada waktu buat istirahat dan menikmati hari-hari kalian. Sampai ketemu lagi di cerita Harita berikutnya."
+[kamarHarita] dudukKiri=aldo depanMeja=gelly
+GELLY (senang, aldo:bukuTutup): "Sekarang bukunya boleh ditutup beneran?"
+ALDO (senang, aldo:bukuTutup, sfx=tawa@Boleh): "Boleh, Gel. Hari ini nggak ada tugas tambahan."
+NARATOR {akhir}: Selamat liburan!

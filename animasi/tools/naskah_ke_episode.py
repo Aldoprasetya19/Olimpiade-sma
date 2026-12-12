@@ -258,7 +258,7 @@ def main():
         if cam == 'kertas': d['kertas'] = (L['hp'] or '').strip(); d['cam'] = 'lebar'
         if cam.startswith('hp'):
             parts = [x.strip() for x in (L['hp'] or '').split('|')]
-            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akun') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akun')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
+            d['phone'] = {'judul': parts[0] if parts else '', 'pesan': parts[1:], 'jenis': next((j for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akunDaftar', 'akun') if 'hp-' + j in cam), None) or 'notif' if any('hp-' + j in cam for j in ('storyLagu', 'story', 'menfess', 'profil', 'hitam', 'video', 'unggah', 'penonton', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akunDaftar', 'akun')) else 'notif' if 'notif' in cam else 'lokasi' if 'lokasi' in cam else 'status' if 'status' in cam else 'post' if 'post' in cam else 'retak' if 'retak' in cam else 'chat',
                           'grup': 'grup' in cam, 'gelap': 'gelap' in cam}
         hold0 = dict(sc.setdefault('hold', {}))
         for nm, ps in list(pose.items()):

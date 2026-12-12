@@ -151,9 +151,9 @@ Dialogue: 2,0:01:06.28,0:01:07.20,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fsc
 Dialogue: 3,0:01:06.28,0:01:07.20,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
 Dialogue: 2,0:01:07.20,0:01:07.92,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BIASA SELAMA
 Dialogue: 3,0:01:07.20,0:01:07.92,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
-Dialogue: 2,0:01:07.92,0:01:09.20,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LIBURAN.
-Dialogue: 3,0:01:07.92,0:01:09.20,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
-Dialogue: 2,0:01:09.20,0:01:09.50,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}JADI,
+Dialogue: 2,0:01:07.92,0:01:08.57,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}LIBURAN."
+Dialogue: 3,0:01:07.92,0:01:08.57,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
+Dialogue: 2,0:01:09.20,0:01:09.50,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"JADI,
 Dialogue: 3,0:01:09.20,0:01:09.50,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO
 Dialogue: 2,0:01:09.50,0:01:10.56,Narasi,,0,0,0,,{\pos(360,902)\1c&H00FFFFFF\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KALIAN MASIH BISA
 Dialogue: 3,0:01:09.50,0:01:10.56,Chip,,0,0,0,,{\pos(360,843)\3c&H00FFFFFF\4c&H00FFFFFF}ALDO

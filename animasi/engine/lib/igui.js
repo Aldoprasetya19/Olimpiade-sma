@@ -109,7 +109,7 @@ function comments(c, list, y0, lt, dur, opt = {}) {
 }
 
 export function drawIG(c, ph, lt, dur) {
-  if (['unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akun'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
+  if (['unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akun', 'akunDaftar'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
   const jepret = (ph.pesan || []).includes('#jepret'), kirim = (ph.pesan || []).includes('#kirim'); const P = (ph.pesan || []).filter(m => !/^#(jepret|kirim)$/.test(m));
   if (ph.jenis === 'story') { // story Nikita (+ tulisan tambahan Kharan, diketik)
     c.fillStyle = '#000'; c.fillRect(0, 0, 540, 1080); videoNikita(c, 0, 90, 540, 900, lt);
@@ -181,6 +181,19 @@ const NAMA = ['gelly', 'stefan', 'nava', 'kak.dika', 'justin', 'febri.g', 'raka_
 const LOGO = {}; if (typeof Image !== 'undefined') for (const [k, f] of [['kb', 'aset/logo_kokbegini.png'], ['hm', 'aset/logo_hmm.png']]) { const im = new Image(); im.src = f; LOGO[k] = im; }
 export function drawIG2(c, ph, lt, dur) {
   const P = ph.pesan || [];
+  if (ph.jenis === 'akunDaftar') { // daftar akun admin: dua akun tetap upload, Harita libur sementara
+    const nm = (P[0] || 'kokbegini.verse • Hmm, Yuk Cari Tau!').split('•').map(x => x.trim());
+    c.fillStyle = '#f4f6fa'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam); c.fillStyle = '#111'; c.font = '900 34px Nunito'; c.textAlign = 'left'; c.fillText(ph.judul || 'Tetap Upload', 32, 140);
+    c.fillStyle = '#666'; c.font = '600 21px Nunito'; c.fillText('Akun yang tetap aktif selama liburan', 32, 176);
+    const kartu = [[nm[0], 'Cerita POV kejadian nyeleneh', '#4b0f6e', 'kb', true], [nm[1] || 'Hmm, Yuk Cari Tau!', 'Ilmu pengetahuan sehari-hari', '#0b1450', 'hm', true], ['Harita', 'Cerita sekolah • istirahat dulu', '#e8913a', 'H', false]];
+    kartu.forEach(([n, ket, warna, ini, aktif], i) => { const k = clamp((lt - 0.2 - i * 0.45) / 0.4); if (k <= 0) return; const y = 220 + i * 210 + (1 - k) * 40; c.globalAlpha = k * (aktif ? 1 : 0.6);
+      c.fillStyle = '#fff'; c.beginPath(); c.roundRect(28, y, 484, 180, 22); c.fill(); c.strokeStyle = aktif ? warna : '#ccc'; c.lineWidth = 4; c.stroke();
+      const lg = LOGO[ini]; if (lg && lg.complete && lg.naturalWidth) { c.save(); c.beginPath(); if (ini === 'kb') c.arc(100, y + 90, 54, 0, Math.PI * 2); else c.roundRect(46, y + 36, 108, 108, 20); c.clip(); c.drawImage(lg, 46, y + 36, 108, 108); c.restore(); }
+      else { c.fillStyle = warna; c.beginPath(); c.arc(100, y + 90, 50, 0, Math.PI * 2); c.fill(); c.fillStyle = '#fff'; c.font = '900 34px Nunito'; c.textAlign = 'center'; c.fillText(ini.toUpperCase(), 100, y + 102); c.textAlign = 'left'; }
+      c.fillStyle = '#111'; c.font = '900 ' + (n.length > 15 ? 26 : 30) + 'px Nunito'; c.fillText(n, 170, y + 70); c.fillStyle = '#555'; c.font = '600 19px Nunito'; c.fillText(ket, 170, y + 102);
+      c.fillStyle = aktif ? '#e6f7ee' : '#fdeee0'; c.beginPath(); c.roundRect(170, y + 120, aktif ? 210 : 220, 38, 19); c.fill(); c.fillStyle = aktif ? '#1e8e4f' : '#c0601a'; c.font = '800 19px Nunito'; c.fillText(aktif ? '● Upload seperti biasa' : '⏸ Libur sementara', 184, y + 146); c.globalAlpha = 1; });
+    return;
+  }
   if (ph.jenis === 'akun') { // profil Instagram dua akun lain (kokbegini.verse lalu hmmyukcaritau), digeser seperti berpindah akun
     const prof = (x0, A) => { c.save(); c.translate(x0, 0); c.fillStyle = '#fff'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam);
       c.fillStyle = '#111'; c.textAlign = 'center'; c.font = '800 30px Nunito'; c.fillText(A.user, 270, 128); c.textAlign = 'left'; c.font = '700 34px Nunito'; c.fillText('‹', 22, 130);

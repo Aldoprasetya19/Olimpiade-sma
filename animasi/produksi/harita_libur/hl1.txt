@@ -18,7 +18,8 @@ ALDO (kaget): "Oh iya, aku belum pernah kenalin akun yang lain!"
 ALDO {mcu:aldo} (senang, aldo:hadapKamera, statis): "Selain Harita, aku juga punya Kokbeginiverse, atau Kok Begini. Di sana isinya cerita POV dengan kejadian-kejadian nyeleneh."
 ALDO {mcu:aldo} (senyum, aldo:hadapKamera, statis): "Terus ada Hmm, Yuk Cari Tau! Kalau yang ini membahas ilmu pengetahuan dan hal-hal yang bikin penasaran dalam kehidupan sehari-hari."
 NARATOR {hp-akun} [Tetap Upload | kokbegini.verse • Hmm, Yuk Cari Tau!]: Aldo menunjukkan kedua nama akun itu.
-ALDO {mcu:aldo} (senang, aldo:hadapKamera, statis): "Dua akun itu tetap upload seperti biasa selama liburan. Jadi, kalian masih bisa mampir ke sana. Yang libur sementara cuma cerita Harita."
+ALDO {mcu:aldo} (senang, aldo:hadapKamera, statis): "Dua akun itu tetap upload seperti biasa selama liburan."
+ALDO {hp-akunDaftar} [Tetap Upload | kokbegini.verse • Hmm, Yuk Cari Tau!]: "Jadi, kalian masih bisa mampir ke sana. Yang libur sementara cuma cerita Harita."
 ALDO {cu:aldo} (senyum, aldo:hadapKamera, statis): "Selamat liburan, ya. Semoga ada waktu buat istirahat dan menikmati hari-hari kalian. Sampai ketemu lagi di cerita Harita berikutnya."
 [kamarHarita] dudukKiri=aldo depanMeja=gelly
 GELLY (senang, aldo:bukuTutup): "Sekarang bukunya boleh ditutup beneran?"

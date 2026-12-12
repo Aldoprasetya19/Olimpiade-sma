@@ -426,6 +426,11 @@ export function combine(...ps) { return Object.assign({}, ...ps); }
 
 // siklus jalan/lari prosedural (t detik)
 export function walkPose(t, speed = 1, run = false) {
+  if (G25 && !run) { const f = t * 5.4 * speed, sn = Math.sin(f), cs = Math.cos(f);
+    const a = sn * 0.46; // paha
+    const lutR = Math.max(0, Math.sin(f - 1.1)) * 0.95 + 0.12 * Math.max(0, cs), lutL = Math.max(0, Math.sin(f + Math.PI - 1.1)) * 0.95 + 0.12 * Math.max(0, -cs);
+    return { hipsY: HIP - 0.025 + Math.abs(cs) * 0.035, hipsZ_rot: sn * 0.045, hipsXp: sn * 0.025, hipsY_rot: sn * 0.08, torsoY: -sn * 0.14, torsoX: 0.05, torsoZ: -sn * 0.02, headY: sn * 0.05, headX: -0.02 + Math.abs(cs) * 0.015,
+      legR: a, legL: -a, kneeR: lutR, kneeL: lutL, shR: [-a * 0.85, 0, -0.1], shL: [a * 0.85, 0, 0.1], elR: -0.25 - Math.max(0, -a) * 0.9, elL: -0.25 - Math.max(0, a) * 0.9, gripR: 0.35, gripL: 0.35 }; }
   const f = t * (run ? 9 : 6) * speed;
   const a = Math.sin(f) * (run ? 0.9 : 0.5);
   return {

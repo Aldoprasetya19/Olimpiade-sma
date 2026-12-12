@@ -751,7 +751,7 @@ export const SETS = {
     scene.userData.clear = 0x111111;
     room(scene, { w: 9, d: 8, h: 4.2, wall: '#d9e4ee', floorMat: toon('#fff', { map: wood('#9c7250') }), ceil: '#e8edf2' });
     lights(scene, { sky: '#cfe0ff', ground: '#4a4050', hemi: 1.2, sun: '#9fb7ff', sunI: 0.7, sunPos: [-3, 6, 4] });
-    const lamp = new THREE.PointLight('#ffd9a0', 2.0, 6, 1.6); lamp.position.set(-1.0, 1.9, -3.2); scene.add(lamp);
+    const lamp = new THREE.PointLight('#ffd9a0', o.sore ? 0.55 : 2.0, 6, 1.6); lamp.position.set(-1.0, 1.9, -3.2); scene.add(lamp);
     const dk = desk(1.8, 0.9, 0.92, '#a0704c'); dk.position.set(-1.5, 0, -3.3); scene.add(dk);
     const ch = chair('#3b5b8a'); ch.name = 'kursiBelajar'; ch.position.set(-1.5, 0, -2.45); ch.rotation.y = Math.PI; scene.add(ch);
     if (o.kursiBalik) { ch.rotation.y = 0; ch.position.z = -2.2; } // kursi diputar menghadap ke kamar (bicara ke kamera)

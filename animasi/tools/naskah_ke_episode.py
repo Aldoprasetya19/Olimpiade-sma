@@ -391,6 +391,28 @@ def main():
             e['cam'] = cyc[k % len(cyc)]; e['flash'] = d['flash'] and k == 0; out.append(e)
     shots = out
     data = {'duration': duration, 'endcard': akhir and round(akhir - 0.05, 2), 'shots': shots}
+    # animasi luwes: ketukan kata per pembicara, amplop volume VO (30 fps) untuk gerak mulut, cue sfx (tawa)
+    allw = [w for seg in tr for w in seg.get('words', [])]; ketukan = {}
+    for L in lines:
+        if L['who'].strip().upper() == 'NARATOR' or 'batin' in (L['ex'] or ''): continue
+        ws = [w for w in allw if L['start'] - 0.05 <= w['s'] < L['end']]; last_h = -9; out_b = []
+        for i, w in enumerate(ws):
+            txt = w['w'].strip(); bare = txt.strip('.,?!"\'')
+            if not (i == 0 or len(bare) >= 6 or txt[-1:] in '.,?!'): continue
+            b_ = {'t': round(w['s'], 2), 'k': 0.8 if (i == 0 or txt[-1:] in '?!') else 0.5}
+            if w['s'] - last_h > 2.2 and len(bare) >= 5: b_['h'] = 1; last_h = w['s']
+            if txt.endswith('?'): b_['q'] = 1
+            out_b.append(b_)
+        ketukan.setdefault(key(L['who']), []).extend(out_b)
+    for k_ in ketukan: ketukan[k_].sort(key=lambda b_: b_['t'])
+    data['ketukan'] = ketukan; data['sfx'] = sfx_cues
+    try:
+        import numpy as np
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', a.vo, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], capture_output=True).stdout
+        x = np.frombuffer(raw, dtype=np.float32); hop = 16000 // 30; n_ = len(x) // hop
+        rms = np.sqrt(np.mean(x[:n_ * hop].reshape(n_, hop) ** 2, axis=1)); ref = np.percentile(rms[rms > 1e-4], 95) if (rms > 1e-4).any() else 1
+        data['amp'] = [round(float(min(1, v / ref)), 2) for v in rms]
+    except Exception as e: print('amplop audio gagal:', e)
     js = os.path.join(root, 'engine', 'episodes', f'{a.ep}.js')
     open(js, 'w').write("// Dibuat otomatis oleh tools/naskah_ke_episode.py — boleh diedit/ditambah shot khusus.\n"
                         "import { autoEpisode } from '../lib/auto.js';\n"

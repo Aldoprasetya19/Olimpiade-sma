@@ -6,12 +6,14 @@ import { toon, flat, lerp, clamp, noise1 } from './core.js';
 const HEAD_R = 0.42, HEAD_H = 0.74;
 // Gaya karakter: '25d' (default) = ilustrasi kartun bervolume (cel 2 nada + garis tinta tebal) di lingkungan 3D; ?gaya=blok = gaya bata lama
 export const GAYA = (typeof location !== 'undefined' && new URLSearchParams(location.search).get('gaya')) || '25d';
-const G25 = GAYA === '25d';
+const G2D = GAYA === '2d'; // tokoh 2D: warna rata tanpa bayangan + garis tinta tebal, rig & lingkungan tetap sama
+const G25 = GAYA === '25d' || G2D;
 const celGrad = (() => { const d = new Uint8Array([168, 168, 168, 255, 255, 255, 255, 255]); const t = new THREE.DataTexture(d, 2, 1, THREE.RGBAFormat); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
 const celCache = new Map();
 function cel(color, opts = {}) { // material tokoh: bayangan sederhana 2 nada, garis tepi tinta lebih tebal dari lingkungan
   if (!G25) return toon(color, opts);
   const key = color + JSON.stringify(opts); if (!opts.map && celCache.has(key)) return celCache.get(key);
+  if (G2D) { const m = new THREE.MeshBasicMaterial({ color: new THREE.Color(color), ...opts }); m.userData.outlineParameters = { thickness: 0.0115, color: [0.1, 0.06, 0.05], alpha: 1 }; if (!opts.map) celCache.set(key, m); return m; }
   const c = new THREE.Color(color); const m = new THREE.MeshToonMaterial({ color: c, gradientMap: celGrad, emissive: c.clone().multiplyScalar(0.16), ...opts });
   m.userData.outlineParameters = { thickness: 0.0085, color: [0.13, 0.08, 0.06], alpha: 1 };
   if (!opts.map) celCache.set(key, m); return m;

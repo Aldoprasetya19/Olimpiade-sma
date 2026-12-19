@@ -22,7 +22,8 @@ function serve() {
   const page = await browser.newPage({ viewport: process.env.LAND ? { width: 1280, height: 720 } : { width: 720, height: 1280 } });
   page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.error('[page]', m.text()); });
   page.on('pageerror', e => console.error('[pageerror]', e.message));
-  await page.goto(`http://localhost:${port}/index.html?ep=${ep}${process.env.LAND ? '&land=1' : ''}`);
+  const gaya = process.env.GAYA || ((fs.readFileSync(path.join(ROOT, 'episodes', ep + '.js'), 'utf8').match(/@gaya\s+(\w+)/) || [])[1]); // gaya tokoh per episode (// @gaya 2d)
+  await page.goto(`http://localhost:${port}/index.html?ep=${ep}${process.env.LAND ? '&land=1' : ''}${gaya ? '&gaya=' + gaya : ''}`);
   await page.waitForFunction(() => window.READY || window.ERROR, null, { timeout: 60000 });
   const err = await page.evaluate(() => window.ERROR); if (err) { console.error(err); process.exit(1); }
   const dur = await page.evaluate(() => window.DURATION);

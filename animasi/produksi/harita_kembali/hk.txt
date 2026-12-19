@@ -1,0 +1,21 @@
+# judul: HARITA | KEMBALI
+# akhir: HALAMAN BARU | Harita.cerita
+# gaya: 2d
+[kamarKembali] dudukKiri=aldo tamu=gelly
+NARATOR {lebar} (aldo:ambilBuku, gelly:kursiJauh, aldo=senyum, statis, sfx=kertas@membukanya): Aldo mengambil buku catatan dari rak, lalu membukanya di meja.
+NARATOR {dua} (aldo:bukuTerbuka, gelly:geserKursi, gelly=senang, statis): Gelly langsung menggeser kursi mendekat.
+GELLY (penasaran, aldo:bukuTerbuka): "Nah, akhirnya dibuka juga. Liburnya sudah selesai?"
+ALDO (santai, aldo:bukuTerbuka): "Buat adminnya, iya."
+GELLY (senang, aldo:bukuTerbuka): "Berarti aku bakal dikasih masalah lagi di cerita?"
+ALDO (senang, aldo:bukuTerbuka, sfx=tawa@Belum): "Belum mulai aja kamu sudah protes."
+NARATOR {mcu:aldo} (aldo:rapikanKamera, aldo=senyum, statis): Aldo merapikan posisi kamera, lalu menatap ke depan.
+ALDO {mcu:aldo} (senang, aldo:hadapKamera, statis): "Halo, teman-teman. Harita kembali!"
+ALDO {cu:aldo} (senyum, aldo:hadapKamera, statis): "Terima kasih buat yang masih mampir, nonton ulang cerita lama, atau ninggalin pesan selama aku istirahat."
+ALDO {mcu:aldo} (senang, aldo:hadapKamera, statis): "Setelah jeda sebentar, aku mau mulai cerita lagi. Tentang pertemanan, kejadian di sekolah, dan hal-hal kecil yang mungkin pernah kalian alami juga."
+GELLY (penasaran, aldo:hadapKamera): "Terus cerita pertamanya tentang apa?"
+NARATOR {cu:aldo} (aldo:tulis, aldo=senyum): Aldo melirik Gelly, lalu mulai menulis.
+ALDO (senang, aldo:tulis): "Tentang orang yang baru datang, tapi sudah banyak nanya."
+GELLY (heran, aldo:tulis): "Lah, aku lagi?"
+NARATOR {dua} (aldo:balikSatu, aldo=senang, gelly=senang, statis, sfx=tawa@tertawa, sfx=kertas@membalik): Mereka tertawa kecil. Aldo membalik halaman bukunya.
+ALDO {mcu:aldo} (senyum, aldo:hadapKamera, statis): "Yuk, mulai halaman baru. Selamat datang kembali di Harita."
+NARATOR {akhir}: Sampai ketemu di cerita berikutnya!

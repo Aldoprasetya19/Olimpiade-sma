@@ -768,6 +768,14 @@ export const SETS = {
       bukuT(-1.95, -3.3, 0.1, '#2d7dd2', '#1f3a93'); bukuT(-1.4, -3.35, -0.15, '#27ae60', '#1f3a93'); bukuT(-0.85, -3.25, 0.2, '#8b5a3c', '#444');
       const lbl = textPlane(0.24, 0.05, (c, w, h) => { c.fillStyle = '#f7e08a'; c.fillRect(0, 0, w, h); c.fillStyle = '#333'; c.font = `800 ${h * 0.7}px Nunito`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('STOK TOKO', w / 2, h / 2); }); lbl.rotation.x = -Math.PI / 2; lbl.position.set(-0.85, 0.99, -3.42); scene.add(lbl); }
     scene.userData.layar = { ctx: c.getContext('2d'), tex };
+    if (o.rakMeja) { // rak buku kecil di ujung kiri meja + buku catatan biru (diambil Aldo)
+      scene.add(box(0.03, 0.42, 0.34, '#7a5236', [-2.87, 1.17, -3.58])); scene.add(box(0.03, 0.42, 0.34, '#7a5236', [-1.8, 1.17, -3.58])); scene.add(box(1.1, 0.03, 0.34, '#7a5236', [-2.335, 1.39, -3.58])); scene.add(box(1.1, 0.4, 0.02, '#8a6244', [-2.335, 1.17, -3.75]));
+      const bn = new THREE.Group(); bn.name = 'bukuRak'; bn.add(box(0.03, 0.29, 0.22, '#2d7dd2', [0, 0, 0])); bn.add(box(0.022, 0.27, 0.205, '#fdfdf5', [0, 0, 0.012])); bn.position.set(-1.9, 1.11, -3.56); scene.add(bn); }
+    if (o.kameraMeja) { lp.visible = false; // ponsel di tripod mini menghadap kursi meja (kamera rekam Harita)
+      const tr = new THREE.Group(); tr.name = 'kameraMeja'; for (let i = 0; i < 3; i++) { const a = i * 2.094; const lg = box(0.014, 0.3, 0.014, '#2b2b2b', [Math.sin(a) * 0.06, 0.14, Math.cos(a) * 0.06], { rot: [Math.cos(a) * 0.25, 0, -Math.sin(a) * 0.25] }); tr.add(lg); }
+      tr.add(box(0.03, 0.12, 0.03, '#2b2b2b', [0, 0.34, 0])); const hp = new THREE.Group(); hp.position.y = 0.46; hp.add(box(0.1, 0.19, 0.014, '#1d1f24', [0, 0, 0])); hp.add(box(0.014, 0.014, 0.004, '#555', [0.025, 0.06, 0.009])); tr.add(hp);
+      tr.position.set(-0.85, 0.96, -3.45); scene.add(tr); }
+    if (o.kursiTamu) { const kt = chair('#c2703d'); kt.name = 'kursiTamu'; kt.position.set(-0.72, 0, -2.55); kt.rotation.y = Math.PI + 0.85; scene.add(kt); }
     const dl = mesh(new THREE.CylinderGeometry(0.12, 0.16, 0.06, 12), toon('#333')); dl.position.set(-0.85, 0.99, -3.5); scene.add(dl);
     scene.add(box(0.05, 0.5, 0.05, '#333', [-0.85, 1.25, -3.5]));
     for (let i = 0; i < 6; i++) scene.add(box(0.12, 0.32, 0.25, ['#c0392b', '#2980b9', '#27ae60', '#f39c12', '#8e44ad', '#16a085'][i], [-2.75 + i * 0.13, 1.12, -3.6]));

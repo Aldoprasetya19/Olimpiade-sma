@@ -8,6 +8,7 @@ Pemakaian:
 Format naskah (satu baris = satu kalimat VO, urutan sama dengan rekaman):
   # judul: BARIS 1 | BARIS 2            (judul hook 0,7 dtk; opsional)
   # akhir: BERSAMBUNG... | Bagian 2: X  (teks kartu akhir; opsional)
+  # gaya: 2d  (tokoh 2D warna rata, latar tetap 2,5D; tanpa baris ini = 2,5D)
   # akhir_setelah: 1.8  (tanpa baris {akhir}: kartu akhir muncul 1,8 dtk setelah VO selesai)
   [kelas] dudukKiri=aldo depanMeja=bagas        <- ganti lokasi + tokoh (lihat LOKASI di engine/lib/auto.js)
   [kantin grade=kenangan] kiri=aldo kanan=reno   <- grade opsional: hangat malam tegang kenangan pagi sore ancaman
@@ -418,7 +419,7 @@ def main():
         data['amp'] = [round(float(min(1, v / ref)), 2) for v in rms]
     except Exception as e: print('amplop audio gagal:', e)
     js = os.path.join(root, 'engine', 'episodes', f'{a.ep}.js')
-    open(js, 'w').write("// Dibuat otomatis oleh tools/naskah_ke_episode.py — boleh diedit/ditambah shot khusus.\n"
+    open(js, 'w').write("// Dibuat otomatis oleh tools/naskah_ke_episode.py — boleh diedit/ditambah shot khusus.\n" + (f"// @gaya {meta['gaya'][0]}\n" if meta.get('gaya') else '') +
                         "import { autoEpisode } from '../lib/auto.js';\n"
                         f"const DATA = {json.dumps(data, ensure_ascii=False)};\n"
                         "export const { shots, duration } = autoEpisode(DATA);\n")

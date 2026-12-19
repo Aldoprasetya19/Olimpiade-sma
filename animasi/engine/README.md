@@ -288,3 +288,14 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Mulut ikut volume audio: set `char.amp` (0..1, amplop RMS 30 fps dari VO) saat bicara.
 - Idle 2,5D hanya napas pelan (tanpa goyang terus-menerus).
 - Adegan uji: `episodes/uji_luwes.js` (kamera diam) → `output/Uji Luwes - Aldo Gelly (kamera diam).mp4`.
+
+## Gaya tokoh 2D + latar 2,5D (sejak "Harita Kembali", hk)
+- Header naskah `# gaya: 2d` → parser menulis `// @gaya 2d` di episode, `render.cjs` membuka halaman dengan `&gaya=2d` (bisa juga `GAYA=2d node render.cjs ...`).
+- Mode 2d memakai rig & gerak luwes yang sama dengan 2,5D, tetapi material tokoh warna rata tanpa bayangan (MeshBasic) + garis tinta lebih tebal; lingkungan tetap 2,5D/3D.
+- Tanpa header `gaya` episode tetap 2,5D (gaya bawaan).
+
+## Seri Harita "Kembali" (hk)
+- Lokasi `kamarKembali`: kamar sore + rak buku kecil di ujung kiri meja (buku catatan biru `bukuRak`), ponsel di tripod mini di meja (`kameraMeja`, kamera rekam Harita), kursi tamu Gelly (`kursiTamu`). Slot `dudukKiri` (Aldo) dan `tamu` (Gelly duduk di samping meja).
+- Pose khusus (`aksiKembali` di auto.js): `ambilBuku` (lihat rak → raih → genggam → bawa ke meja → buka sampul), `kursiJauh`/`geserKursi` (Gelly + kursinya bergeser mendekat), `rapikanKamera` (tangan kanan merapikan ponsel di tripod lalu menatap ke depan), `balikSatu` (satu halaman dibalik). Buku terbuka tampil untuk `bukuTerbuka`, `tulis`, `hadapKamera`, `balikSatu`.
+- Meja menghadap dinding, jadi kamera wajah (cu/mcu Aldo, cu Gelly, `dua`) ditaruh di atas meja dekat dinding dengan lensa lebar; `lebar` dari belakang-kiri memperlihatkan rak.
+

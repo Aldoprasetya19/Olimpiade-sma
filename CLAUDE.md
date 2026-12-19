@@ -15,6 +15,7 @@
 - **Kata benda di narasi harus terlihat** (permintaan pengguna): bila narasi menyebut benda (buku, roti, berkas, bel, laptop, pintu, botol, dll.), tampilkan bendanya di shot itu, dan aksi pada benda (menutup buku, membuka bungkus roti, meletakkan berkas) diperagakan oleh tokoh yang benar dengan kamera ke tokoh tersebut. Lihat pose/kamera di `animasi/engine/README.md`.
 - **Standar kualitas animasi** (arahan pengguna): ikuti bagian "Standar kualitas animasi cerita" di `animasi/engine/README.md` — tindakan terlihat & tepat waktu dengan VO, properti lengkap, kamera sesuai cerita, gerak bertahap, pendengar menoleh ke pembicara, cek render sebelum diserahkan.
 - **Gaya visual Harita = karakter 2,5D di lingkungan 3D** (permintaan pengguna): ilustrasi kartun bervolume, bayangan sederhana, garis tinta; lihat bagian "Gaya karakter 2,5D" di `animasi/engine/README.md` dan `animasi/engine/lembar_tokoh_25d.jpg`. Jangan kembali ke gaya bata kecuali diminta.
+- **Opsi tokoh 2D** (permintaan pengguna, mulai "Harita Kembali"): header naskah `# gaya: 2d` → tokoh warna rata + garis tinta, latar tetap 2,5D. Lihat bagian "Gaya tokoh 2D" di `animasi/engine/README.md`.
 - **Usaha keluarga Aldo = toko kelontong/sembako**, bukan konter pulsa (lihat `animasi/engine/TOKOH.md`).
 - Nama sekolah di semua video: **SMAN 1 NYUATAN** (papan gerbang, dsb.).
 - Jangan analisis ulang video referensi; semua yang perlu sudah tercatat di file-file di atas.

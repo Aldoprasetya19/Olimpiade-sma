@@ -1,0 +1,701 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.8,
+  "text": " Selamat, nak. Ibu bangga.",
+  "words": [
+   {
+    "w": " Selamat,",
+    "s": 0.0,
+    "e": 0.76
+   },
+   {
+    "w": " nak.",
+    "s": 0.96,
+    "e": 1.28
+   },
+   {
+    "w": " Ibu",
+    "s": 1.62,
+    "e": 1.92
+   },
+   {
+    "w": " bangga.",
+    "s": 1.92,
+    "e": 2.8
+   }
+  ]
+ },
+ {
+  "start": 3.42,
+  "end": 5.06,
+  "text": " Aldo membaca pesan itu,",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 3.42,
+    "e": 3.78
+   },
+   {
+    "w": " membaca",
+    "s": 3.78,
+    "e": 4.22
+   },
+   {
+    "w": " pesan",
+    "s": 4.22,
+    "e": 4.52
+   },
+   {
+    "w": " itu,",
+    "s": 4.52,
+    "e": 5.06
+   }
+  ]
+ },
+ {
+  "start": 5.28,
+  "end": 8.0,
+  "text": " lalu menatap Stefan yang sedang menahan tawa.",
+  "words": [
+   {
+    "w": " lalu",
+    "s": 5.28,
+    "e": 5.56
+   },
+   {
+    "w": " menatap",
+    "s": 5.56,
+    "e": 5.98
+   },
+   {
+    "w": " Stefan",
+    "s": 5.98,
+    "e": 6.46
+   },
+   {
+    "w": " yang",
+    "s": 6.46,
+    "e": 6.78
+   },
+   {
+    "w": " sedang",
+    "s": 6.78,
+    "e": 7.22
+   },
+   {
+    "w": " menahan",
+    "s": 7.22,
+    "e": 7.62
+   },
+   {
+    "w": " tawa.",
+    "s": 7.62,
+    "e": 8.0
+   }
+  ]
+ },
+ {
+  "start": 8.36,
+  "end": 10.38,
+  "text": " Fan! Hapus! Aku salah kirim!",
+  "words": [
+   {
+    "w": " Fan!",
+    "s": 8.36,
+    "e": 8.64
+   },
+   {
+    "w": " Hapus!",
+    "s": 8.8,
+    "e": 9.24
+   },
+   {
+    "w": " Aku",
+    "s": 9.48,
+    "e": 9.72
+   },
+   {
+    "w": " salah",
+    "s": 9.72,
+    "e": 10.0
+   },
+   {
+    "w": " kirim!",
+    "s": 10.0,
+    "e": 10.38
+   }
+  ]
+ },
+ {
+  "start": 10.96,
+  "end": 13.32,
+  "text": " Terlambat. Ibu sudah membaca.",
+  "words": [
+   {
+    "w": " Terlambat.",
+    "s": 10.96,
+    "e": 11.72
+   },
+   {
+    "w": " Ibu",
+    "s": 12.04,
+    "e": 12.28
+   },
+   {
+    "w": " sudah",
+    "s": 12.28,
+    "e": 12.52
+   },
+   {
+    "w": " membaca.",
+    "s": 12.52,
+    "e": 13.32
+   }
+  ]
+ },
+ {
+  "start": 14.14,
+  "end": 16.96,
+  "text": " Geli tertawa, lalu mengulurkan tangan.",
+  "words": [
+   {
+    "w": " Geli",
+    "s": 14.14,
+    "e": 14.32
+   },
+   {
+    "w": " tertawa,",
+    "s": 14.32,
+    "e": 15.16
+   },
+   {
+    "w": " lalu",
+    "s": 15.54,
+    "e": 15.84
+   },
+   {
+    "w": " mengulurkan",
+    "s": 15.84,
+    "e": 16.48
+   },
+   {
+    "w": " tangan.",
+    "s": 16.48,
+    "e": 16.96
+   }
+  ]
+ },
+ {
+  "start": 17.14,
+  "end": 19.24,
+  "text": " Tapi serius, Doh. Selamat!",
+  "words": [
+   {
+    "w": " Tapi",
+    "s": 17.14,
+    "e": 17.38
+   },
+   {
+    "w": " serius,",
+    "s": 17.38,
+    "e": 17.92
+   },
+   {
+    "w": " Doh.",
+    "s": 18.1,
+    "e": 18.36
+   },
+   {
+    "w": " Selamat!",
+    "s": 18.58,
+    "e": 19.24
+   }
+  ]
+ },
+ {
+  "start": 19.64,
+  "end": 20.74,
+  "text": " Aldo menyalaminya.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 19.64,
+    "e": 20.06
+   },
+   {
+    "w": " menyalaminya.",
+    "s": 20.06,
+    "e": 20.74
+   }
+  ]
+ },
+ {
+  "start": 21.36,
+  "end": 24.38,
+  "text": " Hisari dan Jillian datang membawa rapor masing-masing.",
+  "words": [
+   {
+    "w": " Hisari",
+    "s": 21.36,
+    "e": 21.72
+   },
+   {
+    "w": " dan",
+    "s": 21.72,
+    "e": 21.94
+   },
+   {
+    "w": " Jillian",
+    "s": 21.94,
+    "e": 22.46
+   },
+   {
+    "w": " datang",
+    "s": 22.46,
+    "e": 22.96
+   },
+   {
+    "w": " membawa",
+    "s": 22.96,
+    "e": 23.42
+   },
+   {
+    "w": " rapor",
+    "s": 23.42,
+    "e": 23.78
+   },
+   {
+    "w": " masing",
+    "s": 23.78,
+    "e": 24.06
+   },
+   {
+    "w": "-masing.",
+    "s": 24.06,
+    "e": 24.38
+   }
+  ]
+ },
+ {
+  "start": 24.88,
+  "end": 26.06,
+  "text": " Selamat, Doh.",
+  "words": [
+   {
+    "w": " Selamat,",
+    "s": 24.88,
+    "e": 25.5
+   },
+   {
+    "w": " Doh.",
+    "s": 25.5,
+    "e": 26.06
+   }
+  ]
+ },
+ {
+  "start": 26.26,
+  "end": 27.12,
+  "text": " Kalian juga!",
+  "words": [
+   {
+    "w": " Kalian",
+    "s": 26.26,
+    "e": 26.64
+   },
+   {
+    "w": " juga!",
+    "s": 26.64,
+    "e": 27.12
+   }
+  ]
+ },
+ {
+  "start": 27.12,
+  "end": 29.88,
+  "text": " Hisari nomor satu, Jillian nomor tiga.",
+  "words": [
+   {
+    "w": " Hisari",
+    "s": 27.12,
+    "e": 27.9
+   },
+   {
+    "w": " nomor",
+    "s": 27.9,
+    "e": 28.18
+   },
+   {
+    "w": " satu,",
+    "s": 28.18,
+    "e": 28.66
+   },
+   {
+    "w": " Jillian",
+    "s": 28.9,
+    "e": 29.12
+   },
+   {
+    "w": " nomor",
+    "s": 29.12,
+    "e": 29.36
+   },
+   {
+    "w": " tiga.",
+    "s": 29.36,
+    "e": 29.88
+   }
+  ]
+ },
+ {
+  "start": 30.14,
+  "end": 31.26,
+  "text": " Foto bertiga dulu, yuk!",
+  "words": [
+   {
+    "w": " Foto",
+    "s": 30.14,
+    "e": 30.28
+   },
+   {
+    "w": " bertiga",
+    "s": 30.28,
+    "e": 30.62
+   },
+   {
+    "w": " dulu,",
+    "s": 30.62,
+    "e": 30.86
+   },
+   {
+    "w": " yuk!",
+    "s": 30.96,
+    "e": 31.26
+   }
+  ]
+ },
+ {
+  "start": 31.68,
+  "end": 35.48,
+  "text": " Boleh, tapi kirim fotonya jangan salah tempat lagi.",
+  "words": [
+   {
+    "w": " Boleh,",
+    "s": 31.68,
+    "e": 32.4
+   },
+   {
+    "w": " tapi",
+    "s": 32.7,
+    "e": 33.16
+   },
+   {
+    "w": " kirim",
+    "s": 33.16,
+    "e": 33.46
+   },
+   {
+    "w": " fotonya",
+    "s": 33.46,
+    "e": 33.9
+   },
+   {
+    "w": " jangan",
+    "s": 33.9,
+    "e": 34.16
+   },
+   {
+    "w": " salah",
+    "s": 34.16,
+    "e": 34.38
+   },
+   {
+    "w": " tempat",
+    "s": 34.38,
+    "e": 34.7
+   },
+   {
+    "w": " lagi.",
+    "s": 34.7,
+    "e": 35.48
+   }
+  ]
+ },
+ {
+  "start": 35.94,
+  "end": 38.3,
+  "text": " Mereka berdiri di depan papan tulis.",
+  "words": [
+   {
+    "w": " Mereka",
+    "s": 35.94,
+    "e": 36.3
+   },
+   {
+    "w": " berdiri",
+    "s": 36.3,
+    "e": 36.88
+   },
+   {
+    "w": " di",
+    "s": 36.88,
+    "e": 37.04
+   },
+   {
+    "w": " depan",
+    "s": 37.04,
+    "e": 37.28
+   },
+   {
+    "w": " papan",
+    "s": 37.28,
+    "e": 37.56
+   },
+   {
+    "w": " tulis.",
+    "s": 37.56,
+    "e": 38.3
+   }
+  ]
+ },
+ {
+  "start": 38.66,
+  "end": 40.34,
+  "text": " Geli memegang ponsel Aldo,",
+  "words": [
+   {
+    "w": " Geli",
+    "s": 38.66,
+    "e": 38.86
+   },
+   {
+    "w": " memegang",
+    "s": 38.86,
+    "e": 39.3
+   },
+   {
+    "w": " ponsel",
+    "s": 39.3,
+    "e": 39.66
+   },
+   {
+    "w": " Aldo,",
+    "s": 39.66,
+    "e": 40.34
+   }
+  ]
+ },
+ {
+  "start": 40.54,
+  "end": 43.16,
+  "text": " sementara Stefan merapikan kursi yang menghalangi.",
+  "words": [
+   {
+    "w": " sementara",
+    "s": 40.54,
+    "e": 40.92
+   },
+   {
+    "w": " Stefan",
+    "s": 40.92,
+    "e": 41.38
+   },
+   {
+    "w": " merapikan",
+    "s": 41.38,
+    "e": 41.96
+   },
+   {
+    "w": " kursi",
+    "s": 41.96,
+    "e": 42.46
+   },
+   {
+    "w": " yang",
+    "s": 42.46,
+    "e": 42.62
+   },
+   {
+    "w": " menghalangi.",
+    "s": 42.62,
+    "e": 43.16
+   }
+  ]
+ },
+ {
+  "start": 43.56,
+  "end": 45.02,
+  "text": " Setelah foto diambil,",
+  "words": [
+   {
+    "w": " Setelah",
+    "s": 43.56,
+    "e": 43.98
+   },
+   {
+    "w": " foto",
+    "s": 43.98,
+    "e": 44.24
+   },
+   {
+    "w": " diambil,",
+    "s": 44.24,
+    "e": 45.02
+   }
+  ]
+ },
+ {
+  "start": 45.3,
+  "end": 49.48,
+  "text": " Aldo memastikan nama Ibu di layar sebelum mengirim kabarnya.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 45.3,
+    "e": 45.62
+   },
+   {
+    "w": " memastikan",
+    "s": 45.62,
+    "e": 46.3
+   },
+   {
+    "w": " nama",
+    "s": 46.3,
+    "e": 46.78
+   },
+   {
+    "w": " Ibu",
+    "s": 46.78,
+    "e": 47.28
+   },
+   {
+    "w": " di",
+    "s": 47.28,
+    "e": 47.56
+   },
+   {
+    "w": " layar",
+    "s": 47.56,
+    "e": 48.08
+   },
+   {
+    "w": " sebelum",
+    "s": 48.08,
+    "e": 48.6
+   },
+   {
+    "w": " mengirim",
+    "s": 48.6,
+    "e": 48.98
+   },
+   {
+    "w": " kabarnya.",
+    "s": 48.98,
+    "e": 49.48
+   }
+  ]
+ },
+ {
+  "start": 49.86,
+  "end": 53.26,
+  "text": " Ia menunggu balasan sambil melihat foto mereka bertiga.",
+  "words": [
+   {
+    "w": " Ia",
+    "s": 49.86,
+    "e": 50.08
+   },
+   {
+    "w": " menunggu",
+    "s": 50.08,
+    "e": 50.48
+   },
+   {
+    "w": " balasan",
+    "s": 50.48,
+    "e": 51.14
+   },
+   {
+    "w": " sambil",
+    "s": 51.14,
+    "e": 51.56
+   },
+   {
+    "w": " melihat",
+    "s": 51.56,
+    "e": 51.94
+   },
+   {
+    "w": " foto",
+    "s": 51.94,
+    "e": 52.28
+   },
+   {
+    "w": " mereka",
+    "s": 52.28,
+    "e": 52.6
+   },
+   {
+    "w": " bertiga.",
+    "s": 52.6,
+    "e": 53.26
+   }
+  ]
+ },
+ {
+  "start": 53.74,
+  "end": 55.48,
+  "text": " Tak lama kemudian, pesan masuk!",
+  "words": [
+   {
+    "w": " Tak",
+    "s": 53.74,
+    "e": 53.88
+   },
+   {
+    "w": " lama",
+    "s": 53.88,
+    "e": 54.06
+   },
+   {
+    "w": " kemudian,",
+    "s": 54.06,
+    "e": 54.7
+   },
+   {
+    "w": " pesan",
+    "s": 54.9,
+    "e": 55.06
+   },
+   {
+    "w": " masuk!",
+    "s": 55.06,
+    "e": 55.48
+   }
+  ]
+ },
+ {
+  "start": 55.48,
+  "end": 57.12,
+  "text": " Loh, Ibu datang!",
+  "words": [
+   {
+    "w": " Loh,",
+    "s": 55.48,
+    "e": 56.3
+   },
+   {
+    "w": " Ibu",
+    "s": 56.52,
+    "e": 56.66
+   },
+   {
+    "w": " datang!",
+    "s": 56.66,
+    "e": 57.12
+   }
+  ]
+ }
+]

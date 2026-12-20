@@ -1,0 +1,36 @@
+# judul: IBU | SATU KELAS
+# akhir: BERSAMBUNG | Bu, Aku Peringkat Dua!
+# jam: 09.31
+
+[kelas] dudukKiri=aldo dudukKanan=gelly depanMeja=stefan
+STEFAN (bercanda, aldo:hp, stefan:hp): Selamat, Nak. Ibu bangga.
+NARATOR {hp-grup} [Grup Kelas XI | >Aldo: Bu, aku dapat peringkat dua!! | Stefan: Selamat, Nak. Ibu bangga.]: Aldo membaca pesan itu,
+NARATOR {mcu:stefan} (stefan:tutupMulut, stefan=senyum, aldo:hp, aldo=malu): lalu menatap Stefan yang sedang menahan tawa.
+ALDO (malu, aldo:hp): Fan, hapus. Aku salah kirim!
+STEFAN (bercanda, stefan:hp, aldo:hp): Terlambat. Ibu sudah membaca.
+NARATOR {cu:gelly} (gelly=senyum, gelly:ulurTangan, aldo:hp, sfx=tawa@tertawa): Gelly tertawa, lalu mengulurkan tangan.
+GELLY (senyum, gelly:jabatDuduk, aldo:hpMeja): Tapi serius, Do. Selamat!
+
+[kelas] dudukKiri=aldo dudukKanan=gelly berdiriKanan=stefan
+NARATOR {dua} (aldo:jabatDuduk, gelly:jabatDuduk, aldo=senyum, gelly=senyum, sfx=salaman@menyalaminya): Aldo menyalaminya.
+
+[kelas] dudukKiri=aldo dudukKanan=gelly berdiriKanan=stefan sampingAldo=hissari sampingGelly=jillian
+NARATOR {lebar} (statis, hissari:datangRapor, jillian:datangRapor, aldo:hpMeja, hissari=senyum, jillian=senyum): Hissari dan Jillian datang membawa rapor masing-masing.
+HISSARI (ramah, hissari:raporSatu, jillian:raporSatu, aldo:hpMeja): Selamat, Do!
+ALDO (gembira, hissari:raporSatu, jillian:raporSatu, aldo:hpMeja): Kalian juga! Hissari nomor satu, Jillian nomor tiga. Foto bertiga dulu, yuk.
+JILLIAN (bercanda, hissari:raporSatu, jillian:raporSatu, aldo:hpMeja): Boleh. Tapi kirim fotonya jangan salah tempat lagi.
+
+[kelas] fotoA=hissari fotoB=aldo fotoC=jillian fotoPonsel=gelly kursiStefan=stefan dudukKiri=kosong dudukKanan=kosong
+NARATOR {lebar} (hissari:raporSatu, jillian:raporSatu, gelly:potret, stefan:kursiRapi, aldo=senyum, hissari=senyum, jillian=senyum): Mereka berdiri di depan papan tulis.
+NARATOR {mcu:gelly} (gelly:potret, stefan:kursiRapi, hissari:raporSatu, jillian:raporSatu): Gelly memegang ponsel Aldo,
+NARATOR {mcu:stefan} (stefan:dorongKursi, gelly:potret, hissari:raporSatu, jillian:raporSatu, sfx=kursi@merapikan): sementara Stefan merapikan kursi yang menghalangi.
+
+[kelas] fotoA=hissari fotoB=aldo fotoC=jillian kursiStefan=stefan dudukKiri=kosong dudukKanan=kosong
+NARATOR {lebar} (flash, hissari:raporSatu, jillian:raporSatu, stefan:kursiRapi, aldo=senyum, hissari=senyum, jillian=senyum, sfx=jepret@setelah): Setelah foto diambil,
+NARATOR {hp} [Ibu | >Bu, aku dapat peringkat dua!!]: Aldo memastikan nama “Ibu” di layar sebelum mengirim kabarnya.
+
+[kelas] dudukKiri=aldo dudukKanan=gelly
+NARATOR {cu:aldo} (aldo:hp, aldo=senyum): Ia menunggu balasan sambil melihat foto mereka bertiga.
+NARATOR {hp} (sfx=ding@masuk) [Ibu | >Bu, aku dapat peringkat dua!! | Selamat, Nak! Ibu sudah di depan sekolah.]: Tak lama kemudian, pesan masuk.
+ALDO {cu:aldo} (kaget, aldo:hp): Lho? Ibu datang?
+NARATOR {akhir}: Bersambung…

@@ -1,0 +1,347 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 60.45,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "STEFAN": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "GELLY": {
+   "warna": "#C7A4FF"
+  },
+  "HISSARI": {
+   "warna": "#FFB3C7"
+  },
+  "JILLIAN": {
+   "warna": "#A8D8F8"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 60.45,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.96,
+     "teks": "Selamat,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 0.96,
+     "end": 1.62,
+     "teks": "Nak.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 1.62,
+     "end": 2.95,
+     "teks": "Ibu bangga.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 3.42,
+     "end": 4.52,
+     "teks": "Aldo membaca pesan"
+    },
+    {
+     "start": 4.52,
+     "end": 5.21,
+     "teks": "itu,"
+    },
+    {
+     "start": 5.28,
+     "end": 6.46,
+     "teks": "lalu menatap Stefan"
+    },
+    {
+     "start": 6.46,
+     "end": 7.62,
+     "teks": "yang sedang menahan"
+    },
+    {
+     "start": 7.62,
+     "end": 8.15,
+     "teks": "tawa."
+    },
+    {
+     "start": 8.36,
+     "end": 8.8,
+     "teks": "Fan,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 8.8,
+     "end": 9.48,
+     "teks": "hapus.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 9.48,
+     "end": 10.53,
+     "teks": "Aku salah kirim!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 10.96,
+     "end": 12.04,
+     "teks": "Terlambat.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 12.04,
+     "end": 13.47,
+     "teks": "Ibu sudah membaca.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 13.82,
+     "end": 15.54,
+     "teks": "Gelly tertawa,"
+    },
+    {
+     "start": 15.54,
+     "end": 16.48,
+     "teks": "lalu mengulurkan"
+    },
+    {
+     "start": 16.48,
+     "end": 17.11,
+     "teks": "tangan."
+    },
+    {
+     "start": 17.14,
+     "end": 18.25,
+     "teks": "Tapi serius,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 18.25,
+     "end": 18.58,
+     "teks": "Do.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 18.58,
+     "end": 19.39,
+     "teks": "Selamat!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 19.64,
+     "end": 20.89,
+     "teks": "Aldo menyalaminya."
+    },
+    {
+     "start": 21.23,
+     "end": 22.46,
+     "teks": "Hissari dan Jillian"
+    },
+    {
+     "start": 22.46,
+     "end": 24.33,
+     "teks": "datang membawa rapor"
+    },
+    {
+     "start": 24.33,
+     "end": 24.73,
+     "teks": "masing-masing."
+    },
+    {
+     "start": 24.88,
+     "end": 25.88,
+     "teks": "Selamat,",
+     "siapa": "HISSARI"
+    },
+    {
+     "start": 25.88,
+     "end": 26.26,
+     "teks": "Do!",
+     "siapa": "HISSARI"
+    },
+    {
+     "start": 26.26,
+     "end": 27.51,
+     "teks": "Kalian juga!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 27.51,
+     "end": 28.9,
+     "teks": "Hissari nomor satu,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 28.9,
+     "end": 30.14,
+     "teks": "Jillian nomor tiga.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.14,
+     "end": 30.96,
+     "teks": "Foto bertiga dulu,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.96,
+     "end": 31.41,
+     "teks": "yuk.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 31.68,
+     "end": 32.7,
+     "teks": "Boleh.",
+     "siapa": "JILLIAN"
+    },
+    {
+     "start": 32.7,
+     "end": 33.9,
+     "teks": "Tapi kirim fotonya",
+     "siapa": "JILLIAN"
+    },
+    {
+     "start": 33.9,
+     "end": 34.7,
+     "teks": "jangan salah tempat",
+     "siapa": "JILLIAN"
+    },
+    {
+     "start": 34.7,
+     "end": 35.63,
+     "teks": "lagi.",
+     "siapa": "JILLIAN"
+    },
+    {
+     "start": 35.94,
+     "end": 37.04,
+     "teks": "Mereka berdiri di"
+    },
+    {
+     "start": 37.04,
+     "end": 38.45,
+     "teks": "depan papan tulis."
+    },
+    {
+     "start": 38.58,
+     "end": 39.3,
+     "teks": "Gelly memegang"
+    },
+    {
+     "start": 39.3,
+     "end": 40.49,
+     "teks": "ponsel Aldo,"
+    },
+    {
+     "start": 40.54,
+     "end": 41.38,
+     "teks": "sementara Stefan"
+    },
+    {
+     "start": 41.38,
+     "end": 42.62,
+     "teks": "merapikan kursi yang"
+    },
+    {
+     "start": 42.62,
+     "end": 43.31,
+     "teks": "menghalangi."
+    },
+    {
+     "start": 43.56,
+     "end": 44.24,
+     "teks": "Setelah foto"
+    },
+    {
+     "start": 44.24,
+     "end": 45.17,
+     "teks": "diambil,"
+    },
+    {
+     "start": 45.3,
+     "end": 46.78,
+     "teks": "Aldo memastikan nama"
+    },
+    {
+     "start": 46.78,
+     "end": 48.08,
+     "teks": "“Ibu” di layar"
+    },
+    {
+     "start": 48.08,
+     "end": 48.98,
+     "teks": "sebelum mengirim"
+    },
+    {
+     "start": 48.98,
+     "end": 49.63,
+     "teks": "kabarnya."
+    },
+    {
+     "start": 49.86,
+     "end": 51.14,
+     "teks": "Ia menunggu balasan"
+    },
+    {
+     "start": 51.14,
+     "end": 52.28,
+     "teks": "sambil melihat foto"
+    },
+    {
+     "start": 52.28,
+     "end": 53.41,
+     "teks": "mereka bertiga."
+    },
+    {
+     "start": 53.74,
+     "end": 54.9,
+     "teks": "Tak lama kemudian,"
+    },
+    {
+     "start": 54.9,
+     "end": 55.63,
+     "teks": "pesan masuk."
+    },
+    {
+     "start": 56.0,
+     "end": 56.52,
+     "teks": "Lho?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 56.52,
+     "end": 57.27,
+     "teks": "Ibu datang?",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "IBU",
+  "baris2": "SATU KELAS",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 57.15,
+  "end": 60.45,
+  "judul": "BERSAMBUNG",
+  "sub": "Bu, Aku Peringkat Dua!"
+ }
+}

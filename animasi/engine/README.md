@@ -323,3 +323,9 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
   memeluk rapor) + `terimaSertN` (murid berputar ke guru, menerima, kembali menghadap kelas). Tangan pemberi–penerima bertemu ±13 cm.
 - Foto: figuran `fotografer` (fotografer sekolah, DSLR; pose `potretDslr`), slot `fotografer`, `fotoA/B/C`.
   Kamera `{mcu:fotografer}` dari sisi kanannya (DSLR terlihat), lalu `{lebar}` sudut pandang kamera + `(flash)` + sfx `jepret`.
+- tn2 (IBU | SATU KELAS): pose `datangRapor` (berjalan dari belakang kelas lewat lorong ±1,6 ke slot `sampingAldo`/`sampingGelly`,
+  memegang satu rapor), `raporSatu`, `ulurTangan`/`jabatDuduk` (salaman dua teman sebangku; tangan bertemu di atas meja),
+  `dorongKursi`/`kursiRapi` (kursi penghalang didorong ke samping, slot `kursiStefan`), Gelly memotret dengan ponsel di slot `fotoPonsel`.
+- Pelajaran kamera 2,5D: kepala tokoh ±1 m lebarnya, jadi kamera setinggi bahu di kelas hampir selalu tertutup kepala murid
+  yang duduk. Pakai kamera tinggi (y ≈ 2,9–4) yang melihat dari atas kepala, atau jarak ≥ 4 m untuk two-shot vertikal.
+  Teman yang berdiri di `depanMeja` menutupi kamera depan; pindahkan ia (mis. `berdiriKanan`) bila adegan butuh kamera depan.

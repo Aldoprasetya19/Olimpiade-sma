@@ -19,7 +19,7 @@ export const LOKASI = {
   rumah: { set: 'rumah', grade: 'malam', bounds: [-5.6, 5.6, -5.1, 5.1],
     slot: { meja: [0, 1.0, Math.PI, true], dudukKiri: [0, 1.0, Math.PI, true], kiriMeja: [-1.25, 0, Math.PI / 2, true], kananMeja: [1.25, 0, -Math.PI / 2, true], seberang: [0, -1.0, 0, true], dapur: [2.0, -4.1, Math.PI * 0.1, false], dekatMeja: [1.6, 0.2, -Math.PI / 2, false] } },
   kelas: { set: 'kelas', grade: 'pagi', bounds: [-6.1, 6.1, -5.6, 5.6], center: [0, -4.4], seats: [[-0.47, -1.45], [0.47, -1.45], [-0.47, 0.85], [0.47, 0.85], [2.73, -1.45], [3.67, -1.45], [-3.67, -1.45], [-2.73, -1.45], [2.73, 0.85], [3.67, 0.85], [-3.67, 0.85], [-2.73, 0.85], [-0.47, 3.15], [0.47, 3.15], [2.73, 3.15], [3.67, 3.15], [-3.67, 3.15], [-2.73, 3.15]],
-    slot: { dudukKiri: [-0.47, -1.45, Math.PI, true], dudukKanan: [0.47, -1.45, Math.PI, true], depanMeja: [-0.2, -3.4, 0, false], depanMejaKiri: [-0.47, -2.75, 0, false], depanSamping: [-1.7, -2.5, 0.85, false], tengahKiri: [-0.47, 0.85, Math.PI, true], tengahKanan: [0.47, 0.85, Math.PI, true], depanKiri: [-0.47, -1.45, Math.PI, true], belakangA: [0, 4.75, Math.PI - 0.15, false], belakangG: [-0.95, 4.4, Math.PI / 2 + 0.25, false], belakangS: [0.95, 4.4, -Math.PI / 2 - 0.25, false], berdiriKanan: [0.5, -0.85, Math.PI - 0.35, false], ambang1: [5.2, -4.3, -Math.PI / 2 - 0.5, false], ambang2: [5.4, -3.3, -Math.PI / 2 - 0.3, false], guruDepan: [1.7, -4.3, -0.35, false], kursiKiriLuar: [-2.73, -1.45, Math.PI, true], kursiKananLuar: [2.73, -1.45, Math.PI, true], depanA: [-1.6, -3.8, 0, false], depanB: [-0.1, -3.8, 0, false], depanC: [1.4, -3.8, 0, false], tibaKanan: [0.88, -4.0, 0, false], salamH: [-1.1, -3.7, 0.5, false], salamA1: [-0.1, -3.8, -0.5, false], salamA2: [-0.1, -3.7, 0.5, false], salamJ: [0.9, -3.8, -0.5, false], guruSamping: [2.75, -4.5, -0.55, false], lorong: [1.6, -1.45, -Math.PI / 2, false] } },
+    slot: { dudukKiri: [-0.47, -1.45, Math.PI, true], dudukKanan: [0.47, -1.45, Math.PI, true], depanMeja: [-0.2, -3.4, 0, false], depanMejaKiri: [-0.47, -2.75, 0, false], depanSamping: [-1.7, -2.5, 0.85, false], tengahKiri: [-0.47, 0.85, Math.PI, true], tengahKanan: [0.47, 0.85, Math.PI, true], depanKiri: [-0.47, -1.45, Math.PI, true], belakangA: [0, 4.75, Math.PI - 0.15, false], belakangG: [-0.95, 4.4, Math.PI / 2 + 0.25, false], belakangS: [0.95, 4.4, -Math.PI / 2 - 0.25, false], berdiriKanan: [0.5, -0.85, Math.PI - 0.35, false], ambang1: [5.2, -4.3, -Math.PI / 2 - 0.5, false], ambang2: [5.4, -3.3, -Math.PI / 2 - 0.3, false], guruDepan: [1.7, -4.3, -0.35, false], kursiKiriLuar: [-2.73, -1.45, Math.PI, true], kursiKananLuar: [2.73, -1.45, Math.PI, true], depanA: [-1.6, -3.8, 0, false], depanB: [-0.1, -3.8, 0, false], depanC: [1.4, -3.8, 0, false], fotografer: [-0.1, -2.5, Math.PI, false], fotoA: [-1.1, -3.8, 0.12, false], fotoB: [-0.1, -3.8, 0.12, false], fotoC: [0.9, -3.8, 0.12, false], tibaKanan: [0.88, -4.0, 0, false], salamH: [-1.1, -3.7, 0.5, false], salamA1: [-0.1, -3.8, -0.5, false], salamA2: [-0.1, -3.7, 0.5, false], salamJ: [0.9, -3.8, -0.5, false], guruSamping: [2.75, -4.5, -0.55, false], lorong: [1.6, -1.45, -Math.PI / 2, false] } },
   kamar: { set: 'kamar', grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], slot: { mejaBelajar: [-1.5, -2.45, Math.PI, true], kasur: [2.4, -0.2, Math.PI, false], pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] } },
   jalanAspal: { set: 'jalan', setOpts: { speed: 9, motors: [[0, 1.2, '#c0392b', 'motor1'], [0, -1.2, '#2980b9', 'motor2']] }, grade: 'pagi', bounds: [-30, 30, -20, 20], slot: MOTOR_SLOT },
   jalanTanah: { set: 'jalan', setOpts: { speed: 5, tanah: true, kelapa: true, motors: [[0, 1.2, '#c0392b', 'motor1'], [0, -1.2, '#2980b9', 'motor2']] }, grade: 'pagi', bounds: [-30, 30, -20, 20], slot: MOTOR_SLOT },
@@ -418,6 +418,8 @@ export function autoShot(d) {
       else if (d.loc === 'kamarKembali' && (kind === 'cu' || kind === 'mcu') && who === 'gelly' && heads.gelly) { const h = heads.gelly; cam = { pos: [-1.3, h.y + 0.15, -3.9], look: [h.x, h.y - (kind === 'cu' ? 0.18 : 0.45), h.z], fov: kind === 'cu' ? 70 : 80 }; }
       else if (d.loc === 'kamarKembali' && kind === 'dua') cam = d.pose?.gelly === 'geserKursi' ? { pos: [-0.55, 2.0, -3.92], look: [-0.45, 1.3, -2.2], fov: 76 } : { pos: [-0.98, 2.05, -3.92], look: [-1.0, 1.3, -2.45], fov: 80 };
       else if (d.loc === 'minimarket' && kind === 'dua') cam = { pos: [-0.9, 2.2, -2.3], look: [1.7, 1.45, 0.8], fov: 52 };
+      else if (d.loc === 'kelas' && kind === 'mcu' && who === 'fotografer') cam = { pos: [2.8, 2.0, -2.95], look: [-0.2, 1.62, -2.75], fov: 54 }; // fotografer dari samping, tiga murid di belakangnya
+      else if (d.loc === 'kelas' && kind === 'lebar' && d.cast?.fotoB) cam = { pos: [-1.5, 2.3, -1.0], look: [-0.1, 1.45, -3.8], fov: 72 }; // sudut pandang kamera foto
       else if (d.loc === 'kelas' && kind === 'lebar' && d.cast?.depanB) cam = { pos: [-2.2, 2.65, 0.4], look: [-0.1, 1.2, -3.8], fov: 60 }; // tiga murid berdiri di depan kelas, dilihat dari bangku
       else if (d.loc === 'kelas' && kind === 'mcu' && who === 'aldo' && (d.cast?.salamA1 || d.cast?.salamA2)) { const cx = d.cast.salamA1 ? -0.6 : 0.4; cam = d.cast.salamA1 ? { pos: [-0.55, 2.5, -0.4], look: [cx, 1.25, -3.8], fov: 64 } : { pos: [-0.9, 2.5, -0.6], look: [cx, 1.25, -3.8], fov: 64 }; } // salaman di depan kelas
       else if (d.loc === 'kelas' && kind === 'kedepan' && d.cast?.kursiKananLuar && d.cast.kursiKananLuar !== 'kosong') cam = { pos: [0.4, 2.1, -5.0], look: [1.8, 1.2, -2.0], fov: 60 }; // dari pojok depan kanan: jalur lorong kanan ke depan kelas
@@ -581,7 +583,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
@@ -761,11 +763,13 @@ function sertifikat(n) { // lembar sertifikat peringkat (kertas krem, bingkai em
   x.font = '18px Oswald, sans-serif'; x.fillStyle = '#555'; x.fillText('SMAN 1 NYUATAN', 160, 168);
   x.fillStyle = '#c9a23a'; x.beginPath(); x.arc(258, 178, 16, 0, Math.PI * 2); x.fill();
   const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace;
-  const m = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.245), new THREE.MeshBasicMaterial({ map: tx, side: THREE.DoubleSide }));
-  m.userData.outlineParameters = { visible: false }; const g = new THREE.Group(); g.add(m); return g;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.245), new THREE.MeshBasicMaterial({ map: tx }));
+  const bk = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.245), new THREE.MeshBasicMaterial({ color: '#efe6cf' })); bk.rotation.y = Math.PI; // sisi belakang polos (tulisan tidak terbalik)
+  m.userData.outlineParameters = bk.userData.outlineParameters = { visible: false }; const g = new THREE.Group(); g.add(m, bk); return g;
 }
 
-let SERT_DADA = [0, 0.42, 0.3], SERT_POSE = { shR: [-0.75, 0, 0.55], elR: -0.9, shL: [-0.75, 0, -0.55], elL: -0.9, gripR: 0.6, gripL: 0.6 }, SERT_PUTAR = 1.0;
+let SERT_DADA = [0, 0.5, 0.78], SERT_POSE = { shR: [-0.85, 0, 0.3], elR: -0.55, shL: [-0.85, 0, -0.3], elL: -0.55, gripR: 0.6, gripL: 0.6 }, SERT_PUTAR = 1.85;
+let SERT_G = [-0.3, 0.7, -1.1], SERT_M = [-0.35, 0.4, -1.2];
 let SALAM_Z = 0.2, SALAM_ZL = 0.95;
 const campur = (p, P, w) => w > 0 ? mixPose(p, combine(p, P), Math.min(1, w)) : p;
 function aksiTiga(name, c, p, t, LT, LD, S, ps) {
@@ -820,22 +824,33 @@ function aksiTiga(name, c, p, t, LT, LD, S, ps) {
   const mS = /^(sertifikat|salam|terimaSert)(\d)?$/.exec(ps);
   if (mS || ps === 'beriSert') {
     const n = mS?.[2] || (ps === 'beriSert' ? 3 : ''); let sf = U.sert; if (!sf) { sf = U.sert = sertifikat(n); }
-    const pasang = (par, pos, rot) => { if (sf.parent !== par) par.add(sf); sf.position.set(...pos); sf.rotation.set(...rot); };
-    const keDada = () => pasang(c.torso, SERT_DADA, [-0.12, 0, 0]);
+    const pasang = (par, pos, rot) => { sf.scale.setScalar(1); if (sf.parent !== par) par.add(sf); sf.position.set(...pos); sf.rotation.set(...rot); };
+    const keDada = () => { pasang(c.torso, SERT_DADA, [-0.12, 0, 0]); sf.scale.setScalar(1.5); };
     if (mS?.[1] === 'sertifikat') { keDada(); p = campur(p, SERT_POSE, 1); }
     else if (mS?.[1] === 'salam') pasang(c.handOf(1), [0.0, -0.14, 0.06], [0, Math.PI / 2, 0.15]); // dipegang tangan kiri di samping badan
     else if (ps === 'beriSert') { // guru: ambil sertifikat dari atas rapor -> ulurkan ke kanan -> lepas -> tangan kembali
       const ulur = mulus(0.35, 1.0, LT) * (1 - mulus(1.45, 2.0, LT));
-      p = campur(p, { shR: [-1.15, 0, -0.35], elR: -0.25, gripR: 0.7, torsoY: -0.15, headY: -0.35 }, ulur);
+      p = campur(p, { shR: [SERT_G[0], 0, SERT_G[1]], elR: SERT_G[2], gripR: 0.7, torsoY: -0.15, headY: -0.35 }, ulur);
       if (LT < 1.3) pasang(c.handOf(-1), [0, -0.12, 0.08], [Math.PI / 2, 0, Math.PI / 2]); else sf.visible = false;
     } else if (mS?.[1] === 'terimaSert') { // murid: menoleh & berputar ke guru -> terima -> kembali menghadap kelas memegang sertifikat
       const putar = mulus(0.0, 0.5, LT) * (1 - mulus(1.6, 2.2, LT)), raih = mulus(0.7, 1.15, LT) * (1 - mulus(1.45, 1.9, LT)), pegang = mulus(1.55, 2.1, LT);
       c.root.rotation.y += SERT_PUTAR * putar;
-      p = campur(p, { shR: [-1.1, 0, 0.1], elR: -0.25, gripR: 0.7, headX: 0.05 }, raih);
+      p = campur(p, { shR: [SERT_M[0], 0, SERT_M[1]], elR: SERT_M[2], gripR: 0.7, headX: 0.05 }, raih);
       p = campur(p, SERT_POSE, pegang);
       if (LT < 1.3) sf.visible = false; else if (LT < 1.9) { sf.visible = true; pasang(c.handOf(-1), [0, -0.12, 0.08], [Math.PI / 2, 0, -Math.PI / 2]); } else { sf.visible = true; keDada(); }
     }
     if (globalThis.CEK_SERT) { const v = new THREE.Vector3(), w = new THREE.Vector3(), q = new THREE.Vector3(); c.handOf(-1).getWorldPosition(v); c.handOf(1).getWorldPosition(w); sf.getWorldPosition(q); console.warn('SERT', name, ps, LT.toFixed(2), [v, w, q].map(o => [o.x, o.y, o.z].map(k => k.toFixed(2)).join(',')).join(' | ')); }
+  }
+  if (ps === 'potretDslr') { // fotografer: angkat kamera ke mata -> bidik -> jepret (kilat) -> turunkan sedikit
+    if (!U.dslr) { const g = new THREE.Group(); g.add(box(0.15, 0.1, 0.075, '#1d1d1f', [0, 0, 0])); g.add(box(0.05, 0.035, 0.05, '#2b2b2e', [0.03, 0.065, 0]));
+      const ln = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.038, 0.09, 16), new THREE.MeshBasicMaterial({ color: '#111' })); ln.rotation.x = Math.PI / 2; ln.position.set(0, 0, 0.075); g.add(ln);
+      const fl = box(0.04, 0.02, 0.012, '#dfe6ee', [0.03, 0.09, 0.022]); g.add(fl); U.kilat = fl;
+      const L2 = new THREE.PointLight('#ffffff', 0, 6, 1.2); L2.position.set(0, 0.1, 0.3); g.add(L2); U.kilatL = L2; U.dslr = g;
+      c.handOf(-1).add(g); g.position.set(-0.12, -0.1, 0.16); g.rotation.set(0, Math.PI, 0); g.scale.setScalar(1.7); }
+    const angkat = mulus(0.05, 0.6, LT), tJ = U.tJ ?? 99, k = LT > tJ && LT < tJ + 0.12 ? 1 : 0;
+    p = campur(p, POSES.berdiri, 1); p = campur(p, { ...POSES.potret, headX: 0.1 }, angkat); p = tambah(p, { torsoX: -0.04 }, k);
+    U.kilatL.intensity = k * 4; U.kilat.material.color.set(k ? '#ffffff' : '#dfe6ee');
+    if (S.scene.userData) S.scene.userData.kilatFoto = k;
   }
   if (ps === 'rapor' || ps === 'beriSert') { // guru memeluk tumpukan rapor dengan tangan kiri
     if (!U.rapor) { const g = new THREE.Group(); for (let i = 0; i < 4; i++) { g.add(box(0.24, 0.022, 0.32, ['#7a1f2b', '#6d1a25'][i % 2], [0, i * 0.024, 0])); }

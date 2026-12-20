@@ -318,3 +318,8 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
   `berdiriTahan` (tetap berdiri sambil mengusap lutut), `rapor` (guru memeluk tumpukan rapor).
 - *maju* (tanpa "ke depan") di kelas juga memicu aksi `kedepan`.
 - Kamera kelas: guru di depan dari lorong murid; `lebar` dengan guru = dari belakang kiri; tiga murid di depan & salaman dari bangku.
+- Sertifikat (tn1): pose `sertifikatN` (dipegang dua tangan di depan dada, tulisan "SERTIFIKAT / PERINGKAT N / SMAN 1 NYUATAN",
+  sisi belakang polos), `salamN` (salaman sambil memegang sertifikat di tangan kiri), `beriSert` (guru menyerahkan, tetap
+  memeluk rapor) + `terimaSertN` (murid berputar ke guru, menerima, kembali menghadap kelas). Tangan pemberi–penerima bertemu ±13 cm.
+- Foto: figuran `fotografer` (fotografer sekolah, DSLR; pose `potretDslr`), slot `fotografer`, `fotoA/B/C`.
+  Kamera `{mcu:fotografer}` dari sisi kanannya (DSLR terlihat), lalu `{lebar}` sudut pandang kamera + `(flash)` + sfx `jepret`.

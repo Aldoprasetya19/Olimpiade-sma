@@ -271,13 +271,18 @@
     },
     {
      "start": 47.92,
-     "end": 49.3,
-     "teks": "dan Jillian sambil"
+     "end": 48.72,
+     "teks": "dan Jillian"
     },
     {
-     "start": 49.3,
+     "start": 48.72,
+     "end": 49.7,
+     "teks": "sambil terus"
+    },
+    {
+     "start": 49.7,
      "end": 50.57,
-     "teks": "terus tersenyum."
+     "teks": "tersenyum."
     },
     {
      "start": 50.62,

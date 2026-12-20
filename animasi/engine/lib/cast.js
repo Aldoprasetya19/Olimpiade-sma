@@ -57,6 +57,7 @@ export const CAST = {
   wali: (o = {}) => new Char({ skin: '#b67b48', hair: '#555049', hairStyle: 'teacher', shirt: '#8a4b2a', pants: '#2f2f35', badge: false, mustache: true, glasses: true, blinkSeed: 2.4, ...o }),
   pekerja: (o = {}) => new Char({ skin: '#a96f3d', hairStyle: 'helmet', shirt: '#3d5a80', vest: '#ff8c1a', pants: '#34495e', badge: false, collar: false, blinkSeed: 0.5, ...o }),
   eko: (o = {}) => new Char({ skin: '#b67b48', hair: '#3a3530', hairStyle: 'teacher', shirt: '#2f5d8a', pants: '#2f2f35', badge: false, mustache: true, blinkSeed: 1.5, ...o }),
+  fotografer: (o = {}) => new Char({ skin: '#b5793f', hair: '#2a221c', hairStyle: 'sidepart', shirt: '#33414f', vest: '#6f7d45', pants: '#3b3b44', badge: false, blinkSeed: 1.9, ...o }), // figuran: fotografer sekolah (dewasa, rompi, kamera DSLR)
   agus: (o = {}) => new Char({ skin: '#a96f3d', hair: '#4a4540', hairStyle: 'teacher', shirt: '#6b4a8a', pants: '#2f2f35', badge: false, glasses: true, blinkSeed: 0.8, ...o }),
   crispin: (o = {}) => new Char({ skin: '#c48a5a', hair: '#5a5550', hairStyle: 'sidepart', shirt: '#2e7d5b', pants: '#2f2f35', badge: false, blinkSeed: 2.1, ...o }),
   almis: (o = {}) => new Char({ skin: '#b98050', hair: '#2f2a26', hairStyle: 'teacher', shirt: '#8e3b46', pants: '#2f2f35', badge: false, glasses: true, mustache: true, blinkSeed: 1.2, ...o }),

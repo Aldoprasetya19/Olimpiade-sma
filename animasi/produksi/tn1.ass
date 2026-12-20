@@ -81,8 +81,9 @@ Dialogue: 2,0:00:44.10,0:00:45.36,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(
 Dialogue: 2,0:00:45.36,0:00:46.15,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DEPAN KELAS.
 Dialogue: 2,0:00:46.50,0:00:47.65,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ALDO MENYALAMI
 Dialogue: 2,0:00:47.65,0:00:47.92,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HISSARI
-Dialogue: 2,0:00:47.92,0:00:49.30,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DAN JILLIAN SAMBIL
-Dialogue: 2,0:00:49.30,0:00:50.57,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TERUS TERSENYUM.
+Dialogue: 2,0:00:47.92,0:00:48.72,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DAN JILLIAN
+Dialogue: 2,0:00:48.72,0:00:49.70,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SAMBIL TERUS
+Dialogue: 2,0:00:49.70,0:00:50.57,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TERSENYUM.
 Dialogue: 2,0:00:50.62,0:00:51.89,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BEGITU KEMBALI KE
 Dialogue: 2,0:00:51.89,0:00:52.28,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BANGKU,
 Dialogue: 2,0:00:52.28,0:00:53.12,Narasi,,0,0,0,,{\pos(360,896)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IA MENGETIK PESAN

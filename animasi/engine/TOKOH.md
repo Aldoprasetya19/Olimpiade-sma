@@ -40,4 +40,6 @@ Di luar sekolah tiap tokoh memakai baju santai dengan warna tetap (`BAJU` di `li
 **Latar keluarga Aldo (permintaan pengguna):** usaha keluarga Aldo adalah **toko kelontong/sembako** (ada etalase, gudang belakang, buku rekap stok, lampu teras toko), **bukan konter pulsa**.
 
 Tokoh lama di luar daftar (dimas, reno, bagas, ibu, wali, pekerja) tetap ada untuk seri sebelumnya.
+Figuran tetap: `fotografer` = fotografer sekolah (pria dewasa, kemeja gelap + rompi hijau zaitun, membawa kamera DSLR; pose `potretDslr`).
+
 Nama yang tidak ada di daftar akan jadi figuran laki-laki generik; tambahkan dulu ke `TOKOH` bila tokoh itu penting.

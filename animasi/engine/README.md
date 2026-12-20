@@ -308,8 +308,10 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 
 ### Tambahan "TIGA | NAMA" (tn1)
 - Kelas: slot `kursiKiriLuar`/`kursiKananLuar` (bangku kolom samping baris depan), `depanA/B/C` (tiga murid berdiri di depan kelas
-  menghadap murid; `depanC` = titik akhir `kedepan` dari kanan), `salamH`+`salamA1` dan `salamA2`+`salamJ` (dua pasang saling
-  menghadap untuk salaman). Meja/kursi kelas kini bernama `meja_c_r` / `kursi_c_r_L|R`.
+  menghadap murid; `depanC` = titik akhir `kedepan` dari kanan), `salamH`+`salamA1` dan `salamA2`+`salamJ` (pasangan salaman berjarak ±1 m, badan
+  sedikit serong, wajah tetap ke arah kelas: jangan saling menghadap dekat — permintaan pengguna, terlihat seperti berciuman),
+  `tibaKanan` (titik akhir `kedepan` dari kanan), `guruSamping` (guru minggir saat murid berdiri di depan). Tiga murid berjarak 1,5 m.
+  Pose `salam`: lengan kanan terjulur, tangan bertemu (cek jarak tangan < 10 cm). Meja/kursi kelas kini bernama `meja_c_r` / `kursi_c_r_L|R`.
 - Pose kelas (`aksiTiga` di `lib/auto.js`): `hpMeja` (ponsel tergeletak di meja), `taruhHp` (ponsel dari tangan → meja → duduk lebih
   tegak), `raihHp` (lihat → raih → genggam → angkat), `tepukHp`/`tepukTangan` (tepuk tangan bergerak; figuran ikut bertepuk),
   `berdiriCepat` (bangkit tergesa, lutut membentur meja: meja bergetar, kursi terdorong, tangan memegang lutut; sfx `bentur`),

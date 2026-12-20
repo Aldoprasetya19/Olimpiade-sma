@@ -1,6 +1,7 @@
 # judul: TIGA | NAMA
 # akhir: BERSAMBUNG | Bu, Aku Peringkat Dua!
 # jam: 09.30
+# gaya: 25d
 
 [kelas] dudukKiri=aldo dudukKanan=gelly depanMeja=stefan
 GELLY (heran, aldo:hpMeja, stefan=senyum): Do... kamu sadar barusan manggil satu kelas “Bu”?
@@ -14,21 +15,21 @@ NARATOR {cu:aldo} (aldo:taruhHp, agus:rapor): Aldo meletakkan ponsel dan duduk l
 PAK AGUS (ramah, aldo:hpMeja, agus:rapor): Peringkat tiga, Jillian. Selamat!
 NARATOR {kedepan} (jillian=senyum, aldo:tepukHp, gelly:tepukTangan, stefan:tepukTangan, hissari:tepukTangan, agus:rapor, sfx=tepuk@diiringi): Jillian maju diiringi tepuk tangan.
 
-[kelas] guruDepan=agus dudukKiri=aldo dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=hissari kursiKananLuar=kosong depanC=jillian
+[kelas] guruDepan=agus dudukKiri=aldo dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=hissari kursiKananLuar=kosong tibaKanan=jillian
 PAK AGUS (ramah, aldo:hpMeja, agus:rapor): Peringkat dua... Aldo.
 GELLY (gembira, aldo:hpMeja, agus:rapor): Do! Kamu!
 NARATOR {mcu:aldo} (aldo:berdiriCepat, aldo=kaget, agus:rapor, sfx=bentur@berdiri): Aldo berdiri begitu cepat sampai lututnya menyenggol meja.
 ALDO (kaget, aldo:berdiriTahan, agus:rapor): Aduh—iya, Pak!
 PAK AGUS (ramah, aldo:berdiriTahan, agus:rapor): Dan peringkat satu, Hissari!
 
-[kelas] guruDepan=agus dudukKiri=kosong dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=kosong kursiKananLuar=kosong depanA=hissari depanB=aldo depanC=jillian
+[kelas] guruSamping=agus dudukKiri=kosong dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=kosong kursiKananLuar=kosong depanA=hissari depanB=aldo depanC=jillian
 NARATOR {lebar} (aldo=senyum, hissari=senyum, jillian=senyum, agus:rapor): Ketiganya berdiri di depan kelas.
 
-[kelas] guruDepan=agus dudukKiri=kosong dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=kosong kursiKananLuar=kosong salamH=hissari salamA1=aldo depanC=jillian
-NARATOR {mcu:aldo} (aldo:jabat, hissari:jabat, aldo=senyum, hissari=senyum, agus:rapor, sfx=salaman@menyalami): Aldo menyalami Hissari
+[kelas] guruSamping=agus dudukKiri=kosong dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=kosong kursiKananLuar=kosong salamH=hissari salamA1=aldo depanC=jillian
+NARATOR {mcu:aldo} (aldo:salam, hissari:salam, aldo=senyum, hissari=senyum, agus:rapor, sfx=salaman@menyalami): Aldo menyalami Hissari
 
-[kelas] guruDepan=agus dudukKiri=kosong dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=kosong kursiKananLuar=kosong depanA=hissari salamA2=aldo salamJ=jillian
-NARATOR {mcu:aldo} (aldo:jabat, jillian:jabat, aldo=senyum, jillian=senyum, agus:rapor, sfx=salaman@dan): dan Jillian sambil terus tersenyum.
+[kelas] guruSamping=agus dudukKiri=kosong dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=kosong kursiKananLuar=kosong depanA=hissari salamA2=aldo salamJ=jillian
+NARATOR {mcu:aldo} (aldo:salam, jillian:salam, aldo=senyum, jillian=senyum, agus:rapor, sfx=salaman@dan): dan Jillian sambil terus tersenyum.
 
 [kelas] guruDepan=agus dudukKiri=aldo dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=hissari kursiKananLuar=jillian
 NARATOR {cu:aldo} (aldo:hp, aldo=senyum): Begitu kembali ke bangku, ia mengetik pesan ke rumah.

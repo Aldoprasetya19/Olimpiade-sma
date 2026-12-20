@@ -416,7 +416,10 @@ export const SETS = {
     for (let r = 0; r < 3; r++) for (let i = 0; i < 8; i++) scene.add(box(0.28, 0.32, 0.2, ['#e74c3c', '#f1c40f', '#2d7dd2', '#27ae60', '#e67e22'][(i + r) % 5], [-3.4 + i * 0.36, 2.1 + r * 0.42, -2.62]));
     const pp = textPlane(3.6, 0.6, (c, w, h) => { c.fillStyle = '#2f6d3c'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.font = `900 ${h * 0.5}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('TOKO SEMBAKO BAROKAH', w / 2, h / 2 + 2); }); pp.position.set(-1.0, 3.25, -2.68); scene.add(pp);
     for (const x of [-0.8, 2.2]) { const ch = chair('#7a5236'); ch.position.set(x, 0, -1.6); ch.rotation.y = 0; scene.add(ch); }
-    const mj = box(0.6, 0.45, 0.6, '#7a5236', [-1.6, 0.225, -1.4]); scene.add(mj); const gl = mesh(new THREE.CylinderGeometry(0.05, 0.045, 0.12, 12), toon('#c08040')); gl.position.set(-1.6, 0.51, -1.4); scene.add(gl);
+    const mj = box(0.6, 0.45, 0.6, '#7a5236', [-1.6, 0.225, -1.4]); scene.add(mj);
+    if (o.teh === undefined) { const gl = mesh(new THREE.CylinderGeometry(0.05, 0.045, 0.12, 12), toon('#c08040')); gl.position.set(-1.6, 0.51, -1.4); scene.add(gl); }
+    else for (let i = 0; i < o.teh; i++) { const gl = new THREE.Group(); const k = mesh(new THREE.CylinderGeometry(0.09, 0.075, 0.24, 14), toon('#b5651d', { transparent: true, opacity: 0.85 })); k.position.y = 0.12; gl.add(k); gl.position.set(-1.75 + i * 0.3, 0.45, -1.35 + i * 0.08); scene.add(gl); } // gelas teh di meja kecil
+    if (o.kursiTeh) { const ch = chair('#7a5236'); ch.position.set(-2.4, 0, -1.6); scene.add(ch); } // kursi kedua di sisi lain meja
     const road = mesh(new THREE.PlaneGeometry(60, 4.5), noOutline(toon('#7a7a7a')), { cast: false }); road.rotation.x = -Math.PI / 2; road.position.set(0, 0.01, 4.6); scene.add(road);
     if (o.motor) { const m = motor('#16a085'); m.name = 'motorTamu'; m.position.set(1.4, 0, 3.4); m.rotation.y = Math.PI; scene.add(m); }
     for (let i = 0; i < 6; i++) { const t = tree(3 + (i % 3) * 0.5); t.position.set(-12 + i * 5, 0, 8.5 + (i % 2) * 1.5); scene.add(t); }

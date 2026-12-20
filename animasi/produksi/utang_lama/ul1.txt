@@ -1,0 +1,34 @@
+# judul: UTANG | LAMA
+# akhir: BERSAMBUNG | Utang Segelas Teh
+# gaya: 25d
+# jam: 16.42
+
+[depanToko] bangkuToko=aldo sampingAldo=stefan
+STEFAN {dua} (tegas, aldo:hp): Do, utangmu belum lunas.
+NARATOR {cu:aldo} (aldo:hp, aldo=kaget): Aldo langsung berhenti menggulir layar.
+ALDO {cu:aldo} (bingung, aldo:hp): Utang yang mana?
+
+[warung grade=kenangan] dudukKiri=aldo dudukKanan=stefan
+STEFAN {dua} (bercanda, aldo:teh, stefan:teh): Teh di warung waktu hujan.
+
+[depanToko] bangkuToko=aldo sampingAldo=stefan
+STEFAN {dua} (bercanda, aldo:hp): Kamu sendiri yang bilang, lain kali gantian.
+ALDO {dua} (senang, aldo:keToko): Oh, itu. Tunggu sini.
+
+[depanToko] kursiMeja=stefan sampingAldo=aldo
+NARATOR {lebar} (statis, aldo:bawaTeh, stefan=senyum): Aldo membelikan dua gelas teh.
+
+[depanTokoTeh] bangkuToko=aldo kursiMeja=stefan nava=nava gabriel=gabriel
+NARATOR {datang} (statis, nava:datangJalan, gabriel:datangJalan, aldo=senyum, stefan=senyum): Baru saja mereka duduk, Nava dan Gabriel datang.
+GABRIEL {cu:gabriel} (bercanda): Wah. Kami datang pas gelasnya sudah habis dibagi.
+ALDO {cu:aldo} (ramah): Mau sekalian?
+NAVA {cu:nava} (santai): Nggak usah. Habis ini ke taman, yuk. Foto berempat.
+GABRIEL {cu:gabriel} (ramah): Kali ini kamu ikut masuk foto, Do. Bukan pegang kamera terus.
+NARATOR {mcu:aldo} (statis, aldo:hp, aldo=senyum): Aldo tersenyum. Foto dirinya yang dulu mereka ambil di depan toko baru saja ia unggah ke story.
+ALDO {cu:aldo} (senyum, aldo:hp): Boleh. Habiskan teh dulu.
+NARATOR {hp-penonton} (statis) [Story Aldo | 38 | 41 | Stefan | Nava | Gabriel | Gelly | Hissari | #kosong]: Sambil mendengarkan, ia membuka daftar penonton lagi.
+STEFAN {cu:stefan} (curiga, aldo:hp): Dari tadi siapa yang kamu cari?
+ALDO {cu:aldo} (menghindar, aldo:hp): Nggak ada.
+NARATOR {cu:aldo} (statis, aldo:hpSimpan, aldo=kaget, sfx=getar@pesan): Saat ia hendak menyimpan ponsel, sebuah pesan masuk. Pengirimnya adalah orang yang sejak tadi ia tunggu.
+ALDO {cu:aldo} (senyum, aldo:hp): Akhirnya.
+NARATOR {akhir}: Bersambung…

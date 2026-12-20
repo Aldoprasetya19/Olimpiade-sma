@@ -356,3 +356,12 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Sisipan kertas baru: `{kertas} [NILAI | Nama: nilai | ...]` (nilai sama dilingkari merah + tanda "="),
   `{kertas} [SERTIFIKAT | NAMA | n]` (sertifikat dari dekat, peringkat dilingkari emas). Waktu animasi kertas memakai waktu kalimat (shot dipecah tetap bersambung).
 - Parser: `(statis)` kini juga tidak meninggalkan properti (mis. kertas dari kata "melihat sertifikat") di tangan tokoh pada baris berikutnya.
+
+### UTANG | LAMA (ul1)
+- `depanToko` = set `terasToko` (`kursiTeh`: kursi kedua di samping meja kecil; `teh: N` = N gelas teh di meja), grade senja.
+  `depanTokoTeh` = sama dengan 2 gelas teh. Slot `bangkuToko` (Aldo duduk), `kursiMeja` (Stefan duduk), `sampingAldo` (berdiri serong ke kamera),
+  `nava`, `gabriel` (berdiri di depan teras, serong ke kamera).
+- Kamera: `lebar`, `dua` (fungsi, tengah kepala), `cu/mcu:aldo`, `cu/mcu:stefan`, `datang` (dari jalan, z 9,8 — teman tampak berjalan datang),
+  `cu:nava` (dari sisi toko, karena Nava menatap Aldo), `cu:gabriel` (`kamDepan(h, dr)` = kamera di depan wajah tokoh, diputar dr rad).
+- Pose `aksiToko`: `keToko` (duduk → berdiri di 1,3 dtk terakhir), `bawaTeh` (berjalan membawa dua gelas, langkah berbasis jarak),
+  `datangJalan` (masuk dari jalan di depan toko), `hpSimpan` (ponsel diturunkan → bergetar → diangkat lagi).

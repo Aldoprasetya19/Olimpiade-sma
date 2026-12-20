@@ -166,6 +166,16 @@ LOKASI.rumahGelly = { set: 'teras', setOpts: { siang: true }, grade: 'pagi', bou
     'cu:gelly': { pos: [-0.25, 2.3, 4.3], look: [0.8, 1.8, 1.45], fov: 46 }, 'mcu:gelly': { pos: [-0.5, 2.4, 4.9], look: [0.8, 1.5, 1.45], fov: 54 },
     'cu:agus': { pos: [0.4, 2.3, 4.3], look: [-0.65, 1.8, 1.45], fov: 46 }, 'mcu:agus': { pos: [0.65, 2.4, 4.9], look: [-0.65, 1.5, 1.45], fov: 54 },
     sertGelly: { pos: [-0.2, 2.15, 3.3], look: [0.8, 1.55, 1.45], fov: 44 } } };
+LOKASI.depanToko = { set: 'terasToko', setOpts: { kursiTeh: true, teh: 0 }, grade: 'senja', bounds: [-8, 8, -2.4, 10], center: [-0.8, -1.0], // UTANG | LAMA: teras toko, meja kecil di antara dua kursi
+  slot: { bangkuToko: [-0.8, -1.6, 0, true], kursiMeja: [-2.4, -1.6, 0, true], sampingAldo: [0.75, -1.0, -1.15, false], nava: [0.6, 0.4, -1.3, false], gabriel: [1.85, 0.8, -1.5, false] },
+  lebarCam: { pos: [0.9, 3.0, 4.6], look: [-0.6, 1.1, -1.2], fov: 58 },
+  kam: { lebar: { pos: [0.9, 3.0, 4.6], look: [-0.6, 1.1, -1.2], fov: 58 }, dua: H => { const xs = Object.values(H).map(h => h.x), cx = (Math.min(...xs) + Math.max(...xs)) / 2, w = Math.max(...xs) - Math.min(...xs); return { pos: [cx, 2.8, 2.4 + w * 0.6], look: [cx, 1.25, -1.2], fov: 58 }; },
+    'cu:aldo': { pos: [-0.4, 2.35, 1.5], look: [-0.8, 1.6, -1.6], fov: 50 }, 'mcu:aldo': { pos: [-0.4, 2.4, 1.6], look: [-0.8, 1.3, -1.6], fov: 54 },
+    'cu:stefan': { pos: [-2.3, 2.3, 1.0], look: [-2.4, 1.6, -1.6], fov: 48 }, 'mcu:stefan': { pos: [-2.0, 2.4, 1.6], look: [-2.4, 1.3, -1.6], fov: 54 },
+    datang: { pos: [0.5, 3.4, 9.8], look: [1.2, 1.1, 0.4], fov: 66 },
+    'cu:nava': { pos: [0.0, 3.1, -2.2], look: [0.6, 1.65, 0.4], fov: 52 }, 'cu:gabriel': H => kamDepan(H.gabriel, 0.5) } };
+function kamDepan(h, dr) { const r = h.rot + dr, ds = 3.3; return { pos: [h.x + Math.sin(r) * ds, h.y + 0.6, h.z + Math.cos(r) * ds], look: [h.x, h.y - 0.1, h.z], fov: 46 }; }
+LOKASI.depanTokoTeh = { ...LOKASI.depanToko, setOpts: { kursiTeh: true, teh: 2 } };
 LOKASI.panggungGelap = { ...LOKASI.panggung, setOpts: { sorot: true, senter: 0.04 }, grade: 'sorot' };
 LOKASI.panggungSenter = { ...LOKASI.panggung, setOpts: { sorot: true, senter: 0.85 }, grade: 'sorot' };
 LOKASI.belakangPanggung = { set: 'belakangPanggung', grade: 'panggung', bounds: [-5.5, 6, -2.4, 14], center: [0.5, 0.5],
@@ -635,7 +645,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
@@ -661,6 +671,7 @@ export function autoShot(d) {
           c.root.position.x = px; c.root.position.z = pz; c.root.rotation.y = rot;
           if (d.loc === 'kamarKembali') p = aksiKembali(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'kelas') p = aksiTiga(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
+          if (d.loc === 'depanToko' || d.loc === 'depanTokoTeh') p = aksiToko(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'rumahGelly') p = aksiRumah(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'luarAula' || d.loc === 'aulaDalam' || d.loc === 'aulaKosong') { p = aksiAula(name, c, p, t, LT, LD, S, d.pose?.[name] || ''); if (/^(tepuk|raporSatu|rapor$|sertifikat|beriSert|terimaSert|potretDslr)/.test(d.pose?.[name] || '')) p = aksiTiga(name, c, p, t, LT, LD, S, d.pose[name]); }
           const talking = (d.talk || []).some(([a, b, w]) => (w === name || w === 'semua') && t >= a && t <= b);
@@ -845,6 +856,30 @@ let SERT_G = [-0.3, 0.7, -1.1], SERT_M = [-0.35, 0.4, -1.2];
 let JD_A = [-0.6, -0.5, -1.3], JD_G = [-1.3, 1.3, -0.1], JD_LEAN = 0.3;
 let SALAM_Z = 0.2, SALAM_ZL = 0.95;
 const campur = (p, P, w) => w > 0 ? mixPose(p, combine(p, P), Math.min(1, w)) : p;
+// UTANG | LAMA (ul1): Aldo berdiri ke toko, kembali membawa dua gelas teh, teman datang dari jalan, ponsel hendak disimpan lalu pesan masuk
+function aksiToko(name, c, p, t, LT, LD, S, ps) {
+  const U = c.userData || (c.userData = {});
+  if (ps === 'keToko') { // duduk → berdiri (condong, kaki mendorong) di akhir kalimat
+    const k = mulus(LD - 1.3, LD - 0.4, LT); p = campur(p, { ...POSES.berdiri, torsoX: 0.25 * Math.sin(Math.PI * k) }, k); c.root.position.z += 0.25 * k;
+  }
+  if (ps === 'bawaTeh') { // keluar dari pintu toko membawa dua gelas teh → jalan (lp) ke meja kecil → berhenti
+    if (!U.gl) { U.gl = [-1, 1].map(sd => { const g = glass('#b5651d'); c.handOf(sd).add(g); g.position.set(0, -0.2, 0.05); return g; }); }
+    const J = U.J ??= jalur([{ x: 0.9, z: -2.2 }, { x: 0.2, z: -0.7 }, { x: -1.35, z: -0.7 }]), q = (LT - 0.2) / Math.max(1.5, LD - 0.6);
+    const sj = trap(Math.max(0, Math.min(1, q))) * J.L, ps2 = diJalur(J, sj); c.root.position.x = ps2.x; c.root.position.z = ps2.z; c.root.rotation.y = arahJalur(J, Math.max(0.01, sj), Math.PI + 0.3);
+    p = q > 0 && q < 1 ? lp(c, sj, J.L) : POSES.berdiri; p = campur(p, { shR: [-0.7, 0, 0.15], elR: -1.0, shL: [-0.7, 0, -0.15], elL: -1.0, gripR: 0.8, gripL: 0.8 }, 1);
+  }
+  if (ps === 'datangJalan') { // datang dari jalan di depan toko (langkah berbasis jarak), berhenti menghadap kedua teman
+    const ex = U.ex ??= c.root.position.x, ez = U.ez ??= c.root.position.z, r1 = U.r1 ??= c.root.rotation.y;
+    const J = U.J ??= jalur([{ x: ex + 0.6, z: ez + 3.6 }, { x: ex + 0.3, z: ez + 1.4 }, { x: ex, z: ez }]), q = (LT - 0.3) / Math.max(1.5, LD - 0.8);
+    const sj = trap(Math.max(0, Math.min(1, q))) * J.L, ps2 = diJalur(J, sj); c.root.position.x = ps2.x; c.root.position.z = ps2.z; c.root.rotation.y = q >= 1 ? r1 : arahJalur(J, Math.max(0.01, sj), r1);
+    if (q < 1) p = q > 0 ? lp(c, sj, J.L) : POSES.berdiri;
+  }
+  if (ps === 'hpSimpan') { // ponsel diturunkan hendak disimpan → bergetar (pesan masuk) → diangkat lagi ke depan wajah
+    const turun = mulus(0.3, 1.0, LT) * (1 - mulus(LD * 0.55, LD * 0.55 + 0.5, LT)), getar = LT > LD * 0.5 && LT < LD * 0.5 + 0.5 ? Math.sin(LT * 90) * 0.02 : 0;
+    p = campur(p, POSES.hp, 1); p = campur(p, { shR: [-0.15, 0, 0.25], elR: -0.5, headX: 0.15 }, turun); p = tambah(p, { elR: getar }, 1);
+  }
+  return p;
+}
 // PERINGKAT TIGA | ADA DUA (pt1): Pak Agus mengantar sertifikat ke rumah Gelly
 let SR_A = { shR: [-1.25, 0, 0.12], elR: -0.25, torsoY: 0.45, headY: 0.2 }, SR_G = { shR: [-1.2, 0, 0.18], elR: -0.3, shL: [-1.2, 0, -0.18], elL: -0.3, torsoY: -0.45, headY: -0.2 };
 function aksiRumah(name, c, p, t, LT, LD, S, ps) {

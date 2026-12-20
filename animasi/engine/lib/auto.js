@@ -581,7 +581,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
@@ -753,6 +753,19 @@ const trap = (q, r = 0.22) => { q = Math.max(0, Math.min(1, q)); const v = 1 / (
 // ---- Harita "Kembali" (hk): ambil buku dari rak & membukanya, geser kursi, rapikan kamera, balik satu halaman
 const mulus = (a, b, x) => { const q = Math.max(0, Math.min(1, (x - a) / (b - a))); return q * q * (3 - 2 * q); };
 // TIGA | NAMA: ponsel diletakkan / diraih dari meja, berdiri tergesa (lutut menyenggol meja), tepuk tangan, rapor di tangan guru
+function sertifikat(n) { // lembar sertifikat peringkat (kertas krem, bingkai emas)
+  const cv = document.createElement('canvas'); cv.width = 320; cv.height = 230; const x = cv.getContext('2d');
+  x.fillStyle = '#fbf4e2'; x.fillRect(0, 0, 320, 230); x.strokeStyle = '#c9a23a'; x.lineWidth = 12; x.strokeRect(8, 8, 304, 214); x.lineWidth = 3; x.strokeRect(22, 22, 276, 186);
+  x.fillStyle = '#8a1c2b'; x.textAlign = 'center'; x.font = 'bold 40px Oswald, sans-serif'; x.fillText('SERTIFIKAT', 160, 78);
+  x.fillStyle = '#333'; x.font = 'bold 30px Oswald, sans-serif'; x.fillText('PERINGKAT ' + (n || ''), 160, 128);
+  x.font = '18px Oswald, sans-serif'; x.fillStyle = '#555'; x.fillText('SMAN 1 NYUATAN', 160, 168);
+  x.fillStyle = '#c9a23a'; x.beginPath(); x.arc(258, 178, 16, 0, Math.PI * 2); x.fill();
+  const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.245), new THREE.MeshBasicMaterial({ map: tx, side: THREE.DoubleSide }));
+  m.userData.outlineParameters = { visible: false }; const g = new THREE.Group(); g.add(m); return g;
+}
+
+let SERT_DADA = [0, 0.42, 0.3], SERT_POSE = { shR: [-0.75, 0, 0.55], elR: -0.9, shL: [-0.75, 0, -0.55], elL: -0.9, gripR: 0.6, gripL: 0.6 }, SERT_PUTAR = 1.0;
 let SALAM_Z = 0.2, SALAM_ZL = 0.95;
 const campur = (p, P, w) => w > 0 ? mixPose(p, combine(p, P), Math.min(1, w)) : p;
 function aksiTiga(name, c, p, t, LT, LD, S, ps) {
@@ -801,10 +814,30 @@ function aksiTiga(name, c, p, t, LT, LD, S, ps) {
   }
   if (ps === 'tepukTangan' || ps === 'tepukHp') { const o = 0.5 + 0.5 * Math.sin(t * Math.PI * 2 * 3.2 + c.root.position.x);
     p = combine(p, POSES.tepukTangan); p = tambah(p, { shR: [0, 0, -0.16], shL: [0, 0, 0.16] }, o); }
-  if (ps === 'salam') { // salaman berjarak: lengan kanan terjulur ke tengah, dua kali goyang ringan
+  if (/^salam\d?$/.test(ps)) { // salaman berjarak: lengan kanan terjulur ke tengah, dua kali goyang ringan
     const gy = Math.sin(Math.PI * 2 * 2.2 * LT) * mulus(0.5, 0.8, LT) * (1 - mulus(1.3, 1.6, LT));
     p = campur(p, { shR: [(c.root.rotation.y > 0 ? -0.92 : -1.08) + gy * 0.07, 0, c.root.rotation.y > 0 ? SALAM_ZL : SALAM_Z], elR: -0.05, gripR: 0.65, torsoX: 0.06, headY: -c.root.rotation.y * 0.85, headX: -0.04 }, mulus(0.05, 0.45, LT)); }
-  if (ps === 'rapor') { // guru memeluk tumpukan rapor dengan tangan kiri
+  const mS = /^(sertifikat|salam|terimaSert)(\d)?$/.exec(ps);
+  if (mS || ps === 'beriSert') {
+    const n = mS?.[2] || (ps === 'beriSert' ? 3 : ''); let sf = U.sert; if (!sf) { sf = U.sert = sertifikat(n); }
+    const pasang = (par, pos, rot) => { if (sf.parent !== par) par.add(sf); sf.position.set(...pos); sf.rotation.set(...rot); };
+    const keDada = () => pasang(c.torso, SERT_DADA, [-0.12, 0, 0]);
+    if (mS?.[1] === 'sertifikat') { keDada(); p = campur(p, SERT_POSE, 1); }
+    else if (mS?.[1] === 'salam') pasang(c.handOf(1), [0.0, -0.14, 0.06], [0, Math.PI / 2, 0.15]); // dipegang tangan kiri di samping badan
+    else if (ps === 'beriSert') { // guru: ambil sertifikat dari atas rapor -> ulurkan ke kanan -> lepas -> tangan kembali
+      const ulur = mulus(0.35, 1.0, LT) * (1 - mulus(1.45, 2.0, LT));
+      p = campur(p, { shR: [-1.15, 0, -0.35], elR: -0.25, gripR: 0.7, torsoY: -0.15, headY: -0.35 }, ulur);
+      if (LT < 1.3) pasang(c.handOf(-1), [0, -0.12, 0.08], [Math.PI / 2, 0, Math.PI / 2]); else sf.visible = false;
+    } else if (mS?.[1] === 'terimaSert') { // murid: menoleh & berputar ke guru -> terima -> kembali menghadap kelas memegang sertifikat
+      const putar = mulus(0.0, 0.5, LT) * (1 - mulus(1.6, 2.2, LT)), raih = mulus(0.7, 1.15, LT) * (1 - mulus(1.45, 1.9, LT)), pegang = mulus(1.55, 2.1, LT);
+      c.root.rotation.y += SERT_PUTAR * putar;
+      p = campur(p, { shR: [-1.1, 0, 0.1], elR: -0.25, gripR: 0.7, headX: 0.05 }, raih);
+      p = campur(p, SERT_POSE, pegang);
+      if (LT < 1.3) sf.visible = false; else if (LT < 1.9) { sf.visible = true; pasang(c.handOf(-1), [0, -0.12, 0.08], [Math.PI / 2, 0, -Math.PI / 2]); } else { sf.visible = true; keDada(); }
+    }
+    if (globalThis.CEK_SERT) { const v = new THREE.Vector3(), w = new THREE.Vector3(), q = new THREE.Vector3(); c.handOf(-1).getWorldPosition(v); c.handOf(1).getWorldPosition(w); sf.getWorldPosition(q); console.warn('SERT', name, ps, LT.toFixed(2), [v, w, q].map(o => [o.x, o.y, o.z].map(k => k.toFixed(2)).join(',')).join(' | ')); }
+  }
+  if (ps === 'rapor' || ps === 'beriSert') { // guru memeluk tumpukan rapor dengan tangan kiri
     if (!U.rapor) { const g = new THREE.Group(); for (let i = 0; i < 4; i++) { g.add(box(0.24, 0.022, 0.32, ['#7a1f2b', '#6d1a25'][i % 2], [0, i * 0.024, 0])); }
       g.add(box(0.1, 0.003, 0.05, '#d8b14a', [0, 0.096, -0.06])); U.rapor = g; const h = c.handOf(1); h.add(g); g.position.set(0.02, -0.1, 0.12); g.rotation.set(Math.PI / 2 - 0.2, 0, 0.1); }
     p = tambah(p, { shL: [-0.55, 0, 0.12], elL: -1.35, gripL: 0.8 }, 1);

@@ -16,6 +16,12 @@
 - **Standar kualitas animasi** (arahan pengguna): ikuti bagian "Standar kualitas animasi cerita" di `animasi/engine/README.md` — tindakan terlihat & tepat waktu dengan VO, properti lengkap, kamera sesuai cerita, gerak bertahap, pendengar menoleh ke pembicara, cek render sebelum diserahkan.
 - **Gaya visual Harita = karakter 2,5D di lingkungan 3D** (permintaan pengguna): ilustrasi kartun bervolume, bayangan sederhana, garis tinta; lihat bagian "Gaya karakter 2,5D" di `animasi/engine/README.md` dan `animasi/engine/lembar_tokoh_25d.jpg`. Jangan kembali ke gaya bata kecuali diminta.
 - **Opsi tokoh 2D** (permintaan pengguna, mulai "Harita Kembali"): header naskah `# gaya: 2d` → tokoh warna rata + garis tinta, latar tetap 2,5D. Lihat bagian "Gaya tokoh 2D" di `animasi/engine/README.md`.
+- **ARAHAN SEASON BARU HARITA** (pengguna, berlaku untuk semua episode baru): tokoh 2,5D di lingkungan 3D (bentuk khas tiap tokoh dipertahankan; `# gaya: 2d` hanya bila diminta). Wajib:
+  - **Bicara**: mulut & ekspresi sinkron dengan suara; gestur sesuai maksud kalimat (tanya/jelaskan/bercanda/menolak/marah), tangan hanya di kata penting, tidak mengulang ayunan yang sama tiap kalimat. Ketegasan suara ada di VO pengguna — sampaikan ke pengguna bila VO terdengar berbisik/mendayu.
+  - **Berjalan**: pakai `langkahPose` (langkah berbasis jarak): kaki tumpu diam di lantai, mulai dari berdiri, berhenti jelas, siklus berhenti saat tiba; dilarang tubuh meluncur / jalan di tempat. Jangan pakai `walkPose(t)` untuk perpindahan.
+  - **Pandangan**: menoleh hanya bila ada pemicu (dipanggil, suara, perhatian pindah), mata → kepala → bahu, tatapan ditahan; tidak ada geleng/tengok kanan-kiri sebagai animasi diam; tokoh boleh diam tenang.
+  - **Aksi**: utuh dari persiapan sampai selesai (lihat → raih → genggam → badan ikut); duduk turun bertumpu ke kursi, berdiri condong lalu kaki mendorong; reaksi pendengar seperlunya.
+  - **Cek sebelum render** dengan kamera diam: jalan tanpa meluncur (ukur slip kaki, lihat `episodes/uji_jalan.js`), langkah berhenti saat tubuh berhenti, tiap tolehan beralasan, kontak tangan–barang tepat, suara tegas & alami. Perbaiki dulu, baru tambahkan gerak kamera.
 - **Usaha keluarga Aldo = toko kelontong/sembako**, bukan konter pulsa (lihat `animasi/engine/TOKOH.md`).
 - Nama sekolah di semua video: **SMAN 1 NYUATAN** (papan gerbang, dsb.).
 - Jangan analisis ulang video referensi; semua yang perlu sudah tercatat di file-file di atas.

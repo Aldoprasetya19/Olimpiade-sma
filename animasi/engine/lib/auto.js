@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import { CAST, santai, TOKOH } from './cast.js';
 import { SETS, box, ukulele, roti, botol, pulpen, phone, piala, kalengCat, helm, glass, gitar, mikrofon, pasangGitar, gitarListrik, stik, ampli, syal } from './sets.js';
 import { hud as HUD } from './core.js';
-import { POSES, combine, addPose, idle, mixPose, walkPose, GAYA } from './char.js';
+import { POSES, combine, addPose, idle, mixPose, walkPose, langkahPose, GAYA } from './char.js';
 import { gesturBicara, gesturDengar, denyut, tambah, E as EZ } from './luwes.js';
 import { ease, lerp, GRADES as GRADES_REF } from './core.js';
 import { drawChat, drawLock, drawBanner, avatar, statusBar } from './phoneui.js';
@@ -526,17 +526,17 @@ export function autoShot(d) {
               if ((a.a === 'jalan' || a.a === 'endap') && P && a.dari === 'pintu') {
                 const o = { x: P.x - N.x * 0.7, z: P.z - N.z * 0.7 }, m = { x: P.x + N.x * 0.9, z: P.z + N.z * 0.9 };
                 const leaf = pintu.userData.leaf; if (leaf) leaf.rotation.y = -1.5 * ease(Math.max(0, Math.min(1, (t - a.t + 0.5) / 0.5))) * (q < 1.6 ? 1 : Math.max(0, 1 - (q - 1.6)));
-                if (q < 1) { let fx2, fz2, tx, tz; if (qc < 0.3) { const u = qc / 0.3; px = o.x + (m.x - o.x) * u; pz = o.z + (m.z - o.z) * u; tx = m.x - o.x; tz = m.z - o.z; } else { const u = ease((qc - 0.3) / 0.7); px = m.x + (B.x - m.x) * u; pz = m.z + (B.z - m.z) * u; tx = B.x - m.x; tz = B.z - m.z; }
-                  rot = Math.atan2(tx, tz); p = combine(walkPose(t, a.a === 'endap' ? 0.6 : 1), a.a === 'endap' ? { torsoX: 0.35, hipsY: 0.65 } : {}); }
+                if (q < 1) { const J = jalur([o, m, { x: B.x, z: B.z }]), sj = trap(qc) * J.L, ps = diJalur(J, sj); px = ps.x; pz = ps.z; rot = arahJalur(J, sj, B.r);
+                  p = combine(lp(c, sj, J.L, { A: a.a === 'endap' ? 0.28 : 0.4 }), a.a === 'endap' ? { torsoX: 0.35 } : {}); }
                 if (q < 0) { px = o.x; pz = o.z; }
               } else if ((a.a === 'jalan' || a.a === 'endap') && !chars[name].sit) { // berjalan sungguhan: posisi bergeser 2,6 m, langkah kaki sesuai kecepatan (bukan jalan di tempat)
-                const dd = (1 - ease(qc)) * 2.6; px = B.x - fx * dd; pz = B.z - fz * dd; const v = 2.6 / Math.max(0.5, a.dur) * 1.6 * Math.sin(Math.PI * Math.min(1, Math.max(0.15, qc))); if (q < 1 && q > 0) p = combine(walkPose(t, a.a === 'endap' ? 0.6 : Math.max(0.8, v)), a.a === 'endap' ? { torsoX: 0.35, hipsY: 0.65 } : {}); }
+                const sj = trap(qc) * 2.6, dd = 2.6 - sj; px = B.x - fx * dd; pz = B.z - fz * dd; if (q < 1 && q > 0) p = combine(lp(c, sj, 2.6, { A: a.a === 'endap' ? 0.28 : 0.4 }), a.a === 'endap' ? { torsoX: 0.35 } : {}); }
               else if (a.a === 'pergi' && P && a.lewat === 'pintu') { // keluar lewat pintu: jalan ke pintu, lalu menghilang di luar
                 if (q > 0) { const m = { x: P.x + N.x * 0.9, z: P.z + N.z * 0.9 }, o = { x: P.x - N.x * 0.9, z: P.z - N.z * 0.9 };
                   const leaf = pintu.userData.leaf; if (leaf) leaf.rotation.y = -1.5 * ease(Math.max(0, Math.min(1, (q - 0.55) / 0.15))) * (q < 1.2 ? 1 : Math.max(0, 1 - (q - 1.2) * 2));
-                  if (qc < 0.7) { const u = ease(qc / 0.7); px = B.x + (m.x - B.x) * u; pz = B.z + (m.z - B.z) * u; rot = Math.atan2(m.x - B.x, m.z - B.z); } else { const u = (qc - 0.7) / 0.3; px = m.x + (o.x - m.x) * u; pz = m.z + (o.z - m.z) * u; rot = Math.atan2(o.x - m.x, o.z - m.z); }
-                  p = q < 1 ? walkPose(t, 1.2) : p; if (q >= 1) c.root.visible = false; } }
-              else if (a.a === 'pergi') { if (q > 0) { const dd = ease(qc) * 3; px = B.x + fx * dd; pz = B.z + fz * dd; if (q < 1) p = walkPose(t, 1); } }
+                  const J = jalur([{ x: B.x, z: B.z }, m, o]), sj = trap(qc) * J.L, ps = diJalur(J, sj); px = ps.x; pz = ps.z; rot = arahJalur(J, sj);
+                  p = q < 1 ? lp(c, sj, J.L) : p; if (q >= 1) c.root.visible = false; } }
+              else if (a.a === 'pergi') { if (q > 0) { const dd = trap(qc) * 3; px = B.x + fx * dd; pz = B.z + fz * dd; if (q < 1) p = lp(c, dd, 3); } }
               else if (a.a === 'menoleh') { p = combine(p, { headY: (p.headY || 0) + 0.8 * ease(qc) * (a.arah || 1) }); }
               else if (a.a === 'angguk') { if (q > 0 && q < 1) p = combine(p, { headX: Math.max(0, Math.sin(q * 18)) * 0.3 }); }
               else if (a.a === 'bukaTas') {
@@ -557,9 +557,8 @@ export function autoShot(d) {
             if (a.who !== name) continue; const q = (t - a.t) / a.dur, qc = Math.max(0, Math.min(1, q));
             if (a.a === 'kedepan' && sit) {
               const ax = B.x <= 0 ? -1.6 : 1.6, fz = -4.0, fx2 = ax * 0.55;
-              if (q < 0) { } else if (qc < 0.18) { p = mixPose(POSES.duduk, POSES.berdiri, qc / 0.18); }
-              else if (qc < 0.42) { const u = (qc - 0.18) / 0.24; px = B.x + (ax - B.x) * ease(u); rot = ax < B.x ? -Math.PI / 2 : Math.PI / 2; p = walkPose(t, 1); }
-              else if (qc < 0.92) { const u = ease((qc - 0.42) / 0.5); px = ax + (fx2 - ax) * u; pz = B.z + (fz - B.z) * u; rot = Math.atan2(fx2 - ax, fz - B.z); p = walkPose(t, 1); }
+              if (q < 0) { } else if (qc < 0.18) { const u = qc / 0.18; p = tambah(mixPose(POSES.duduk, POSES.berdiri, ease(u)), { torsoX: 0.38, headX: -0.12, shR: [-0.3, 0, 0], shL: [-0.3, 0, 0] }, Math.sin(Math.PI * u)); } // condong ke depan, kaki mendorong tubuh naik
+              else if (qc < 0.92) { const J = jalur([{ x: B.x, z: B.z }, { x: ax, z: B.z }, { x: fx2, z: fz }]), sj = trap((qc - 0.18) / 0.74) * J.L, ps = diJalur(J, sj); px = ps.x; pz = ps.z; rot = arahJalur(J, sj); p = lp(c, sj, J.L); }
               else { px = fx2; pz = fz; rot = Math.PI * (1 - ease((qc - 0.92) / 0.08)); p = POSES.berdiri; }
               if (q >= 1) { px = fx2; pz = fz; rot = 0; p = POSES.berdiri; }
             }
@@ -737,6 +736,14 @@ const SIKAP = { // perubahan bentuk & postur ringan per ekspresi
   curiga: { headZ: -0.06, headX: 0.03 }, serius: { headX: 0.03 }, ngantuk: { headX: 0.1, bahu: -0.02, torsoX: 0.04 }, bersalah: { headX: 0.12, bahu: 0.02 },
 };
 
+// ---- jalur berjalan: posisi & arah dari jarak tempuh (dipakai bersama langkahPose agar kaki tidak meluncur)
+function jalur(pts) { const seg = []; let L = 0; for (let i = 1; i < pts.length; i++) { const l = Math.hypot(pts[i].x - pts[i - 1].x, pts[i].z - pts[i - 1].z); seg.push(l); L += l; } return { pts, seg, L }; }
+function diJalur(J, s) { s = Math.max(0, Math.min(J.L, s)); let acc = 0; for (let i = 0; i < J.seg.length; i++) { if (s <= acc + J.seg[i] || i === J.seg.length - 1) { const u = J.seg[i] ? (s - acc) / J.seg[i] : 1, A = J.pts[i], B = J.pts[i + 1]; return { x: A.x + (B.x - A.x) * u, z: A.z + (B.z - A.z) * u }; } acc += J.seg[i]; } return J.pts[0]; }
+function arahJalur(J, s, rAkhir) { const a = diJalur(J, s - 0.15), b = diJalur(J, s + 0.4); let r = Math.atan2(b.x - a.x, b.z - a.z); // belok halus di tikungan
+  if (rAkhir !== undefined) { const k = Math.max(0, Math.min(1, (s - (J.L - 0.45)) / 0.45)); let dr = rAkhir - r; dr = Math.atan2(Math.sin(dr), Math.cos(dr)); r += dr * k * k * (3 - 2 * k); } return r; }
+const lp = (c, s, D, o = {}) => langkahPose(s, D, { ...o, skala: c.o?.scale || 1 });
+const trap = (q, r = 0.22) => { q = Math.max(0, Math.min(1, q)); const v = 1 / (1 - r); if (q < r) return v * q * q / (2 * r); if (q > 1 - r) return 1 - v * (1 - q) * (1 - q) / (2 * r); return v * (q - r / 2); }; // percepat - tetap - perlambat
+
 // ---- Harita "Kembali" (hk): ambil buku dari rak & membukanya, geser kursi, rapikan kamera, balik satu halaman
 const mulus = (a, b, x) => { const q = Math.max(0, Math.min(1, (x - a) / (b - a))); return q * q * (3 - 2 * q); };
 function aksiKembali(name, c, p, t, LT, LD, S, ps) {
@@ -781,7 +788,7 @@ function gerakLuwes(p, { d, name, t, talking, chars, faceX, sit, jalan }) {
   const sk = SIKAP[d.expr?.[name]]; if (sk) { const k = EZ.out(Math.max(0, Math.min(1, lts / 0.4))); p = tambah(p, sk, k * (d.expr?.[name] === 'kaget' ? 0.4 + 0.6 * denyut(lts, 0, 0.1, 0.9) + 0.4 : 1)); }
   // gestur bicara dari ketukan kata (kepala, bahu, tangan bila bebas; pindah tumpuan saat berdiri)
   const kt = d.ketukan?.[name];
-  if (kt) { const bt = []; for (const b of kt) { if (b.t > t + 1.2) break; if (b.t > t - 1.6) bt.push({ t: b.t, kuat: b.k, tangan: bebas && b.h, tanya: b.q }); }
+  if (kt) { const bt = []; for (const b of kt) { if (b.t > t + 1.2) break; if (b.t > t - 1.6) bt.push({ t: b.t, kuat: b.k, tangan: bebas && b.h, tanya: b.q, g: b.g }); }
     if (bt.length) p = tambah(p, gesturBicara(t, bt, { tangan: (Math.round(bt[0].t * 3) % 3 === 0 && !sit) ? 'L' : 'R' }), 1);
     if (!sit) { const mulai = (d.talk || []).find(([a, b, w]) => w === name && t >= a - 0.6 && t <= b + 0.8); if (mulai) { const kw = EZ.io(Math.max(0, Math.min(1, (t - mulai[0] + 0.5) / 0.6))) * (1 - EZ.io(Math.max(0, Math.min(1, (t - mulai[1]) / 0.8)))); const sd = (Math.round(mulai[0] * 7) % 2) ? 1 : -1; p = tambah(p, { hipsXp: 0.03 * sd, hipsZ_rot: 0.03 * sd, torsoZ: -0.025 * sd }, kw); } } }
   // SEMUA: semua tokoh mengucap bersama sambil melambai (fase berbeda per tokoh)

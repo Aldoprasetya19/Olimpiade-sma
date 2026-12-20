@@ -427,6 +427,29 @@ export function mixPose(a, b, k) {
 export function combine(...ps) { return Object.assign({}, ...ps); }
 
 // siklus jalan/lari prosedural (t detik)
+// Langkah berbasis jarak (season baru): pose kaki ditentukan oleh jarak yang sudah ditempuh, bukan oleh jam,
+// sehingga kaki tumpu diam terhadap lantai, langkah pertama & terakhir setengah langkah dari/ke posisi berdiri,
+// dan siklus berhenti tepat saat tubuh berhenti. s = jarak tempuh (m), D = jarak total (m).
+export function langkahPose(s, D, o = {}) {
+  const L = 0.7, Am = o.A || 0.4, sk = o.skala || 1; s /= sk; D /= sk; // L = pivot pinggul → pergelangan kaki (satuan tokoh)
+  if (!(D > 0.05)) return {};
+  const n = Math.max(2, Math.round(D / (2 * L * Math.sin(Am))) + 1), sA = Math.min(0.6, D / (2 * L * (n - 1))), A = Math.asin(sA);
+  s = Math.max(0, Math.min(D, s));
+  const len = k => (k === 0 || k === n - 1) ? L * sA : 2 * L * sA;
+  let k = 0, S = 0; while (k < n - 1 && s > S + len(k) + 1e-9) { S += len(k); k++; }
+  const a = k === 0 ? 0 : A, prevB = k === 0 ? 0 : A, nextA = k === n - 1 ? 0 : A, fr = Math.max(0, Math.min(1, (s - S) / len(k)));
+  const th = Math.asin(Math.max(-1, Math.min(1, Math.sin(a) - (s - S) / L))); // sudut kaki tumpu (+ = di depan pinggul), kaki tetap di lantai
+  const e = (1 - Math.cos(Math.PI * fr)) / 2, sw = -prevB + (nextA + prevB) * e, angkat = Math.sin(Math.PI * fr) * Math.min(1, (prevB + nextA) / (2 * A || 1));
+  const kanan = k % 2 === 0; // kaki kanan menumpu pada setengah siklus genap
+  const legR = -(kanan ? th : sw), legL = -(kanan ? sw : th);
+  const kneeR = kanan ? 0.04 : 0.1 + angkat * 0.95, kneeL = kanan ? 0.1 + angkat * 0.95 : 0.04;
+  const gerak = Math.min(1, s / 0.25, (D - s) / 0.25 + 0.15); // ayunan tangan & putaran badan muncul setelah mulai melangkah, mereda saat berhenti
+  const putar = (legL - legR);
+  return { hipsY: HIP - L * (1 - Math.cos(th)) - 0.012 * angkat, // pinggul tidak diputar/digeser: kaki tumpu tetap di tempatnya; badan atas yang mengimbangi
+    torsoY: -putar * 0.24 * gerak, torsoZ: (kanan ? 1 : -1) * 0.025 * Math.sin(Math.PI * fr) * gerak, torsoX: 0.05 * gerak, headY: putar * 0.04 * gerak,
+    legR, legL, kneeR, kneeL, shR: [legL * 0.85 * gerak, 0, -0.1], shL: [legR * 0.85 * gerak, 0, 0.1],
+    elR: -0.2 - Math.max(0, -legL) * 0.7 * gerak, elL: -0.2 - Math.max(0, -legR) * 0.7 * gerak, gripR: 0.35, gripL: 0.35 };
+}
 export function walkPose(t, speed = 1, run = false) {
   if (G25 && !run) { const f = t * 5.4 * speed, sn = Math.sin(f), cs = Math.cos(f);
     const a = sn * 0.46; // paha

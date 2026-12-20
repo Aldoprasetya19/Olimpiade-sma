@@ -400,14 +400,25 @@ def main():
     allw = [w for seg in tr for w in seg.get('words', [])]; ketukan = {}
     for L in lines:
         if L['who'].strip().upper() == 'NARATOR' or 'batin' in (L['ex'] or ''): continue
-        ws = [w for w in allw if L['start'] - 0.05 <= w['s'] < L['end']]; last_h = -9; out_b = []
-        for i, w in enumerate(ws):
-            txt = w['w'].strip(); bare = txt.strip('.,?!"\'')
-            if not (i == 0 or len(bare) >= 6 or txt[-1:] in '.,?!'): continue
-            b_ = {'t': round(w['s'], 2), 'k': 0.8 if (i == 0 or txt[-1:] in '?!') else 0.5}
-            if w['s'] - last_h > 2.2 and len(bare) >= 5: b_['h'] = 1; last_h = w['s']
-            if txt.endswith('?'): b_['q'] = 1
-            out_b.append(b_)
+        ws = [w for w in allw if L['start'] - 0.05 <= w['s'] < L['end']]; out_b = []
+        # maksud kalimat → bentuk gestur (season baru): tanya, jelaskan, bercanda, menolak, marah; tangan hanya di kata penting
+        ex0 = (L['ex'] or '').lower(); low_ = L['txt'].lower(); toks_ = [norm(x) for x in low_.split()]
+        maksud = ('marah' if re.search(r'marah|kesal|bentak|tegas', ex0) or '!' in L['txt'] and re.search(r'marah|kesal', ex0) else
+                  'tolak' if any(x in toks_[:3] for x in ('nggak', 'enggak', 'tidak', 'gak', 'jangan', 'bukan', 'ogah')) and '?' not in L['txt'] else
+                  'tanya' if L['txt'].rstrip('"').endswith('?') else 'canda' if re.search(r'bercanda|tertawa|nyengir|jahil', ex0) else 'jelas')
+        kalimat, cur = [], []
+        for w in ws:
+            cur.append(w)
+            if w['w'].strip()[-1:] in '.?!': kalimat.append(cur); cur = []
+        if cur: kalimat.append(cur)
+        for ks in kalimat:
+            for i, w in enumerate(ks):
+                txt = w['w'].strip(); bare = txt.strip('.,?!"\'')
+                if not (i == 0 or len(bare) >= 6 or txt[-1:] in '.,?!'): continue
+                out_b.append({'t': round(w['s'], 2), 'k': (1.0 if maksud == 'marah' else 0.8) if (i == 0 or txt[-1:] in '?!') else 0.5, **({'q': 1} if txt.endswith('?') else {})})
+            if len(ks) >= 4 or maksud in ('tolak', 'marah'): # satu gerak tangan per kalimat, di kata terpenting (berakhiran !/? atau terpanjang)
+                pen = max(ks[:max(1, len(ks) - 1)] if len(ks) > 1 else ks, key=lambda w: (w['w'].strip()[-1:] in '!?', len(w['w'].strip('.,?!"\''))))
+                out_b.append({'t': round(pen['s'], 2), 'k': 0.0, 'h': 1, 'g': maksud})
         ketukan.setdefault(key(L['who']), []).extend(out_b)
     for k_ in ketukan: ketukan[k_].sort(key=lambda b_: b_['t'])
     data['ketukan'] = ketukan; data['sfx'] = sfx_cues

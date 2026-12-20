@@ -38,8 +38,15 @@ export function gesturBicara(t, beats, o = {}) {
   beats.forEach((b, i) => {
     const k = denyut(t, b.t - 0.05, 0.14, 0.5) * (b.kuat ?? 0.6);
     if (k) p = tambah(p, { headX: 0.07, torsoX: 0.02, bahu: 0.012 }, k);
-    if (b.tangan) { const h = denyut(t, b.t - 0.25, 0.3, 0.9); // tangan terangkat sedikit sebelum kata (antisipasi), ditahan, turun pelan
-      if (h) p = tambah(p, tangan === 'R' ? { shR: [-0.55, 0, 0.25], elR: -0.9, gripR: -0.15, torsoY: -0.06 } : { shL: [-0.55, 0, -0.25], elL: -0.9, gripL: -0.15, torsoY: 0.06 }, h); }
+    if (b.tangan) { const h = denyut(t, b.t - 0.28, 0.3, 0.95); // tangan terangkat sebelum kata penting (antisipasi), ditahan, turun pelan; bentuk sesuai maksud kalimat
+      const g = b.g || 'jelas', R = tangan === 'R', sg = R ? 1 : -1;
+      const G = { jelas: { sh: [-0.55, 0, 0.25], el: -0.9, grip: -0.15, torsoY: -0.06 },             // telapak terbuka menjelaskan
+        tanya: { sh: [-0.45, 0, 0.1], el: -1.1, grip: -0.3, torsoY: -0.04, headZ: 0.08 },             // telapak menengadah, kepala miring
+        canda: { sh: [-0.35, 0, 0.35], el: -1.2, grip: -0.2, torsoY: -0.08, bahu: 0.03 },             // tangan santai + bahu naik sedikit
+        tolak: { sh: [-0.8, 0, 0.15], el: -1.25, grip: -0.4, torsoY: -0.03 },                         // telapak ke depan menolak
+        marah: { sh: [-0.95, 0, 0.05], el: -0.55, grip: 0.9, torsoX: 0.06, torsoY: -0.08 } }[g] || {};  // menunjuk/menekan kata
+      if (h) p = tambah(p, { [R ? 'shR' : 'shL']: [G.sh[0], 0, G.sh[2] * sg], [R ? 'elR' : 'elL']: G.el, [R ? 'gripR' : 'gripL']: G.grip, torsoY: (G.torsoY || 0) * sg, ...(G.torsoX ? { torsoX: G.torsoX } : {}), ...(G.bahu ? { bahu: G.bahu } : {}), ...(G.headZ ? { headZ: G.headZ } : {}) }, h);
+      if (g === 'tolak') { const gl = denyut(t, b.t - 0.1, 0.12, 0.7); if (gl) p = tambah(p, { headY: Math.sin((t - b.t) * 15) * 0.12 }, gl); } } // geleng saat menolak
     if (b.tanya) { const q = denyut(t, b.t, 0.2, 0.8); if (q) p = tambah(p, { headZ: 0.1, headX: -0.05 }, q); }
   });
   return p;

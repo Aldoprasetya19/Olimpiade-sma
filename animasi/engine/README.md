@@ -329,3 +329,13 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Pelajaran kamera 2,5D: kepala tokoh ±1 m lebarnya, jadi kamera setinggi bahu di kelas hampir selalu tertutup kepala murid
   yang duduk. Pakai kamera tinggi (y ≈ 2,9–4) yang melihat dari atas kepala, atau jarak ≥ 4 m untuk two-shot vertikal.
   Teman yang berdiri di `depanMeja` menutupi kamera depan; pindahkan ia (mis. `berdiriKanan`) bila adegan butuh kamera depan.
+
+### TINGGAL | SATU NAMA (tl1): lokasi aula
+- `luarAula` (set `aulaLuar`): halaman depan aula siang, murid menunggu (kerumunan otomatis menghadap pintu), papan "AULA • SMAN 1 NYUATAN",
+  spanduk "PEMBAGIAN RAPOR", pengeras suara `toa`, pintu ganda `pintuAulaL/R`. Slot `kiri`/`kanan` (berjarak 1,7 m, wajah 3/4 ke kamera).
+  Pose: `keAula` (berbalik → jalan `lp` ke pintu → berhenti → tangan mendorong daun pintu kanan), `tetapTunggu` (mata/kepala mengikuti Aldo pergi),
+  `tunjukAula` (menunjuk ke pintu aula). Kamera tetap per lokasi lewat `L.kam` (`lebar`, `dua`, `cu:/mcu:aldo`, `cu:/mcu:gelly`).
+- `aulaDalam` (set `aulaRapor`): panggung rendah + spanduk rapor, mimbar ber-mikrofon (slot `mimbar`, pose `mimbar`), meja tumpukan rapor,
+  24 kursi orang tua/wali (terisi figuran dewasa otomatis; `ibu:tepukTangan` → semua bertepuk), slot `kursiIbu`, barisan depan `depan1..4`
+  (menghadap hadirin). `tanpaTatap` aktif. Kamera `dua` = barisan depan dari lorong kursi bila ada, kalau tidak wajah orang tua dari depan.
+- `L.kam` (peta nama kamera → {pos, look, fov}) kini didahulukan di rantai kamera auto.js untuk lokasi mana pun.

@@ -1,0 +1,34 @@
+# judul: TINGGAL | SATU NAMA
+# akhir: BERSAMBUNG | Hari Pembagian Rapor
+# gaya: 25d
+
+[luarAula] kiri=aldo kanan=gelly
+GELLY {dua} (tegang, aldo=tegang): Tinggal satu nama lagi, Do.
+NARATOR {cu:gelly} (gelly=tegang, aldo=tegang): Tahun lalu, Gelly peringkat tiga. Sekarang, ia menunggu pengumuman tiga besar kelasnya.
+NARATOR {lebar} (gelly=tegang, aldo=tegang): Hari itu, seluruh murid berada di luar aula.
+
+[aulaDalam] mimbar=guru kursiIbu=ibu
+NARATOR {lebar} (guru:mimbar): Di dalam hanya ada guru dan orang tua atau wali dari kelas sepuluh sampai dua belas.
+NARATOR {cu:ibu} (guru:mimbar, ibu=senyum): Ibu Aldo juga berada di sana untuk mengambil rapornya.
+NARATOR {mcu:guru} (guru:mimbar): Nama siswa tiga besar dipanggil bersama orang tua atau wali masing-masing.
+GURU (ramah, guru:mimbar): Peringkat satu kelas sebelas, Hissari.
+
+[aulaDalam] mimbar=guru kursiIbu=ibu depan1=hissari depan2=ibuhissari
+NARATOR {dua} (guru:mimbar, ibu:tepukTangan, hissari=senyum, ibuhissari=senyum, sfx=tepuk@tepuk): Tepuk tangan terdengar. Pengumuman berlanjut.
+GURU {cu:guru} (ramah, guru:mimbar): Peringkat dua, Aldo.
+
+[luarAula] kiri=aldo kanan=gelly
+ALDO {cu:aldo} (gembira, gelly=senyum): Gel, aku dua!
+GELLY {cu:gelly} (gembira, gelly:tunjukAula, aldo=gembira): Iya! Maju, Do. Ibumu juga dipanggil.
+NARATOR {lebar} (statis, aldo:keAula, gelly:tetapTunggu, gelly=tegang): Aldo berjalan menuju depan aula. Gelly tetap menunggu.
+
+[luarAula] kanan=gelly
+NARATOR {cu:gelly} (gelly=tegang): Tinggal peringkat tiga.
+
+[aulaDalam] mimbar=guru depan1=hissari depan2=ibuhissari depan3=aldo depan4=ibu kursiIbu=kosong
+GURU {cu:guru} (ramah, guru:mimbar, aldo=senyum, ibu=senyum, hissari=senyum): Peringkat tiga, Jillian.
+
+[luarAula] kanan=gelly
+NARATOR {lebar} (gelly=sedih): Gelly tidak ikut dipanggil.
+NARATOR {cu:gelly} (gelly=sedih): Tetapi ia belum tahu peringkatnya yang sekarang.
+NARATOR {akhir}: Bersambung…

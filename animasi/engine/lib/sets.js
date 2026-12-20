@@ -1065,6 +1065,67 @@ export const SETS = {
     for (const sx of [-3, 0, 3]) { const sp = new THREE.SpotLight('#fff0d0', 1.2, 18, 0.5, 0.6); sp.position.set(sx, 7, 5); sp.target.position.set(sx * 0.6, 1, -0.5); scene.add(sp); scene.add(sp.target); }
     return {};
   },
+  aulaLuar(scene, o = {}) { // halaman depan aula, siang: murid menunggu di luar, pintu ganda aula (pintuAulaL/R), papan AULA, spanduk pembagian rapor, pengeras suara
+    scene.userData.clear = 0x222222;
+    sky(scene, '#86bde6', '#e8f3f8');
+    const g = mesh(new THREE.PlaneGeometry(50, 50), noOutline(toon('#fff', { map: tiles('#cfc6b4', '#b3a993', 14) })), { cast: false }); g.rotation.x = -Math.PI / 2; scene.add(g);
+    lights(scene, { sky: '#eaf5ff', ground: '#8f8a80', hemi: 1.6, sunPos: [6, 10, 8], shadowSize: 14 });
+    scene.add(box(24, 6.5, 8, '#efe3c6', [0, 3.25, -9])); // gedung aula (depan di z=-5)
+    scene.add(box(25, 0.45, 2.2, '#9b3d33', [0, 6.6, -4.4])); // atap teras
+    scene.add(box(24, 0.16, 1.4, '#d8cfbf', [0, 0.08, -4.3])); // lantai teras
+    for (const x of [-6, 6]) scene.add(box(0.35, 6.4, 0.35, '#e5ddc9', [x, 3.2, -3.75]));
+    scene.add(box(0.14, 6.4, 8, '#e0d4b6', [-12, 3.2, -9]));
+    scene.add(box(2.9, 3.2, 0.14, '#5a3a24', [0, 1.6, -4.97])); // kusen pintu
+    const gelap = box(2.5, 2.95, 0.02, '#2a2220', [0, 1.5, -4.89], { cast: false }); scene.add(gelap); // ruang dalam di balik pintu
+    for (const sd of [-1, 1]) { // daun pintu berengsel di sisi luar, dapat dibuka (userData.buka 0..1)
+      const piv = new THREE.Group(); piv.name = sd < 0 ? 'pintuAulaL' : 'pintuAulaR'; piv.position.set(sd * 1.25, 0, -4.86); scene.add(piv);
+      const daun = box(1.22, 2.9, 0.08, '#7a4a2a', [-sd * 0.61, 1.47, 0]); piv.add(daun);
+      piv.add(box(0.5, 0.7, 0.02, noOutline(flat('#9fc7dd')), [-sd * 0.61, 2.1, 0.05], { cast: false }));
+      piv.add(box(0.05, 0.3, 0.06, '#d4b04a', [-sd * 1.1, 1.3, 0.07]));
+    }
+    const papan = textPlane(4.6, 0.9, (x, w, h) => { x.fillStyle = '#1f4e79'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `bold ${h * 0.5}px Oswald`; x.fillText('AULA', w / 2, h * 0.38); x.font = `800 ${h * 0.22}px Nunito`; x.fillText('SMAN 1 NYUATAN', w / 2, h * 0.8); });
+    papan.position.set(0, 3.75, -4.88); scene.add(papan);
+    const ban = textPlane(7.4, 1.2, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#1f6f4a'); gr.addColorStop(1, '#155238'); x.fillStyle = gr; x.fillRect(0, 0, w, h);
+      x.strokeStyle = '#f2c94c'; x.lineWidth = h * 0.05; x.strokeRect(h * 0.05, h * 0.05, w - h * 0.1, h - h * 0.1); x.fillStyle = '#ffe7a0'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `bold ${h * 0.46}px Oswald`; x.fillText('PEMBAGIAN RAPOR', w / 2, h * 0.42);
+      x.fillStyle = '#fff'; x.font = `800 ${h * 0.17}px Nunito`; x.fillText('SEMESTER GANJIL  •  TAHUN AJARAN 2026/2027', w / 2, h * 0.8); }, 1400);
+    ban.position.set(0, 5.25, -4.88); scene.add(ban);
+    for (const x of [-9.5, -7.2, -4.0, 4.0, 7.2, 9.5]) { const w = windowPane(1.7, 1.5, '#9fc7dd'); w.position.set(x, 2.4, -4.92); scene.add(w); }
+    const toa = new THREE.Group(); const cn = mesh(new THREE.ConeGeometry(0.32, 0.6, 14, 1, true), toon('#dfe3e6')); cn.rotation.x = -Math.PI / 2; cn.position.z = 0.3; toa.add(cn); toa.add(box(0.2, 0.2, 0.3, '#9aa0a6', [0, 0, 0])); toa.add(box(0.06, 0.06, 0.4, '#777', [0, 0, -0.25]));
+    toa.name = 'toa'; toa.position.set(2.3, 4.3, -4.6); toa.rotation.set(0.25, -0.35, 0); scene.add(toa); // pengeras suara: suara pengumuman terdengar di luar
+    for (const x of [-1.9, 1.9]) { const pl = plant(); pl.position.set(x, 0.16, -4.3); scene.add(pl); }
+    for (const [x, z] of [[-10, 3], [10.5, 2], [-13, -1], [13, -1.5]]) { const t = tree(3.4); t.position.set(x, 0, z); scene.add(t); }
+    for (const x of [-8.4, 8.4]) { scene.add(box(2.2, 0.1, 0.5, '#a0703f', [x, 0.48, 1.4])); for (const dx of [-0.9, 0.9]) scene.add(box(0.12, 0.45, 0.45, '#5a4030', [x + dx, 0.23, 1.4])); }
+    scene.userData.anim = null; return {};
+  },
+  aulaRapor(scene, o = {}) { // dalam aula saat pembagian rapor: panggung rendah, spanduk, mimbar + mikrofon, meja rapor, kursi orang tua/wali menghadap -z
+    scene.userData.clear = 0x2a2420;
+    const lantai = mesh(new THREE.PlaneGeometry(18, 18), toon('#fff', { map: wood('#b98a5a') }), { cast: false }); lantai.rotation.x = -Math.PI / 2; lantai.position.set(0, 0, 1.5); scene.add(lantai);
+    scene.add(box(18, 7, 0.2, '#efe2c4', [0, 3.5, -6.6])); // dinding depan
+    scene.add(box(18, 7, 0.2, '#e8d9b8', [0, 3.5, 10.4])); scene.add(box(2.6, 3.0, 0.1, '#7a4a2a', [-3.5, 1.5, 10.28])); // dinding belakang + pintu masuk
+    for (const sx of [-1, 1]) { scene.add(box(0.2, 7, 18, '#e8d9b8', [sx * 8.2, 3.5, 1.5])); for (const z of [-3.5, 0.5, 4.5]) { const w = windowPane(1.8, 1.8, '#bfe0ef'); w.position.set(sx * 8.08, 2.6, z); w.rotation.y = -sx * Math.PI / 2; scene.add(w); } }
+    scene.add(box(10, 0.35, 1.8, '#7a2e3a', [0, 0.175, -5.6])); scene.add(box(10.04, 0.04, 0.06, '#e8c76a', [0, 0.36, -4.7])); // panggung rendah
+    const ban = textPlane(7.6, 1.6, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#1f6f4a'); gr.addColorStop(1, '#155238'); x.fillStyle = gr; x.fillRect(0, 0, w, h);
+      x.strokeStyle = '#f2c94c'; x.lineWidth = h * 0.04; x.strokeRect(h * 0.04, h * 0.04, w - h * 0.08, h - h * 0.08); x.fillStyle = '#ffe7a0'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `bold ${h * 0.36}px Oswald`; x.fillText('PEMBAGIAN RAPOR', w / 2, h * 0.34);
+      x.fillStyle = '#fff'; x.font = `800 ${h * 0.13}px Nunito`; x.fillText('SEMESTER GANJIL  •  TAHUN AJARAN 2026/2027', w / 2, h * 0.62); x.fillText('SMAN 1 NYUATAN', w / 2, h * 0.82); }, 1400);
+    ban.position.set(0, 3.7, -6.48); scene.add(ban);
+    for (const sx of [-1, 1]) { scene.add(box(1.4, 6.2, 0.3, '#1f5a40', [sx * 5.6, 3.1, -6.3], { round: 0.05 })); const pl = plant(); pl.position.set(sx * 4.4, 0.35, -5.6); scene.add(pl); }
+    // mimbar + mikrofon leher angsa (guru berdiri di belakangnya, slot 'mimbar')
+    const mb = new THREE.Group(); mb.add(box(0.95, 1.12, 0.6, '#6b4426', [0, 0.56, 0], { round: 0.03 })); mb.add(box(1.05, 0.06, 0.72, '#4f3019', [0, 1.15, -0.04], { rot: [-0.2, 0, 0] }));
+    const lg = textPlane(0.5, 0.5, (x, w, h) => { x.fillStyle = '#d4b04a'; x.beginPath(); x.arc(w / 2, h / 2, w * 0.46, 0, Math.PI * 2); x.fill(); x.fillStyle = '#1f4e79'; x.font = `bold ${h * 0.3}px Oswald`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('SMAN 1', w / 2, h * 0.42); x.font = `bold ${h * 0.16}px Oswald`; x.fillText('NYUATAN', w / 2, h * 0.66); }, 256);
+    lg.position.set(0, 0.72, 0.31); mb.add(lg);
+    const tiang = mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.42, 6), toon('#333')); tiang.position.set(0.15, 1.38, -0.12); tiang.rotation.x = -0.5; mb.add(tiang);
+    const mk = mesh(new THREE.SphereGeometry(0.055, 10, 8), toon('#555')); mk.scale.set(1, 1, 1.6); mk.position.set(0.15, 1.56, -0.25); mb.add(mk);
+    mb.position.set(-2.4, 0, -3.35); scene.add(mb);
+    // meja rapor: taplak biru, tumpukan rapor merah marun
+    const mj = new THREE.Group(); mj.add(box(2.4, 0.06, 0.8, '#f4f4f4', [0, 0.8, 0])); mj.add(box(2.42, 0.7, 0.04, '#2f5d8a', [0, 0.44, 0.4]));
+    for (const sx of [-1, 1]) for (const sz of [-1, 1]) mj.add(box(0.06, 0.8, 0.06, '#555', [sx * 1.1, 0.4, sz * 0.32]));
+    for (let i = 0; i < 6; i++) for (let k = 0; k < 4 + (i % 3); k++) mj.add(box(0.26, 0.03, 0.34, k % 2 ? '#7a1f2b' : '#6a1824', [-0.9 + i * 0.36, 0.85 + k * 0.032, (i % 2) * 0.08 - 0.04], { rot: [0, (k % 3 - 1) * 0.04, 0] }));
+    mj.position.set(2.6, 0, -3.7); mj.name = 'mejaRapor'; scene.add(mj);
+    // kursi orang tua/wali: 4 baris, lorong di tengah
+    for (const z of [0.6, 1.9, 3.2, 4.5]) for (const x of [-4.1, -3.0, -1.9, 1.9, 3.0, 4.1]) { const ch = chair('#2f3b4a'); ch.position.set(x, 0, z); ch.rotation.y = Math.PI; scene.add(ch); }
+    lights(scene, { sky: '#fff4e2', ground: '#7a6a5a', hemi: 1.5, sunI: 1.4, sunPos: [3, 9, 8], shadowSize: 10 });
+    return {};
+  },
   kosong(scene, o = {}) { // studio polos untuk kenangan / insert
     scene.userData.clear = 0xffffff;
     scene.background = new THREE.Color(o.bg || '#f2efe9');

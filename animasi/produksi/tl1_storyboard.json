@@ -1,0 +1,349 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 57.73,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "GELLY": {
+   "warna": "#FFD84A"
+  },
+  "GURU": {
+   "warna": "#8FE3D8"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 57.73,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.8,
+     "teks": "Tinggal satu nama",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 0.8,
+     "end": 1.59,
+     "teks": "lagi,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 1.59,
+     "end": 1.98,
+     "teks": "Do.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 1.98,
+     "end": 3.17,
+     "teks": "Tahun lalu,"
+    },
+    {
+     "start": 3.17,
+     "end": 4.56,
+     "teks": "Gelly peringkat"
+    },
+    {
+     "start": 4.56,
+     "end": 5.22,
+     "teks": "tiga."
+    },
+    {
+     "start": 5.22,
+     "end": 5.96,
+     "teks": "Sekarang,"
+    },
+    {
+     "start": 5.96,
+     "end": 6.5,
+     "teks": "ia menunggu"
+    },
+    {
+     "start": 6.5,
+     "end": 7.5,
+     "teks": "pengumuman tiga"
+    },
+    {
+     "start": 7.5,
+     "end": 8.55,
+     "teks": "besar kelasnya."
+    },
+    {
+     "start": 8.96,
+     "end": 9.98,
+     "teks": "Hari itu,"
+    },
+    {
+     "start": 9.98,
+     "end": 11.14,
+     "teks": "seluruh murid berada"
+    },
+    {
+     "start": 11.14,
+     "end": 12.09,
+     "teks": "di luar aula."
+    },
+    {
+     "start": 12.38,
+     "end": 13.22,
+     "teks": "Di dalam hanya"
+    },
+    {
+     "start": 13.22,
+     "end": 14.14,
+     "teks": "ada guru dan"
+    },
+    {
+     "start": 14.14,
+     "end": 15.06,
+     "teks": "orang tua atau"
+    },
+    {
+     "start": 15.06,
+     "end": 16.13,
+     "teks": "wali dari kelas"
+    },
+    {
+     "start": 16.13,
+     "end": 17.47,
+     "teks": "sepuluh sampai dua"
+    },
+    {
+     "start": 17.47,
+     "end": 17.8,
+     "teks": "belas."
+    },
+    {
+     "start": 17.8,
+     "end": 18.78,
+     "teks": "Ibu Aldo juga"
+    },
+    {
+     "start": 18.78,
+     "end": 19.68,
+     "teks": "berada di sana"
+    },
+    {
+     "start": 19.68,
+     "end": 20.48,
+     "teks": "untuk mengambil"
+    },
+    {
+     "start": 20.48,
+     "end": 21.47,
+     "teks": "rapornya."
+    },
+    {
+     "start": 21.56,
+     "end": 22.36,
+     "teks": "Nama siswa tiga"
+    },
+    {
+     "start": 22.36,
+     "end": 23.46,
+     "teks": "besar dipanggil"
+    },
+    {
+     "start": 23.46,
+     "end": 24.54,
+     "teks": "bersama orang tua"
+    },
+    {
+     "start": 24.54,
+     "end": 25.91,
+     "teks": "atau wali"
+    },
+    {
+     "start": 25.91,
+     "end": 26.31,
+     "teks": "masing-masing."
+    },
+    {
+     "start": 26.46,
+     "end": 28.01,
+     "teks": "Peringkat satu kelas",
+     "siapa": "GURU"
+    },
+    {
+     "start": 28.01,
+     "end": 28.47,
+     "teks": "sebelas,",
+     "siapa": "GURU"
+    },
+    {
+     "start": 28.47,
+     "end": 28.87,
+     "teks": "Hissari.",
+     "siapa": "GURU"
+    },
+    {
+     "start": 28.94,
+     "end": 30.02,
+     "teks": "Tepuk tangan"
+    },
+    {
+     "start": 30.02,
+     "end": 31.16,
+     "teks": "terdengar."
+    },
+    {
+     "start": 31.16,
+     "end": 31.72,
+     "teks": "Pengumuman"
+    },
+    {
+     "start": 31.72,
+     "end": 32.26,
+     "teks": "berlanjut."
+    },
+    {
+     "start": 32.72,
+     "end": 33.98,
+     "teks": "Peringkat dua,",
+     "siapa": "GURU"
+    },
+    {
+     "start": 33.98,
+     "end": 34.63,
+     "teks": "Aldo.",
+     "siapa": "GURU"
+    },
+    {
+     "start": 34.86,
+     "end": 35.34,
+     "teks": "Gel,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 35.34,
+     "end": 36.5,
+     "teks": "aku dua!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 36.56,
+     "end": 37.52,
+     "teks": "Iya!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 37.52,
+     "end": 38.23,
+     "teks": "Maju,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 38.23,
+     "end": 38.58,
+     "teks": "Do.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 38.58,
+     "end": 39.06,
+     "teks": "Ibumu juga",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 39.06,
+     "end": 39.91,
+     "teks": "dipanggil.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 40.16,
+     "end": 41.64,
+     "teks": "Aldo berjalan menuju"
+    },
+    {
+     "start": 41.64,
+     "end": 42.85,
+     "teks": "depan aula."
+    },
+    {
+     "start": 42.85,
+     "end": 43.98,
+     "teks": "Gelly tetap"
+    },
+    {
+     "start": 43.98,
+     "end": 44.73,
+     "teks": "menunggu."
+    },
+    {
+     "start": 44.82,
+     "end": 46.18,
+     "teks": "Tinggal peringkat"
+    },
+    {
+     "start": 46.18,
+     "end": 46.58,
+     "teks": "tiga."
+    },
+    {
+     "start": 46.7,
+     "end": 48.06,
+     "teks": "Peringkat tiga,",
+     "siapa": "GURU"
+    },
+    {
+     "start": 48.06,
+     "end": 48.65,
+     "teks": "Jillian.",
+     "siapa": "GURU"
+    },
+    {
+     "start": 49.05,
+     "end": 50.16,
+     "teks": "Gelly tidak ikut"
+    },
+    {
+     "start": 50.16,
+     "end": 51.09,
+     "teks": "dipanggil."
+    },
+    {
+     "start": 51.72,
+     "end": 53.08,
+     "teks": "Tetapi ia belum"
+    },
+    {
+     "start": 53.08,
+     "end": 53.88,
+     "teks": "tahu peringkatnya"
+    },
+    {
+     "start": 53.88,
+     "end": 54.51,
+     "teks": "yang sekarang."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "TINGGAL",
+  "baris2": "SATU NAMA",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 54.43,
+  "end": 57.73,
+  "judul": "BERSAMBUNG",
+  "sub": "Hari Pembagian Rapor"
+ }
+}

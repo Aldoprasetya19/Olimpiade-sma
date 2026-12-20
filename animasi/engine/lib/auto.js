@@ -159,6 +159,13 @@ LOKASI.aulaDalam = { set: 'aulaRapor', grade: 'pagi', bounds: [-8, 8, -6.5, 10],
     'cu:agus': { pos: [2.0, 2.3, -5.6], look: [2.6, 1.8, -2.85], fov: 48 }, 'mcu:agus': { pos: [1.6, 2.5, -6.2], look: [2.6, 1.5, -2.85], fov: 56 }, // Jillian & bapaknya masuk dari pintu samping kanan
     'cu:ibu': { pos: [1.2, 2.1, -2.3], look: [1.9, 1.45, 0.6], fov: 56 }, 'mcu:ibu': { pos: [0.95, 2.25, -2.9], look: [1.9, 1.25, 0.6], fov: 56 } } };
 LOKASI.aulaKosong = { ...LOKASI.aulaDalam, ortuDuduk: null, grade: 'sore' }; // aula setelah semua pulang
+LOKASI.rumahGelly = { set: 'teras', setOpts: { siang: true }, grade: 'pagi', bounds: [-4.4, 4.4, -0.7, 4.2], center: [0.1, 1.4], tanpaTatap: true, // rumah Gelly (dekat bengkel keluarganya), sore
+  slot: { kiri: [-0.65, 1.45, Math.PI / 2 - 0.5, false], kanan: [0.8, 1.45, -Math.PI / 2 + 0.5, false] },
+  lebarCam: { pos: [0.0, 3.2, 7.5], look: [-0.8, 1.3, 1.8], fov: 60 },
+  kam: { lebar: { pos: [0.0, 3.2, 7.5], look: [-0.8, 1.3, 1.8], fov: 60 }, dua: { pos: [0.1, 2.35, 5.4], look: [0.1, 1.6, 1.4], fov: 54 },
+    'cu:gelly': { pos: [-0.25, 2.3, 4.3], look: [0.8, 1.8, 1.45], fov: 46 }, 'mcu:gelly': { pos: [-0.5, 2.4, 4.9], look: [0.8, 1.5, 1.45], fov: 54 },
+    'cu:agus': { pos: [0.4, 2.3, 4.3], look: [-0.65, 1.8, 1.45], fov: 46 }, 'mcu:agus': { pos: [0.65, 2.4, 4.9], look: [-0.65, 1.5, 1.45], fov: 54 },
+    sertGelly: { pos: [-0.2, 2.15, 3.3], look: [0.8, 1.55, 1.45], fov: 44 } } };
 LOKASI.panggungGelap = { ...LOKASI.panggung, setOpts: { sorot: true, senter: 0.04 }, grade: 'sorot' };
 LOKASI.panggungSenter = { ...LOKASI.panggung, setOpts: { sorot: true, senter: 0.85 }, grade: 'sorot' };
 LOKASI.belakangPanggung = { set: 'belakangPanggung', grade: 'panggung', bounds: [-5.5, 6, -2.4, 14], center: [0.5, 0.5],
@@ -628,7 +635,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
@@ -654,6 +661,7 @@ export function autoShot(d) {
           c.root.position.x = px; c.root.position.z = pz; c.root.rotation.y = rot;
           if (d.loc === 'kamarKembali') p = aksiKembali(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'kelas') p = aksiTiga(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
+          if (d.loc === 'rumahGelly') p = aksiRumah(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'luarAula' || d.loc === 'aulaDalam' || d.loc === 'aulaKosong') { p = aksiAula(name, c, p, t, LT, LD, S, d.pose?.[name] || ''); if (/^(tepuk|raporSatu|rapor$|sertifikat|beriSert|terimaSert|potretDslr)/.test(d.pose?.[name] || '')) p = aksiTiga(name, c, p, t, LT, LD, S, d.pose[name]); }
           const talking = (d.talk || []).some(([a, b, w]) => (w === name || w === 'semua') && t >= a && t <= b);
           if (G25) p = gerakLuwes(p, { d, name, t, talking, chars, faceX, sit: !!chars[name]?.sit, jalan: (d.acts || []).some(a => a.who === name && /jalan|pergi|kedepan/.test(a.a) && t >= a.t && t <= a.t + a.dur) });
@@ -687,7 +695,9 @@ export function autoShot(d) {
           LY.tex.needsUpdate = true; }
         if (d.foto) drawFoto(HUD, d.foto, lt);
         if (['soal', 'jawab', 'coretan', 'pensil', 'jam', 'struk', 'kas'].includes(kind)) drawSisip(HUD, kind, who, lt, d.t1 - d.t0);
+        const lt0 = lt;
         if (d.kertas) {
+          const lt = d.tl ? t - d.tl[0] : lt0; // shot dipecah: animasi kertas tetap bersambung
           const a = Math.min(1, lt / 0.4), x = HUD; x.save(); x.globalAlpha = a; x.fillStyle = 'rgba(0,0,0,0.35)'; x.fillRect(0, 0, 720, 1280);
           x.translate(360, 560); x.rotate(-0.04); x.fillStyle = '#f7f1e1'; x.shadowColor = 'rgba(0,0,0,0.4)'; x.shadowBlur = 30; x.fillRect(-270, -230, 540, 460); x.shadowBlur = 0;
           x.fillStyle = '#2b2b5a'; x.font = 'italic 600 38px Nunito'; x.textAlign = 'center'; x.textBaseline = 'middle';
@@ -705,6 +715,22 @@ export function autoShot(d) {
             x.fillStyle = '#1d2b36'; x.beginPath(); x.roundRect(-10, -120, 210, 120, 18); x.fill(); x.fillStyle = '#ff6b4a'; x.font = '900 72px Oswald'; x.textAlign = 'center'; x.fillText(Math.round(cur) + '°C', 95, -55);
             x.fillStyle = '#2b2b5a'; x.font = '700 26px Nunito'; kr.forEach((l, i) => x.fillText(l, 95, 40 + i * 34)); x.restore(); return d.grade || L.grade;
           }
+          if (k1 === 'SERTIFIKAT') { // sertifikat dari dekat: nama & peringkat, peringkat dilingkari emas
+            const [nm, pk] = kr; x.fillStyle = '#fbf4e2'; x.fillRect(-270, -230, 540, 460); x.strokeStyle = '#c9a23a'; x.lineWidth = 16; x.strokeRect(-256, -216, 512, 432); x.lineWidth = 4; x.strokeRect(-232, -192, 464, 384);
+            x.fillStyle = '#8a1c2b'; x.font = '700 64px Oswald'; x.fillText('SERTIFIKAT', 0, -120); x.fillStyle = '#555'; x.font = 'italic 600 26px Nunito'; x.fillText('diberikan kepada', 0, -62);
+            x.fillStyle = '#2b2b5a'; x.font = '900 52px Nunito'; x.fillText(nm || '', 0, -10); x.fillStyle = '#333'; x.font = '700 58px Oswald'; x.fillText('PERINGKAT ' + (pk || ''), 0, 70);
+            x.fillStyle = '#666'; x.font = '600 24px Nunito'; x.fillText('KELAS XI  •  SMAN 1 NYUATAN', 0, 140);
+            const k = Math.min(1, Math.max(0, (lt - 0.6) / 0.6)); x.strokeStyle = '#d4a017'; x.lineWidth = 7; x.beginPath(); x.ellipse(0, 70, 190, 52, -0.04, 0, Math.PI * 2 * k); x.stroke();
+            x.restore(); return d.grade || L.grade; }
+          if (k1 === 'NILAI') { // daftar rata-rata nilai: Jillian & Gelly sama, dilingkari & dihubungkan tanda sama dengan
+            x.fillStyle = '#2b2b5a'; x.font = '900 34px Oswald'; x.fillText('RATA-RATA NILAI KELAS XI', 0, -180); x.fillStyle = '#c9a23a'; x.fillRect(-220, -152, 440, 4);
+            const rows = kr.map(r => r.split(':').map(z => z.trim())); x.font = '700 36px Nunito';
+            rows.forEach(([nm, v], i) => { const y = -100 + i * 66; x.textAlign = 'left'; x.fillStyle = '#333'; x.fillText((i + 1) + '.  ' + nm, -220, y); x.textAlign = 'right'; x.fillText(v, 220, y); });
+            const sama = rows.map((r, i) => [r[1], i]).filter(([v], i, a) => a.filter(b => b[0] === v).length > 1).map(z => z[1]);
+            const k = Math.min(1, Math.max(0, (lt - 0.8) / 0.6)); x.strokeStyle = '#d62828'; x.lineWidth = 6; x.textAlign = 'center';
+            sama.forEach(i => { x.beginPath(); x.ellipse(160, -100 + i * 66, 80, 30, -0.05, 0, Math.PI * 2 * k); x.stroke(); });
+            if (sama.length > 1 && k >= 1) { x.fillStyle = '#d62828'; x.font = '900 54px Oswald'; x.fillText('=', 270, -100 + (sama[0] + sama[1]) * 33); }
+            x.restore(); return d.grade || L.grade; }
           if (/^(Rp)?[\d.,]+(!|°C)?$/.test(k1)) { x.fillStyle = '#d62828'; x.font = '900 170px Nunito'; x.fillText(k1.replace('!', ''), 0, -70); x.strokeStyle = '#d62828'; x.lineWidth = 8; x.beginPath(); x.ellipse(0, -70, 150, 105, -0.1, 0, Math.PI * 2); x.stroke();
             x.fillStyle = '#2b2b5a'; x.font = 'italic 600 34px Nunito'; kr.forEach((l, i) => x.fillText(l, 0, 95 + i * 46)); x.restore(); return d.grade || L.grade; }
           const words = d.kertas.split(' '); let line = '', y = -150; const lines = [];
@@ -819,6 +845,36 @@ let SERT_G = [-0.3, 0.7, -1.1], SERT_M = [-0.35, 0.4, -1.2];
 let JD_A = [-0.6, -0.5, -1.3], JD_G = [-1.3, 1.3, -0.1], JD_LEAN = 0.3;
 let SALAM_Z = 0.2, SALAM_ZL = 0.95;
 const campur = (p, P, w) => w > 0 ? mixPose(p, combine(p, P), Math.min(1, w)) : p;
+// PERINGKAT TIGA | ADA DUA (pt1): Pak Agus mengantar sertifikat ke rumah Gelly
+let SR_A = { shR: [-1.25, 0, 0.12], elR: -0.25, torsoY: 0.45, headY: 0.2 }, SR_G = { shR: [-1.2, 0, 0.18], elR: -0.3, shL: [-1.2, 0, -0.18], elL: -0.3, torsoY: -0.45, headY: -0.2 };
+function aksiRumah(name, c, p, t, LT, LD, S, ps) {
+  const U = c.userData || (c.userData = {});
+  const sf = () => U.sert || (U.sert = sertifikat(3));
+  const pasang = (par, pos, rot, sc = 1.5) => { const f = sf(); f.visible = true; if (f.parent !== par) par.add(f); f.position.set(...pos); f.rotation.set(...rot); f.scale.setScalar(sc); };
+  const diTangan = () => pasang(c.handOf(-1), [0, -0.1, 0.1], [Math.PI / 2, 0, Math.PI / 2], 1.3);
+  if (ps === 'antarSert') { // berjalan dari pagar ke teras (langkah berbasis jarak) membawa sertifikat di tangan kanan
+    const ex = U.ex ??= c.root.position.x, ez = U.ez ??= c.root.position.z, r1 = U.r1 ??= c.root.rotation.y;
+    const J = U.J ??= jalur([{ x: -3.0, z: 2.6 }, { x: -1.8, z: 2.2 }, { x: ex, z: ez }]), q = (LT - 0.2) / Math.max(1.5, LD - 1.6);
+    const sj = trap(Math.max(0, Math.min(1, q))) * J.L, ps2 = diJalur(J, sj); c.root.position.x = ps2.x; c.root.position.z = ps2.z; c.root.rotation.y = q >= 1 ? r1 : arahJalur(J, Math.max(0.01, sj), r1);
+    if (q > 0 && q < 1) p = lp(c, sj, J.L); diTangan(); p = campur(p, { shR: [-0.35, 0, 0.1], elR: -0.9, gripR: 0.7 }, 1);
+  }
+  if (ps === 'serahkanSert') { // Agus: ulurkan sertifikat → Gelly memegang → lepas → tangan turun
+    const ulur = mulus(0.15, 0.7, LT) * (1 - mulus(1.45, 1.95, LT)); p = campur(p, { shR: [-0.35, 0, 0.1], elR: -0.9, gripR: 0.7 }, 1 - ulur); p = campur(p, { ...SR_A, gripR: 0.7, torsoX: 0.08 }, ulur);
+    if (LT < 1.2) diTangan(); else if (U.sert) U.sert.visible = false;
+    if (globalThis.CEK_SR) { const v = new THREE.Vector3(); c.handOf(-1).getWorldPosition(v); console.warn('SR', name, LT.toFixed(2), v.x.toFixed(2), v.y.toFixed(2), v.z.toFixed(2)); }
+  }
+  if (ps === 'terimaSertG') { // Gelly: dua tangan meraih → memegang → membawa ke depan dada
+    const raih = mulus(0.55, 1.0, LT) * (1 - mulus(1.35, 1.9, LT)), pegang = mulus(1.4, 1.95, LT);
+    p = campur(p, { ...SR_G, gripR: 0.7, gripL: 0.7, torsoX: 0.06 }, raih); p = campur(p, SERT_POSE, pegang);
+    if (LT < 1.2) { if (U.sert) U.sert.visible = false; } else if (LT < 1.6) pasang(c.handOf(-1), [0, -0.1, 0.1], [Math.PI / 2, 0, -Math.PI / 2], 1.3); else pasang(c.torso, SERT_DADA, [-0.12, 0, 0]);
+    if (globalThis.CEK_SR) { const v = new THREE.Vector3(); c.handOf(-1).getWorldPosition(v); console.warn('SR', name, LT.toFixed(2), v.x.toFixed(2), v.y.toFixed(2), v.z.toFixed(2)); }
+  }
+  if (ps === 'bacaSert' || ps === 'pegangSert') { // sertifikat di depan dada; membaca = kepala menunduk ke kertas
+    pasang(c.torso, SERT_DADA, [-0.12, 0, 0]); p = campur(p, SERT_POSE, 1);
+    if (ps === 'bacaSert') p = campur(p, { headX: 0.42, headY: 0 }, mulus(0.1, 0.6, LT));
+  }
+  return p;
+}
 // TINGGAL | SATU NAMA: guru di mimbar, Aldo berjalan ke pintu aula & mendorong daun pintu, Gelly menatap Aldo pergi, Gelly menunjuk aula
 let POS_ALDO = null;
 function aksiAula(name, c, p, t, LT, LD, S, ps) {

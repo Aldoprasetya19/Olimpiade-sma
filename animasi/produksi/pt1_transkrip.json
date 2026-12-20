@@ -1,0 +1,856 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.5,
+  "text": " Peringkat tiganya ada dua, Geli dan Jillian.",
+  "words": [
+   {
+    "w": " Peringkat",
+    "s": 0.0,
+    "e": 0.36
+   },
+   {
+    "w": " tiganya",
+    "s": 0.36,
+    "e": 0.92
+   },
+   {
+    "w": " ada",
+    "s": 0.92,
+    "e": 1.2
+   },
+   {
+    "w": " dua,",
+    "s": 1.2,
+    "e": 1.56
+   },
+   {
+    "w": " Geli",
+    "s": 2.08,
+    "e": 2.36
+   },
+   {
+    "w": " dan",
+    "s": 2.36,
+    "e": 2.78
+   },
+   {
+    "w": " Jillian.",
+    "s": 2.78,
+    "e": 3.5
+   }
+  ]
+ },
+ {
+  "start": 3.8,
+  "end": 6.24,
+  "text": " Setelah semua murid dan orang tua pulang,",
+  "words": [
+   {
+    "w": " Setelah",
+    "s": 3.8,
+    "e": 4.12
+   },
+   {
+    "w": " semua",
+    "s": 4.12,
+    "e": 4.4
+   },
+   {
+    "w": " murid",
+    "s": 4.4,
+    "e": 4.76
+   },
+   {
+    "w": " dan",
+    "s": 4.76,
+    "e": 5.02
+   },
+   {
+    "w": " orang",
+    "s": 5.02,
+    "e": 5.26
+   },
+   {
+    "w": " tua",
+    "s": 5.26,
+    "e": 5.42
+   },
+   {
+    "w": " pulang,",
+    "s": 5.42,
+    "e": 6.24
+   }
+  ]
+ },
+ {
+  "start": 6.42,
+  "end": 11.44,
+  "text": " Pak Agus baru menyadari bahwa rata-rata nilai Geli sama dengan Jillian.",
+  "words": [
+   {
+    "w": " Pak",
+    "s": 6.42,
+    "e": 6.6
+   },
+   {
+    "w": " Agus",
+    "s": 6.6,
+    "e": 6.86
+   },
+   {
+    "w": " baru",
+    "s": 6.86,
+    "e": 7.24
+   },
+   {
+    "w": " menyadari",
+    "s": 7.24,
+    "e": 8.06
+   },
+   {
+    "w": " bahwa",
+    "s": 8.06,
+    "e": 8.8
+   },
+   {
+    "w": " rata",
+    "s": 8.8,
+    "e": 9.14
+   },
+   {
+    "w": "-rata",
+    "s": 9.14,
+    "e": 9.4
+   },
+   {
+    "w": " nilai",
+    "s": 9.4,
+    "e": 9.7
+   },
+   {
+    "w": " Geli",
+    "s": 9.7,
+    "e": 10.14
+   },
+   {
+    "w": " sama",
+    "s": 10.14,
+    "e": 10.62
+   },
+   {
+    "w": " dengan",
+    "s": 10.62,
+    "e": 10.94
+   },
+   {
+    "w": " Jillian.",
+    "s": 10.94,
+    "e": 11.44
+   }
+  ]
+ },
+ {
+  "start": 11.86,
+  "end": 14.54,
+  "text": " Geli seharusnya juga mendapat peringkat tiga.",
+  "words": [
+   {
+    "w": " Geli",
+    "s": 11.86,
+    "e": 12.32
+   },
+   {
+    "w": " seharusnya",
+    "s": 12.32,
+    "e": 12.88
+   },
+   {
+    "w": " juga",
+    "s": 12.88,
+    "e": 13.12
+   },
+   {
+    "w": " mendapat",
+    "s": 13.12,
+    "e": 13.6
+   },
+   {
+    "w": " peringkat",
+    "s": 13.6,
+    "e": 13.98
+   },
+   {
+    "w": " tiga.",
+    "s": 13.98,
+    "e": 14.54
+   }
+  ]
+ },
+ {
+  "start": 15.0,
+  "end": 18.16,
+  "text": " Pak Agus pun menelpon untuk memberitahukan koreksi itu.",
+  "words": [
+   {
+    "w": " Pak",
+    "s": 15.0,
+    "e": 15.26
+   },
+   {
+    "w": " Agus",
+    "s": 15.26,
+    "e": 15.52
+   },
+   {
+    "w": " pun",
+    "s": 15.52,
+    "e": 15.68
+   },
+   {
+    "w": " menelpon",
+    "s": 15.68,
+    "e": 16.32
+   },
+   {
+    "w": " untuk",
+    "s": 16.32,
+    "e": 16.62
+   },
+   {
+    "w": " memberitahukan",
+    "s": 16.62,
+    "e": 17.34
+   },
+   {
+    "w": " koreksi",
+    "s": 17.34,
+    "e": 17.78
+   },
+   {
+    "w": " itu.",
+    "s": 17.78,
+    "e": 18.16
+   }
+  ]
+ },
+ {
+  "start": 19.0,
+  "end": 23.04,
+  "text": " Setelah menelpon, Pak Agus mengantarkan sertifikatnya ke rumah Geli.",
+  "words": [
+   {
+    "w": " Setelah",
+    "s": 19.0,
+    "e": 19.38
+   },
+   {
+    "w": " menelpon,",
+    "s": 19.38,
+    "e": 20.14
+   },
+   {
+    "w": " Pak",
+    "s": 20.28,
+    "e": 20.46
+   },
+   {
+    "w": " Agus",
+    "s": 20.46,
+    "e": 20.74
+   },
+   {
+    "w": " mengantarkan",
+    "s": 20.74,
+    "e": 21.3
+   },
+   {
+    "w": " sertifikatnya",
+    "s": 21.3,
+    "e": 22.22
+   },
+   {
+    "w": " ke",
+    "s": 22.22,
+    "e": 22.38
+   },
+   {
+    "w": " rumah",
+    "s": 22.38,
+    "e": 22.56
+   },
+   {
+    "w": " Geli.",
+    "s": 22.56,
+    "e": 23.04
+   }
+  ]
+ },
+ {
+  "start": 23.52,
+  "end": 25.0,
+  "text": " Ini sertifikatmu, Geli.",
+  "words": [
+   {
+    "w": " Ini",
+    "s": 23.52,
+    "e": 23.62
+   },
+   {
+    "w": " sertifikatmu,",
+    "s": 23.62,
+    "e": 24.48
+   },
+   {
+    "w": " Geli.",
+    "s": 24.66,
+    "e": 25.0
+   }
+  ]
+ },
+ {
+  "start": 25.2,
+  "end": 29.68,
+  "text": " Geli menerima sertifikat itu, lalu membaca peringkat yang tercantum.",
+  "words": [
+   {
+    "w": " Geli",
+    "s": 25.2,
+    "e": 25.54
+   },
+   {
+    "w": " menerima",
+    "s": 25.54,
+    "e": 26.02
+   },
+   {
+    "w": " sertifikat",
+    "s": 26.02,
+    "e": 26.64
+   },
+   {
+    "w": " itu,",
+    "s": 26.64,
+    "e": 27.12
+   },
+   {
+    "w": " lalu",
+    "s": 27.5,
+    "e": 27.92
+   },
+   {
+    "w": " membaca",
+    "s": 27.92,
+    "e": 28.44
+   },
+   {
+    "w": " peringkat",
+    "s": 28.44,
+    "e": 28.9
+   },
+   {
+    "w": " yang",
+    "s": 28.9,
+    "e": 29.08
+   },
+   {
+    "w": " tercantum.",
+    "s": 29.08,
+    "e": 29.68
+   }
+  ]
+ },
+ {
+  "start": 29.68,
+  "end": 32.56,
+  "text": " Tapi tadi peringkat tiganya Jillian, Pak.",
+  "words": [
+   {
+    "w": " Tapi",
+    "s": 29.68,
+    "e": 30.24
+   },
+   {
+    "w": " tadi",
+    "s": 30.24,
+    "e": 30.84
+   },
+   {
+    "w": " peringkat",
+    "s": 30.84,
+    "e": 31.18
+   },
+   {
+    "w": " tiganya",
+    "s": 31.18,
+    "e": 31.58
+   },
+   {
+    "w": " Jillian,",
+    "s": 31.58,
+    "e": 32.14
+   },
+   {
+    "w": " Pak.",
+    "s": 32.56,
+    "e": 32.56
+   }
+  ]
+ },
+ {
+  "start": 32.98,
+  "end": 35.88,
+  "text": " Iya, rata-rata nilaimu sama dengan Jillian.",
+  "words": [
+   {
+    "w": " Iya,",
+    "s": 32.98,
+    "e": 33.18
+   },
+   {
+    "w": " rata",
+    "s": 33.68,
+    "e": 33.86
+   },
+   {
+    "w": "-rata",
+    "s": 33.86,
+    "e": 34.18
+   },
+   {
+    "w": " nilaimu",
+    "s": 34.18,
+    "e": 34.6
+   },
+   {
+    "w": " sama",
+    "s": 34.6,
+    "e": 34.92
+   },
+   {
+    "w": " dengan",
+    "s": 34.92,
+    "e": 35.16
+   },
+   {
+    "w": " Jillian.",
+    "s": 35.16,
+    "e": 35.88
+   }
+  ]
+ },
+ {
+  "start": 36.14,
+  "end": 38.26,
+  "text": " Jadi kalian sama-sama peringkat tiga.",
+  "words": [
+   {
+    "w": " Jadi",
+    "s": 36.14,
+    "e": 36.38
+   },
+   {
+    "w": " kalian",
+    "s": 36.38,
+    "e": 36.8
+   },
+   {
+    "w": " sama",
+    "s": 36.8,
+    "e": 37.1
+   },
+   {
+    "w": "-sama",
+    "s": 37.1,
+    "e": 37.3
+   },
+   {
+    "w": " peringkat",
+    "s": 37.3,
+    "e": 37.62
+   },
+   {
+    "w": " tiga.",
+    "s": 37.62,
+    "e": 38.26
+   }
+  ]
+ },
+ {
+  "start": 38.56,
+  "end": 40.82,
+  "text": " Berarti saya bukan peringkat empat.",
+  "words": [
+   {
+    "w": " Berarti",
+    "s": 38.56,
+    "e": 39.12
+   },
+   {
+    "w": " saya",
+    "s": 39.12,
+    "e": 39.68
+   },
+   {
+    "w": " bukan",
+    "s": 39.68,
+    "e": 39.92
+   },
+   {
+    "w": " peringkat",
+    "s": 39.92,
+    "e": 40.26
+   },
+   {
+    "w": " empat.",
+    "s": 40.26,
+    "e": 40.82
+   }
+  ]
+ },
+ {
+  "start": 41.02,
+  "end": 43.5,
+  "text": " Bukan, kamu juga peringkat tiga.",
+  "words": [
+   {
+    "w": " Bukan,",
+    "s": 41.02,
+    "e": 41.68
+   },
+   {
+    "w": " kamu",
+    "s": 42.08,
+    "e": 42.32
+   },
+   {
+    "w": " juga",
+    "s": 42.32,
+    "e": 42.6
+   },
+   {
+    "w": " peringkat",
+    "s": 42.6,
+    "e": 42.92
+   },
+   {
+    "w": " tiga.",
+    "s": 42.92,
+    "e": 43.5
+   }
+  ]
+ },
+ {
+  "start": 44.06,
+  "end": 46.72,
+  "text": " Geli kembali melihat sertifikat di tangannya.",
+  "words": [
+   {
+    "w": " Geli",
+    "s": 44.06,
+    "e": 44.3
+   },
+   {
+    "w": " kembali",
+    "s": 44.3,
+    "e": 44.92
+   },
+   {
+    "w": " melihat",
+    "s": 44.92,
+    "e": 45.24
+   },
+   {
+    "w": " sertifikat",
+    "s": 45.24,
+    "e": 45.96
+   },
+   {
+    "w": " di",
+    "s": 45.96,
+    "e": 46.16
+   },
+   {
+    "w": " tangannya.",
+    "s": 46.16,
+    "e": 46.72
+   }
+  ]
+ },
+ {
+  "start": 48.44,
+  "end": 50.26,
+  "text": " Tadi saya kira turun, Pak.",
+  "words": [
+   {
+    "w": " Tadi",
+    "s": 48.44,
+    "e": 48.8
+   },
+   {
+    "w": " saya",
+    "s": 48.8,
+    "e": 49.06
+   },
+   {
+    "w": " kira",
+    "s": 49.06,
+    "e": 49.36
+   },
+   {
+    "w": " turun,",
+    "s": 49.36,
+    "e": 49.86
+   },
+   {
+    "w": " Pak.",
+    "s": 49.94,
+    "e": 50.26
+   }
+  ]
+ },
+ {
+  "start": 50.62,
+  "end": 51.9,
+  "text": " Tahun lalu juga tiga.",
+  "words": [
+   {
+    "w": " Tahun",
+    "s": 50.62,
+    "e": 50.86
+   },
+   {
+    "w": " lalu",
+    "s": 50.86,
+    "e": 51.12
+   },
+   {
+    "w": " juga",
+    "s": 51.12,
+    "e": 51.36
+   },
+   {
+    "w": " tiga.",
+    "s": 51.36,
+    "e": 51.9
+   }
+  ]
+ },
+ {
+  "start": 52.26,
+  "end": 54.16,
+  "text": " Sekarang sudah diluruskan, ya?",
+  "words": [
+   {
+    "w": " Sekarang",
+    "s": 52.26,
+    "e": 52.88
+   },
+   {
+    "w": " sudah",
+    "s": 52.88,
+    "e": 53.14
+   },
+   {
+    "w": " diluruskan,",
+    "s": 53.14,
+    "e": 53.8
+   },
+   {
+    "w": " ya?",
+    "s": 53.96,
+    "e": 54.16
+   }
+  ]
+ },
+ {
+  "start": 54.6,
+  "end": 57.2,
+  "text": " Iya, Pak. Terima kasih sudah diantarkan.",
+  "words": [
+   {
+    "w": " Iya,",
+    "s": 54.6,
+    "e": 54.96
+   },
+   {
+    "w": " Pak.",
+    "s": 55.08,
+    "e": 55.32
+   },
+   {
+    "w": " Terima",
+    "s": 55.64,
+    "e": 55.94
+   },
+   {
+    "w": " kasih",
+    "s": 55.94,
+    "e": 56.28
+   },
+   {
+    "w": " sudah",
+    "s": 56.28,
+    "e": 56.52
+   },
+   {
+    "w": " diantarkan.",
+    "s": 56.52,
+    "e": 57.2
+   }
+  ]
+ },
+ {
+  "start": 57.2,
+  "end": 60.38,
+  "text": " Jillian tetap mendapat peringkat tiga.",
+  "words": [
+   {
+    "w": " Jillian",
+    "s": 57.2,
+    "e": 58.5
+   },
+   {
+    "w": " tetap",
+    "s": 58.5,
+    "e": 59.04
+   },
+   {
+    "w": " mendapat",
+    "s": 59.04,
+    "e": 59.42
+   },
+   {
+    "w": " peringkat",
+    "s": 59.42,
+    "e": 59.74
+   },
+   {
+    "w": " tiga.",
+    "s": 59.74,
+    "e": 60.38
+   }
+  ]
+ },
+ {
+  "start": 60.82,
+  "end": 62.78,
+  "text": " Geli juga mendapat peringkat tiga.",
+  "words": [
+   {
+    "w": " Geli",
+    "s": 60.82,
+    "e": 61.12
+   },
+   {
+    "w": " juga",
+    "s": 61.12,
+    "e": 61.44
+   },
+   {
+    "w": " mendapat",
+    "s": 61.44,
+    "e": 61.82
+   },
+   {
+    "w": " peringkat",
+    "s": 61.82,
+    "e": 62.16
+   },
+   {
+    "w": " tiga.",
+    "s": 62.16,
+    "e": 62.78
+   }
+  ]
+ },
+ {
+  "start": 63.08,
+  "end": 67.74,
+  "text": " Sertifikat yang tidak Geli terima di depan aula akhirnya sampai ke tangannya.",
+  "words": [
+   {
+    "w": " Sertifikat",
+    "s": 63.08,
+    "e": 63.66
+   },
+   {
+    "w": " yang",
+    "s": 63.66,
+    "e": 63.96
+   },
+   {
+    "w": " tidak",
+    "s": 63.96,
+    "e": 64.3
+   },
+   {
+    "w": " Geli",
+    "s": 64.3,
+    "e": 64.56
+   },
+   {
+    "w": " terima",
+    "s": 64.56,
+    "e": 64.9
+   },
+   {
+    "w": " di",
+    "s": 64.9,
+    "e": 65.08
+   },
+   {
+    "w": " depan",
+    "s": 65.08,
+    "e": 65.36
+   },
+   {
+    "w": " aula",
+    "s": 65.36,
+    "e": 65.78
+   },
+   {
+    "w": " akhirnya",
+    "s": 65.78,
+    "e": 66.62
+   },
+   {
+    "w": " sampai",
+    "s": 66.62,
+    "e": 67.04
+   },
+   {
+    "w": " ke",
+    "s": 67.04,
+    "e": 67.24
+   },
+   {
+    "w": " tangannya.",
+    "s": 67.24,
+    "e": 67.74
+   }
+  ]
+ },
+ {
+  "start": 68.1,
+  "end": 68.8,
+  "text": " Di rumah sendiri.",
+  "words": [
+   {
+    "w": " Di",
+    "s": 68.1,
+    "e": 68.22
+   },
+   {
+    "w": " rumah",
+    "s": 68.22,
+    "e": 68.4
+   },
+   {
+    "w": " sendiri.",
+    "s": 68.4,
+    "e": 68.8
+   }
+  ]
+ }
+]

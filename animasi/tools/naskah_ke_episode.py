@@ -268,7 +268,7 @@ def main():
         for nm, ps in list(pose.items()):
             if ps in ('piala', 'cat', 'kertas'): hold0[nm] = ps; sc['hold'][nm] = ps; del pose[nm]
         if who == 'NARATOR':
-            acts, last_subj = detect_actions(L, castnames, sc['hold'], last_subj if last_scene is sc else None, sc['loc'], sc.get('berdiri'))
+            acts, last_subj = detect_actions(L, castnames, dict(sc['hold']) if 'statis' in {x.strip() for x in (L['ex'] or '').split(',')} else sc['hold'], last_subj if last_scene is sc else None, sc['loc'], sc.get('berdiri'))
         else: acts = []
         if 'statis' in {x.strip() for x in (L['ex'] or '').split(',')}: acts = []  # (statis) = kata kerja di baris ini tidak memicu aksi
         for k_ in ('masuk', 'keluar'):  # (masuk:nama) / (keluar:nama) = bentuk lain, bisa dipakai bersama pose lain tokoh itu

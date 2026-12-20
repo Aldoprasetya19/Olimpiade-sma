@@ -1,0 +1,425 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 72.16,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "PAK AGUS": {
+   "warna": "#FFD84A"
+  },
+  "GELLY": {
+   "warna": "#8FE3D8"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 72.16,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.92,
+     "teks": "Peringkat tiganya",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 0.92,
+     "end": 1.96,
+     "teks": "ada dua.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 1.96,
+     "end": 3.65,
+     "teks": "Gelly dan Jillian.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 3.8,
+     "end": 4.76,
+     "teks": "Setelah semua murid"
+    },
+    {
+     "start": 4.76,
+     "end": 5.42,
+     "teks": "dan orang tua"
+    },
+    {
+     "start": 5.42,
+     "end": 6.39,
+     "teks": "pulang,"
+    },
+    {
+     "start": 6.42,
+     "end": 7.24,
+     "teks": "Pak Agus baru"
+    },
+    {
+     "start": 7.24,
+     "end": 9.1,
+     "teks": "menyadari bahwa"
+    },
+    {
+     "start": 9.1,
+     "end": 9.92,
+     "teks": "rata-rata nilai"
+    },
+    {
+     "start": 9.92,
+     "end": 10.94,
+     "teks": "Gelly sama dengan"
+    },
+    {
+     "start": 10.94,
+     "end": 11.59,
+     "teks": "Jillian."
+    },
+    {
+     "start": 11.88,
+     "end": 12.88,
+     "teks": "Gelly seharusnya"
+    },
+    {
+     "start": 12.88,
+     "end": 13.6,
+     "teks": "juga mendapat"
+    },
+    {
+     "start": 13.6,
+     "end": 14.69,
+     "teks": "peringkat tiga."
+    },
+    {
+     "start": 15.0,
+     "end": 16.0,
+     "teks": "Pak Agus pun"
+    },
+    {
+     "start": 16.0,
+     "end": 16.32,
+     "teks": "menelepon"
+    },
+    {
+     "start": 16.32,
+     "end": 17.34,
+     "teks": "untuk memberitahukan"
+    },
+    {
+     "start": 17.34,
+     "end": 18.31,
+     "teks": "koreksi itu."
+    },
+    {
+     "start": 19.0,
+     "end": 20.28,
+     "teks": "Setelah menelepon,"
+    },
+    {
+     "start": 20.28,
+     "end": 20.74,
+     "teks": "Pak Agus"
+    },
+    {
+     "start": 20.74,
+     "end": 21.3,
+     "teks": "mengantarkan"
+    },
+    {
+     "start": 21.3,
+     "end": 22.38,
+     "teks": "sertifikatnya ke"
+    },
+    {
+     "start": 22.38,
+     "end": 23.44,
+     "teks": "rumah Gelly."
+    },
+    {
+     "start": 23.52,
+     "end": 24.83,
+     "teks": "Ini sertifikatmu,",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 24.83,
+     "end": 25.19,
+     "teks": "Gel.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 25.19,
+     "end": 26.02,
+     "teks": "Gelly menerima"
+    },
+    {
+     "start": 26.02,
+     "end": 27.27,
+     "teks": "sertifikat itu,"
+    },
+    {
+     "start": 27.5,
+     "end": 28.44,
+     "teks": "lalu membaca"
+    },
+    {
+     "start": 28.44,
+     "end": 29.08,
+     "teks": "peringkat yang"
+    },
+    {
+     "start": 29.08,
+     "end": 29.68,
+     "teks": "tercantum."
+    },
+    {
+     "start": 29.68,
+     "end": 31.18,
+     "teks": "Tapi tadi peringkat",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 31.18,
+     "end": 32.56,
+     "teks": "tiganya Jillian,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 32.56,
+     "end": 32.86,
+     "teks": "Pak?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 32.98,
+     "end": 33.68,
+     "teks": "Iya.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 33.68,
+     "end": 34.6,
+     "teks": "Rata-rata nilaimu",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 34.6,
+     "end": 36.14,
+     "teks": "sama dengan Jillian.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 36.14,
+     "end": 37.05,
+     "teks": "Jadi kalian",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 37.05,
+     "end": 37.62,
+     "teks": "sama-sama peringkat",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 37.62,
+     "end": 38.41,
+     "teks": "tiga.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 38.56,
+     "end": 39.92,
+     "teks": "Berarti saya bukan",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 39.92,
+     "end": 40.97,
+     "teks": "peringkat empat?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 41.02,
+     "end": 42.08,
+     "teks": "Bukan.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 42.08,
+     "end": 42.92,
+     "teks": "Kamu juga peringkat",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 42.92,
+     "end": 43.65,
+     "teks": "tiga.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 43.9,
+     "end": 44.92,
+     "teks": "Gelly kembali"
+    },
+    {
+     "start": 44.92,
+     "end": 45.96,
+     "teks": "melihat sertifikat"
+    },
+    {
+     "start": 45.96,
+     "end": 46.87,
+     "teks": "di tangannya."
+    },
+    {
+     "start": 48.44,
+     "end": 49.36,
+     "teks": "Tadi saya kira",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 49.36,
+     "end": 49.94,
+     "teks": "turun,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 49.94,
+     "end": 50.62,
+     "teks": "Pak.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 50.62,
+     "end": 51.36,
+     "teks": "Tahun lalu juga",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 51.36,
+     "end": 52.05,
+     "teks": "tiga.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 52.26,
+     "end": 53.14,
+     "teks": "Sekarang sudah",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 53.14,
+     "end": 53.96,
+     "teks": "diluruskan,",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 53.96,
+     "end": 54.31,
+     "teks": "ya.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 54.6,
+     "end": 55.08,
+     "teks": "Iya,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 55.08,
+     "end": 55.64,
+     "teks": "Pak.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 55.64,
+     "end": 56.52,
+     "teks": "Terima kasih sudah",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 56.52,
+     "end": 57.2,
+     "teks": "diantarkan.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 57.2,
+     "end": 59.04,
+     "teks": "Jillian tetap"
+    },
+    {
+     "start": 59.04,
+     "end": 59.74,
+     "teks": "mendapat peringkat"
+    },
+    {
+     "start": 59.74,
+     "end": 60.53,
+     "teks": "tiga."
+    },
+    {
+     "start": 60.75,
+     "end": 61.82,
+     "teks": "Gelly juga mendapat"
+    },
+    {
+     "start": 61.82,
+     "end": 62.93,
+     "teks": "peringkat tiga."
+    },
+    {
+     "start": 63.08,
+     "end": 63.96,
+     "teks": "Sertifikat yang"
+    },
+    {
+     "start": 63.96,
+     "end": 64.9,
+     "teks": "tidak Gelly terima"
+    },
+    {
+     "start": 64.9,
+     "end": 65.78,
+     "teks": "di depan aula"
+    },
+    {
+     "start": 65.78,
+     "end": 67.24,
+     "teks": "akhirnya sampai ke"
+    },
+    {
+     "start": 67.24,
+     "end": 68.1,
+     "teks": "tangannya,"
+    },
+    {
+     "start": 68.1,
+     "end": 68.95,
+     "teks": "di rumah sendiri."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "PERINGKAT TIGA",
+  "baris2": "ADA DUA",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 68.86,
+  "end": 72.16,
+  "judul": "THE END",
+  "sub": "Hari Pembagian Rapor"
+ }
+}

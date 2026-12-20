@@ -1023,9 +1023,9 @@ export const SETS = {
     scene.userData.anim = (t) => { cel.material.color.setHSL((t * 0.15) % 1, 0.8, 0.6); pl.color.setHSL((t * 0.15) % 1, 0.5, 0.7); };
     return {};
   },
-  teras(scene, o = {}) { // teras rumah malam: dinding rumah di z=-1 (pintu 'pintu'), bangku teras, lampu
-    scene.userData.clear = 0x05060c; sky(scene, '#070b1f', '#1b2244');
-    lights(scene, { sky: '#6a78a8', ground: '#2a2420', hemi: 1.0, sun: '#9aa8d0', sunI: 0.35, sunPos: [-4, 9, 8], shadowSize: 10 });
+  teras(scene, o = {}) { // teras rumah malam: dinding rumah di z=-1 (pintu 'pintu'), bangku teras, lampu; o.siang = rumah Gelly sore hari
+    scene.userData.clear = o.siang ? 0x222222 : 0x05060c; if (o.siang) sky(scene, '#f0b37a', '#ffe8c8'); else sky(scene, '#070b1f', '#1b2244');
+    lights(scene, o.siang ? { sky: '#ffe2bd', ground: '#7a6a5a', hemi: 1.5, sun: '#ffc98a', sunI: 1.6, sunPos: [-6, 6, 8], shadowSize: 12 } : { sky: '#6a78a8', ground: '#2a2420', hemi: 1.0, sun: '#9aa8d0', sunI: 0.35, sunPos: [-4, 9, 8], shadowSize: 10 });
     const g = mesh(new THREE.PlaneGeometry(40, 40), noOutline(toon('#4a5a3a')), { cast: false }); g.rotation.x = -Math.PI / 2; scene.add(g);
     scene.add(box(10, 0.15, 3.2, '#9a8f80', [0, 0.075, 0.5], { cast: false }));
     scene.add(box(10, 3.6, 0.3, '#d9cdb4', [0, 1.8, -1.15])); scene.add(box(10.6, 0.25, 3.8, '#7a3b2e', [0, 3.7, 0.3]));
@@ -1034,7 +1034,8 @@ export const SETS = {
     const jd = windowPane(1.6, 1.2, '#ffd98a'); jd.position.set(-2.8, 1.9, -0.98); scene.add(jd);
     const bang = new THREE.Group(); bang.add(box(2.0, 0.1, 0.55, '#8a5a3a', [0, 0.48, 0])); bang.add(box(2.0, 0.5, 0.08, '#8a5a3a', [0, 0.78, -0.26]));
     for (const x of [-0.9, 0.9]) bang.add(box(0.08, 0.48, 0.5, '#5a3a22', [x, 0.24, 0])); bang.position.set(1.45, 0, 0.15); scene.add(bang);
-    const lp = new THREE.PointLight('#ffd890', 7, 9, 1.4); lp.position.set(0.5, 3.2, 0.6); scene.add(lp); const bl = mesh(new THREE.SphereGeometry(0.12, 10, 8), noOutline(flat('#fff3c0'))); bl.position.set(0.5, 3.45, -0.85); scene.add(bl);
+    if (o.siang) { const pl = textPlane(1.5, 0.42, (x, w, h) => { x.fillStyle = '#c0392b'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; x.font = `bold ${h * 0.55}px Oswald`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('BENGKEL', w / 2, h / 2 + 2); }); pl.position.set(2.9, 2.6, -0.98); scene.add(pl); }
+    const lp = new THREE.PointLight('#ffd890', o.siang ? 0 : 7, 9, 1.4); lp.position.set(0.5, 3.2, 0.6); scene.add(lp); const bl = mesh(new THREE.SphereGeometry(0.12, 10, 8), noOutline(flat('#fff3c0'))); bl.position.set(0.5, 3.45, -0.85); scene.add(bl);
     for (const x of [-4.2, 3.8]) { const pp = plant(); pp.position.set(x, 0.15, 1.6); scene.add(pp); }
     for (let i = 0; i < 12; i++) scene.add(box(0.08, 1.0, 0.08, '#e8e2d4', [-5.5 + i, 0.5, 4.5])); scene.add(box(12, 0.08, 0.08, '#e8e2d4', [0, 0.9, 4.5]));
     for (const [x, z] of [[-7, 7], [6, 8]]) { const t = tree(4); t.position.set(x, 0, z); scene.add(t); }

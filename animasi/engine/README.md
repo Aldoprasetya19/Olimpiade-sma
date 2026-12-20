@@ -348,3 +348,11 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
   `ambilTelepon` (tangan ke saku → ponsel ke telinga; rapor diletakkan di meja), `teleponAgus`. Kamera `cu/mcu:agus` dari balik meja rapor.
 - Pose rapor/sertifikat/foto/tepuk dari aksiTiga kini juga berlaku di lokasi aula. `pakgelly` & `ibu` di lokasi sekolah tanpa celemek.
 - Kamera close-up barisan depan aula tetap di depan kursi baris pertama (z ≤ 0,15) agar tidak tertutup kepala orang tua.
+
+### PERINGKAT TIGA | ADA DUA (pt1)
+- `rumahGelly` = set `teras` opsi `siang` (langit sore, papan "BENGKEL", lampu mati), grade pagi, `tanpaTatap`; slot `kiri` (tamu) / `kanan` (Gelly)
+  serong 0,5 rad ke kamera. Pose: `antarSert` (berjalan dari halaman kiri membawa sertifikat), `serahkanSert` + `terimaSertG` (badan berputar
+  ke lawan, tangan bertemu, sertifikat pindah tangan), `bacaSert` (kepala menunduk), `pegangSert`.
+- Sisipan kertas baru: `{kertas} [NILAI | Nama: nilai | ...]` (nilai sama dilingkari merah + tanda "="),
+  `{kertas} [SERTIFIKAT | NAMA | n]` (sertifikat dari dekat, peringkat dilingkari emas). Waktu animasi kertas memakai waktu kalimat (shot dipecah tetap bersambung).
+- Parser: `(statis)` kini juga tidak meninggalkan properti (mis. kertas dari kata "melihat sertifikat") di tangan tokoh pada baris berikutnya.

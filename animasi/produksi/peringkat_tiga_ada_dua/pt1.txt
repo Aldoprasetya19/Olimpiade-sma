@@ -1,0 +1,40 @@
+# judul: PERINGKAT TIGA | ADA DUA
+# akhir: THE END | Hari Pembagian Rapor
+# gaya: 25d
+
+[aulaKosong] mejaGuru=agus
+PAK AGUS {cu:agus} (tegas, agus:teleponAgus): Peringkat tiganya ada dua. Gelly dan Jillian.
+NARATOR {lebar} (agus:periksaRapor, agus=serius): Setelah semua murid dan orang tua pulang,
+NARATOR {kertas} [NILAI | Hissari: 91,40 | Aldo: 89,75 | Jillian: 87,20 | Gelly: 87,20]: Pak Agus baru menyadari bahwa rata-rata nilai Gelly sama dengan Jillian.
+NARATOR {mcu:agus} (agus:sertifikat3, agus=senyum): Gelly seharusnya juga mendapat peringkat tiga.
+NARATOR {cu:agus} (agus:ambilTelepon, agus=serius): Pak Agus pun menelepon
+
+[bengkel grade=sore] pemilik=pakgelly
+NARATOR {cu:pakgelly} (pakgelly:telepon, pakgelly=kaget): untuk memberitahukan koreksi itu.
+
+[rumahGelly] kiri=agus kanan=gelly
+NARATOR {lebar} (statis, agus:antarSert, agus=senyum, gelly=kaget): Setelah menelepon, Pak Agus mengantarkan sertifikatnya ke rumah Gelly.
+PAK AGUS {dua} (ramah, agus:serahkanSert, gelly:terimaSertG): Ini sertifikatmu, Gel.
+NARATOR {mcu:gelly} (statis, gelly:bacaSert, gelly=curiga): Gelly menerima sertifikat itu,
+NARATOR {kertas} (statis) [SERTIFIKAT | GELLY | 3]: lalu membaca peringkat yang tercantum.
+GELLY {cu:gelly} (bingung, statis, gelly:pegangSert): Tapi tadi peringkat tiganya Jillian, Pak?
+PAK AGUS {cu:agus} (tegas, gelly:pegangSert): Iya. Rata-rata nilaimu sama dengan Jillian. Jadi kalian sama-sama peringkat tiga.
+GELLY {cu:gelly} (curiga, gelly:pegangSert): Berarti saya bukan peringkat empat?
+PAK AGUS {cu:agus} (ramah, gelly:pegangSert): Bukan. Kamu juga peringkat tiga.
+NARATOR {mcu:gelly} (statis, gelly:bacaSert, gelly=senyum): Gelly kembali melihat sertifikat di tangannya.
+GELLY {cu:gelly} (lega, gelly:pegangSert): Tadi saya kira turun, Pak. Tahun lalu juga tiga.
+PAK AGUS {cu:agus} (ramah, gelly:pegangSert): Sekarang sudah diluruskan, ya.
+GELLY {dua} (senyum, gelly:pegangSert, agus=senyum): Iya, Pak. Terima kasih sudah diantarkan.
+
+[aulaDalam grade=kenangan] sertS3=jillian walS3=bapakjillian kursiIbu=kosong
+NARATOR {cu:jillian} (jillian:sertifikat3, jillian=senyum): Jillian tetap mendapat peringkat tiga.
+
+[rumahGelly] kiri=agus kanan=gelly
+NARATOR {cu:gelly} (gelly:pegangSert, gelly=senang): Gelly juga mendapat peringkat tiga.
+
+[luarAula grade=kenangan] kanan=gelly
+NARATOR {cu:gelly} (gelly=sedih): Sertifikat yang tidak Gelly terima di depan aula
+
+[rumahGelly] kiri=agus kanan=gelly
+NARATOR {lebar} (gelly:pegangSert, gelly=senang, agus=senyum): akhirnya sampai ke tangannya, di rumah sendiri.
+NARATOR {akhir}: Selesai.

@@ -1,0 +1,340 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 59.24,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "GELLY": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "IBU": {
+   "warna": "#FFC98A"
+  },
+  "PAK AGUS": {
+   "warna": "#FFB3C7"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 59.24,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.08,
+     "teks": "Empat?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 1.08,
+     "end": 1.88,
+     "teks": "Tahun lalu aku",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 1.88,
+     "end": 3.01,
+     "teks": "tiga.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 3.16,
+     "end": 4.09,
+     "teks": "Itulah kabar yang"
+    },
+    {
+     "start": 4.09,
+     "end": 5.16,
+     "teks": "Gelly terima setelah"
+    },
+    {
+     "start": 5.16,
+     "end": 5.72,
+     "teks": "orang tuanya"
+    },
+    {
+     "start": 5.72,
+     "end": 7.07,
+     "teks": "mengambil rapor."
+    },
+    {
+     "start": 7.16,
+     "end": 7.88,
+     "teks": "Peringkat di luar"
+    },
+    {
+     "start": 7.88,
+     "end": 8.72,
+     "teks": "tiga besar memang"
+    },
+    {
+     "start": 8.72,
+     "end": 9.64,
+     "teks": "disampaikan kepada"
+    },
+    {
+     "start": 9.64,
+     "end": 10.6,
+     "teks": "orang tua,"
+    },
+    {
+     "start": 10.6,
+     "end": 11.46,
+     "teks": "bukan diumumkan"
+    },
+    {
+     "start": 11.46,
+     "end": 12.65,
+     "teks": "kepada semua orang."
+    },
+    {
+     "start": 13.48,
+     "end": 14.38,
+     "teks": "Sebelumnya,"
+    },
+    {
+     "start": 14.38,
+     "end": 15.26,
+     "teks": "tiga siswa yang"
+    },
+    {
+     "start": 15.26,
+     "end": 16.64,
+     "teks": "dipanggil sudah maju"
+    },
+    {
+     "start": 16.64,
+     "end": 18.06,
+     "teks": "bersama pendamping"
+    },
+    {
+     "start": 18.06,
+     "end": 18.46,
+     "teks": "masing-masing."
+    },
+    {
+     "start": 18.56,
+     "end": 19.7,
+     "teks": "Hissari diumumkan"
+    },
+    {
+     "start": 19.7,
+     "end": 20.71,
+     "teks": "peringkat satu,"
+    },
+    {
+     "start": 20.92,
+     "end": 22.19,
+     "teks": "Aldo peringkat dua,"
+    },
+    {
+     "start": 22.26,
+     "end": 22.96,
+     "teks": "dan Jillian"
+    },
+    {
+     "start": 22.96,
+     "end": 23.99,
+     "teks": "peringkat tiga."
+    },
+    {
+     "start": 24.18,
+     "end": 25.02,
+     "teks": "Mereka menerima"
+    },
+    {
+     "start": 25.02,
+     "end": 25.5,
+     "teks": "penyerahan"
+    },
+    {
+     "start": 25.5,
+     "end": 26.16,
+     "teks": "sertifikat"
+    },
+    {
+     "start": 26.16,
+     "end": 27.64,
+     "teks": "dan berfoto berenam"
+    },
+    {
+     "start": 27.64,
+     "end": 28.56,
+     "teks": "di depan aula."
+    },
+    {
+     "start": 28.56,
+     "end": 29.54,
+     "teks": "Bu,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 29.54,
+     "end": 30.28,
+     "teks": "lihat.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.28,
+     "end": 31.11,
+     "teks": "Peringkat dua!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 31.54,
+     "end": 32.82,
+     "teks": "Iya.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 32.82,
+     "end": 33.24,
+     "teks": "Selamat,",
+     "siapa": "IBU"
+    },
+    {
+     "start": 33.24,
+     "end": 33.85,
+     "teks": "ya.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 34.62,
+     "end": 35.6,
+     "teks": "Aldo senang dengan"
+    },
+    {
+     "start": 35.6,
+     "end": 36.63,
+     "teks": "hasilnya."
+    },
+    {
+     "start": 36.66,
+     "end": 37.66,
+     "teks": "Sementara Gelly"
+    },
+    {
+     "start": 37.66,
+     "end": 38.88,
+     "teks": "kecewa karena"
+    },
+    {
+     "start": 38.88,
+     "end": 40.08,
+     "teks": "mengira peringkatnya"
+    },
+    {
+     "start": 40.08,
+     "end": 41.53,
+     "teks": "turun satu posisi."
+    },
+    {
+     "start": 41.8,
+     "end": 42.68,
+     "teks": "Aku kira masih",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 42.68,
+     "end": 44.09,
+     "teks": "masuk tiga besar.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 45.14,
+     "end": 46.12,
+     "teks": "Setelah semua murid"
+    },
+    {
+     "start": 46.12,
+     "end": 46.68,
+     "teks": "dan orang tua"
+    },
+    {
+     "start": 46.68,
+     "end": 47.59,
+     "teks": "pulang,"
+    },
+    {
+     "start": 47.6,
+     "end": 48.4,
+     "teks": "Pak Agus baru"
+    },
+    {
+     "start": 48.4,
+     "end": 49.24,
+     "teks": "menyadari ada"
+    },
+    {
+     "start": 49.24,
+     "end": 50.16,
+     "teks": "kekeliruan pada"
+    },
+    {
+     "start": 50.16,
+     "end": 51.26,
+     "teks": "peringkat Gelly."
+    },
+    {
+     "start": 51.26,
+     "end": 52.26,
+     "teks": "Ia mengambil ponsel"
+    },
+    {
+     "start": 52.26,
+     "end": 53.4,
+     "teks": "dan menelepon."
+    },
+    {
+     "start": 53.5,
+     "end": 54.2,
+     "teks": "Ada yang perlu",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 54.2,
+     "end": 54.96,
+     "teks": "saya luruskan",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 54.96,
+     "end": 55.79,
+     "teks": "tentang peringkat",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 55.79,
+     "end": 56.19,
+     "teks": "Gelly.",
+     "siapa": "PAK AGUS"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "PULANG DENGAN",
+  "baris2": "ANGKA EMPAT",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 55.94,
+  "end": 59.24,
+  "judul": "BERSAMBUNG",
+  "sub": "Hari Pembagian Rapor"
+ }
+}

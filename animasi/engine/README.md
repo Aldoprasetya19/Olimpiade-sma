@@ -339,3 +339,12 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
   24 kursi orang tua/wali (terisi figuran dewasa otomatis; `ibu:tepukTangan` → semua bertepuk), slot `kursiIbu`, barisan depan `depan1..4`
   (menghadap hadirin) + `depan5/6`; pose `masukDepan`→`masukDepanB` (dua kalimat berurutan): masuk dari pintu samping kanan ke barisan depan, kamera `masukJ`. `tanpaTatap` aktif. Kamera `dua` = barisan depan dari lorong kursi bila ada, kalau tidak wajah orang tua dari depan.
 - `L.kam` (peta nama kamera → {pos, look, fov}) kini didahulukan di rantai kamera auto.js untuk lokasi mana pun.
+
+### PULANG DENGAN | ANGKA EMPAT (pd1)
+- `luarAula` slot `tengah`/`sampingTengah` (Gelly + bapaknya); kamera `dua` di `L.kam` boleh berupa fungsi `heads => cam` (dipusatkan ke tokoh).
+- `aulaDalam` slot `sertS1..3` (murid di depan) + `walS1..3` (pendamping di belakang-kanan), `guruSert` (Agus menyerahkan sertifikat ke `sertS3`
+  dengan `beriSert`/`terimaSert3`), `fotoAula` (fotografer), kamera `serah`, `fotoPOV`, `aldoIbu`. Pose `tunjukkanSert` (Aldo berbalik ke ibunya), `tatapAldo`.
+- `aulaKosong` = aula tanpa orang tua (grade sore), slot `mejaGuru`; pose `periksaRapor` (membaca rapor, kepala terangkat di akhir kalimat),
+  `ambilTelepon` (tangan ke saku → ponsel ke telinga; rapor diletakkan di meja), `teleponAgus`. Kamera `cu/mcu:agus` dari balik meja rapor.
+- Pose rapor/sertifikat/foto/tepuk dari aksiTiga kini juga berlaku di lokasi aula. `pakgelly` & `ibu` di lokasi sekolah tanpa celemek.
+- Kamera close-up barisan depan aula tetap di depan kursi baris pertama (z ≤ 0,15) agar tidak tertutup kepala orang tua.

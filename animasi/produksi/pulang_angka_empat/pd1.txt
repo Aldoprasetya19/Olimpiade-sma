@@ -1,0 +1,36 @@
+# judul: PULANG DENGAN | ANGKA EMPAT
+# akhir: BERSAMBUNG | Hari Pembagian Rapor
+# gaya: 25d
+
+[luarAula] tengah=gelly sampingTengah=pakgelly
+GELLY {cu:gelly} (kecewa, gelly:raporSatu, pakgelly=sedih): Empat? Tahun lalu aku tiga.
+NARATOR {dua} (gelly:raporSatu, gelly=kecewa, pakgelly=sedih): Itulah kabar yang Gelly terima setelah orang tuanya mengambil rapor.
+NARATOR {lebar} (gelly:raporSatu, gelly=kecewa, pakgelly=sedih): Peringkat di luar tiga besar memang disampaikan kepada orang tua, bukan diumumkan kepada semua orang.
+
+[aulaDalam grade=kenangan] mimbar=agus sertS1=hissari sertS2=aldo sertS3=jillian walS1=ibuhissari walS2=ibu walS3=bapakjillian kursiIbu=kosong
+NARATOR {dua} (agus:mimbar, hissari=senyum, aldo=senyum, jillian=senyum, ibu=senyum, ibuhissari=senyum, bapakjillian=senyum): Sebelumnya, tiga siswa yang dipanggil sudah maju bersama pendamping masing-masing.
+NARATOR {cu:hissari} (agus:mimbar, hissari=senang): Hissari diumumkan peringkat satu,
+NARATOR {cu:aldo} (agus:mimbar, aldo=senang): Aldo peringkat dua,
+NARATOR {cu:jillian} (agus:mimbar, jillian=senang): dan Jillian peringkat tiga.
+
+[aulaDalam grade=kenangan] guruSert=agus sertS1=hissari sertS2=aldo sertS3=jillian walS1=ibuhissari walS2=ibu walS3=bapakjillian kursiIbu=kosong
+NARATOR {serah} (statis, agus:beriSert, jillian:terimaSert3, hissari:sertifikat1, aldo:sertifikat2, jillian=senang, sfx=kertas@sertifikat): Mereka menerima penyerahan sertifikat
+
+[aulaDalam grade=kenangan] fotoAula=fotografer sertS1=hissari sertS2=aldo sertS3=jillian walS1=ibuhissari walS2=ibu walS3=bapakjillian kursiIbu=kosong
+NARATOR {fotoPOV} (flash, fotografer:potretDslr, hissari:sertifikat1, aldo:sertifikat2, jillian:sertifikat3, hissari=senyum, aldo=senyum, jillian=senyum, ibu=senyum, ibuhissari=senyum, bapakjillian=senyum, sfx=jepret@berfoto): dan berfoto berenam di depan aula.
+
+[aulaDalam grade=kenangan] sertS1=hissari sertS2=aldo walS1=ibuhissari walS2=ibu kursiIbu=kosong
+ALDO {aldoIbu} (gembira, aldo:tunjukkanSert, ibu:tatapAldo, hissari:sertifikat1): Bu, lihat. Peringkat dua!
+IBU {aldoIbu} (hangat, aldo:tunjukkanSert, ibu:tatapAldo, hissari:sertifikat1, aldo=gembira): Iya. Selamat, ya.
+
+[luarAula] kiri=aldo kanan=gelly
+NARATOR {dua} (aldo:sertifikat2, gelly:raporSatu, aldo=senang, gelly=kecewa): Aldo senang dengan hasilnya.
+NARATOR {cu:gelly} (aldo:sertifikat2, gelly:raporSatu, gelly=kecewa): Sementara Gelly kecewa karena mengira peringkatnya turun satu posisi.
+GELLY {cu:gelly} (kecewa, aldo:sertifikat2, gelly:raporSatu): Aku kira masih masuk tiga besar.
+
+[aulaKosong] mejaGuru=agus
+NARATOR {lebar} (agus:periksaRapor, agus=serius): Setelah semua murid dan orang tua pulang,
+NARATOR {mcu:agus} (agus:periksaRapor, agus=kaget): Pak Agus baru menyadari ada kekeliruan pada peringkat Gelly.
+NARATOR {cu:agus} (agus:ambilTelepon, agus=serius): Ia mengambil ponsel dan menelepon.
+PAK AGUS {cu:agus} (serius, agus:teleponAgus): Ada yang perlu saya luruskan tentang peringkat Gelly.
+NARATOR {akhir}: Bersambung…

@@ -1,0 +1,362 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 63.74,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "STEFAN": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "GABRIEL": {
+   "warna": "#C7A4FF"
+  },
+  "NAVA": {
+   "warna": "#FFB3C7"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 63.74,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.76,
+     "teks": "Do,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 0.76,
+     "end": 2.37,
+     "teks": "utangmu belum lunas.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 2.38,
+     "end": 3.1,
+     "teks": "Aldo langsung"
+    },
+    {
+     "start": 3.1,
+     "end": 4.0,
+     "teks": "berhenti menggulir"
+    },
+    {
+     "start": 4.0,
+     "end": 4.69,
+     "teks": "layar."
+    },
+    {
+     "start": 4.72,
+     "end": 5.71,
+     "teks": "Utang yang mana?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 5.92,
+     "end": 6.76,
+     "teks": "Teh di warung",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 6.76,
+     "end": 7.93,
+     "teks": "waktu hujan.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 8.1,
+     "end": 8.88,
+     "teks": "Kamu sendiri yang",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 8.88,
+     "end": 9.62,
+     "teks": "bilang,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 9.62,
+     "end": 11.39,
+     "teks": "lain kali gantian.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 11.86,
+     "end": 12.56,
+     "teks": "Oh,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 12.56,
+     "end": 13.7,
+     "teks": "itu.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 13.7,
+     "end": 14.35,
+     "teks": "Tunggu sini.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 14.8,
+     "end": 16.08,
+     "teks": "Aldo membelikan dua"
+    },
+    {
+     "start": 16.08,
+     "end": 16.77,
+     "teks": "gelas teh."
+    },
+    {
+     "start": 17.08,
+     "end": 18.08,
+     "teks": "Baru saja mereka"
+    },
+    {
+     "start": 18.08,
+     "end": 18.93,
+     "teks": "duduk,"
+    },
+    {
+     "start": 18.93,
+     "end": 19.76,
+     "teks": "Nava dan Gabriel"
+    },
+    {
+     "start": 19.76,
+     "end": 20.65,
+     "teks": "datang."
+    },
+    {
+     "start": 20.78,
+     "end": 22.42,
+     "teks": "Wah.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 22.42,
+     "end": 23.44,
+     "teks": "Kami datang pas",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 23.44,
+     "end": 24.34,
+     "teks": "gelasnya sudah habis",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 24.34,
+     "end": 25.23,
+     "teks": "dibagi.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 25.5,
+     "end": 26.21,
+     "teks": "Mau sekalian?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 26.36,
+     "end": 27.42,
+     "teks": "Nggak usah.",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 27.42,
+     "end": 28.12,
+     "teks": "Habis ini ke",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 28.12,
+     "end": 28.32,
+     "teks": "taman,",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 28.32,
+     "end": 29.04,
+     "teks": "yuk.",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 29.04,
+     "end": 29.58,
+     "teks": "Foto berempat.",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 29.58,
+     "end": 30.82,
+     "teks": "Kali ini kamu",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 30.82,
+     "end": 32.01,
+     "teks": "ikut masuk foto,",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 32.01,
+     "end": 32.34,
+     "teks": "Do.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 32.34,
+     "end": 33.12,
+     "teks": "Bukan pegang kamera",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 33.12,
+     "end": 33.95,
+     "teks": "terus.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 34.24,
+     "end": 35.82,
+     "teks": "Aldo tersenyum."
+    },
+    {
+     "start": 35.82,
+     "end": 36.68,
+     "teks": "Foto dirinya yang"
+    },
+    {
+     "start": 36.68,
+     "end": 37.72,
+     "teks": "dulu mereka ambil"
+    },
+    {
+     "start": 37.72,
+     "end": 39.04,
+     "teks": "di depan toko"
+    },
+    {
+     "start": 39.04,
+     "end": 39.72,
+     "teks": "baru saja ia"
+    },
+    {
+     "start": 39.72,
+     "end": 40.97,
+     "teks": "unggah ke story."
+    },
+    {
+     "start": 41.74,
+     "end": 42.58,
+     "teks": "Boleh.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 42.58,
+     "end": 43.63,
+     "teks": "Habiskan teh dulu.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 43.88,
+     "end": 45.46,
+     "teks": "Sambil mendengarkan,"
+    },
+    {
+     "start": 45.46,
+     "end": 46.62,
+     "teks": "ia membuka daftar"
+    },
+    {
+     "start": 46.62,
+     "end": 47.57,
+     "teks": "penonton lagi."
+    },
+    {
+     "start": 47.76,
+     "end": 48.96,
+     "teks": "Dari tadi siapa",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 48.96,
+     "end": 49.81,
+     "teks": "yang kamu cari?",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 50.08,
+     "end": 50.95,
+     "teks": "Nggak ada.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 51.44,
+     "end": 52.3,
+     "teks": "Saat ia hendak"
+    },
+    {
+     "start": 52.3,
+     "end": 53.7,
+     "teks": "menyimpan ponsel,"
+    },
+    {
+     "start": 53.7,
+     "end": 55.22,
+     "teks": "sebuah pesan masuk."
+    },
+    {
+     "start": 55.22,
+     "end": 56.12,
+     "teks": "Pengirimnya adalah"
+    },
+    {
+     "start": 56.12,
+     "end": 57.14,
+     "teks": "orang yang sejak"
+    },
+    {
+     "start": 57.14,
+     "end": 58.16,
+     "teks": "tadi ia tunggu."
+    },
+    {
+     "start": 58.16,
+     "end": 60.55,
+     "teks": "Akhirnya.",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "UTANG",
+  "baris2": "LAMA",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 60.44,
+  "end": 63.74,
+  "judul": "BERSAMBUNG",
+  "sub": "Utang Segelas Teh"
+ }
+}

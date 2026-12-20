@@ -19,6 +19,7 @@ Di luar sekolah tiap tokoh memakai baju santai dengan warna tetap (`BAJU` di `li
 | dika | Dika | L | 12 | rambut ikal |
 | palsya | Palsya | L | 12 | belah samping, kacamata |
 | hissari | Hissari | P | 11 | rambut panjang cokelat tua |
+| jillian | Jillian | P | 11 | rambut panjang cokelat muda (lebih terang dari Hissari), kulit terang hangat |
 | misel | Misel | P | 11 | rambut dikuncir |
 | aulia | Aulia | P | 11 | rambut bob |
 | dayinta | Dayinta | P | 11 | rambut panjang, kacamata |

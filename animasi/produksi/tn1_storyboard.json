@@ -1,0 +1,347 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 65.15,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "GELLY": {
+   "warna": "#FFD84A"
+  },
+  "PAK AGUS": {
+   "warna": "#8FE3D8"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 65.15,
+   "subtitle": [
+    {
+     "start": 0.95,
+     "end": 1.9,
+     "teks": "Do...",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 1.9,
+     "end": 3.16,
+     "teks": "kamu sadar barusan",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 3.16,
+     "end": 4.64,
+     "teks": "manggil satu kelas",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 4.64,
+     "end": 4.94,
+     "teks": "“Bu”?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 4.98,
+     "end": 6.22,
+     "teks": "Aldo langsung meraih"
+    },
+    {
+     "start": 6.22,
+     "end": 7.28,
+     "teks": "ponselnya."
+    },
+    {
+     "start": 7.28,
+     "end": 8.5,
+     "teks": "Tetapi sebelum ia"
+    },
+    {
+     "start": 8.5,
+     "end": 9.77,
+     "teks": "sempat berbuat"
+    },
+    {
+     "start": 9.77,
+     "end": 10.34,
+     "teks": "apa-apa,"
+    },
+    {
+     "start": 10.34,
+     "end": 11.42,
+     "teks": "beberapa orang sudah"
+    },
+    {
+     "start": 11.42,
+     "end": 12.61,
+     "teks": "membalas."
+    },
+    {
+     "start": 12.86,
+     "end": 13.96,
+     "teks": "Semua bermula"
+    },
+    {
+     "start": 13.96,
+     "end": 14.62,
+     "teks": "sepuluh menit"
+    },
+    {
+     "start": 14.62,
+     "end": 15.57,
+     "teks": "sebelumnya."
+    },
+    {
+     "start": 16.04,
+     "end": 16.76,
+     "teks": "Sebelum pembagian",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 16.76,
+     "end": 17.64,
+     "teks": "rapor,",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 17.64,
+     "end": 18.76,
+     "teks": "Bapak umumkan tiga",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 18.76,
+     "end": 19.52,
+     "teks": "peringkat teratas",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 19.52,
+     "end": 20.39,
+     "teks": "kelas kita.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 20.58,
+     "end": 21.48,
+     "teks": "Aldo meletakkan"
+    },
+    {
+     "start": 21.48,
+     "end": 22.76,
+     "teks": "ponsel dan duduk"
+    },
+    {
+     "start": 22.76,
+     "end": 23.78,
+     "teks": "lebih tegak."
+    },
+    {
+     "start": 23.78,
+     "end": 25.06,
+     "teks": "Peringkat tiga,",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 25.06,
+     "end": 25.82,
+     "teks": "Jillian.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 25.82,
+     "end": 26.55,
+     "teks": "Selamat!",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 26.84,
+     "end": 27.96,
+     "teks": "Jillian maju"
+    },
+    {
+     "start": 27.96,
+     "end": 29.08,
+     "teks": "diiringi tepuk"
+    },
+    {
+     "start": 29.08,
+     "end": 29.52,
+     "teks": "tangan."
+    },
+    {
+     "start": 29.52,
+     "end": 32.08,
+     "teks": "Peringkat dua...",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 32.08,
+     "end": 32.55,
+     "teks": "Aldo.",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 32.98,
+     "end": 33.56,
+     "teks": "Do!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 33.56,
+     "end": 34.31,
+     "teks": "Kamu!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 34.74,
+     "end": 36.0,
+     "teks": "Aldo berdiri begitu"
+    },
+    {
+     "start": 36.0,
+     "end": 36.96,
+     "teks": "cepat sampai"
+    },
+    {
+     "start": 36.96,
+     "end": 38.06,
+     "teks": "lututnya menyenggol"
+    },
+    {
+     "start": 38.06,
+     "end": 38.69,
+     "teks": "meja."
+    },
+    {
+     "start": 39.63,
+     "end": 40.72,
+     "teks": "Aduh—iya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 40.72,
+     "end": 41.09,
+     "teks": "Pak!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 41.4,
+     "end": 43.44,
+     "teks": "Dan peringkat satu,",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 43.44,
+     "end": 43.84,
+     "teks": "Hissari!",
+     "siapa": "PAK AGUS"
+    },
+    {
+     "start": 44.1,
+     "end": 45.36,
+     "teks": "Ketiganya berdiri di"
+    },
+    {
+     "start": 45.36,
+     "end": 46.15,
+     "teks": "depan kelas."
+    },
+    {
+     "start": 46.5,
+     "end": 47.65,
+     "teks": "Aldo menyalami"
+    },
+    {
+     "start": 47.65,
+     "end": 47.92,
+     "teks": "Hissari"
+    },
+    {
+     "start": 47.92,
+     "end": 49.3,
+     "teks": "dan Jillian sambil"
+    },
+    {
+     "start": 49.3,
+     "end": 50.57,
+     "teks": "terus tersenyum."
+    },
+    {
+     "start": 50.62,
+     "end": 51.89,
+     "teks": "Begitu kembali ke"
+    },
+    {
+     "start": 51.89,
+     "end": 52.28,
+     "teks": "bangku,"
+    },
+    {
+     "start": 52.28,
+     "end": 53.12,
+     "teks": "ia mengetik pesan"
+    },
+    {
+     "start": 53.12,
+     "end": 53.77,
+     "teks": "ke rumah."
+    },
+    {
+     "start": 54.0,
+     "end": 55.86,
+     "teks": "Tetapi yang terbuka"
+    },
+    {
+     "start": 55.86,
+     "end": 57.16,
+     "teks": "ternyata grup kelas."
+    },
+    {
+     "start": 57.16,
+     "end": 58.56,
+     "teks": "Aldo baru hendak"
+    },
+    {
+     "start": 58.56,
+     "end": 59.88,
+     "teks": "menghapus pesan itu"
+    },
+    {
+     "start": 59.88,
+     "end": 60.8,
+     "teks": "ketika balasan"
+    },
+    {
+     "start": 60.8,
+     "end": 61.97,
+     "teks": "pertama muncul."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "TIGA",
+  "baris2": "NAMA",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 61.85,
+  "end": 65.15,
+  "judul": "BERSAMBUNG",
+  "sub": "Bu, Aku Peringkat Dua!"
+ }
+}

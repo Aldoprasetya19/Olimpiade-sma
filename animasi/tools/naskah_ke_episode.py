@@ -92,7 +92,7 @@ def detect_actions(L, castnames, hold, last_subj, scene_loc='', scene_berdiri=Fa
             if tgt or any(x.startswith(('sahabat', 'teman', 'temannya')) for x in toks[i + 1:i + 3]):
                 for s_ in subj: acts.append({'who': s_, 'a': 'tatap', 't': round(times[i], 2), 'dur': 2.5, 'to': tgt or '*'})
                 continue
-        if re.match(r'^(berjalan|jalan|melangkah|maju)$', w) and subj and 'depan' in toks[i + 1:i + 4] and scene_loc == 'kelas' and not scene_berdiri:
+        if re.match(r'^(berjalan|jalan|melangkah|maju)$', w) and subj and ('depan' in toks[i + 1:i + 4] or w == 'maju') and scene_loc == 'kelas' and not scene_berdiri:
             for s_ in subj: acts.append({'who': s_, 'a': 'kedepan', 't': round(max(L['start'], times[i] - 0.3), 2), 'dur': 4.0})
             continue
         if re.match(r'^(kaget|terkejut|tersentak|terperanjat|kagetnya|mengagetkan|terkaget)$', w):
@@ -206,6 +206,7 @@ def main():
     talk_all = [[round(L['start'], 2), round(L['end'], 2), key(L['who'])] for L in lines if L['who'].strip().upper() != 'NARATOR' and 'batin' not in (L['ex'] or '')]  # (batin) = bicara dalam hati: mulut diam
     spoken = [L for L in lines if (L['cam'] or '') != 'akhir']
     last_subj, last_scene, prev_acts, state, sfx_cues = None, None, [], {}, []
+    if meta.get('jam'): state['jam'] = meta['jam'][0].strip(); state['menit'] = 0  # # jam: 09.30 = jam awal di layar HP
     for n, L in enumerate(spoken):
         who = L['who'].strip().upper(); sc = L['scene'] or {'loc': 'kelas', 'cast': {}, 'expr': {}}
         castnames = [v.split('#')[0] for v in sc['cast'].values()]

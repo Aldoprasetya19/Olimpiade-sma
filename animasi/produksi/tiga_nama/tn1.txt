@@ -1,0 +1,37 @@
+# judul: TIGA | NAMA
+# akhir: BERSAMBUNG | Bu, Aku Peringkat Dua!
+# jam: 09.30
+
+[kelas] dudukKiri=aldo dudukKanan=gelly depanMeja=stefan
+GELLY (heran, aldo:hpMeja, stefan=senyum): Do... kamu sadar barusan manggil satu kelas “Bu”?
+NARATOR {cu:aldo} (aldo:raihHp, aldo=panik): Aldo langsung meraih ponselnya.
+NARATOR {hp-notif} [Grup Kelas XI | Stefan: 😂😂😂 | Jillian: 😆]: Tetapi sebelum ia sempat berbuat apa-apa, beberapa orang sudah membalas.
+
+[kelas] guruDepan=agus dudukKiri=aldo dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=hissari kursiKananLuar=jillian
+NARATOR {lebar} (flash, aldo:hp, agus:rapor): Semua bermula sepuluh menit sebelumnya.
+PAK AGUS {mcu:agus} (tegas, aldo:hp, agus:rapor): Sebelum pembagian rapor, Bapak umumkan tiga peringkat teratas kelas kita.
+NARATOR {cu:aldo} (aldo:taruhHp, agus:rapor): Aldo meletakkan ponsel dan duduk lebih tegak.
+PAK AGUS (ramah, aldo:hpMeja, agus:rapor): Peringkat tiga, Jillian. Selamat!
+NARATOR {kedepan} (jillian=senyum, aldo:tepukHp, gelly:tepukTangan, stefan:tepukTangan, hissari:tepukTangan, agus:rapor, sfx=tepuk@diiringi): Jillian maju diiringi tepuk tangan.
+
+[kelas] guruDepan=agus dudukKiri=aldo dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=hissari kursiKananLuar=kosong depanC=jillian
+PAK AGUS (ramah, aldo:hpMeja, agus:rapor): Peringkat dua... Aldo.
+GELLY (gembira, aldo:hpMeja, agus:rapor): Do! Kamu!
+NARATOR {mcu:aldo} (aldo:berdiriCepat, aldo=kaget, agus:rapor, sfx=bentur@berdiri): Aldo berdiri begitu cepat sampai lututnya menyenggol meja.
+ALDO (kaget, aldo:berdiriTahan, agus:rapor): Aduh—iya, Pak!
+PAK AGUS (ramah, aldo:berdiriTahan, agus:rapor): Dan peringkat satu, Hissari!
+
+[kelas] guruDepan=agus dudukKiri=kosong dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=kosong kursiKananLuar=kosong depanA=hissari depanB=aldo depanC=jillian
+NARATOR {lebar} (aldo=senyum, hissari=senyum, jillian=senyum, agus:rapor): Ketiganya berdiri di depan kelas.
+
+[kelas] guruDepan=agus dudukKiri=kosong dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=kosong kursiKananLuar=kosong salamH=hissari salamA1=aldo depanC=jillian
+NARATOR {mcu:aldo} (aldo:jabat, hissari:jabat, aldo=senyum, hissari=senyum, agus:rapor, sfx=salaman@menyalami): Aldo menyalami Hissari
+
+[kelas] guruDepan=agus dudukKiri=kosong dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=kosong kursiKananLuar=kosong depanA=hissari salamA2=aldo salamJ=jillian
+NARATOR {mcu:aldo} (aldo:jabat, jillian:jabat, aldo=senyum, jillian=senyum, agus:rapor, sfx=salaman@dan): dan Jillian sambil terus tersenyum.
+
+[kelas] guruDepan=agus dudukKiri=aldo dudukKanan=gelly tengahKiri=stefan kursiKiriLuar=hissari kursiKananLuar=jillian
+NARATOR {cu:aldo} (aldo:hp, aldo=senyum): Begitu kembali ke bangku, ia mengetik pesan ke rumah.
+NARATOR {hp-grup} [Grup Kelas XI | >Aldo: Bu, aku dapat peringkat dua!!]: Tetapi yang terbuka ternyata grup kelas.
+NARATOR {cu:aldo} (aldo:hp, aldo=panik, sfx=ding@muncul): Aldo baru hendak menghapus pesan itu ketika balasan pertama muncul.
+NARATOR {akhir}: Bersambung…

@@ -638,8 +638,8 @@ export const SETS = {
     poster.position.set(6.4, 2.5, -2.5); poster.rotation.y = -Math.PI / 2; poster.name = 'poster'; scene.add(poster);
     const desks = [];
     for (let r = 0; r < 3; r++) for (let c = -1; c <= 1; c++) {
-      const dk = desk(1.9, 0.95, 1.02); dk.position.set(c * 3.2, 0, -2.2 + r * 2.3); scene.add(dk);
-      for (const s of [-0.47, 0.47]) { const ch = chair(); ch.position.set(c * 3.2 + s, 0, -2.2 + r * 2.3 + 0.75); ch.rotation.y = Math.PI; scene.add(ch); }
+      const dk = desk(1.9, 0.95, 1.02); dk.position.set(c * 3.2, 0, -2.2 + r * 2.3); dk.name = `meja_${c}_${r}`; scene.add(dk);
+      for (const s of [-0.47, 0.47]) { const ch = chair(); ch.position.set(c * 3.2 + s, 0, -2.2 + r * 2.3 + 0.75); ch.rotation.y = Math.PI; ch.name = `kursi_${c}_${r}_${s < 0 ? 'L' : 'R'}`; scene.add(ch); }
       const p = paper(); p.position.set(c * 3.2 - 0.4, 0.965, -2.2 + r * 2.3 + 0.1); scene.add(p);
       desks.push([c * 3.2, -2.2 + r * 2.3]);
     }

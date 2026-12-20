@@ -80,6 +80,7 @@ SFX = {
  'ketuk': lambda: mix(*[at(env(lp(noise(0.08), 0.08) * dec(0.08, 45) * 9, 0.001, 0.02), i * 0.28, int(SR * 0.95)) for i in range(3)]),
  'dengung': lambda: env((sine(2850 + 40 * np.sin(2 * np.pi * 6 * t(1.6)), 1.6) * 0.45 + sine(5700, 1.6) * 0.12) * np.minimum(1, t(1.6) / 0.25), 0.05, 0.35),
  'simbal': lambda: env(bp(noise(2.2), 3000, 14000) * dec(2.2, 1.6) * 1.6, 0.002, 0.3),
+ 'bentur': lambda: mix(env(lp(noise(0.25), 0.06) * dec(0.25, 22) * 10, 0.001, 0.08), env(sine(95, 0.25) * dec(0.25, 18), 0.001, 0.08)),
  'whoosh': lambda: env(bp(noise(0.5), 500, 5000) * np.sin(np.pi * t(0.5) / 0.5), 0.05, 0.1),
 }
 def buat(nama):

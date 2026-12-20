@@ -1,0 +1,700 @@
+[
+ {
+  "start": 1.020000000000003,
+  "end": 4.64,
+  "text": " Duh, kamu sadar barusan manggil satu kelas, Bu?",
+  "words": [
+   {
+    "w": " Duh,",
+    "s": 1.020000000000003,
+    "e": 1.82
+   },
+   {
+    "w": " kamu",
+    "s": 1.9,
+    "e": 2.26
+   },
+   {
+    "w": " sadar",
+    "s": 2.26,
+    "e": 2.8
+   },
+   {
+    "w": " barusan",
+    "s": 2.8,
+    "e": 3.16
+   },
+   {
+    "w": " manggil",
+    "s": 3.16,
+    "e": 3.48
+   },
+   {
+    "w": " satu",
+    "s": 3.48,
+    "e": 3.8
+   },
+   {
+    "w": " kelas,",
+    "s": 3.8,
+    "e": 4.06
+   },
+   {
+    "w": " Bu?",
+    "s": 4.64,
+    "e": 4.64
+   }
+  ]
+ },
+ {
+  "start": 4.98,
+  "end": 7.14,
+  "text": " Aldo langsung meraih ponselnya.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 4.98,
+    "e": 5.36
+   },
+   {
+    "w": " langsung",
+    "s": 5.36,
+    "e": 5.88
+   },
+   {
+    "w": " meraih",
+    "s": 5.88,
+    "e": 6.22
+   },
+   {
+    "w": " ponselnya.",
+    "s": 6.22,
+    "e": 7.14
+   }
+  ]
+ },
+ {
+  "start": 7.28,
+  "end": 9.92,
+  "text": " Tetapi sebelum ia sempat berbuat apa-apa,",
+  "words": [
+   {
+    "w": " Tetapi",
+    "s": 7.28,
+    "e": 7.76
+   },
+   {
+    "w": " sebelum",
+    "s": 7.76,
+    "e": 8.22
+   },
+   {
+    "w": " ia",
+    "s": 8.22,
+    "e": 8.5
+   },
+   {
+    "w": " sempat",
+    "s": 8.5,
+    "e": 8.8
+   },
+   {
+    "w": " berbuat",
+    "s": 8.8,
+    "e": 9.2
+   },
+   {
+    "w": " apa",
+    "s": 9.2,
+    "e": 9.5
+   },
+   {
+    "w": "-apa,",
+    "s": 9.5,
+    "e": 9.92
+   }
+  ]
+ },
+ {
+  "start": 10.34,
+  "end": 12.46,
+  "text": " beberapa orang sudah membalas.",
+  "words": [
+   {
+    "w": " beberapa",
+    "s": 10.34,
+    "e": 10.72
+   },
+   {
+    "w": " orang",
+    "s": 10.72,
+    "e": 11.06
+   },
+   {
+    "w": " sudah",
+    "s": 11.06,
+    "e": 11.42
+   },
+   {
+    "w": " membalas.",
+    "s": 11.42,
+    "e": 12.46
+   }
+  ]
+ },
+ {
+  "start": 12.86,
+  "end": 15.42,
+  "text": " Semua bermula 10 menit sebelumnya.",
+  "words": [
+   {
+    "w": " Semua",
+    "s": 12.86,
+    "e": 13.06
+   },
+   {
+    "w": " bermula",
+    "s": 13.06,
+    "e": 13.68
+   },
+   {
+    "w": " 10",
+    "s": 13.68,
+    "e": 14.24
+   },
+   {
+    "w": " menit",
+    "s": 14.24,
+    "e": 14.62
+   },
+   {
+    "w": " sebelumnya.",
+    "s": 14.62,
+    "e": 15.42
+   }
+  ]
+ },
+ {
+  "start": 16.04,
+  "end": 20.24,
+  "text": " Sebelum pembagian rapor, Bapak umumkan 3 peringkat teratas kelas kita.",
+  "words": [
+   {
+    "w": " Sebelum",
+    "s": 16.04,
+    "e": 16.3
+   },
+   {
+    "w": " pembagian",
+    "s": 16.3,
+    "e": 16.76
+   },
+   {
+    "w": " rapor,",
+    "s": 16.76,
+    "e": 17.42
+   },
+   {
+    "w": " Bapak",
+    "s": 17.64,
+    "e": 17.8
+   },
+   {
+    "w": " umumkan",
+    "s": 17.8,
+    "e": 18.4
+   },
+   {
+    "w": " 3",
+    "s": 18.4,
+    "e": 18.76
+   },
+   {
+    "w": " peringkat",
+    "s": 18.76,
+    "e": 19.12
+   },
+   {
+    "w": " teratas",
+    "s": 19.12,
+    "e": 19.52
+   },
+   {
+    "w": " kelas",
+    "s": 19.52,
+    "e": 19.8
+   },
+   {
+    "w": " kita.",
+    "s": 19.8,
+    "e": 20.24
+   }
+  ]
+ },
+ {
+  "start": 20.58,
+  "end": 23.64,
+  "text": " Aldo meletakkan ponsel dan duduk lebih tegak.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 20.58,
+    "e": 20.94
+   },
+   {
+    "w": " meletakkan",
+    "s": 20.94,
+    "e": 21.48
+   },
+   {
+    "w": " ponsel",
+    "s": 21.48,
+    "e": 21.98
+   },
+   {
+    "w": " dan",
+    "s": 21.98,
+    "e": 22.4
+   },
+   {
+    "w": " duduk",
+    "s": 22.4,
+    "e": 22.76
+   },
+   {
+    "w": " lebih",
+    "s": 22.76,
+    "e": 23.0
+   },
+   {
+    "w": " tegak.",
+    "s": 23.0,
+    "e": 23.64
+   }
+  ]
+ },
+ {
+  "start": 23.78,
+  "end": 26.4,
+  "text": " Peringkat 3, Jillian. Selamat!",
+  "words": [
+   {
+    "w": " Peringkat",
+    "s": 23.78,
+    "e": 24.12
+   },
+   {
+    "w": " 3,",
+    "s": 24.12,
+    "e": 24.7
+   },
+   {
+    "w": " Jillian.",
+    "s": 25.06,
+    "e": 25.5
+   },
+   {
+    "w": " Selamat!",
+    "s": 25.82,
+    "e": 26.4
+   }
+  ]
+ },
+ {
+  "start": 26.84,
+  "end": 29.52,
+  "text": " Jillian maju diiringi tepuk tangan.",
+  "words": [
+   {
+    "w": " Jillian",
+    "s": 26.84,
+    "e": 27.38
+   },
+   {
+    "w": " maju",
+    "s": 27.38,
+    "e": 27.96
+   },
+   {
+    "w": " diiringi",
+    "s": 27.96,
+    "e": 28.62
+   },
+   {
+    "w": " tepuk",
+    "s": 28.62,
+    "e": 29.08
+   },
+   {
+    "w": " tangan.",
+    "s": 29.08,
+    "e": 29.52
+   }
+  ]
+ },
+ {
+  "start": 29.52,
+  "end": 32.4,
+  "text": " Peringkat 2, Aldo.",
+  "words": [
+   {
+    "w": " Peringkat",
+    "s": 29.52,
+    "e": 30.36
+   },
+   {
+    "w": " 2,",
+    "s": 30.36,
+    "e": 31.28
+   },
+   {
+    "w": " Aldo.",
+    "s": 32.08,
+    "e": 32.4
+   }
+  ]
+ },
+ {
+  "start": 32.6,
+  "end": 34.16,
+  "text": " Duh, kamu!",
+  "words": [
+   {
+    "w": " Duh,",
+    "s": 32.6,
+    "e": 33.32
+   },
+   {
+    "w": " kamu!",
+    "s": 33.56,
+    "e": 34.16
+   }
+  ]
+ },
+ {
+  "start": 34.74,
+  "end": 38.54,
+  "text": " Aldo berdiri begitu cepat sampai lututnya menyanggol meja.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 34.74,
+    "e": 35.1
+   },
+   {
+    "w": " berdiri",
+    "s": 35.1,
+    "e": 35.66
+   },
+   {
+    "w": " begitu",
+    "s": 35.66,
+    "e": 36.0
+   },
+   {
+    "w": " cepat",
+    "s": 36.0,
+    "e": 36.54
+   },
+   {
+    "w": " sampai",
+    "s": 36.54,
+    "e": 36.96
+   },
+   {
+    "w": " lututnya",
+    "s": 36.96,
+    "e": 37.56
+   },
+   {
+    "w": " menyanggol",
+    "s": 37.56,
+    "e": 38.06
+   },
+   {
+    "w": " meja.",
+    "s": 38.06,
+    "e": 38.54
+   }
+  ]
+ },
+ {
+  "start": 38.76,
+  "end": 40.94,
+  "text": " Aduh, aduh, iya Pak!",
+  "words": [
+   {
+    "w": " Aduh,",
+    "s": 38.76,
+    "e": 39.32
+   },
+   {
+    "w": " aduh,",
+    "s": 39.58,
+    "e": 40.06
+   },
+   {
+    "w": " iya",
+    "s": 40.38,
+    "e": 40.72
+   },
+   {
+    "w": " Pak!",
+    "s": 40.72,
+    "e": 40.94
+   }
+  ]
+ },
+ {
+  "start": 41.4,
+  "end": 43.62,
+  "text": " Dan peringkat 1, Hisari.",
+  "words": [
+   {
+    "w": " Dan",
+    "s": 41.4,
+    "e": 41.7
+   },
+   {
+    "w": " peringkat",
+    "s": 41.7,
+    "e": 42.12
+   },
+   {
+    "w": " 1,",
+    "s": 42.12,
+    "e": 42.68
+   },
+   {
+    "w": " Hisari.",
+    "s": 43.06,
+    "e": 43.62
+   }
+  ]
+ },
+ {
+  "start": 44.1,
+  "end": 46.0,
+  "text": " Ketiganya berdiri di depan kelas.",
+  "words": [
+   {
+    "w": " Ketiganya",
+    "s": 44.1,
+    "e": 44.6
+   },
+   {
+    "w": " berdiri",
+    "s": 44.6,
+    "e": 45.2
+   },
+   {
+    "w": " di",
+    "s": 45.2,
+    "e": 45.36
+   },
+   {
+    "w": " depan",
+    "s": 45.36,
+    "e": 45.62
+   },
+   {
+    "w": " kelas.",
+    "s": 45.62,
+    "e": 46.0
+   }
+  ]
+ },
+ {
+  "start": 46.5,
+  "end": 50.42,
+  "text": " Aldo menyalami Hisari dan Jillian sambil terus tersenyum.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 46.5,
+    "e": 46.94
+   },
+   {
+    "w": " menyalami",
+    "s": 46.94,
+    "e": 47.38
+   },
+   {
+    "w": " Hisari",
+    "s": 47.38,
+    "e": 47.92
+   },
+   {
+    "w": " dan",
+    "s": 47.92,
+    "e": 48.2
+   },
+   {
+    "w": " Jillian",
+    "s": 48.2,
+    "e": 48.72
+   },
+   {
+    "w": " sambil",
+    "s": 48.72,
+    "e": 49.3
+   },
+   {
+    "w": " terus",
+    "s": 49.3,
+    "e": 49.7
+   },
+   {
+    "w": " tersenyum.",
+    "s": 49.7,
+    "e": 50.42
+   }
+  ]
+ },
+ {
+  "start": 50.62,
+  "end": 53.62,
+  "text": " Begitu kembali ke banku, ia mengetik pesan ke rumah.",
+  "words": [
+   {
+    "w": " Begitu",
+    "s": 50.62,
+    "e": 50.94
+   },
+   {
+    "w": " kembali",
+    "s": 50.94,
+    "e": 51.3
+   },
+   {
+    "w": " ke",
+    "s": 51.3,
+    "e": 51.5
+   },
+   {
+    "w": " banku,",
+    "s": 51.5,
+    "e": 52.08
+   },
+   {
+    "w": " ia",
+    "s": 52.28,
+    "e": 52.4
+   },
+   {
+    "w": " mengetik",
+    "s": 52.4,
+    "e": 52.78
+   },
+   {
+    "w": " pesan",
+    "s": 52.78,
+    "e": 53.12
+   },
+   {
+    "w": " ke",
+    "s": 53.12,
+    "e": 53.32
+   },
+   {
+    "w": " rumah.",
+    "s": 53.32,
+    "e": 53.62
+   }
+  ]
+ },
+ {
+  "start": 54.0,
+  "end": 57.16,
+  "text": " Tetapi yang terbuka, ternyata grup kelas!",
+  "words": [
+   {
+    "w": " Tetapi",
+    "s": 54.0,
+    "e": 54.4
+   },
+   {
+    "w": " yang",
+    "s": 54.4,
+    "e": 54.64
+   },
+   {
+    "w": " terbuka,",
+    "s": 54.64,
+    "e": 55.72
+   },
+   {
+    "w": " ternyata",
+    "s": 55.86,
+    "e": 56.32
+   },
+   {
+    "w": " grup",
+    "s": 56.32,
+    "e": 56.56
+   },
+   {
+    "w": " kelas!",
+    "s": 56.56,
+    "e": 57.16
+   }
+  ]
+ },
+ {
+  "start": 57.16,
+  "end": 61.82,
+  "text": " Aldo baru hendak menghapus pesan itu ketika balasan pertama muncul.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 57.16,
+    "e": 57.96
+   },
+   {
+    "w": " baru",
+    "s": 57.96,
+    "e": 58.22
+   },
+   {
+    "w": " hendak",
+    "s": 58.22,
+    "e": 58.56
+   },
+   {
+    "w": " menghapus",
+    "s": 58.56,
+    "e": 59.06
+   },
+   {
+    "w": " pesan",
+    "s": 59.06,
+    "e": 59.4
+   },
+   {
+    "w": " itu",
+    "s": 59.4,
+    "e": 59.88
+   },
+   {
+    "w": " ketika",
+    "s": 59.88,
+    "e": 60.36
+   },
+   {
+    "w": " balasan",
+    "s": 60.36,
+    "e": 60.8
+   },
+   {
+    "w": " pertama",
+    "s": 60.8,
+    "e": 61.3
+   },
+   {
+    "w": " muncul.",
+    "s": 61.3,
+    "e": 61.82
+   }
+  ]
+ }
+]

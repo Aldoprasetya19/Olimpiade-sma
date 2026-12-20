@@ -59,6 +59,7 @@ export const CAST = {
   eko: (o = {}) => new Char({ skin: '#b67b48', hair: '#3a3530', hairStyle: 'teacher', shirt: '#2f5d8a', pants: '#2f2f35', badge: false, mustache: true, blinkSeed: 1.5, ...o }),
   fotografer: (o = {}) => new Char({ skin: '#b5793f', hair: '#2a221c', hairStyle: 'sidepart', shirt: '#33414f', vest: '#6f7d45', pants: '#3b3b44', badge: false, blinkSeed: 1.9, ...o }), // figuran: fotografer sekolah (dewasa, rompi, kamera DSLR)
   guru: (o = {}) => CAST.agus(o), // naskah menulis GURU = Pak Agus (wali kelas 11)
+  bapakjillian: (o = {}) => new Char({ skin: '#d6a674', hair: '#3a2a1e', hairStyle: 'sidepart', shirt: '#2f6f8a', pants: '#2f2f35', badge: false, mustache: true, blinkSeed: 1.7, ...o }), // figuran: bapak Jillian
   ibuhissari: (o = {}) => new Char({ skin: '#d8a878', hair: '#3a2a20', hairStyle: 'panjang', shirt: '#b5536b', skirt: '#4a4a5a', badge: false, collar: false, longSleeve: true, sleeve: '#b5536b', blinkSeed: 1.3, ...o }), // figuran: ibu Hissari
   agus: (o = {}) => new Char({ skin: '#a96f3d', hair: '#4a4540', hairStyle: 'teacher', shirt: '#6b4a8a', pants: '#2f2f35', badge: false, glasses: true, blinkSeed: 0.8, ...o }),
   crispin: (o = {}) => new Char({ skin: '#c48a5a', hair: '#5a5550', hairStyle: 'sidepart', shirt: '#2e7d5b', pants: '#2f2f35', badge: false, blinkSeed: 2.1, ...o }),

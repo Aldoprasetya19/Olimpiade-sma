@@ -1103,6 +1103,7 @@ export const SETS = {
     scene.add(box(18, 7, 0.2, '#efe2c4', [0, 3.5, -6.6])); // dinding depan
     scene.add(box(18, 7, 0.2, '#e8d9b8', [0, 3.5, 10.4])); scene.add(box(2.6, 3.0, 0.1, '#7a4a2a', [-3.5, 1.5, 10.28])); // dinding belakang + pintu masuk
     for (const sx of [-1, 1]) { scene.add(box(0.2, 7, 18, '#e8d9b8', [sx * 8.2, 3.5, 1.5])); for (const z of [-3.5, 0.5, 4.5]) { const w = windowPane(1.8, 1.8, '#bfe0ef'); w.position.set(sx * 8.08, 2.6, z); w.rotation.y = -sx * Math.PI / 2; scene.add(w); } }
+    scene.add(box(0.12, 3.0, 1.7, '#7a4a2a', [8.07, 1.5, -1.2])); scene.add(box(0.14, 3.2, 1.9, '#5a3a24', [8.12, 1.6, -1.2])); // pintu samping kanan (dekat barisan depan)
     scene.add(box(10, 0.35, 1.8, '#7a2e3a', [0, 0.175, -5.6])); scene.add(box(10.04, 0.04, 0.06, '#e8c76a', [0, 0.36, -4.7])); // panggung rendah
     const ban = textPlane(7.6, 1.6, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#1f6f4a'); gr.addColorStop(1, '#155238'); x.fillStyle = gr; x.fillRect(0, 0, w, h);
       x.strokeStyle = '#f2c94c'; x.lineWidth = h * 0.04; x.strokeRect(h * 0.04, h * 0.04, w - h * 0.08, h - h * 0.08); x.fillStyle = '#ffe7a0'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `bold ${h * 0.36}px Oswald`; x.fillText('PEMBAGIAN RAPOR', w / 2, h * 0.34);

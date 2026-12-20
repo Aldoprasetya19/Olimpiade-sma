@@ -337,5 +337,5 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
   `tunjukAula` (menunjuk ke pintu aula). Kamera tetap per lokasi lewat `L.kam` (`lebar`, `dua`, `cu:/mcu:aldo`, `cu:/mcu:gelly`).
 - `aulaDalam` (set `aulaRapor`): panggung rendah + spanduk rapor, mimbar ber-mikrofon (slot `mimbar`, pose `mimbar`), meja tumpukan rapor,
   24 kursi orang tua/wali (terisi figuran dewasa otomatis; `ibu:tepukTangan` → semua bertepuk), slot `kursiIbu`, barisan depan `depan1..4`
-  (menghadap hadirin). `tanpaTatap` aktif. Kamera `dua` = barisan depan dari lorong kursi bila ada, kalau tidak wajah orang tua dari depan.
+  (menghadap hadirin) + `depan5/6`; pose `masukDepan`→`masukDepanB` (dua kalimat berurutan): masuk dari pintu samping kanan ke barisan depan, kamera `masukJ`. `tanpaTatap` aktif. Kamera `dua` = barisan depan dari lorong kursi bila ada, kalau tidak wajah orang tua dari depan.
 - `L.kam` (peta nama kamera → {pos, look, fov}) kini didahulukan di rantai kamera auto.js untuk lokasi mana pun.

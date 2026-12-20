@@ -25,10 +25,10 @@ NARATOR {lebar} (statis, aldo:keAula, gelly:tetapTunggu, gelly=tegang): Aldo ber
 [luarAula] kanan=gelly
 NARATOR {cu:gelly} (gelly=tegang): Tinggal peringkat tiga.
 
-[aulaDalam] mimbar=guru depan1=hissari depan2=ibuhissari depan3=aldo depan4=ibu kursiIbu=kosong
-GURU {cu:guru} (ramah, guru:mimbar, aldo=senyum, ibu=senyum, hissari=senyum): Peringkat tiga, Jillian.
+[aulaDalam] mimbar=guru depan1=hissari depan2=ibuhissari depan3=aldo depan4=ibu depan5=jillian depan6=bapakjillian kursiIbu=kosong
+GURU {masukJ} (ramah, guru:mimbar, jillian:masukDepan, bapakjillian:masukDepan, aldo=senyum, ibu=senyum, hissari=senyum, jillian=senyum): Peringkat tiga, Jillian.
+NARATOR {masukJ} (guru:mimbar, jillian:masukDepanB, bapakjillian:masukDepanB, ibu:tepukTangan, aldo=senyum, hissari=senyum, jillian=senyum, sfx=tepuk@tidak): Gelly tidak ikut dipanggil.
 
 [luarAula] kanan=gelly
-NARATOR {lebar} (gelly=sedih): Gelly tidak ikut dipanggil.
 NARATOR {cu:gelly} (gelly=sedih): Tetapi ia belum tahu peringkatnya yang sekarang.
 NARATOR {akhir}: Bersambung…

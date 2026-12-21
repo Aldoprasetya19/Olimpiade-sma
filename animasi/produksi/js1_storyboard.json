@@ -1,0 +1,447 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 75.99,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "LARA": {
+   "warna": "#FFD84A"
+  },
+  "EKI": {
+   "warna": "#8FE3D8"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 75.99,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.3,
+     "teks": "Katanya sanggup beli",
+     "siapa": "LARA"
+    },
+    {
+     "start": 1.3,
+     "end": 2.66,
+     "teks": "lima puluh cincin.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 2.66,
+     "end": 3.3,
+     "teks": "Kenapa sekarang mau",
+     "siapa": "LARA"
+    },
+    {
+     "start": 3.3,
+     "end": 4.26,
+     "teks": "pinjam seratus ribu",
+     "siapa": "LARA"
+    },
+    {
+     "start": 4.26,
+     "end": 5.2,
+     "teks": "ke Justin?",
+     "siapa": "LARA"
+    },
+    {
+     "start": 5.2,
+     "end": 6.3,
+     "teks": "Tangan Eki berhenti"
+    },
+    {
+     "start": 6.3,
+     "end": 7.33,
+     "teks": "di dalam saku."
+    },
+    {
+     "start": 7.56,
+     "end": 8.36,
+     "teks": "Justin yang duduk"
+    },
+    {
+     "start": 8.36,
+     "end": 8.98,
+     "teks": "di sebelahnya"
+    },
+    {
+     "start": 8.98,
+     "end": 9.82,
+     "teks": "langsung menggeser"
+    },
+    {
+     "start": 9.82,
+     "end": 10.58,
+     "teks": "kursi."
+    },
+    {
+     "start": 10.58,
+     "end": 11.5,
+     "teks": "Kamu dengar dari",
+     "siapa": "EKI"
+    },
+    {
+     "start": 11.5,
+     "end": 12.07,
+     "teks": "mana?",
+     "siapa": "EKI"
+    },
+    {
+     "start": 12.26,
+     "end": 13.58,
+     "teks": "Jawab dulu.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 13.58,
+     "end": 14.61,
+     "teks": "Kamu bohong?",
+     "siapa": "LARA"
+    },
+    {
+     "start": 15.24,
+     "end": 17.02,
+     "teks": "Padahal semalam,"
+    },
+    {
+     "start": 17.02,
+     "end": 17.94,
+     "teks": "Lara cuma mengeluh"
+    },
+    {
+     "start": 17.94,
+     "end": 18.5,
+     "teks": "soal tugas"
+    },
+    {
+     "start": 18.5,
+     "end": 19.55,
+     "teks": "matematika."
+    },
+    {
+     "start": 19.76,
+     "end": 21.18,
+     "teks": "Sepuluh soal,",
+     "siapa": "LARA"
+    },
+    {
+     "start": 21.18,
+     "end": 22.1,
+     "teks": "satu pun belum",
+     "siapa": "LARA"
+    },
+    {
+     "start": 22.1,
+     "end": 23.16,
+     "teks": "selesai.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 23.16,
+     "end": 23.98,
+     "teks": "Capek!",
+     "siapa": "LARA"
+    },
+    {
+     "start": 23.98,
+     "end": 24.56,
+     "teks": "Nikah aja,",
+     "siapa": "LARA"
+    },
+    {
+     "start": 24.56,
+     "end": 24.91,
+     "teks": "deh!",
+     "siapa": "LARA"
+    },
+    {
+     "start": 25.12,
+     "end": 26.04,
+     "teks": "Ia mengirim foto"
+    },
+    {
+     "start": 26.04,
+     "end": 27.1,
+     "teks": "buku tugasnya kepada"
+    },
+    {
+     "start": 27.1,
+     "end": 27.54,
+     "teks": "Eki."
+    },
+    {
+     "start": 27.54,
+     "end": 28.86,
+     "teks": "Balasan masuk"
+    },
+    {
+     "start": 28.86,
+     "end": 29.88,
+     "teks": "sebelum ponselnya"
+    },
+    {
+     "start": 29.88,
+     "end": 31.34,
+     "teks": "sempat diletakkan."
+    },
+    {
+     "start": 31.34,
+     "end": 32.92,
+     "teks": "Kerjain dulu.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 32.92,
+     "end": 34.02,
+     "teks": "Kalau nikah,",
+     "siapa": "EKI"
+    },
+    {
+     "start": 34.02,
+     "end": 34.92,
+     "teks": "tugas matematikanya",
+     "siapa": "EKI"
+    },
+    {
+     "start": 34.92,
+     "end": 35.9,
+     "teks": "juga nggak otomatis",
+     "siapa": "EKI"
+    },
+    {
+     "start": 35.9,
+     "end": 36.89,
+     "teks": "selesai.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 36.92,
+     "end": 37.92,
+     "teks": "Emang nanti kalau",
+     "siapa": "LARA"
+    },
+    {
+     "start": 37.92,
+     "end": 38.88,
+     "teks": "sudah gede kamu",
+     "siapa": "LARA"
+    },
+    {
+     "start": 38.88,
+     "end": 39.7,
+     "teks": "punya uang buat",
+     "siapa": "LARA"
+    },
+    {
+     "start": 39.7,
+     "end": 40.29,
+     "teks": "nikah?",
+     "siapa": "LARA"
+    },
+    {
+     "start": 40.44,
+     "end": 41.28,
+     "teks": "Ada.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 41.28,
+     "end": 42.12,
+     "teks": "Kamu tinggal pilih",
+     "siapa": "EKI"
+    },
+    {
+     "start": 42.12,
+     "end": 42.87,
+     "teks": "tanggal.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 43.36,
+     "end": 44.12,
+     "teks": "Lara meletakkan"
+    },
+    {
+     "start": 44.12,
+     "end": 45.28,
+     "teks": "camilannya,"
+    },
+    {
+     "start": 45.28,
+     "end": 46.04,
+     "teks": "lalu membuka"
+    },
+    {
+     "start": 46.04,
+     "end": 47.31,
+     "teks": "aplikasi belanja."
+    },
+    {
+     "start": 47.48,
+     "end": 48.44,
+     "teks": "Oke.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 48.44,
+     "end": 49.38,
+     "teks": "Kita mulai dari",
+     "siapa": "LARA"
+    },
+    {
+     "start": 49.38,
+     "end": 50.25,
+     "teks": "cincinnya.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 50.46,
+     "end": 51.64,
+     "teks": "Lara mengirim sebuah"
+    },
+    {
+     "start": 51.64,
+     "end": 53.05,
+     "teks": "foto cincin."
+    },
+    {
+     "start": 53.08,
+     "end": 54.01,
+     "teks": "Segitu?",
+     "siapa": "EKI"
+    },
+    {
+     "start": 54.01,
+     "end": 54.94,
+     "teks": "Lima puluh juga",
+     "siapa": "EKI"
+    },
+    {
+     "start": 54.94,
+     "end": 55.69,
+     "teks": "bisa.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 55.88,
+     "end": 56.58,
+     "teks": "Aku screenshot,",
+     "siapa": "LARA"
+    },
+    {
+     "start": 56.58,
+     "end": 56.82,
+     "teks": "ya.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 56.82,
+     "end": 58.26,
+     "teks": "Eki langsung bangkit"
+    },
+    {
+     "start": 58.26,
+     "end": 58.7,
+     "teks": "dari tempat"
+    },
+    {
+     "start": 58.7,
+     "end": 59.39,
+     "teks": "tidurnya."
+    },
+    {
+     "start": 59.44,
+     "end": 60.26,
+     "teks": "Tunggu!",
+     "siapa": "EKI"
+    },
+    {
+     "start": 60.26,
+     "end": 61.5,
+     "teks": "Maksudku nanti kalau",
+     "siapa": "EKI"
+    },
+    {
+     "start": 61.5,
+     "end": 62.45,
+     "teks": "sudah kerja!",
+     "siapa": "EKI"
+    },
+    {
+     "start": 62.8,
+     "end": 63.96,
+     "teks": "Eki membaca pesan"
+    },
+    {
+     "start": 63.96,
+     "end": 65.43,
+     "teks": "itu dua kali."
+    },
+    {
+     "start": 65.74,
+     "end": 66.42,
+     "teks": "Ia mengambil"
+    },
+    {
+     "start": 66.42,
+     "end": 67.44,
+     "teks": "celengan dari atas"
+    },
+    {
+     "start": 67.44,
+     "end": 68.5,
+     "teks": "lemari,"
+    },
+    {
+     "start": 68.5,
+     "end": 68.68,
+     "teks": "lalu"
+    },
+    {
+     "start": 68.68,
+     "end": 70.34,
+     "teks": "menggoyangkannya."
+    },
+    {
+     "start": 70.34,
+     "end": 71.1,
+     "teks": "Hanya terdengar"
+    },
+    {
+     "start": 71.1,
+     "end": 72.16,
+     "teks": "beberapa keping uang"
+    },
+    {
+     "start": 72.16,
+     "end": 72.81,
+     "teks": "beradu."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "JANJI",
+  "baris2": "SETELAH UJIAN",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 72.69,
+  "end": 75.99,
+  "judul": "BERSAMBUNG",
+  "sub": "Lima Puluh Cincin"
+ }
+}

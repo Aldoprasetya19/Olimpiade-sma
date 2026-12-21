@@ -37,7 +37,9 @@ def kait_notif(img, k):
     x.ellipse((34, 50, 184, 200), fill='#3a3f55'); x.text((109, 125), k.get('ikon', '?'), font=f(96), fill='#ffffff', anchor='mm')
     x.text((214, 72), k.get('pengirim', '???'), font=f(56), fill='#1d2233', anchor='lm')
     x.text((w - 40, 72), k.get('waktu', 'baru saja'), font=f(34), fill='#7a8095', anchor='rm')
-    x.text((214, 160), k.get('isi', '1 pesan baru'), font=f(50), fill='#4a5068', anchor='lm')
+    uk = 50
+    while uk > 30 and x.textlength(k.get('isi', '1 pesan baru'), font=f(uk)) > w - 214 - 90: uk -= 2  # jangan menabrak titik merah
+    x.text((214, 160), k.get('isi', '1 pesan baru'), font=f(uk), fill='#4a5068', anchor='lm')
     x.ellipse((w - 70, 140, w - 34, 176), fill='#ff4757')
     c = c.rotate(k.get('miring', -3), resample=Image.BICUBIC, expand=True)
     bayang(img, c, ((W - c.width) // 2, k.get('y', 1150)))

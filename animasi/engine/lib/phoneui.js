@@ -122,6 +122,7 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
   if (showName) h += 28;
   if (m.kind === 'video') { w = 330; h = 260 + (showName ? 28 : 0); }
   if (m.kind === 'transfer') { w = 330; h = 170 + (showName ? 28 : 0); }
+  if (m.kind === 'foto') { w = 330; h = 300 + (m.text ? 34 : 0) + (showName ? 28 : 0); }
   const x = m.me ? PW - 20 - w : 20, y = yBottom - h + dy;
   ctx.fillStyle = m.me ? (dark ? '#005c4b' : '#d9fdd3') : (dark ? '#1f2c33' : '#fff'); rr(ctx, x, y, w, h, 18); ctx.fill();
   let cy = y + 12;
@@ -136,6 +137,26 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
     ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.moveTo(x + w / 2 - 12, cy + 84); ctx.lineTo(x + w / 2 + 20, cy + 104); ctx.lineTo(x + w / 2 - 12, cy + 124); ctx.fill();
     ctx.font = `700 20px ${F}`; ctx.fillText('▶ ' + (m.dur || '0:17') + '   🔇', x + 24, cy + 190);
     if (m.text) { ctx.font = `500 23px ${F}`; ctx.fillStyle = dark ? '#e9edef' : '#111'; ctx.fillText(m.text, x + 18, cy + 236); }
+  } else if (m.kind === 'foto') { // foto terkirim: gambar sederhana (cincin / buku tugas) + keterangan
+    const ix = x + 10, iy = cy + 4, iw = w - 20, ihh = 250;
+    ctx.save(); rr(ctx, ix, iy, iw, ihh, 12); ctx.clip();
+    if (m.img === 'cincin') {
+      const g = ctx.createRadialGradient(ix + iw / 2, iy + 120, 20, ix + iw / 2, iy + 120, 200); g.addColorStop(0, '#fff6ea'); g.addColorStop(1, '#e7c9a8');
+      ctx.fillStyle = g; ctx.fillRect(ix, iy, iw, ihh);
+      ctx.strokeStyle = '#d4a017'; ctx.lineWidth = 16; ctx.beginPath(); ctx.ellipse(ix + iw / 2, iy + 150, 70, 52, 0, 0, Math.PI * 2); ctx.stroke();
+      ctx.strokeStyle = '#ffe27a'; ctx.lineWidth = 5; ctx.beginPath(); ctx.ellipse(ix + iw / 2, iy + 146, 70, 52, 0, Math.PI * 1.1, Math.PI * 1.7); ctx.stroke();
+      ctx.fillStyle = '#bfe9ff'; ctx.beginPath(); ctx.moveTo(ix + iw / 2, iy + 120); ctx.lineTo(ix + iw / 2 - 26, iy + 92); ctx.lineTo(ix + iw / 2 - 14, iy + 70); ctx.lineTo(ix + iw / 2 + 14, iy + 70); ctx.lineTo(ix + iw / 2 + 26, iy + 92); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = '#6aa9c9'; ctx.lineWidth = 2; ctx.stroke(); ctx.fillStyle = '#fff'; ctx.fillRect(ix + iw / 2 - 8, iy + 76, 6, 10);
+    } else {
+      ctx.fillStyle = '#c9b08a'; ctx.fillRect(ix, iy, iw, ihh); ctx.save(); ctx.translate(ix + iw / 2, iy + ihh / 2); ctx.rotate(-0.08);
+      ctx.fillStyle = '#fdfdf8'; ctx.fillRect(-120, -105, 240, 210); ctx.strokeStyle = '#9fc3e6'; ctx.lineWidth = 2;
+      for (let k = 0; k < 9; k++) { ctx.beginPath(); ctx.moveTo(-110, -78 + k * 21); ctx.lineTo(110, -78 + k * 21); ctx.stroke(); }
+      ctx.fillStyle = '#2b2b5a'; ctx.font = `700 17px ${F}`; ctx.textAlign = 'left';
+      ['TUGAS MATEMATIKA', '1. 2x + 5 = 17', '2. x² − 9 = 0', '3. log 100 = ...', '4. ...'].forEach((l, k) => ctx.fillText(l, -104, -82 + k * 21));
+      ctx.restore(); ctx.textAlign = 'left';
+    }
+    ctx.restore();
+    if (m.text) { ctx.font = `700 24px ${F}`; ctx.fillStyle = dark ? '#e9edef' : '#111'; ctx.fillText(m.text, x + 18, cy + 284); }
   } else if (m.kind === 'transfer') {
     ctx.fillStyle = '#e8f6ef'; rr(ctx, x + 10, cy + 4, w - 20, 110, 12); ctx.fill();
     ctx.fillStyle = '#0d8a5f'; ctx.font = `800 22px ${F}`; ctx.fillText('TRANSFER BERHASIL ✓', x + 28, cy + 40);

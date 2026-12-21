@@ -365,3 +365,15 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
   `cu:nava` (dari sisi toko, karena Nava menatap Aldo), `cu:gabriel` (`kamDepan(h, dr)` = kamera di depan wajah tokoh, diputar dr rad).
 - Pose `aksiToko`: `keToko` (duduk → berdiri di 1,3 dtk terakhir), `bawaTeh` (berjalan membawa dua gelas, langkah berbasis jarak),
   `datangJalan` (masuk dari jalan di depan toko), `hpSimpan` (ponsel diturunkan → bergetar → diangkat lagi).
+
+### JANJI | SETELAH UJIAN (js1)
+- Tokoh baru: `eki` (L, kelas 10) dan `lara` (P, kelas 10, rambut panjang) — pasangan; lihat TOKOH.md.
+- `kantinSekolah` = set baru kantin SMAN 1 NYUATAN (empat kios bernama, papan "KANTIN • SMAN 1 NYUATAN", meja panjang + dua bangku,
+  meja latar & murid siluet). Slot `dudukKiri`/`dudukKanan` (bangku belakang meja), `kananJauh` (sesudah bergeser), `depanMeja` (berdiri di ujung meja).
+- `kamarLara` (set `kamar` opsi `lara`: lampu hias, poster, karpet, buku tugas matematika; kursi diputar menghadap kamera),
+  `kamarLaraCamilan` (camilan sudah di meja), `kamarEki` (opsi `lemari`: lemari di dinding kiri + celengan ayam di atasnya;
+  slot `kasur`, `pinggirKasur`, `berdiri`, `depanLemari`).
+- Pose `aksiJanji`: `geserJauh` (bergeser menjauh di bangku), `tanganSaku`, `taruhCamilan` (keripik di tangan → muncul di meja),
+  `bangkitKasur`, `ambilCelengan` (lihat ke atas → raih → turunkan sambil berbalik → goyangkan; sfx `receh`).
+- Chat HP: pesan `!cincin keterangan` / `!buku keterangan` = gelembung foto (cincin / buku tugas); `>` di depannya = pesan sendiri.
+- Thumbnail: `tools/buat_thumbnail.py produksi/<folder>/thumbnail.json` (dibuat otomatis tiap cerita baru).

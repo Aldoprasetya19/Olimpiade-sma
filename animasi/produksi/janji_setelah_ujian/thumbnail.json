@@ -1,0 +1,11 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": ["JANJI", "SETELAH UJIAN"],
+  "ukuran_judul": [140, 150],
+  "kait": {"jenis": "notif", "pengirim": "Lara", "ikon": "L", "isi": "Besok bawa bukti tabunganmu.", "waktu": "21.47", "lebar": 900, "y": 1215},
+  "kutipan": "\"Segitu? Lima puluh juga bisa.\"",
+  "inset": {"gambar": "thumb_inset.jpg", "crop": [90, 140, 630, 680]},
+  "kait_bawah": ["TABUNGANNYA", "CUMA RECEH?!"],
+  "label": "BERSAMBUNG  •  LIMA PULUH CINCIN",
+  "keluar": "../../output/thumbnail_janji_setelah_ujian.jpg"
+}

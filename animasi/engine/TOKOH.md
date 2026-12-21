@@ -15,6 +15,7 @@ Di luar sekolah tiap tokoh memakai baju santai dengan warna tetap (`BAJU` di `li
 | nava | Nava | L | 11 | rambut pendek, kulit sawo gelap |
 | kharan | Kharan | L | 10 | rambut mangkuk, gelang oranye |
 | justin | Justin | L | 10 | rambut jabrik, gelang biru |
+| eki | Eki | L | 10 | rambut belah samping cokelat tua, baju santai biru muda (pacar Lara) |
 | rialdi | Rialdi | L | 12 | belah samping, jaket merah marun |
 | dika | Dika | L | 12 | rambut ikal |
 | palsya | Palsya | L | 12 | belah samping, kacamata |
@@ -29,6 +30,7 @@ Di luar sekolah tiap tokoh memakai baju santai dengan warna tetap (`BAJU` di `li
 | nikita | Nikita | P | 10 | rambut dikuncir cokelat |
 | naura | Naura | P | 10 | rambut bob |
 | sisil | Sisil | P | 10 | rambut panjang cokelat muda |
+| lara | Lara | P | 10 | rambut panjang cokelat, baju santai merah muda (pacar Eki) |
 | mila | Mila | P | 12 | rambut panjang, kacamata |
 | sera | Sera | P | 12 | rambut bob hitam |
 | eko | Pak Eko (guru) | L | – | kemeja biru, kumis |

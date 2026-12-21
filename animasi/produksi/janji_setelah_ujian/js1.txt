@@ -1,0 +1,50 @@
+# judul: JANJI | SETELAH UJIAN
+# akhir: BERSAMBUNG | Lima Puluh Cincin
+# gaya: 25d
+
+[kantinSekolah] dudukKiri=eki dudukKanan=justin depanMeja=lara
+LARA {cu:lara} (tegas): Katanya sanggup beli lima puluh cincin. Kenapa sekarang mau pinjam seratus ribu ke Justin?
+NARATOR {cu:eki} (statis, eki:tanganSaku): Tangan Eki berhenti di dalam saku.
+NARATOR {mcu:justin} (statis, justin:geserJauh, sfx=kursi@menggeser): Justin yang duduk di sebelahnya langsung menggeser kursi.
+
+[kantinSekolah] dudukKiri=eki kananJauh=justin depanMeja=lara
+EKI {cu:eki} (gugup): Kamu dengar dari mana?
+LARA {dua} (menahan kesal): Jawab dulu. Kamu bohong?
+
+[kamarLara] dudukKiri=lara
+NARATOR {lebar} (statis, lara:hp): Padahal semalam, Lara cuma mengeluh soal tugas matematika.
+LARA {cu:lara} (kesal, lara:hp): Sepuluh soal, satu pun belum selesai. Capek! Nikah aja, deh!
+NARATOR {hp} (statis) [Eki | >!buku Sepuluh soal. Capek!]: Ia mengirim foto buku tugasnya kepada Eki. Balasan masuk sebelum ponselnya sempat diletakkan.
+
+[kamarEki] kasur=eki
+EKI {rebah:eki} (santai, eki:rebahHp): Kerjain dulu. Kalau nikah, tugas matematikanya juga nggak otomatis selesai.
+
+[kamarLara] dudukKiri=lara
+LARA {cu:lara} (menantang, lara:hp): Emang nanti kalau sudah gede kamu punya uang buat nikah?
+
+[kamarEki] kasur=eki
+EKI {rebah:eki} (percaya diri, eki:rebahHp): Ada. Kamu tinggal pilih tanggal.
+
+[kamarLara] dudukKiri=lara
+NARATOR {mcu:lara} (statis, lara:taruhCamilan): Lara meletakkan camilannya, lalu membuka aplikasi belanja.
+
+[kamarLaraCamilan] dudukKiri=lara
+LARA {cu:lara} (tegas, lara:hp): Oke. Kita mulai dari cincinnya.
+NARATOR {hp} (statis) [Lara | !cincin Rp2.750.000]: Lara mengirim sebuah foto cincin.
+
+[kamarEki] kasur=eki
+EKI {rebah:eki} (sok yakin, eki:rebahHp): Segitu? Lima puluh juga bisa.
+
+[kamarLaraCamilan] dudukKiri=lara
+LARA {cu:lara} (cepat, lara:hp): Aku screenshot, ya.
+
+[kamarEki] pinggirKasur=eki
+NARATOR {mcu:eki} (statis, eki:bangkitKasur, eki=kaget): Eki langsung bangkit dari tempat tidurnya.
+
+[kamarEki] berdiri=eki
+EKI {cu:eki} (panik, eki:hp): Tunggu! Maksudku nanti kalau sudah kerja!
+NARATOR {hp} (statis) [Lara | Besok bawa bukti tabunganmu. Aku juga bawa punyaku.]: Eki membaca pesan itu dua kali.
+
+[kamarEki] depanLemari=eki
+NARATOR {cu:eki} (statis, eki:ambilCelengan, eki=cemas, sfx=receh@terdengar): Ia mengambil celengan dari atas lemari, lalu menggoyangkannya. Hanya terdengar beberapa keping uang beradu.
+NARATOR {akhir}: Bersambung…

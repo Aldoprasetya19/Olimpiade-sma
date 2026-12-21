@@ -16,6 +16,7 @@ export const TOKOH = {
   nava: { jk: 'L', kelas: 11, skin: '#a8703f', hair: '#1c1410', hairStyle: 'teacher' },
   kharan: { jk: 'L', kelas: 10, skin: '#d8a874', hair: '#2a1c12', hairStyle: 'bowl', wristband: '#f39c12' },
   justin: { jk: 'L', kelas: 10, skin: '#c4895a', hair: '#1f1712', hairStyle: 'spiky', wristband: '#2d7dd2' },
+  eki: { jk: 'L', kelas: 10, skin: '#c98f5c', hair: '#2b1d14', hairStyle: 'sidepart' },
   rialdi: { jk: 'L', kelas: 12, skin: '#b0733f', hair: '#2b1d14', hairStyle: 'sidepart', jacket: '#7a2e2e' },
   dika: { jk: 'L', kelas: 12, skin: '#d29a62', hair: '#3b2a1f', hairStyle: 'curly' },
   palsya: { jk: 'L', kelas: 12, skin: '#a46a3a', hair: '#1f1712', hairStyle: 'sidepart', glasses: true },
@@ -30,13 +31,14 @@ export const TOKOH = {
   nikita: { jk: 'P', kelas: 10, skin: '#d8a06c', hair: '#5a3a22', hairStyle: 'kuncir' },
   naura: { jk: 'P', kelas: 10, skin: '#b98050', hair: '#2a1d16', hairStyle: 'bob' },
   sisil: { jk: 'P', kelas: 10, skin: '#e0b07e', hair: '#6b4a2a', hairStyle: 'panjang' },
+  lara: { jk: 'P', kelas: 10, skin: '#dba676', hair: '#3a2418', hairStyle: 'panjang' },
   mila: { jk: 'P', kelas: 12, skin: '#e0b07e', hair: '#2a1d16', hairStyle: 'panjang', glasses: true },
   sera: { jk: 'P', kelas: 12, skin: '#c4895a', hair: '#1f1712', hairStyle: 'bob' },
 };
 // baju santai tetap per tokoh (dipakai otomatis di luar sekolah)
 const BAJU = { aldo: '#2f4b7c', aldos: '#8a3b3b', gelly: '#3f6b4a', stefan: '#d9822b', febri: '#5b4a8a', gabriel: '#2c3e66', nava: '#1f7a7a',
   kharan: '#b5651d', justin: '#2d7dd2', rialdi: '#4a4a4a', dika: '#a0522d', palsya: '#556b2f', hissari: '#c06c84', misel: '#e2a72e', aulia: '#6c5b7b',
-  dayinta: '#355c7d', elisabeth: '#f67280', manohara: '#99b898', septi: '#8e7cc3', jillian: '#d4a017', nikita: '#e06666', naura: '#6fa8dc', sisil: '#ffb07c', mila: '#7a5c9e', sera: '#2a9d8f' };
+  dayinta: '#355c7d', elisabeth: '#f67280', manohara: '#99b898', septi: '#8e7cc3', jillian: '#d4a017', nikita: '#e06666', naura: '#6fa8dc', sisil: '#ffb07c', mila: '#7a5c9e', sera: '#2a9d8f', eki: '#4a6fa5', lara: '#e48aa6' };
 export function santai(key) {
   const t = TOKOH[key]; if (!t) return {}; const c = BAJU[key] || '#5d6d7e';
   return { shirt: c, sleeve: c, pants: t.jk === 'P' ? '#3b4a6b' : '#2f3640', skirt: null, badge: false, name: null, collar: false, longSleeve: false, jacket: key === 'rialdi' ? '#7a2e2e' : key === 'gabriel' ? '#2c3e66' : undefined };

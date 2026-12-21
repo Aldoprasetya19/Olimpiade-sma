@@ -89,6 +89,18 @@ export function plate() {
   const s = mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.01, 12), toon('#e0a060')); s.position.set(0.08, 0.03, 0.05); g.add(s);
   return g;
 }
+export function celengan() { // celengan ayam tanah liat (JANJI | SETELAH UJIAN)
+  const g = new THREE.Group(); g.name = 'celengan';
+  const b = mesh(new THREE.SphereGeometry(0.15, 16, 12), toon('#d9783a')); b.scale.set(1.25, 1, 1); g.add(b);
+  const h = mesh(new THREE.SphereGeometry(0.08, 12, 10), toon('#d9783a')); h.position.set(0.17, 0.11, 0); g.add(h);
+  g.add(box(0.06, 0.05, 0.03, '#f1c40f', [0.25, 0.1, 0])); g.add(box(0.05, 0.06, 0.02, '#c0392b', [0.17, 0.2, 0]));
+  g.add(box(0.1, 0.01, 0.02, '#3a2010', [0, 0.15, 0])); return g;
+}
+export function camilan() { // bungkus keripik
+  const g = new THREE.Group(); g.name = 'camilan';
+  const t = canvasTex(128, 160, (x) => { x.fillStyle = '#e67e22'; x.fillRect(0, 0, 128, 160); x.fillStyle = '#c0392b'; x.fillRect(0, 50, 128, 50); x.fillStyle = '#fff'; x.font = 'bold 30px Oswald'; x.textAlign = 'center'; x.fillText('KRIPIK', 64, 86); });
+  g.add(mesh(rbox(0.2, 0.26, 0.07, 0.03), toon('#ffffff', { map: t }))); return g;
+}
 export function glass(color = '#d9eef7') { const m = mesh(new THREE.CylinderGeometry(0.08, 0.07, 0.24, 16), toon(color, { transparent: true, opacity: 0.8 })); m.position.y = 0.12; const g = new THREE.Group(); g.add(m); return g; }
 export function plant() {
   const g = new THREE.Group(); g.add(box(0.4, 0.4, 0.4, '#a0522d', [0, 0.2, 0], { round: 0.05 }));
@@ -822,6 +834,44 @@ export const SETS = {
       }
       const k = kucing({ bangun: o.kucingBangun }); k.position.set(o.kucingBangun ? 0.75 : 1.05, 0, o.kucingBangun ? -0.6 : -0.35); k.rotation.y = o.kucingBangun ? 1.3 : 0.4; scene.add(k);
     }
+    if (o.lara) { // kamar Lara: dinding merah muda pucat, poster, lampu tumblr, karpet bulat, buku tugas matematika
+      const hl = new THREE.PointLight('#ffd0b0', 2.2, 8, 1.2); hl.position.set(-0.6, 3.3, 0.6); scene.add(hl);
+      for (let i = 0; i < 12; i++) { const m = mesh(new THREE.SphereGeometry(0.045, 8, 6), new THREE.MeshBasicMaterial({ color: i % 2 ? '#ffe27a' : '#ffd1e0' })); m.position.set(-3.4 + i * 0.3, 3.0 - Math.sin(i / 11 * Math.PI) * 0.25, -3.95); scene.add(m); }
+      scene.add(box(0.9, 1.1, 0.03, noOutline(flat('#e48aa6')), [-2.6, 2.4, -3.95])); scene.add(box(0.7, 0.9, 0.03, noOutline(flat('#b8d8f0')), [0.4, 2.3, -3.95]));
+      const rug = mesh(new THREE.CircleGeometry(1.1, 24), noOutline(toon('#f2b6c6'))); rug.rotation.x = -Math.PI / 2; rug.position.set(0.3, 0.012, -1.2); scene.add(rug);
+      lp.visible = false;
+      const bt = new THREE.Group(); bt.name = 'bukuTugas'; for (const sd of [-1, 1]) { bt.add(box(0.26, 0.02, 0.34, '#fdfdf5', [sd * 0.13, 0, 0])); }
+      bt.add(box(0.54, 0.01, 0.36, '#e48aa6', [0, -0.012, 0])); for (let i = 0; i < 8; i++) bt.add(box(0.2, 0.003, 0.012, '#1f3a93', [(i % 2 ? 1 : -1) * 0.13, 0.012, -0.13 + Math.floor(i / 2) * 0.08]));
+      bt.position.set(-1.5, 0.975, -3.2); scene.add(bt);
+      const cm = camilan(); cm.name = 'camilanMeja'; cm.position.set(-0.95, 1.08, -3.15); cm.rotation.set(0, -0.3, 0); cm.visible = !!o.camilanMeja; scene.add(cm);
+    }
+    if (o.lemari) { // lemari pakaian di dinding kiri (dekat pintu kamar), celengan ayam di atasnya
+      const lm = new THREE.Group(); lm.add(box(0.6, 1.9, 1.2, '#8a5a3a', [0, 0.95, 0], { round: 0.02 })); lm.add(box(0.02, 1.7, 0.02, '#5a3a24', [0.31, 1.0, 0]));
+      for (const z of [-0.12, 0.12]) lm.add(box(0.03, 0.14, 0.03, '#d9c07a', [0.32, 1.05, z])); lm.position.set(-4.15, 0, 1.5); scene.add(lm);
+      const cg = celengan(); cg.name = 'celenganLemari'; cg.position.set(-4.1, 2.05, 1.5); cg.rotation.y = Math.PI / 2; scene.add(cg);
+      scene.add(box(0.7, 0.9, 0.03, noOutline(flat('#3d6b8f')), [0.4, 2.3, -3.95]));
+    }
+    return {};
+  },
+  kantinSekolah(scene, o = {}) { // kantin SMAN 1 NYUATAN: deretan kios, papan nama, meja panjang + bangku, murid lain di latar
+    scene.userData.clear = 0x222222;
+    room(scene, { w: 14, d: 12, h: 4.4, wall: '#f1e3c4', floorMat: toon('#fff', { map: tiles('#d8cdb8', '#b9ad96', 14) }), ceil: '#efe8da' });
+    lights(scene, { sky: '#fff4e0', ground: '#8f8070', hemi: 1.7, sun: '#fff1d6', sunI: 1.2, sunPos: [-5, 9, 6] });
+    // kios di dinding belakang
+    const kios = [['NASI GORENG', '#c0392b'], ['BAKSO', '#2d7dd2'], ['ES & JUS', '#27ae60'], ['GORENGAN', '#e67e22']];
+    kios.forEach(([nm, w], i) => { const x = -4.5 + i * 3.0;
+      scene.add(box(2.6, 1.0, 0.7, '#a0704c', [x, 0.5, -5.3], { round: 0.02 })); scene.add(box(2.6, 0.06, 0.75, '#e8e2d6', [x, 1.03, -5.3]));
+      scene.add(box(2.7, 0.5, 0.1, w, [x, 3.0, -5.6])); const lb = textPlane(2.5, 0.42, (c, W, H) => { c.fillStyle = w; c.fillRect(0, 0, W, H); c.fillStyle = '#fff'; c.font = `900 ${H * 0.6}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(nm, W / 2, H / 2); }); lb.position.set(x, 3.0, -5.54); scene.add(lb);
+      for (let k = 0; k < 4; k++) { const pl = plate(); pl.position.set(x - 0.9 + k * 0.6, 1.07, -5.25); scene.add(pl); } });
+    const nm = textPlane(5.6, 0.7, (c, W, H) => { c.fillStyle = '#1f4e79'; c.fillRect(0, 0, W, H); c.fillStyle = '#fff'; c.font = `900 ${H * 0.55}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('KANTIN • SMAN 1 NYUATAN', W / 2, H / 2); });
+    nm.position.set(0, 3.85, -5.95); scene.add(nm);
+    // meja panjang + bangku (meja utama di tengah, dua meja latar)
+    const meja = (x, z, isi) => { scene.add(box(2.6, 0.07, 0.9, '#c98b4e', [x, 0.76, z], { round: 0.02 })); for (const dx of [-1.2, 1.2]) for (const dz of [-0.38, 0.38]) scene.add(box(0.06, 0.76, 0.06, '#2b2b2b', [x + dx, 0.38, z + dz]));
+      for (const dz of [-0.68, 0.68]) { scene.add(box(2.6, 0.07, 0.36, '#8b5a3c', [x, 0.44, z + dz], { round: 0.02 })); for (const dx of [-1.15, 1.15]) scene.add(box(0.06, 0.44, 0.3, '#2b2b2b', [x + dx, 0.22, z + dz])); }
+      if (isi) for (const [dx, dz] of isi) { const pl = plate(); pl.position.set(x + dx, 0.8, z + dz); scene.add(pl); const gl = glass('#f5b041'); gl.position.set(x + dx + 0.3, 0.8, z + dz - 0.1); scene.add(gl); } };
+    meja(0, -1.2, [[-0.55, -0.15], [0.55, -0.15]]); meja(-4.6, -2.6, [[-0.5, 0], [0.6, 0.1]]); meja(4.6, -2.6, [[0.2, 0]]);
+    // murid lain di latar (siluet sederhana, murah)
+    [[-5.1, -3.28, '#f4f4f4'], [-4.1, -3.28, '#f4f4f4'], [4.4, -3.28, '#f4f4f4'], [-3.2, -4.4, '#f4f4f4']].forEach(([x, z, c], i) => { const og = orangSederhana(c, ['#c98a52', '#e0b07e', '#b07040', '#d8a06c'][i]); og.position.set(x, 0, z); og.rotation.y = i === 3 ? Math.PI : 0; og.scale.setScalar(0.85); scene.add(og); });
     return {};
   },
   jalan(scene, o = {}) { // jalan aspal/tanah, pemandangan di grup 'gerak' (digeser untuk ilusi melaju)

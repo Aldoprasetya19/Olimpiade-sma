@@ -920,7 +920,7 @@ function aksiJanji(name, c, p, t, LT, LD, S, ps) {
   }
   if (ps === 'bangkitKasur') { // duduk di tepi kasur → bangkit tergesa (condong, kaki mendorong)
     const k = mulus(0.25, 0.95, LT); p = campur(POSES.duduk, POSES.berdiri, k); p = tambah(p, { torsoX: 0.35 * Math.sin(Math.PI * k) }, 1);
-    c.root.position.y += -0.12 * (1 - k); c.root.position.x -= 0.35 * k;
+    const by = U.by ??= c.root.position.y, bx = U.bx ??= c.root.position.x; c.root.position.y = by - 0.12 * (1 - k); c.root.position.x = bx - 0.35 * k; // dari posisi awal (tidak menumpuk per frame)
   }
   if (ps === 'ambilCelengan') { // menatap ke atas lemari → raih → genggam → turunkan ke dada sambil berbalik → goyangkan
     if (!U.cg) { U.cg = celengan(); c.handOf(-1).add(U.cg); U.cg.position.set(0, -0.22, 0.08); U.cg.scale.setScalar(0.9); }

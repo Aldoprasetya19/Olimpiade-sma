@@ -1,0 +1,10 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": ["UTANG", "LAMA"],
+  "kait": {"jenis": "notif", "pengirim": "???", "isi": "1 pesan baru", "waktu": "16.58", "y": 1225},
+  "kutipan": "\"Do, utangmu belum lunas.\"",
+  "inset": {"gambar": "thumb_inset.jpg", "crop": [110, 270, 610, 770]},
+  "kait_bawah": ["PESAN DARI", "YANG DITUNGGU!"],
+  "label": "BERSAMBUNG  •  UTANG SEGELAS TEH",
+  "keluar": "../../output/thumbnail_utang_lama.jpg"
+}

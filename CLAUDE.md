@@ -23,6 +23,7 @@
   - **Aksi**: utuh dari persiapan sampai selesai (lihat → raih → genggam → badan ikut); duduk turun bertumpu ke kursi, berdiri condong lalu kaki mendorong; reaksi pendengar seperlunya.
   - **Cek sebelum render** dengan kamera diam: jalan tanpa meluncur (ukur slip kaki, lihat `episodes/uji_jalan.js`), langkah berhenti saat tubuh berhenti, tiap tolehan beralasan, kontak tangan–barang tepat, suara tegas & alami. Perbaiki dulu, baru tambahkan gerak kamera.
 - **Usaha keluarga Aldo = toko kelontong/sembako**, bukan konter pulsa (lihat `animasi/engine/TOKOH.md`).
+- **Thumbnail otomatis** (permintaan pengguna): setiap selesai video cerita baru, langsung buatkan thumbnail 1080x1920 tanpa diminta, lalu kirim bersama videonya. Pakai `animasi/tools/buat_thumbnail.py` dengan `produksi/<folder>/thumbnail.json` (contoh: `produksi/utang_lama/thumbnail.json`): latar = still render adegan kunci, judul putih + kuning, grafis kait (notif/sertifikat/teks), kutipan, inset wajah berbingkai kuning, 2 baris kait, label BERSAMBUNG/TAMAT. Hasil di `animasi/output/thumbnail_<nama>.jpg`.
 - Nama sekolah di semua video: **SMAN 1 NYUATAN** (papan gerbang, dsb.).
 - Jangan analisis ulang video referensi; semua yang perlu sudah tercatat di file-file di atas.
 

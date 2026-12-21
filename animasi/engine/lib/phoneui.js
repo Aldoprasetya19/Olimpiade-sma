@@ -140,7 +140,13 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
   } else if (m.kind === 'foto') { // foto terkirim: gambar sederhana (cincin / buku tugas) + keterangan
     const ix = x + 10, iy = cy + 4, iw = w - 20, ihh = 250;
     ctx.save(); rr(ctx, ix, iy, iw, ihh, 12); ctx.clip();
-    if (m.img === 'cincin') {
+    if (m.img === 'taman') { // foto bertiga di taman (tanpa Aldo)
+      const g = ctx.createLinearGradient(0, iy, 0, iy + ihh); g.addColorStop(0, '#f6c07a'); g.addColorStop(1, '#8cc26a'); ctx.fillStyle = g; ctx.fillRect(ix, iy, iw, ihh);
+      ctx.fillStyle = '#5e9a4a'; for (const tx of [ix + 30, ix + iw - 40]) { ctx.beginPath(); ctx.arc(tx, iy + 80, 42, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#6b4a2a'; ctx.fillRect(tx - 6, iy + 110, 12, 60); ctx.fillStyle = '#5e9a4a'; }
+      [['#d9822b', '#e0b07e', '#5a3a22'], ['#1f7a7a', '#a8703f', '#1c1410'], ['#2c3e66', '#d29a62', '#4a3020']].forEach(([baju, kulit, rambut], k) => { const cx = ix + iw / 2 + (k - 1) * 85;
+        ctx.fillStyle = baju; rr(ctx, cx - 34, iy + 150, 68, 100, 14); ctx.fill(); ctx.fillStyle = kulit; rr(ctx, cx - 30, iy + 92, 60, 58, 12); ctx.fill(); ctx.fillStyle = rambut; rr(ctx, cx - 32, iy + 84, 64, 22, 8); ctx.fill();
+        ctx.fillStyle = '#222'; ctx.fillRect(cx - 14, iy + 118, 6, 6); ctx.fillRect(cx + 8, iy + 118, 6, 6); ctx.strokeStyle = '#7a3a2a'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(cx, iy + 130, 9, 0.2, Math.PI - 0.2); ctx.stroke(); });
+    } else if (m.img === 'cincin') {
       const g = ctx.createRadialGradient(ix + iw / 2, iy + 120, 20, ix + iw / 2, iy + 120, 200); g.addColorStop(0, '#fff6ea'); g.addColorStop(1, '#e7c9a8');
       ctx.fillStyle = g; ctx.fillRect(ix, iy, iw, ihh);
       ctx.strokeStyle = '#d4a017'; ctx.lineWidth = 16; ctx.beginPath(); ctx.ellipse(ix + iw / 2, iy + 150, 70, 52, 0, 0, Math.PI * 2); ctx.stroke();

@@ -377,3 +377,14 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
   `bangkitKasur`, `ambilCelengan` (lihat ke atas → raih → turunkan sambil berbalik → goyangkan; sfx `receh`).
 - Chat HP: pesan `!cincin keterangan` / `!buku keterangan` = gelembung foto (cincin / buku tugas); `>` di depannya = pesan sendiri.
 - Thumbnail: `tools/buat_thumbnail.py produksi/<folder>/thumbnail.json` (dibuat otomatis tiap cerita baru).
+
+### KATANYA | SEBENTAR (ksb1)
+- `dalamToko` = set `toko` (opsi `nama: 'TOKO SEMBAKO BAROKAH'`, `buku`: buku catatan terbuka di meja kasir; `buku: 'nanti'` = muncul saat diletakkan),
+  `dalamTokoCari`. Slot `kasir` (Aldo di balik meja). Kamera `cu/mcu:aldo`, `buku`.
+- `depanToko` tambahan: slot `berdiriBangku`, `pintuLuar`; kamera `pintu` (pintu toko + jalur masuk), `bangku` (bangku kosong),
+  `teh` (gelas teh di meja kecil), `aldoBerdiri`, `aldoPintu`, `cu:nava2`. Pintu toko bernama `pintuToko` (daunnya membuka).
+- Pose `aksiToko`: `bangkit` (duduk → berdiri cepat), `masukToko` / `keluarToko` (berjalan lewat pintu, langkah berbasis jarak),
+  `hpCari` (membungkuk ambil buku → letakkan → memotret), `hpPotret`.
+- Chat: `!taman` = foto bertiga di taman (Stefan, Nava, Gabriel).
+- Parser: ekspresi yang tidak dikenal mesin (mis. "terburu-buru") kini jadi `netral` (+ alias baru) — sebelumnya bisa membuat tokoh hilang.
+  **Pelajaran:** slot baru harus ditambahkan ke entri LOKASI yang benar; slot yang tidak ada membuat tokoh tidak muncul tanpa pesan galat.

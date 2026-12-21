@@ -422,7 +422,7 @@ export const SETS = {
     const g0 = mesh(new THREE.PlaneGeometry(40, 40), noOutline(toon('#b7a68a')), { cast: false }); g0.rotation.x = -Math.PI / 2; scene.add(g0);
     scene.add(box(9, 0.14, 3.6, '#d8cdb8', [0, 0.07, -0.9], { cast: false })); scene.add(box(9, 3.6, 0.3, '#f2dcb0', [0, 1.8, -2.85])); scene.add(box(9.4, 0.2, 4.2, '#9a5a3a', [0, 3.7, -0.8], { rot: [0.08, 0, 0] }));
     for (const x of [-4.2, 4.2]) scene.add(box(0.18, 3.6, 0.18, '#7a5236', [x, 1.8, 1.1]));
-    const pt = door('#7b5236'); pt.position.set(0.9, 0, -2.68); scene.add(pt);
+    const pt = door('#7b5236'); pt.name = 'pintuToko'; pt.position.set(0.9, 0, -2.68); scene.add(pt);
     scene.add(box(2.8, 1.0, 0.7, '#8b5a3c', [-2.1, 0.5, -2.2], { round: 0.02 })); const kc = mesh(new THREE.BoxGeometry(2.7, 0.7, 0.6), new THREE.MeshToonMaterial({ color: '#cfe8f5', transparent: true, opacity: 0.35 })); kc.position.set(-2.1, 1.35, -2.2); scene.add(kc);
     for (let i = 0; i < 8; i++) { const tp = mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.3, 12), new THREE.MeshToonMaterial({ color: '#e8f4ff', transparent: true, opacity: 0.6 })); tp.position.set(-3.2 + i * 0.32, 1.25, -2.2); scene.add(tp); scene.add(box(0.2, 0.18, 0.2, ['#f1c40f', '#e67e22', '#c0392b', '#27ae60'][i % 4], [-3.2 + i * 0.32, 1.2, -2.2])); }
     for (let r = 0; r < 3; r++) for (let i = 0; i < 8; i++) scene.add(box(0.28, 0.32, 0.2, ['#e74c3c', '#f1c40f', '#2d7dd2', '#27ae60', '#e67e22'][(i + r) % 5], [-3.4 + i * 0.36, 2.1 + r * 0.42, -2.62]));
@@ -688,7 +688,7 @@ export const SETS = {
     }
     return { mejaY: 1.0 };
   },
-  toko(scene) { // toko kelontong sore
+  toko(scene, o = {}) { // toko kelontong sore
     scene.userData.clear = 0x222222;
     room(scene, { w: 11, d: 10, h: 4.4, wall: '#f0dfc0', floorMat: toon('#fff', { map: tiles('#cbbfa8', '#ab9f88', 8) }) });
     lights(scene, { sky: '#ffe7c4', ground: '#7a6450', hemi: 1.5, sun: '#ffc98a', sunI: 1.5, sunPos: [-6, 6, 6] });
@@ -697,8 +697,10 @@ export const SETS = {
     for (let r = 0; r < 4; r++) { scene.add(box(4.6, 0.08, 0.8, '#9c6b45', [0, 0.6 + r * 0.8, -4.5])); for (let i = 0; i < 9; i++) scene.add(box(0.35, 0.45, 0.4, ['#e74c3c', '#f1c40f', '#3498db', '#2ecc71', '#e67e22', '#9b59b6'][(i + r) % 6], [-2.0 + i * 0.5, 0.88 + r * 0.8, -4.45], { round: 0.04 })); }
     for (let i = 0; i < 4; i++) scene.add(box(0.5, 0.7, 0.5, ['#f39c12', '#16a085', '#c0392b', '#2980b9'][i], [-3.5 + (i % 2) * 0.6, 0.35 + Math.floor(i / 2) * 0.7, -2.5], { round: 0.05 }));
     const st = chair('#555'); st.position.set(0, 0, -1.3); scene.add(st);
-    const sign = textPlane(2.4, 0.5, (x, w, h) => { x.fillStyle = '#c0392b'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; x.font = `bold ${h * 0.6}px Oswald`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('TOKO BERKAH', w / 2, h / 2 + 3); });
+    const sign = textPlane(2.4, 0.5, (x, w, h) => { x.fillStyle = '#c0392b'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; x.font = `bold ${h * 0.6}px Oswald`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(o.nama || 'TOKO BERKAH', w / 2, h / 2 + 3); });
     sign.position.set(0, 3.7, -4.94); scene.add(sign);
+    if (o.buku) { const bk = new THREE.Group(); bk.name = 'bukuMeja'; for (const sd of [-1, 1]) bk.add(box(0.26, 0.02, 0.34, '#fdfdf5', [sd * 0.13, 0, 0])); bk.add(box(0.54, 0.01, 0.36, '#2d7dd2', [0, -0.012, 0]));
+      for (let i = 0; i < 10; i++) bk.add(box(0.2, 0.003, 0.012, '#1f3a93', [(i % 2 ? 1 : -1) * 0.13, 0.012, -0.14 + Math.floor(i / 2) * 0.07])); bk.position.set(-0.35, 1.075, -0.45); bk.visible = o.buku !== 'nanti'; scene.add(bk); }
     const win = windowPane(2, 1.4, '#ffd9a0'); win.position.set(5.45, 2.3, -1); win.rotation.y = -Math.PI / 2; scene.add(win);
     return {};
   },

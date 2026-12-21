@@ -1,0 +1,36 @@
+# judul: KATANYA | SEBENTAR
+# akhir: BERSAMBUNG | Utang Segelas Teh
+# gaya: 25d
+# jam: 16.51
+
+[depanTokoTeh] bangkuToko=aldo kursiMeja=stefan nava=nava gabriel=gabriel
+NARATOR {hp} (statis) [Pesan masuk | Do, masih simpan catatan matematika? Boleh minta fotonya?]: Itulah isi pesan
+NARATOR {mcu:aldo} (statis, aldo:bangkit, aldo=kaget): yang membuat Aldo langsung berdiri.
+
+[depanTokoTeh] berdiriBangku=aldo kursiMeja=stefan nava=nava gabriel=gabriel
+ALDO {aldoBerdiri} (terburu-buru): Sebentar, ya. Aku ambil buku di dalam.
+NAVA {cu:nava2} (jelas): Kami tunggu di sini.
+NARATOR {pintu} (statis, aldo:masukToko): Aldo masuk,
+
+[dalamTokoCari] kasir=aldo
+NARATOR {mcu:aldo} (statis, aldo:hpCari, sfx=jepret@memotret): mencari buku, lalu memotret halaman satu per satu.
+
+[dalamToko] kasir=aldo
+NARATOR {cu:aldo} (statis, aldo:hpPotret, aldo=curiga, sfx=jepret@mengulang): Beberapa foto buram. Ia mengulang, merapikan urutannya, lalu mengirim semuanya.
+NARATOR {hp} (statis) [Pesan masuk | >!buku Hal. 1 | >!buku Hal. 2 | >Sudah kukirim. Ada yang kurang jelas?]: Setelah itu, ia tetap menatap layar.
+
+[depanTokoTeh] kursiMeja=stefan nava=nava gabriel=gabriel
+STEFAN {cu:stefan} (memanggil): Do, sudah?
+
+[dalamToko] kasir=aldo
+ALDO {cu:aldo} (menjawab, aldo:hp): Sebentar lagi!
+NARATOR {mcu:aldo} (statis, aldo:hp, aldo=cemas): Padahal semua foto sudah terkirim. Aldo sedang menunggu balasan.
+
+[depanTokoTeh] pintuLuar=aldo
+NARATOR {pintu} (statis, aldo:keluarToko): Saat akhirnya keluar,
+NARATOR {bangku} (statis): bangku depan toko sudah kosong.
+NARATOR {hp} (statis) [Nava | Kami jalan dulu, ya. Gabriel nanti ada urusan. Kalau sudah selesai, susul ke taman.]: Aldo membaca pesan yang masuk beberapa menit sebelumnya.
+NARATOR {teh} (statis): Tehnya masih di bangku. Sudah dingin.
+NARATOR {hp-grup} (statis) [Kita Berempat | Stefan: !taman Sudah di taman!]: Lalu sebuah foto masuk ke grup. Stefan, Nava, dan Gabriel sudah berada di taman.
+NARATOR {aldoPintu} (statis, aldo:hp, aldo=sedih): Ada tiga orang di foto itu. Padahal tadi mereka berencana foto berempat.
+NARATOR {akhir}: Bersambung…

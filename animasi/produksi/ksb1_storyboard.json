@@ -1,0 +1,306 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 56.02,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "NAVA": {
+   "warna": "#8FE3D8"
+  },
+  "STEFAN": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 56.02,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.14,
+     "teks": "Itulah isi pesan"
+    },
+    {
+     "start": 1.14,
+     "end": 2.06,
+     "teks": "yang membuat Aldo"
+    },
+    {
+     "start": 2.06,
+     "end": 3.26,
+     "teks": "langsung berdiri."
+    },
+    {
+     "start": 3.26,
+     "end": 3.58,
+     "teks": "Sebentar,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 3.58,
+     "end": 4.02,
+     "teks": "ya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 4.02,
+     "end": 4.62,
+     "teks": "Aku ambil buku",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 4.62,
+     "end": 5.27,
+     "teks": "di dalam.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 6.22,
+     "end": 6.88,
+     "teks": "Kami tunggu di",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 6.88,
+     "end": 7.27,
+     "teks": "sini.",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 7.48,
+     "end": 8.45,
+     "teks": "Aldo masuk,"
+    },
+    {
+     "start": 8.56,
+     "end": 9.64,
+     "teks": "mencari buku,"
+    },
+    {
+     "start": 9.64,
+     "end": 10.44,
+     "teks": "lalu memotret"
+    },
+    {
+     "start": 10.44,
+     "end": 12.05,
+     "teks": "halaman satu per"
+    },
+    {
+     "start": 12.05,
+     "end": 12.44,
+     "teks": "satu."
+    },
+    {
+     "start": 12.44,
+     "end": 13.88,
+     "teks": "Beberapa foto buram."
+    },
+    {
+     "start": 13.88,
+     "end": 14.92,
+     "teks": "Ia mengulang,"
+    },
+    {
+     "start": 14.92,
+     "end": 16.36,
+     "teks": "merapikan urutannya,"
+    },
+    {
+     "start": 16.36,
+     "end": 17.08,
+     "teks": "lalu mengirim"
+    },
+    {
+     "start": 17.08,
+     "end": 17.71,
+     "teks": "semuanya."
+    },
+    {
+     "start": 17.96,
+     "end": 19.08,
+     "teks": "Setelah itu,"
+    },
+    {
+     "start": 19.08,
+     "end": 20.18,
+     "teks": "ia tetap menatap"
+    },
+    {
+     "start": 20.18,
+     "end": 20.79,
+     "teks": "layar."
+    },
+    {
+     "start": 21.02,
+     "end": 21.58,
+     "teks": "Do,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 21.58,
+     "end": 22.15,
+     "teks": "sudah?",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 22.38,
+     "end": 23.41,
+     "teks": "Sebentar lagi!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 23.76,
+     "end": 25.16,
+     "teks": "Padahal semua foto"
+    },
+    {
+     "start": 25.16,
+     "end": 26.66,
+     "teks": "sudah terkirim."
+    },
+    {
+     "start": 26.66,
+     "end": 27.54,
+     "teks": "Aldo sedang menunggu"
+    },
+    {
+     "start": 27.54,
+     "end": 28.14,
+     "teks": "balasan."
+    },
+    {
+     "start": 28.14,
+     "end": 29.6,
+     "teks": "Saat akhirnya"
+    },
+    {
+     "start": 29.6,
+     "end": 30.29,
+     "teks": "keluar,"
+    },
+    {
+     "start": 30.68,
+     "end": 31.56,
+     "teks": "bangku depan toko"
+    },
+    {
+     "start": 31.56,
+     "end": 32.43,
+     "teks": "sudah kosong."
+    },
+    {
+     "start": 33.28,
+     "end": 34.3,
+     "teks": "Aldo membaca pesan"
+    },
+    {
+     "start": 34.3,
+     "end": 35.46,
+     "teks": "yang masuk beberapa"
+    },
+    {
+     "start": 35.46,
+     "end": 36.71,
+     "teks": "menit sebelumnya."
+    },
+    {
+     "start": 36.86,
+     "end": 38.18,
+     "teks": "Tehnya masih di"
+    },
+    {
+     "start": 38.18,
+     "end": 39.68,
+     "teks": "bangku."
+    },
+    {
+     "start": 39.68,
+     "end": 40.69,
+     "teks": "Sudah dingin."
+    },
+    {
+     "start": 41.1,
+     "end": 42.24,
+     "teks": "Lalu sebuah foto"
+    },
+    {
+     "start": 42.24,
+     "end": 43.66,
+     "teks": "masuk ke grup."
+    },
+    {
+     "start": 43.66,
+     "end": 44.5,
+     "teks": "Stefan,"
+    },
+    {
+     "start": 44.5,
+     "end": 44.94,
+     "teks": "Nava,"
+    },
+    {
+     "start": 44.94,
+     "end": 46.02,
+     "teks": "dan Gabriel sudah"
+    },
+    {
+     "start": 46.02,
+     "end": 47.09,
+     "teks": "berada di taman."
+    },
+    {
+     "start": 47.6,
+     "end": 48.5,
+     "teks": "Ada tiga orang"
+    },
+    {
+     "start": 48.5,
+     "end": 50.0,
+     "teks": "di foto itu."
+    },
+    {
+     "start": 50.0,
+     "end": 51.34,
+     "teks": "Padahal tadi mereka"
+    },
+    {
+     "start": 51.34,
+     "end": 52.08,
+     "teks": "berencana foto"
+    },
+    {
+     "start": 52.08,
+     "end": 52.79,
+     "teks": "berempat."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "KATANYA",
+  "baris2": "SEBENTAR",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 52.72,
+  "end": 56.02,
+  "judul": "BERSAMBUNG",
+  "sub": "Utang Segelas Teh"
+ }
+}

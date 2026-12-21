@@ -1,0 +1,10 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": ["KATANYA", "SEBENTAR"],
+  "kait": {"jenis": "notif", "pengirim": "Nava", "ikon": "N", "isi": "Kami jalan dulu, ya.", "waktu": "16.53", "y": 1215},
+  "kutipan": "\"Sebentar lagi!\"",
+  "inset": {"gambar": "thumb_inset.jpg", "crop": [100, 420, 640, 960]},
+  "kait_bawah": ["FOTO BERTIGA,", "TANPA ALDO"],
+  "label": "BERSAMBUNG  •  UTANG SEGELAS TEH",
+  "keluar": "../../output/thumbnail_katanya_sebentar.jpg"
+}

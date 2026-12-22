@@ -1,0 +1,10 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": ["SALDO", "CINTA"],
+  "kait": {"jenis": "teks", "teks": "50 CINCIN = Rp15.000?!", "ukuran": 96, "warna": "#ffd23f", "y": 1300},
+  "kutipan": "\"Cintamu jangan pakai uang sakuku.\"",
+  "inset": {"gambar": "thumb_inset.jpg", "crop": [110, 470, 610, 970]},
+  "kait_bawah": ["DOMPETNYA TIPIS,", "AMPLOP PACARNYA TEBAL!"],
+  "label": "BERSAMBUNG  •  AMPLOP MASA DEPAN",
+  "keluar": "../../output/thumbnail_saldo_cinta.jpg"
+}

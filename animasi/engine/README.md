@@ -405,3 +405,8 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Slot baru: `ujungMeja`, `depanMeja` (di belakang ujung meja, serong ke kamera), `kursiDepan`, `belakangKursi`.
   Kamera: `datangK`, `meja`, `mejaS` (meja dari samping), `ekiLara`, `cu:laraD`, `cu:ekiD`.
 - Pose `aksiJanji`: `datangMeja`, `sodorHpMeja`, `tarikHpBalik`, `tarikKursi`, `ambilAmplop`, `taruhUang`.
+
+### SALDO | CINTA (sc1)
+- Versi lain adegan kantin sk1; teks & pembicara mengikuti naskah pengguna persis.
+- Lokasi baru `kantinTebal` (amplop tertutup + uang di meja). Kamera `cu:laraS` (Lara duduk dari kanan, tidak tertutup kepala Justin/Eki).
+- Pose `aksiJanji`: `bukaDompet` (dompet dari saku → dibuka, isi 15 ribu), `tutupDompet`, `lipatTangan`, `tatapAmplop`.

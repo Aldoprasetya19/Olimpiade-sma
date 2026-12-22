@@ -1,0 +1,48 @@
+# judul: SALDO | CINTA
+# akhir: BERSAMBUNG | Amplop Masa Depan
+# gaya: 25d
+
+[kantinPagi] ujungMeja=eki dudukKanan=justin
+EKI {datangK} (panik, eki:datangMeja): Tin, masa depan hubunganku tergantung sama kamu.
+
+[kantinPagi] dudukKiri=eki dudukKanan=justin
+JUSTIN {cu:justin} (curiga): Mau pinjam berapa?
+EKI {cu:eki} (cepat): Seratus ribu. Sampai istirahat kedua.
+JUSTIN {cu:justin} (datar): Hubunganmu pendek juga.
+NARATOR {meja} (statis, eki:sodorHpMeja): Eki menyodorkan
+NARATOR {hp} (statis) [Lara | !cincin Rp2.750.000 | >Segitu? Lima puluh juga bisa. | Besok bawa bukti tabunganmu.]: percakapannya dengan Lara.
+
+[kantinHp] dudukKiri=eki dudukKanan=justin
+JUSTIN {cu:justin} (tak percaya): Lima puluh cincin?! Kamu pacarnya atau pemasok toko emas?
+EKI {cu:eki} (kesal): Aku lagi sayang-sayangnya! Jempolku kebablasan!
+JUSTIN {cu:justin} (tegas): Terus uangku mau kamu foto buat bukti tabungan?
+EKI {cu:eki} (memohon): Sebentar aja. Demi cinta.
+JUSTIN {cu:justin} (tegas): Cintamu jangan pakai uang sakuku.
+NARATOR {cu:eki} (statis, eki:bukaDompet): Eki membuka dompet. Isinya hanya lima belas ribu.
+EKI {cu:eki} (frustrasi, eki:bukaDompet): Ini kalau kubeliin cincin, paling dapat yang bonus permen.
+
+[kantinHp] dudukKiri=eki dudukKanan=justin depanMeja=lara
+LARA {cu:lara} (tajam, lara:lipatTangan): Jadi ini calon pembeli lima puluh cincin?
+NARATOR {cu:eki} (statis, eki:tutupDompet): Eki langsung menutup dompet.
+NARATOR {mcu:lara} (statis, lara:lipatTangan): Lara berdiri di samping meja dengan tangan terlipat.
+LARA {cu:lara} (tegas, lara:lipatTangan): Kenapa sekarang mau pinjam seratus ribu ke Justin?
+EKI {cu:eki} (gugup): Kamu dengar dari mana?
+LARA {cu:lara} (menahan kesal, lara:lipatTangan): Jawab dulu. Kamu bohong?
+EKI {cu:eki} (memelas): Saldo aku kecil, tapi perasaanku nggak!
+JUSTIN {cu:justin} (datar): Yang ditanya uang. Jawab pakai rupiah.
+
+[kantinKursi] dudukKiri=eki dudukKanan=justin belakangKursi=lara
+NARATOR {ekiLara} (statis, lara:tarikKursi, sfx=kursi@menarik): Lara menarik kursi
+
+[kantinDuduk] dudukKiri=eki dudukKanan=justin kursiDepan=lara
+NARATOR {ekiLara} (statis, lara:ambilAmplop): lalu meletakkan sebuah amplop tebal.
+
+[kantinUang] dudukKiri=eki dudukKanan=justin kursiDepan=lara
+LARA {cu:laraS} (menantang): Nih, aku bawa punyaku. Sekarang buka dompetmu.
+EKI {cu:ekiD} (kaget): Setebal itu?!
+
+[kantinTebal] dudukKiri=eki dudukKanan=justin kursiDepan=lara
+NARATOR {mejaS} (statis): Eki menatap amplop,
+NARATOR {cu:ekiD} (statis, eki:tatapAmplop): lalu menatap uang jajannya.
+EKI {cu:ekiD} (dramatis): Ra… ternyata selama ini aku yang harus dilamar?
+NARATOR {akhir}: Bersambung…

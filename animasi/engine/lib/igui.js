@@ -111,6 +111,26 @@ function comments(c, list, y0, lt, dur, opt = {}) {
 export function drawIG(c, ph, lt, dur) {
   if (['unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akun', 'akunDaftar'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
   const jepret = (ph.pesan || []).includes('#jepret'), kirim = (ph.pesan || []).includes('#kirim'); const P = (ph.pesan || []).filter(m => !/^#(jepret|kirim)$/.test(m));
+  if (ph.jenis === 'storyIbu') { // SEBENTAR | BU: story Hari Ibu — foto Ibu di depan toko (celemek) + tulisan; 'Draf' = layar edit, selain itu = unggah
+    const draf = /draf/i.test(ph.judul || ''); c.fillStyle = '#000'; c.fillRect(0, 0, 540, 1080);
+    c.save(); c.beginPath(); c.rect(0, 90, 540, 900); c.clip(); c.fillStyle = '#f0dfc0'; c.fillRect(0, 90, 540, 900);
+    for (let r = 0; r < 3; r++) { c.fillStyle = '#9c6b45'; c.fillRect(20, 330 + r * 120, 500, 10); for (let i = 0; i < 9; i++) { c.fillStyle = ['#e74c3c', '#f1c40f', '#3498db', '#2ecc71', '#e67e22', '#9b59b6'][(i + r) % 6]; c.fillRect(30 + i * 55, 280 + r * 120, 42, 50); } }
+    c.fillStyle = '#c0392b'; c.fillRect(40, 140, 460, 90); c.fillStyle = '#fff'; c.font = '800 34px Oswald, Nunito'; c.textAlign = 'center'; c.fillText('TOKO SEMBAKO BAROKAH', 270, 198);
+    const ix = P[1] === 'berdua' ? 85 : 0; c.translate(ix, 0); c.fillStyle = '#4f8a7a'; c.beginPath(); c.roundRect(130, 700, 280, 330, 60); c.fill(); c.fillStyle = '#f3e2c2'; c.beginPath(); c.roundRect(185, 740, 170, 300, 24); c.fill();
+    c.fillStyle = '#2e211a'; c.beginPath(); c.roundRect(165, 470, 210, 250, 40); c.fill(); avatar(c, 270, 580, 115, { skin: '#c48550', hair: '#2e211a', bg: '#f0dfc0' });
+    c.strokeStyle = '#2a1a12'; c.lineWidth = 7; c.beginPath(); c.arc(270, 600, 26, 0.15 * Math.PI, 0.85 * Math.PI); c.stroke(); c.translate(-ix, 0);
+    if (P[1] === 'berdua') { c.translate(-95, 0); c.fillStyle = '#f4f4f4'; c.beginPath(); c.roundRect(-30, 730, 230, 300, 50); c.fill(); avatar(c, 85, 625, 95, { ...AV.aldo, bg: '#f0dfc0' }); c.translate(95, 0); }
+    if (P[1] === 'senja') senja(c, 0, 90, 540, 900, lt); c.restore();
+    statusBar(c, true, ph.jam || (draf ? '10.12' : '16.05')); c.textAlign = 'left';
+    avatar(c, 46, 140, 22, AV.aldo); c.fillStyle = '#fff'; c.font = '800 22px Nunito'; c.fillText(draf ? 'Story baru' : 'aldo.p', 78, 148);
+    const teks = P[0] || ''; if (draf) { const gx = 270 - 70 * (1 - clamp(lt / Math.max(0.8, dur * 0.7))); stickerText(c, teks, gx, 900, 30, 440);
+      c.fillStyle = '#fff'; c.font = '800 30px Nunito'; c.textAlign = 'center'; ['Aa', '♪', '☺'].forEach((g, i) => c.fillText(g, 490, 230 + i * 60));
+      c.strokeStyle = 'rgba(255,255,255,0.7)'; c.setLineDash([8, 8]); c.lineWidth = 2; c.beginPath(); c.moveTo(270, 100); c.lineTo(270, 980); c.stroke(); c.setLineDash([]);
+      c.fillStyle = '#fff'; c.beginPath(); c.roundRect(330, 1000, 190, 60, 30); c.fill(); c.fillStyle = '#111'; c.font = '800 24px Nunito'; c.fillText('Bagikan  ›', 425, 1039); }
+    else { stickerText(c, teks, 270, 880, 30, 470); const k = clamp((lt - dur * 0.55) / 0.25); c.fillStyle = k > 0 ? '#2ecc71' : '#fff'; c.beginPath(); c.roundRect(90, 1000, 360, 62, 31); c.fill();
+      c.fillStyle = k > 0 ? '#fff' : '#111'; c.font = '800 24px Nunito'; c.textAlign = 'center'; c.fillText(k > 0.5 ? 'Terunggah ✓' : 'Bagikan ke Story', 270, 1040); }
+    c.textAlign = 'left'; return;
+  }
   if (ph.jenis === 'story') { // story Nikita (+ tulisan tambahan Kharan, diketik)
     c.fillStyle = '#000'; c.fillRect(0, 0, 540, 1080); videoNikita(c, 0, 90, 540, 900, lt);
     c.fillStyle = 'rgba(255,255,255,0.4)'; c.fillRect(16, 100, 508, 5); c.fillStyle = '#fff'; c.fillRect(16, 100, 508 * clamp(0.35 + lt / 15), 5);

@@ -413,3 +413,11 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - **Lipat tangan (`silang`, `lipatTangan`)** — arahan pengguna: lengan bawah bersilang mendatar di dada, tangan terselip di lengan atas
   (bahu diputar Y ±1,2 + `bahuIn`/`bahuMaju` menggeser sendi bahu ke dalam/depan). Lengan dikunci: gestur bicara & sikap ekspresi tidak menggesernya.
   Catatan: kunci pose yang diawali `sh` dianggap larik oleh `mixPose` — parameter skalar jangan diberi awalan `sh`.
+
+### SEBENTAR | BU (sbu1)
+- Kamar Aldo siang: `kamarAldo` (Aldo di `pinggirKasur`, kamera cu/mcu dijauhkan ±3 m — kepala 2,5D lebar, cu di bawah 2,5 m memenuhi layar).
+- Toko sembako dengan Ibu: set `toko` opsi `ibu` ('buka'|'ganjal'|'tutup': pintu di dinding kiri, kursi pengganjal), `kantong` (0/1/2 kantong belanja), `kursiIbu`, `hpKasir`, `gelasAir`.
+  Lokasi `tokoIbuPintu`, `tokoIbu`, `tokoIbuSatu` (Ibu digeser menjauh dari rak Aldo), `tokoIbuSore`; kamera `ibuPintu`, `pintu`, `kantong`, `gula`, `rak`, `dua` (per lokasi), `cu:aldoRak`, `kasir`, `cu:aldoK`, `cu:ibuD`, `kasirIbu`.
+  Layar vertikal sempit (±18° ke kiri/kanan): two-shot hanya bila kedua tokoh segaris dari kamera.
+- Pose `aksiIbu`: `masukDalam`, `bawaDuaKantong`, `susunRak`, `ambilGula`, `periksaDaftar`, `angkatKantong` (jongkok → angkat → jalan lp ke rak), `susunBawah`, `letakHp`, `simpanHp`, `tatapHp`.
+- Layar ponsel `hp-storyIbu`: judul berisi "Draf" = layar edit (tulisan bergeser ke tengah, tombol Bagikan); lainnya = unggah (tombol → Terunggah ✓). Opsi ke-2: `senja` (foto lain) / `berdua` (Aldo + Ibu).

@@ -708,6 +708,21 @@ export const SETS = {
     if (o.buku) { const bk = new THREE.Group(); bk.name = 'bukuMeja'; for (const sd of [-1, 1]) bk.add(box(0.26, 0.02, 0.34, '#fdfdf5', [sd * 0.13, 0, 0])); bk.add(box(0.54, 0.01, 0.36, '#2d7dd2', [0, -0.012, 0]));
       for (let i = 0; i < 10; i++) bk.add(box(0.2, 0.003, 0.012, '#1f3a93', [(i % 2 ? 1 : -1) * 0.13, 0.012, -0.14 + Math.floor(i / 2) * 0.07])); bk.position.set(-0.35, 1.075, -0.45); bk.visible = o.buku !== 'nanti'; scene.add(bk); }
     const win = windowPane(2, 1.4, '#ffd9a0'); win.position.set(5.45, 2.3, -1); win.rotation.y = -Math.PI / 2; scene.add(win);
+    if (o.ibu) { // SEBENTAR | BU: pintu depan (dinding kiri) diganjal kursi, kantong belanja di lantai, gula, kursi Ibu, gelas air
+      const pz = -1.6; scene.add(box(0.12, 2.5, 0.14, '#6b4430', [-5.42, 1.25, pz - 0.65])); scene.add(box(0.12, 2.5, 0.14, '#6b4430', [-5.42, 1.25, pz + 0.65])); scene.add(box(0.12, 0.14, 1.44, '#6b4430', [-5.42, 2.5, pz]));
+      scene.add(box(0.04, 2.36, 1.2, '#cfe3ee', [-5.47, 1.18, pz])); // cahaya luar
+      const daun = new THREE.Group(); daun.name = 'daunPintuToko'; daun.add(box(0.06, 2.36, 1.2, '#8b5a3c', [0, 1.18, 0.6])); daun.add(box(0.07, 0.06, 0.16, '#d4af37', [0.05, 1.1, 1.05]));
+      daun.position.set(-5.4, 0, pz - 0.6); daun.rotation.y = o.ibu === 'tutup' ? 0 : 1.15; scene.add(daun);
+      if (o.ibu !== 'tutup') { const kg = chair('#7a5a3a'); kg.name = 'kursiGanjal'; kg.position.set(-4.75, 0, pz + 0.55); kg.rotation.y = 0.9; kg.scale.setScalar(0.85); scene.add(kg); }
+      const kantong = (nm, x, z, r) => { const g = new THREE.Group(); g.name = nm; g.add(box(0.42, 0.42, 0.26, '#f7f7f2', [0, 0.21, 0], { round: 0.06 }));
+        for (const sd of [-1, 1]) g.add(box(0.03, 0.14, 0.03, '#f7f7f2', [sd * 0.1, 0.48, 0]));
+        [['#f9f9f9', -0.1], ['#f1c40f', 0.05], ['#e74c3c', 0.13]].forEach(([cl, dx], i) => g.add(box(0.12, 0.14, 0.1, cl, [dx, 0.42 + i * 0.01, (i - 1) * 0.04])));
+        g.position.set(x, 0, z); g.rotation.y = r; scene.add(g); return g; };
+      if (o.kantong !== 0) { kantong('kantong1', 1.5, -3.5, 0.3); if (o.kantong !== 1) kantong('kantong2', 2.6, -2.15, -0.4); }
+      if (o.kursiIbu) { const ki = chair('#3d6b5a'); ki.name = 'kursiIbu'; ki.position.set(-3.0, 0, 0.8); ki.rotation.y = Math.PI / 2; scene.add(ki); }
+      const hpK = phone(); hpK.name = 'hpKasir'; hpK.position.set(-0.6, 1.075, -0.15); hpK.rotation.set(-Math.PI / 2, 0, 0.3); hpK.visible = false; scene.add(hpK);
+      const gl = glass('#cfe8f5'); gl.name = 'gelasAir'; gl.position.set(1.3, 1.07, -0.35); scene.add(gl);
+    }
     return {};
   },
   kafe(scene) {

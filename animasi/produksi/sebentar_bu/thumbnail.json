@@ -1,0 +1,30 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": [
+    "SEBENTAR",
+    "BU"
+  ],
+  "kait": {
+    "jenis": "teks",
+    "teks": "\"Untuk Ibu, orang yang selalu ada buat aku.\"",
+    "ukuran": 54,
+    "warna": "#ffffff",
+    "y": 1250
+  },
+  "kutipan": "\"Bu, sebentar!\"",
+  "inset": {
+    "gambar": "thumb_inset.jpg",
+    "crop": [
+      110,
+      420,
+      610,
+      920
+    ]
+  },
+  "kait_bawah": [
+    "LUPA BANTU IBU,",
+    "DEMI UCAPAN HARI IBU"
+  ],
+  "label": "THE END  •  HARI IBU",
+  "keluar": "../../output/thumbnail_sebentar_bu.jpg"
+}

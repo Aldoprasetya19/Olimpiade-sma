@@ -1,0 +1,733 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 131.0,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "IBU": {
+   "warna": "#FFC98A"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 131.0,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.58,
+     "teks": "Bu,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 0.58,
+     "end": 1.64,
+     "teks": "sebentar!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 1.64,
+     "end": 2.2,
+     "teks": "Aldo lagi bikin",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 2.2,
+     "end": 3.79,
+     "teks": "sesuatu buat Ibu!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 3.9,
+     "end": 5.26,
+     "teks": "Dari depan toko,"
+    },
+    {
+     "start": 5.26,
+     "end": 5.96,
+     "teks": "panggilan ibunya"
+    },
+    {
+     "start": 5.96,
+     "end": 7.16,
+     "teks": "berhenti."
+    },
+    {
+     "start": 7.16,
+     "end": 8.48,
+     "teks": "Aldo kembali menatap"
+    },
+    {
+     "start": 8.48,
+     "end": 9.37,
+     "teks": "layar ponsel."
+    },
+    {
+     "start": 9.52,
+     "end": 10.72,
+     "teks": "Ia menggeser tulisan"
+    },
+    {
+     "start": 10.72,
+     "end": 12.2,
+     "teks": "itu agar tepat"
+    },
+    {
+     "start": 12.2,
+     "end": 13.18,
+     "teks": "berada di tengah"
+    },
+    {
+     "start": 13.18,
+     "end": 13.71,
+     "teks": "foto."
+    },
+    {
+     "start": 14.08,
+     "end": 14.78,
+     "teks": "Lagunya kurang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 14.78,
+     "end": 15.83,
+     "teks": "cocok.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.4,
+     "end": 17.5,
+     "teks": "Tiga lagu sudah"
+    },
+    {
+     "start": 17.5,
+     "end": 18.6,
+     "teks": "dicoba."
+    },
+    {
+     "start": 18.6,
+     "end": 19.6,
+     "teks": "Dua foto sudah"
+    },
+    {
+     "start": 19.6,
+     "end": 20.33,
+     "teks": "diganti."
+    },
+    {
+     "start": 20.68,
+     "end": 21.88,
+     "teks": "Sejak tadi,"
+    },
+    {
+     "start": 21.88,
+     "end": 22.56,
+     "teks": "unggahannya belum"
+    },
+    {
+     "start": 22.56,
+     "end": 23.69,
+     "teks": "juga selesai."
+    },
+    {
+     "start": 23.92,
+     "end": 24.5,
+     "teks": "Do,",
+     "siapa": "IBU"
+    },
+    {
+     "start": 24.5,
+     "end": 25.34,
+     "teks": "bantu pegang pintu",
+     "siapa": "IBU"
+    },
+    {
+     "start": 25.34,
+     "end": 26.34,
+     "teks": "sebentar.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 26.34,
+     "end": 26.94,
+     "teks": "Ibu mau bawa",
+     "siapa": "IBU"
+    },
+    {
+     "start": 26.94,
+     "end": 28.01,
+     "teks": "belanjaan masuk.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 28.2,
+     "end": 28.42,
+     "teks": "Iya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 28.42,
+     "end": 28.88,
+     "teks": "Bu.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 28.88,
+     "end": 29.44,
+     "teks": "Sebentar lagi!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 29.44,
+     "end": 30.76,
+     "teks": "Ia memilih foto"
+    },
+    {
+     "start": 30.76,
+     "end": 31.39,
+     "teks": "lain."
+    },
+    {
+     "start": 31.66,
+     "end": 32.98,
+     "teks": "Di foto itu,"
+    },
+    {
+     "start": 32.98,
+     "end": 33.46,
+     "teks": "ibunya sedang"
+    },
+    {
+     "start": 33.46,
+     "end": 34.46,
+     "teks": "tersenyum di depan"
+    },
+    {
+     "start": 34.46,
+     "end": 35.28,
+     "teks": "toko,"
+    },
+    {
+     "start": 35.28,
+     "end": 36.06,
+     "teks": "masih mengenakan"
+    },
+    {
+     "start": 36.06,
+     "end": 36.91,
+     "teks": "celemek."
+    },
+    {
+     "start": 37.16,
+     "end": 38.06,
+     "teks": "Ketika akhirnya"
+    },
+    {
+     "start": 38.06,
+     "end": 39.56,
+     "teks": "keluar kamar,"
+    },
+    {
+     "start": 39.56,
+     "end": 40.36,
+     "teks": "Aldo melihat dua"
+    },
+    {
+     "start": 40.36,
+     "end": 41.18,
+     "teks": "kantong belanja"
+    },
+    {
+     "start": 41.18,
+     "end": 42.18,
+     "teks": "sudah berada di"
+    },
+    {
+     "start": 42.18,
+     "end": 43.15,
+     "teks": "lantai."
+    },
+    {
+     "start": 43.3,
+     "end": 44.02,
+     "teks": "Ibunya sedang"
+    },
+    {
+     "start": 44.02,
+     "end": 45.33,
+     "teks": "menyusun barang di"
+    },
+    {
+     "start": 45.33,
+     "end": 45.61,
+     "teks": "rak."
+    },
+    {
+     "start": 45.61,
+     "end": 45.88,
+     "teks": "Lho,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 45.88,
+     "end": 47.23,
+     "teks": "sudah dibawa masuk?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 47.46,
+     "end": 48.42,
+     "teks": "Sudah.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 48.42,
+     "end": 49.44,
+     "teks": "Tadi pintunya Ibu",
+     "siapa": "IBU"
+    },
+    {
+     "start": 49.44,
+     "end": 50.96,
+     "teks": "tahan pakai kursi.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 50.96,
+     "end": 52.3,
+     "teks": "Aldo menatap kursi"
+    },
+    {
+     "start": 52.3,
+     "end": 52.88,
+     "teks": "yang masih"
+    },
+    {
+     "start": 52.88,
+     "end": 54.55,
+     "teks": "mengganjal pintu."
+    },
+    {
+     "start": 54.58,
+     "end": 55.6,
+     "teks": "Lalu pandangannya"
+    },
+    {
+     "start": 55.6,
+     "end": 56.73,
+     "teks": "turun ke ponsel."
+    },
+    {
+     "start": 56.96,
+     "end": 57.72,
+     "teks": "Di layar masih"
+    },
+    {
+     "start": 57.72,
+     "end": 58.54,
+     "teks": "tertulis,"
+    },
+    {
+     "start": 58.54,
+     "end": 60.2,
+     "teks": "“Orang yang selalu"
+    },
+    {
+     "start": 60.2,
+     "end": 61.69,
+     "teks": "ada buat aku.”"
+    },
+    {
+     "start": 61.92,
+     "end": 62.56,
+     "teks": "Bu…",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 62.56,
+     "end": 63.72,
+     "teks": "maaf tadi aku",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 63.72,
+     "end": 64.69,
+     "teks": "bentak.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 64.82,
+     "end": 65.64,
+     "teks": "Iya.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 65.64,
+     "end": 66.88,
+     "teks": "Memangnya lagi bikin",
+     "siapa": "IBU"
+    },
+    {
+     "start": 66.88,
+     "end": 67.47,
+     "teks": "apa?",
+     "siapa": "IBU"
+    },
+    {
+     "start": 67.68,
+     "end": 69.49,
+     "teks": "Ucapan Hari Ibu.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 69.64,
+     "end": 71.06,
+     "teks": "Ibunya tersenyum,"
+    },
+    {
+     "start": 71.06,
+     "end": 71.9,
+     "teks": "lalu mengambil"
+    },
+    {
+     "start": 71.9,
+     "end": 72.74,
+     "teks": "beberapa bungkus"
+    },
+    {
+     "start": 72.74,
+     "end": 74.19,
+     "teks": "gula dari kantong."
+    },
+    {
+     "start": 75.24,
+     "end": 76.6,
+     "teks": "Oh,",
+     "siapa": "IBU"
+    },
+    {
+     "start": 76.6,
+     "end": 77.64,
+     "teks": "pantesan sibuk.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 77.88,
+     "end": 78.74,
+     "teks": "Aldo menyimpan"
+    },
+    {
+     "start": 78.74,
+     "end": 79.75,
+     "teks": "ponselnya."
+    },
+    {
+     "start": 79.98,
+     "end": 81.28,
+     "teks": "Ia berjongkok,"
+    },
+    {
+     "start": 81.28,
+     "end": 82.14,
+     "teks": "mengangkat kantong"
+    },
+    {
+     "start": 82.14,
+     "end": 83.34,
+     "teks": "yang tersisa,"
+    },
+    {
+     "start": 83.34,
+     "end": 84.4,
+     "teks": "lalu membawanya ke"
+    },
+    {
+     "start": 84.4,
+     "end": 85.07,
+     "teks": "dekat rak."
+    },
+    {
+     "start": 85.34,
+     "end": 86.02,
+     "teks": "Yang ini taruh",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 86.02,
+     "end": 86.34,
+     "teks": "mana,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 86.34,
+     "end": 86.56,
+     "teks": "Bu?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 86.56,
+     "end": 87.88,
+     "teks": "Rak bawah.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 87.88,
+     "end": 88.64,
+     "teks": "Yang stok lama",
+     "siapa": "IBU"
+    },
+    {
+     "start": 88.64,
+     "end": 89.64,
+     "teks": "geser ke depan,",
+     "siapa": "IBU"
+    },
+    {
+     "start": 89.64,
+     "end": 90.01,
+     "teks": "ya.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 90.18,
+     "end": 91.1,
+     "teks": "Mereka melanjutkan"
+    },
+    {
+     "start": 91.1,
+     "end": 92.8,
+     "teks": "pekerjaan bersama."
+    },
+    {
+     "start": 92.8,
+     "end": 93.6,
+     "teks": "Aldo menyusun"
+    },
+    {
+     "start": 93.6,
+     "end": 94.48,
+     "teks": "barang,"
+    },
+    {
+     "start": 94.48,
+     "end": 95.34,
+     "teks": "sementara ibunya"
+    },
+    {
+     "start": 95.34,
+     "end": 96.4,
+     "teks": "memeriksa daftar"
+    },
+    {
+     "start": 96.4,
+     "end": 97.09,
+     "teks": "belanja."
+    },
+    {
+     "start": 97.4,
+     "end": 98.44,
+     "teks": "Selamat Hari Ibu,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 98.44,
+     "end": 98.91,
+     "teks": "Bu.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 99.88,
+     "end": 101.04,
+     "teks": "Terima kasih,",
+     "siapa": "IBU"
+    },
+    {
+     "start": 101.04,
+     "end": 101.45,
+     "teks": "Do.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 101.7,
+     "end": 102.6,
+     "teks": "Habis ini Ibu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 102.6,
+     "end": 103.52,
+     "teks": "istirahat.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 103.52,
+     "end": 104.5,
+     "teks": "Tokonya aku yang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 104.5,
+     "end": 105.07,
+     "teks": "jaga.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 105.12,
+     "end": 106.34,
+     "teks": "Sampai kapan?",
+     "siapa": "IBU"
+    },
+    {
+     "start": 106.34,
+     "end": 107.24,
+     "teks": "Sampai lagunya",
+     "siapa": "IBU"
+    },
+    {
+     "start": 107.24,
+     "end": 108.13,
+     "teks": "ketemu?",
+     "siapa": "IBU"
+    },
+    {
+     "start": 108.68,
+     "end": 110.0,
+     "teks": "Sampai Ibu selesai",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 110.0,
+     "end": 111.27,
+     "teks": "istirahat.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 111.42,
+     "end": 112.58,
+     "teks": "Sore itu,"
+    },
+    {
+     "start": 112.58,
+     "end": 113.38,
+     "teks": "Aldo akhirnya"
+    },
+    {
+     "start": 113.38,
+     "end": 114.36,
+     "teks": "mengunggah fotonya"
+    },
+    {
+     "start": 114.36,
+     "end": 115.26,
+     "teks": "bersama Ibu."
+    },
+    {
+     "start": 115.26,
+     "end": 116.94,
+     "teks": "Tulisannya hanya"
+    },
+    {
+     "start": 116.94,
+     "end": 117.95,
+     "teks": "satu kalimat."
+    },
+    {
+     "start": 118.24,
+     "end": 119.0,
+     "teks": "Dari belakang meja"
+    },
+    {
+     "start": 119.0,
+     "end": 120.12,
+     "teks": "kasir,"
+    },
+    {
+     "start": 120.12,
+     "end": 121.12,
+     "teks": "Aldo menekan tombol"
+    },
+    {
+     "start": 121.12,
+     "end": 121.85,
+     "teks": "unggah."
+    },
+    {
+     "start": 122.02,
+     "end": 122.6,
+     "teks": "Do,",
+     "siapa": "IBU"
+    },
+    {
+     "start": 122.6,
+     "end": 123.52,
+     "teks": "tolong ambilkan air",
+     "siapa": "IBU"
+    },
+    {
+     "start": 123.52,
+     "end": 124.05,
+     "teks": "minum.",
+     "siapa": "IBU"
+    },
+    {
+     "start": 124.22,
+     "end": 125.14,
+     "teks": "Aldo langsung"
+    },
+    {
+     "start": 125.14,
+     "end": 125.7,
+     "teks": "meletakkan"
+    },
+    {
+     "start": 125.7,
+     "end": 126.47,
+     "teks": "ponselnya."
+    },
+    {
+     "start": 126.6,
+     "end": 126.86,
+     "teks": "Iya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 126.86,
+     "end": 127.28,
+     "teks": "Bu.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 127.28,
+     "end": 127.79,
+     "teks": "Sekarang.",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "SEBENTAR",
+  "baris2": "BU",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 127.7,
+  "end": 131.0,
+  "judul": "THE END",
+  "sub": "Hari Ibu"
+ }
+}

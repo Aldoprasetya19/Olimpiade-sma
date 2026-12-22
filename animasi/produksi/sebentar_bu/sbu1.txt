@@ -1,0 +1,53 @@
+# judul: SEBENTAR | BU
+# akhir: THE END | Hari Ibu
+# gaya: 25d
+
+[kamarAldo] pinggirKasur=aldo
+ALDO {cu:aldo} (kesal, aldo:hp): Bu, sebentar! Aldo lagi bikin sesuatu buat Ibu!
+NARATOR {lebar} (statis, aldo:hp): Dari depan toko, panggilan ibunya berhenti. Aldo kembali menatap layar ponsel.
+NARATOR {hp-storyIbu} [Draf Story | Untuk Ibu, orang yang selalu ada buat aku. | senja]: Ia menggeser tulisan itu agar tepat berada di tengah foto.
+ALDO {cu:aldo} (bergumam, aldo:hp): Lagunya kurang cocok.
+NARATOR {hp-storyLagu} [aldo.p | Lagu ketiga | potongan lagu]: Tiga lagu sudah dicoba. Dua foto sudah diganti.
+NARATOR {mcu:aldo} (statis, aldo:hp): Sejak tadi, unggahannya belum juga selesai.
+
+[tokoIbuPintu] pintu=ibu
+IBU {ibuPintu} (memanggil, ibu:bawaDuaKantong): Do, bantu pegang pintu sebentar. Ibu mau bawa belanjaan masuk.
+
+[kamarAldo] pinggirKasur=aldo
+ALDO {cu:aldo} (terburu-buru, aldo:hp): Iya, Bu. Sebentar lagi!
+NARATOR {mcu:aldo} (statis, aldo:hp): Ia memilih foto lain.
+NARATOR {hp-storyIbu} [Draf Story | Untuk Ibu, orang yang selalu ada buat aku.]: Di foto itu, ibunya sedang tersenyum di depan toko, masih mengenakan celemek.
+
+[tokoIbu] ibuRak=ibu aldoTengah=aldo
+NARATOR {lebar} (statis, aldo:masukDalam, ibu:susunRak): Ketika akhirnya keluar kamar, Aldo melihat dua kantong belanja sudah berada di lantai.
+NARATOR {kantong} (statis, ibu:susunRak): Ibunya sedang menyusun barang di rak.
+ALDO {cu:aldo} (heran): Lho, sudah dibawa masuk?
+IBU {cu:ibu} (biasa, ibu:susunRak): Sudah. Tadi pintunya Ibu tahan pakai kursi.
+NARATOR {pintu} (statis): Aldo menatap kursi yang masih mengganjal pintu.
+NARATOR {cu:aldo} (statis, aldo:tatapHp): Lalu pandangannya turun ke ponsel.
+NARATOR {hp-storyIbu} [Draf Story | Orang yang selalu ada buat aku.]: Di layar masih tertulis, “Orang yang selalu ada buat aku.”
+ALDO {cu:aldo} (pelan, aldo:tatapHp): Bu… maaf tadi aku bentak.
+IBU {cu:ibu} (menoleh): Iya. Memangnya lagi bikin apa?
+ALDO {cu:aldo} (malu, aldo:tatapHp): Ucapan Hari Ibu.
+NARATOR {gula} (statis, ibu=senyum, ibu:ambilGula): Ibunya tersenyum, lalu mengambil beberapa bungkus gula dari kantong.
+IBU {cu:ibu} (hangat): Oh, pantesan sibuk.
+NARATOR {cu:aldo} (statis, aldo:simpanHp): Aldo menyimpan ponselnya.
+NARATOR {dua} (statis, aldo:angkatKantong): Ia berjongkok, mengangkat kantong yang tersisa, lalu membawanya ke dekat rak.
+
+[tokoIbuSatu] ibuRak=ibu aldoRak=aldo
+ALDO {cu:aldoRak} (tegas): Yang ini taruh mana, Bu?
+IBU {cu:ibu} (mengarahkan): Rak bawah. Yang stok lama geser ke depan, ya.
+NARATOR {rak} (statis, aldo:susunBawah, ibu:periksaDaftar): Mereka melanjutkan pekerjaan bersama. Aldo menyusun barang, sementara ibunya memeriksa daftar belanja.
+ALDO {cu:aldoRak} (hangat): Selamat Hari Ibu, Bu.
+IBU {cu:ibu} (tersenyum): Terima kasih, Do.
+ALDO {cu:aldoRak} (sungguh-sungguh): Habis ini Ibu istirahat. Tokonya aku yang jaga.
+IBU {cu:ibu} (bercanda): Sampai kapan? Sampai lagunya ketemu?
+ALDO {cu:aldoRak} (tertawa): Sampai Ibu selesai istirahat.
+
+[tokoIbuSore] kasir=aldo ibuDuduk=ibu
+NARATOR {kasirIbu} (statis, aldo:hp): Sore itu, Aldo akhirnya mengunggah fotonya bersama Ibu. Tulisannya hanya satu kalimat.
+NARATOR {hp-storyIbu} [Story Aldo | Selamat Hari Ibu. Hari ini Ibu duduk dulu, aku yang jaga toko. | berdua]: Dari belakang meja kasir, Aldo menekan tombol unggah.
+IBU {cu:ibuD} (memanggil): Do, tolong ambilkan air minum.
+NARATOR {kasir} (statis, aldo:letakHp): Aldo langsung meletakkan ponselnya.
+ALDO {cu:aldoK} (sigap): Iya, Bu. Sekarang.
+NARATOR {akhir}: Selesai.

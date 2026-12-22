@@ -318,7 +318,7 @@ export class Char {
     R.el.rotation.set(d('elR', -0.1), 0, 0); L.el.rotation.set(d('elL', -0.1), 0, 0);
     if (G25) { // tumpuan pinggul, bahu naik/turun, squash-stretch ringan, genggaman jari
       this.hips.position.x = d('hipsXp'); const st = d('stretch'); this.torso.scale.set(1 - st * 0.5, 1 + st, 1 - st * 0.5);
-      R.sh.position.y = 0.74 + d('bahuR', d('bahu')); L.sh.position.y = 0.74 + d('bahuL', d('bahu'));
+      R.sh.position.y = 0.74 + d('bahuR', d('bahu')); L.sh.position.y = 0.74 + d('bahuL', d('bahu')); { const si = d('bahuIn'), sf = d('bahuMaju'); R.sh.position.x = Math.sign(R.sh.position.x) * (0.5 - si); L.sh.position.x = Math.sign(L.sh.position.x) * (0.5 - si); R.sh.position.z = sf + d('bahuMajuR'); L.sh.position.z = sf; }
       for (const [A, g] of [[R, d('gripR', 0.15)], [L, d('gripL', 0.15)]]) { const j = A.hand.userData.jari; if (j) j.rotation.x = 0.2 + g * 1.5; const ib = A.hand.userData.ib; if (ib) ib.rotation.x = 0.5 + g * 0.6; } }
     const [lr, ll] = [this.legs[0], this.legs[1]];
     lr.leg.rotation.set(d('legR'), 0, d('legRz')); lr.knee.rotation.set(d('kneeR'), 0, 0);
@@ -374,7 +374,7 @@ export const POSES = {
   rangkulKanan: { shR: [-0.35, 0, -1.25], elR: -0.55 },
   rangkul: { shR: [-0.4, 0, -1.25], elR: -0.6, shL: [-0.4, 0, 1.25], elL: -0.6 },
   tunduk: { headX: 0.45, torsoX: 0.08, shR: [0.05, 0, -0.05], shL: [0.05, 0, 0.05] },
-  silang: { shR: [-0.6, 0, 0.45], elR: -1.7, shL: [-0.6, 0, -0.45], elL: -1.7 },
+  silang: { shR: [-0.6, 1.2, 0.15], elR: -1.5, shL: [-0.5, -1.2, -0.15], elL: -1.5, gripR: 0, gripL: 0, bahuIn: 0.2, bahuMaju: 0.15, bahuMajuR: 0.06 }, // lipat tangan: lengan bawah bersilang mendatar, tangan terselip di lengan atas
   tanganMeja: { shR: [-0.75, 0, 0.18], elR: -0.9, shL: [-0.75, 0, -0.18], elL: -0.9 },
   // seri Satu Tangkapan Layar
   pelukLutut: { hipsY: 0.32, legR: -2.25, kneeR: 2.55, legL: -2.25, kneeL: 2.55, torsoX: 0.3, headX: 0.12, shR: [-0.95, 0, 0.42], elR: -0.95, shL: [-0.95, 0, -0.42], elL: -0.95 },

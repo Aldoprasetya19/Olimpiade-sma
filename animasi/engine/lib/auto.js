@@ -1305,6 +1305,7 @@ function gerakLuwes(p, { d, name, t, talking, chars, faceX, sit, jalan }) {
     p = tambah(p, { shR: [-1.25, 0, -0.5 + osc * 0.22], elR: -1.25 + osc * 0.1, headX: -0.04, torsoZ: osc * 0.015 }, k); }
   // pendengar: angguk pelan di ujung frasa lawan bicara
   if (!talking) { const ujung = (d.talk || []).filter(([a, b, w]) => w !== name && chars[w] && b > t - 1.2 && b < t + 0.2).map(x => x[1]); if (ujung.length) p = tambah(p, gesturDengar(t, ujung), 0.8); }
+  if (/^(lipatTangan|silang)$/.test(pn)) for (const k of ['shR', 'shL', 'elR', 'elL', 'gripR', 'gripL']) p[k] = POSES.silang[k]; // lipat tangan dikunci: gestur/sikap tidak menggeser lengan
   // tawa: guncangan badan yang mereda setelah cue sfx tawa (untuk tokoh yang senang)
   if (d.sfx && /senang|tertawa/.test(d.expr?.[name] || '')) for (const c of d.sfx) if (c.nama === 'tawa' && t > c.t - 0.2 && t < c.t + 1.4) {
     p = tambah(p, { bahu: 0.025, headX: -0.06 }, denyut(t, c.t - 0.2, 0.15, 0.25));

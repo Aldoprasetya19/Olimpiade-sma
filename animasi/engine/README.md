@@ -410,3 +410,6 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Versi lain adegan kantin sk1; teks & pembicara mengikuti naskah pengguna persis.
 - Lokasi baru `kantinTebal` (amplop tertutup + uang di meja). Kamera `cu:laraS` (Lara duduk dari kanan, tidak tertutup kepala Justin/Eki).
 - Pose `aksiJanji`: `bukaDompet` (dompet dari saku → dibuka, isi 15 ribu), `tutupDompet`, `lipatTangan`, `tatapAmplop`.
+- **Lipat tangan (`silang`, `lipatTangan`)** — arahan pengguna: lengan bawah bersilang mendatar di dada, tangan terselip di lengan atas
+  (bahu diputar Y ±1,2 + `bahuIn`/`bahuMaju` menggeser sendi bahu ke dalam/depan). Lengan dikunci: gestur bicara & sikap ekspresi tidak menggesernya.
+  Catatan: kunci pose yang diawali `sh` dianggap larik oleh `mixPose` — parameter skalar jangan diberi awalan `sh`.

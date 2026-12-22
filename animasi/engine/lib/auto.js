@@ -192,11 +192,17 @@ LOKASI.kantinPagi = { ...KS, slot: KSL, kam: KSK, grade: 'pagi' };
 LOKASI.kantinHp = { ...LOKASI.kantinPagi, setOpts: { hpMeja: 'justin' } };
 LOKASI.kantinHpEki = { ...LOKASI.kantinPagi, setOpts: { hpMeja: true } };
 LOKASI.kantinTebal = { ...LOKASI.kantinPagi, setOpts: { kursiLara: true, amplop: true, uang: true } };
-LOKASI.kantinBalik = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: 'nanti' } };
-LOKASI.kantinStruk = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: true } };
-LOKASI.kantinBukuTaruh = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: true, buku: 'nanti' } };
-LOKASI.kantinBuku = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: true, buku: true } };
-LOKASI.kantinBukuTengah = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: true, buku: 'tengah' } };
+// stb1: Eki & Lara berhadapan (tidak menoleh ke Justin); kamera lebih banyak two-shot & medium, sedikit close-up
+const KSB = { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 },
+  duaSamping: { pos: [-5.8, 2.2, -0.95], look: [-0.55, 1.35, -0.95], fov: 46 }, // profil: Eki kiri-bawah ↔ Lara, saling menatap
+  'mcu:ekiD': { pos: [1.6, 2.5, 1.2], look: [-0.55, 1.35, -1.88], fov: 52 }, 'mcu:laraT': { pos: [0.8, 2.8, -3.6], look: [-0.55, 1.3, 0.0], fov: 50 },
+  'mcu:justinT': { pos: [2.6, 2.5, 1.0], look: [1.1, 1.3, -1.88], fov: 52 } };
+KSB['cu:eki'] = KSB['mcu:ekiD']; KSB['cu:lara'] = KSB['mcu:laraT']; KSB['cu:justin'] = KSB['mcu:justinT'];
+LOKASI.kantinBalik = { ...LOKASI.kantinPagi, kam: KSB, tanpaTatapUntuk: ['eki', 'lara'], setOpts: { kursiLara: true, amplop: true, struk: 'nanti' } };
+LOKASI.kantinStruk = { ...LOKASI.kantinPagi, kam: KSB, tanpaTatapUntuk: ['eki', 'lara'], setOpts: { kursiLara: true, amplop: true, struk: true } };
+LOKASI.kantinBukuTaruh = { ...LOKASI.kantinPagi, kam: KSB, tanpaTatapUntuk: ['eki', 'lara'], setOpts: { kursiLara: true, amplop: true, struk: true, buku: 'nanti' } };
+LOKASI.kantinBuku = { ...LOKASI.kantinPagi, kam: KSB, tanpaTatapUntuk: ['eki', 'lara'], setOpts: { kursiLara: true, amplop: true, struk: true, buku: true } };
+LOKASI.kantinBukuTengah = { ...LOKASI.kantinPagi, kam: KSB, tanpaTatapUntuk: ['eki', 'lara'], setOpts: { kursiLara: true, amplop: true, struk: true, buku: 'tengah' } };
 LOKASI.kantinKursi = { ...LOKASI.kantinPagi, setOpts: { kursiLara: 'tarik' } };
 LOKASI.kantinDuduk = { ...LOKASI.kantinPagi, setOpts: { kursiLara: true } };
 LOKASI.kantinUang = { ...LOKASI.kantinPagi, setOpts: { kursiLara: true, amplop: true } };
@@ -718,7 +724,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret|datangTaman|pasangHp|getarSaku|gayaFoto|datangMeja|bukaDompet|tutupDompet|lipatTangan|tatapAmplop|balikAmplop|tunjukStruk|geserMendekat|taruhBuku|putarBuku|sodorBuku|bacaLirik|sodorHpMeja|tarikHpBalik|tarikKursi|ambilAmplop|taruhUang|masukDalam|bawaDuaKantong|susunRak|ambilGula|periksaDaftar|angkatKantong|susunBawah|letakHp|simpanHp|tatapPintu|tatapHp)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatapUntuk || []).includes(name) && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret|datangTaman|pasangHp|getarSaku|gayaFoto|datangMeja|bukaDompet|tutupDompet|lipatTangan|tatapAmplop|balikAmplop|tunjukStruk|geserMendekat|taruhBuku|putarBuku|sodorBuku|bacaLirik|sodorHpMeja|tarikHpBalik|tarikKursi|ambilAmplop|taruhUang|masukDalam|bawaDuaKantong|susunRak|ambilGula|periksaDaftar|angkatKantong|susunBawah|letakHp|simpanHp|tatapPintu|tatapHp)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }

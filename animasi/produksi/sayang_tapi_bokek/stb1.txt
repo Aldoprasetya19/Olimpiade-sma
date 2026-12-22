@@ -6,35 +6,35 @@
 NARATOR {mejaS} (statis, lara:balikAmplop): Lara membalik amplopnya. Sepuluh ribu jatuh, disusul tumpukan struk.
 
 [kantinStruk] dudukKiri=eki kananJauh=justin kursiDepan=lara
-EKI {cu:ekiD} (melongo): Kok duitnya cuma satu lembar?
-LARA {cu:laraT} (sok tenang): Yang lain sudah berubah bentuk.
-EKI {cu:ekiD} (bingung): Jadi apa?
-LARA {cu:laraT} (mantap): Seblak, cilok, sama es cokelat.
-JUSTIN {cu:justinT} (tertawa): Riwayat transaksi calon pengantin!
+EKI {duaSamping} (melongo): Kok duitnya cuma satu lembar?
+LARA {mcu:laraT} (sok tenang): Yang lain sudah berubah bentuk.
+EKI {mcu:ekiD} (bingung): Jadi apa?
+LARA {duaSamping} (mantap): Seblak, cilok, sama es cokelat.
+JUSTIN {dua} (tertawa): Riwayat transaksi calon pengantin!
 NARATOR {ekiLara} (statis, eki:tunjukStruk): Eki mengambil satu struk, lalu menunjukkannya kepada Lara.
-EKI {cu:ekiD} (protes): Tambah bakso lima ribu?! Aku di sini berjuang cari modal, kamu pesta protein!
-LARA {cu:laraT} (membalas): Kamu juga ngapain sok sanggup beli lima puluh cincin?
+EKI {mcu:ekiD} (protes): Tambah bakso lima ribu?! Aku di sini berjuang cari modal, kamu pesta protein!
+LARA {duaSamping} (membalas): Kamu juga ngapain sok sanggup beli lima puluh cincin?
 EKI {cu:ekiD} (dramatis): Aku takut kamu pergi kalau tahu aku bokek!
-LARA {cu:laraT} (tegas): Aku pergi kalau kamu bohong terus. Kalau bokek, kita sama!
+LARA {mcu:laraT} (tegas): Aku pergi kalau kamu bohong terus. Kalau bokek, kita sama!
 NARATOR {ekiLara} (statis, eki:geserMendekat, sfx=kursi@menggeser): Eki terdiam sebentar, lalu menggeser kursinya mendekat.
-EKI {cu:ekiD} (bersemangat): Berarti kita bisa berjuang dari nol?
-LARA {cu:laraT} (cepat): Bisa. Mulai dari soal nomor satu.
+EKI {duaSamping} (bersemangat): Berarti kita bisa berjuang dari nol?
+LARA {mcu:laraT} (cepat): Bisa. Mulai dari soal nomor satu.
 
 [kantinBukuTaruh] dudukKiri=eki kananJauh=justin kursiDepan=lara
 NARATOR {mejaS} (statis, lara:taruhBuku): Lara meletakkan buku matematika tepat di depan Eki.
 
 [kantinBuku] dudukKiri=eki kananJauh=justin kursiDepan=lara
-EKI {cu:ekiD} (kecewa): Aku lagi ngomongin masa depan kita.
-LARA {cu:laraT} (tegas): Ini juga. Besok dikumpulkan.
-JUSTIN {cu:justinT} (meledek): Ayo, calon kepala keluarga. Cari nilai x.
-NARATOR {cu:ekiD} (statis, eki:bacaLirik): Eki membaca soal, lalu melirik buku Lara yang masih kosong.
-EKI {cu:ekiD} (curiga): Kamu dari tadi belum ngerjain juga?
-LARA {cu:laraT} (percaya diri): Aku nunggu kamu. Katanya mau susah senang bersama.
+EKI {duaSamping} (kecewa): Aku lagi ngomongin masa depan kita.
+LARA {mcu:laraT} (tegas): Ini juga. Besok dikumpulkan.
+JUSTIN {dua} (meledek): Ayo, calon kepala keluarga. Cari nilai x.
+NARATOR {mcu:ekiD} (statis, eki:bacaLirik): Eki membaca soal, lalu melirik buku Lara yang masih kosong.
+EKI {duaSamping} (curiga): Kamu dari tadi belum ngerjain juga?
+LARA {mcu:laraT} (percaya diri): Aku nunggu kamu. Katanya mau susah senang bersama.
 NARATOR {mejaS} (statis, eki:putarBuku): Eki memutar bukunya ke tengah meja.
 
 [kantinBukuTengah] dudukKiri=eki kananJauh=justin kursiDepan=lara
-EKI {cu:ekiD} (pasrah): Ya sudah. Kamu nomor satu sampai lima, aku enam sampai sepuluh. Habis itu saling jelasin.
-LARA {cu:laraT} (ceria): Nah, gitu dong. Baru serius!
-JUSTIN {cu:justinT} (menyodorkan buku, justin:sodorBuku): Aku boleh ikut?
-EKI DAN LARA {ekiLara} (kompak): Kerjain dulu!
+EKI {duaSamping} (pasrah): Ya sudah. Kamu nomor satu sampai lima, aku enam sampai sepuluh. Habis itu saling jelasin.
+LARA {mcu:laraT} (ceria): Nah, gitu dong. Baru serius!
+JUSTIN {mcu:justinT} (menyodorkan buku, justin:sodorBuku): Aku boleh ikut?
+EKI DAN LARA {duaSamping} (kompak): Kerjain dulu!
 NARATOR {akhir}: Selesai.

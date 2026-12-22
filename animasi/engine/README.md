@@ -427,3 +427,5 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Justin di `kananJauh` agar kamera `cu:laraT` (Lara di kursi depan) lewat celah antara kepala Eki dan Justin; `cu:justinT`; `dua` khusus varian ini dari depan-kanan.
 - Pose: `balikAmplop`, `tunjukStruk`, `geserMendekat`, `taruhBuku`, `putarBuku`, `sodorBuku`, `bacaLirik`.
 - **Bicara serempak**: tulis `EKI DAN LARA (kompak): ...` → mulut keduanya bergerak, chip subtitle "EKI & LARA".
+- Revisi (arahan pengguna): Eki & Lara berhadapan → `tanpaTatapUntuk: ['eki', 'lara']` (hanya Justin yang menoleh ke pembicara).
+  Kamera set `KSB`: `duaSamping` (profil berdua dari samping, jauh, fov 46), `mcu:ekiD`, `mcu:laraT`, `mcu:justinT`; `cu:eki/lara/justin` dialihkan ke versi medium agar siklus shot panjang tidak jadi close-up. Close-up hanya 1× (momen dramatis).

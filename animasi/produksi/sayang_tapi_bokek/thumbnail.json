@@ -1,0 +1,30 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": [
+    "SAYANG",
+    "TAPI BOKEK"
+  ],
+  "kait": {
+    "jenis": "teks",
+    "teks": "ISI AMPLOP: Rp10.000 + STRUK",
+    "ukuran": 66,
+    "warna": "#ffd23f",
+    "y": 1300
+  },
+  "kutipan": "\"Kalau bokek, kita sama!\"",
+  "inset": {
+    "gambar": "thumb_inset.jpg",
+    "crop": [
+      110,
+      420,
+      610,
+      920
+    ]
+  },
+  "kait_bawah": [
+    "TABUNGANNYA",
+    "JADI SEBLAK & CILOK!"
+  ],
+  "label": "THE END  •  JANJI SETELAH UJIAN",
+  "keluar": "../../output/thumbnail_sayang_tapi_bokek.jpg"
+}

@@ -43,7 +43,7 @@ ALIAS = {'menahan kesal': 'serius', 'menantang': 'curiga', 'percaya diri': 'sena
          'mengangguk': 'senyum', 'panik': 'kaget', 'heran': 'curiga', 'sinis': 'curiga', 'datar': 'netral', 'tegang': 'cemas', 'menunduk': 'bersalah',
          'tersenyum': 'senyum', 'tertawa': 'senang', 'ringan': 'senyum', 'kecewa': 'kecewa', 'nyengir': 'senang', 'menolak pelan': 'senyum'}
 key = lambda w: re.sub(r'^(pak|bu|kak) ', '', w.strip().lower()).replace(' ', '')
-ALIAS.update({'bergumam': 'bingung', 'biasa': 'senyum', 'pelan': 'bersalah', 'menoleh': 'netral', 'hangat': 'senyum', 'mengarahkan': 'senyum', 'tersenyum': 'senyum', 'sungguh-sungguh': 'serius', 'bercanda': 'senang', 'tertawa': 'senang', 'sigap': 'senyum', 'panik': 'cemas', 'kesal': 'marah', 'memelas': 'sedih', 'dramatis': 'kaget', 'tak percaya': 'kaget', 'frustrasi': 'sedih', 'tajam': 'serius', 'mengaku': 'bersalah', 'mantap': 'serius', 'memohon': 'cemas', 'datar': 'netral', 'pasrah': 'bersalah', 'heran': 'curiga', 'tidak percaya': 'kaget', 'tulus': 'senyum', 'ceria': 'senang', 'terburu-buru': 'cemas', 'buru-buru': 'cemas', 'menjawab': 'netral', 'memanggil': 'senyum', 'memanggil dari luar': 'senyum', 'jelas': 'senyum', 'mengelak': 'menghindar', 'penasaran': 'curiga'})
+ALIAS.update({'melongo': 'kaget', 'sok tenang': 'senyum', 'protes': 'marah', 'membalas': 'curiga', 'bersemangat': 'senang', 'meledek': 'senang', 'kompak': 'serius', 'menyodorkan buku': 'senyum', 'bergumam': 'bingung', 'biasa': 'senyum', 'pelan': 'bersalah', 'menoleh': 'netral', 'hangat': 'senyum', 'mengarahkan': 'senyum', 'tersenyum': 'senyum', 'sungguh-sungguh': 'serius', 'bercanda': 'senang', 'tertawa': 'senang', 'sigap': 'senyum', 'panik': 'cemas', 'kesal': 'marah', 'memelas': 'sedih', 'dramatis': 'kaget', 'tak percaya': 'kaget', 'frustrasi': 'sedih', 'tajam': 'serius', 'mengaku': 'bersalah', 'mantap': 'serius', 'memohon': 'cemas', 'datar': 'netral', 'pasrah': 'bersalah', 'heran': 'curiga', 'tidak percaya': 'kaget', 'tulus': 'senyum', 'ceria': 'senang', 'terburu-buru': 'cemas', 'buru-buru': 'cemas', 'menjawab': 'netral', 'memanggil': 'senyum', 'memanggil dari luar': 'senyum', 'jelas': 'senyum', 'mengelak': 'menghindar', 'penasaran': 'curiga'})
 WAJAH = {'netral', 'senyum', 'senang', 'cemas', 'kaget', 'sedih', 'marah', 'serius', 'curiga', 'merem', 'menghindar', 'bersalah', 'lega', 'paksa', 'kecewa', 'fokus', 'ngantuk', 'malu', 'bingung', 'nangis'}
 def ex(e):  # ekspresi tak dikenal mesin → netral (ekspresi asing membuat tokoh hilang dari render)
     v = ALIAS.get(e.strip().lower(), e.strip()); return v if v in WAJAH else 'netral'
@@ -206,7 +206,7 @@ def main():
     duration = round(max(audio + 0.3, (akhir or audio) + 3.3), 2)
     jd = 0.7 if meta.get('judul') else 0
     shots, caps, karakter, ci = [], [], {}, 0
-    talk_all = [[round(L['start'], 2), round(L['end'], 2), key(L['who'])] for L in lines if L['who'].strip().upper() != 'NARATOR' and 'batin' not in (L['ex'] or '')]  # (batin) = bicara dalam hati: mulut diam
+    talk_all = [[round(L['start'], 2), round(L['end'], 2), key(w_)] for L in lines if L['who'].strip().upper() != 'NARATOR' and 'batin' not in (L['ex'] or '') for w_ in re.split(r'\s+(?:DAN|&)\s+', L['who'].strip(), flags=re.I)]  # "EKI DAN LARA" = bicara serempak  # (batin) = bicara dalam hati: mulut diam
     spoken = [L for L in lines if (L['cam'] or '') != 'akhir']
     last_subj, last_scene, prev_acts, state, sfx_cues = None, None, [], {}, []
     if meta.get('jam'): state['jam'] = meta['jam'][0].strip(); state['menit'] = 0  # # jam: 09.30 = jam awal di layar HP
@@ -220,7 +220,8 @@ def main():
             elif o.startswith('grade='): grade = o[6:]
             elif '=' in o: k, v = o.split('='); expr[k.strip().lower()] = ex(v)
             elif ':' in o: k, v = o.split(':'); pose[k.strip().lower()] = v.strip()
-            elif who != 'NARATOR': expr[key(who)] = ex(o)
+            elif who != 'NARATOR':
+                for w_ in re.split(r'\s+(?:DAN|&)\s+', who): expr[key(w_)] = ex(o)
         cam = (L['cam'] or '').strip()
         if not cam:
             if who != 'NARATOR' and key(who) in castnames: cam = f'cu:{key(who)}'
@@ -374,8 +375,8 @@ def main():
             en = times[groups[gi + 1][0]] if gi + 1 < len(groups) else L['end'] + 0.15
             c = {'start': round(st, 2), 'end': round(max(en, st + 0.3), 2), 'teks': ' '.join(words[j] for j in g)}
             if who != 'NARATOR':
-                c['siapa'] = who
-                if who not in karakter: karakter[who] = {'warna': WARNA.get(who, CADANGAN[ci % len(CADANGAN)])}; ci += 1
+                wl_ = re.split(r'\s+(?:DAN|&)\s+', who); c['siapa'] = ' & '.join(wl_)
+                if c['siapa'] not in karakter: karakter[c['siapa']] = {'warna': WARNA.get(wl_[0], CADANGAN[ci % len(CADANGAN)])}; ci += 1
             caps.append(c)
     for i in range(len(caps) - 1): caps[i]['end'] = min(caps[i]['end'], caps[i + 1]['start'])
 

@@ -900,6 +900,14 @@ export const SETS = {
     uang.position.set(-0.4, 0.805, -0.95); uang.visible = !!o.uang; scene.add(uang);
     const amp = new THREE.Group(); amp.name = 'amplopMeja'; amp.add(box(0.36, 0.06, 0.24, '#d9c49a', [0, 0.03, 0])); if (o.amplop === 'buka') for (let i = 0; i < 5; i++) amp.add(box(0.26, 0.012, 0.16, ['#fdfdf5', '#f3efe2'][i % 2], [0.02 * (i % 2), 0.075 + i * 0.014, 0.04], { rot: [0, (i - 2) * 0.12, 0] }));
     amp.position.set(-0.6, 0.8, -0.85); amp.rotation.y = Math.PI + 0.15; amp.visible = !!o.amplop; scene.add(amp);
+    // SAYANG | TAPI BOKEK (stb1): isi amplop = selembar sepuluh ribu + tumpukan struk; buku matematika Eki/Lara/Justin
+    const struk = new THREE.Group(); struk.name = 'strukMeja'; for (let i = 0; i < 9; i++) struk.add(box(0.09, 0.004, 0.2, i % 3 ? '#fbfbf2' : '#f2efe2', [-0.3 + (i * 37 % 7) * 0.07, 0.003 + i * 0.003, -0.12 + (i * 53 % 5) * 0.05], { rot: [0, (i * 0.7) % 1.6 - 0.8, 0] }));
+    const u10 = box(0.3, 0.004, 0.14, '#8e6bbf', [0.25, 0.03, 0.05], { rot: [0, 0.5, 0] }); struk.add(u10);
+    struk.position.set(-0.45, 0.805, -1.05); struk.visible = !!o.struk && o.struk !== 'nanti'; scene.add(struk);
+    const buku = (nm, x, z, r, warna, isi) => { const g = new THREE.Group(); g.name = nm; for (const sd of [-1, 1]) g.add(box(0.26, 0.02, 0.34, '#fdfdf5', [sd * 0.135, 0.012, 0])); g.add(box(0.55, 0.012, 0.36, warna, [0, 0, 0]));
+      if (isi) for (let i = 0; i < 8; i++) g.add(box(0.18, 0.003, 0.012, '#34495e', [-0.135, 0.024, -0.12 + i * 0.035])); g.position.set(x, 0.81, z); g.rotation.y = r; scene.add(g); return g; };
+    if (o.buku) { const be = buku('bukuEki', -0.55, -1.42, Math.PI, '#c0392b', true); be.visible = o.buku !== 'nanti'; if (o.buku === 'tengah') { be.position.set(-0.05, 0.81, -1.15); be.rotation.y = Math.PI / 2; }
+      buku('bukuLara', -0.75, -0.92, 0.1, '#2d7dd2', false); const bj = buku('bukuJustin', 1.0, -1.5, Math.PI - 0.2, '#27ae60', true); bj.name = 'bukuJustin'; }
     // murid lain di latar (siluet sederhana, murah)
     [[-5.1, -3.28, '#f4f4f4'], [-4.1, -3.28, '#f4f4f4'], [4.4, -3.28, '#f4f4f4'], [-3.2, -4.4, '#f4f4f4']].forEach(([x, z, c], i) => { const og = orangSederhana(c, ['#c98a52', '#e0b07e', '#b07040', '#d8a06c'][i]); og.position.set(x, 0, z); og.rotation.y = i === 3 ? Math.PI : 0; og.scale.setScalar(0.85); scene.add(og); });
     return {};

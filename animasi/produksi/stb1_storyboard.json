@@ -1,0 +1,490 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 89.63,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "EKI": {
+   "warna": "#FFD84A"
+  },
+  "LARA": {
+   "warna": "#8FE3D8"
+  },
+  "JUSTIN": {
+   "warna": "#C7A4FF"
+  },
+  "EKI & LARA": {
+   "warna": "#FFB3C7"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 89.63,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.16,
+     "teks": "Lara membalik"
+    },
+    {
+     "start": 1.16,
+     "end": 2.25,
+     "teks": "amplopnya."
+    },
+    {
+     "start": 2.25,
+     "end": 3.9,
+     "teks": "Sepuluh ribu jatuh,"
+    },
+    {
+     "start": 3.9,
+     "end": 4.82,
+     "teks": "disusul tumpukan"
+    },
+    {
+     "start": 4.82,
+     "end": 5.58,
+     "teks": "struk."
+    },
+    {
+     "start": 5.58,
+     "end": 6.68,
+     "teks": "Kok duitnya cuma",
+     "siapa": "EKI"
+    },
+    {
+     "start": 6.68,
+     "end": 7.63,
+     "teks": "satu lembar?",
+     "siapa": "EKI"
+    },
+    {
+     "start": 7.74,
+     "end": 9.0,
+     "teks": "Yang lain sudah",
+     "siapa": "LARA"
+    },
+    {
+     "start": 9.0,
+     "end": 10.38,
+     "teks": "berubah bentuk.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 10.38,
+     "end": 11.63,
+     "teks": "Jadi apa?",
+     "siapa": "EKI"
+    },
+    {
+     "start": 11.84,
+     "end": 12.74,
+     "teks": "Seblak,",
+     "siapa": "LARA"
+    },
+    {
+     "start": 12.74,
+     "end": 13.38,
+     "teks": "cilok,",
+     "siapa": "LARA"
+    },
+    {
+     "start": 13.38,
+     "end": 15.04,
+     "teks": "sama es cokelat.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 15.56,
+     "end": 16.5,
+     "teks": "Riwayat transaksi",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 16.5,
+     "end": 18.03,
+     "teks": "calon pengantin!",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 18.26,
+     "end": 19.28,
+     "teks": "Eki mengambil satu"
+    },
+    {
+     "start": 19.28,
+     "end": 20.12,
+     "teks": "struk,"
+    },
+    {
+     "start": 20.12,
+     "end": 21.32,
+     "teks": "lalu menunjukkannya"
+    },
+    {
+     "start": 21.32,
+     "end": 22.23,
+     "teks": "kepada Lara."
+    },
+    {
+     "start": 22.38,
+     "end": 23.81,
+     "teks": "Tambah bakso lima",
+     "siapa": "EKI"
+    },
+    {
+     "start": 23.81,
+     "end": 24.18,
+     "teks": "ribu?!",
+     "siapa": "EKI"
+    },
+    {
+     "start": 24.18,
+     "end": 24.82,
+     "teks": "Aku di sini",
+     "siapa": "EKI"
+    },
+    {
+     "start": 24.82,
+     "end": 26.34,
+     "teks": "berjuang cari modal,",
+     "siapa": "EKI"
+    },
+    {
+     "start": 26.34,
+     "end": 27.44,
+     "teks": "kamu pesta protein!",
+     "siapa": "EKI"
+    },
+    {
+     "start": 27.44,
+     "end": 28.94,
+     "teks": "Kamu juga ngapain",
+     "siapa": "LARA"
+    },
+    {
+     "start": 28.94,
+     "end": 29.7,
+     "teks": "sok sanggup beli",
+     "siapa": "LARA"
+    },
+    {
+     "start": 29.7,
+     "end": 30.91,
+     "teks": "lima puluh cincin?",
+     "siapa": "LARA"
+    },
+    {
+     "start": 31.02,
+     "end": 31.78,
+     "teks": "Aku takut kamu",
+     "siapa": "EKI"
+    },
+    {
+     "start": 31.78,
+     "end": 32.76,
+     "teks": "pergi kalau tahu",
+     "siapa": "EKI"
+    },
+    {
+     "start": 32.76,
+     "end": 34.06,
+     "teks": "aku bokek!",
+     "siapa": "EKI"
+    },
+    {
+     "start": 34.24,
+     "end": 34.98,
+     "teks": "Aku pergi kalau",
+     "siapa": "LARA"
+    },
+    {
+     "start": 34.98,
+     "end": 36.37,
+     "teks": "kamu bohong terus.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 36.37,
+     "end": 37.28,
+     "teks": "Kalau bokek,",
+     "siapa": "LARA"
+    },
+    {
+     "start": 37.28,
+     "end": 38.0,
+     "teks": "kita sama!",
+     "siapa": "LARA"
+    },
+    {
+     "start": 38.0,
+     "end": 39.16,
+     "teks": "Eki terdiam"
+    },
+    {
+     "start": 39.16,
+     "end": 40.24,
+     "teks": "sebentar,"
+    },
+    {
+     "start": 40.24,
+     "end": 41.1,
+     "teks": "lalu menggeser"
+    },
+    {
+     "start": 41.1,
+     "end": 42.28,
+     "teks": "kursinya mendekat."
+    },
+    {
+     "start": 42.28,
+     "end": 43.34,
+     "teks": "Berarti kita bisa",
+     "siapa": "EKI"
+    },
+    {
+     "start": 43.34,
+     "end": 44.76,
+     "teks": "berjuang dari nol?",
+     "siapa": "EKI"
+    },
+    {
+     "start": 44.76,
+     "end": 45.48,
+     "teks": "Bisa.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 45.48,
+     "end": 46.06,
+     "teks": "Mulai dari soal",
+     "siapa": "LARA"
+    },
+    {
+     "start": 46.06,
+     "end": 46.87,
+     "teks": "nomor satu.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 47.02,
+     "end": 48.2,
+     "teks": "Lara meletakkan buku"
+    },
+    {
+     "start": 48.2,
+     "end": 49.84,
+     "teks": "matematika tepat di"
+    },
+    {
+     "start": 49.84,
+     "end": 50.79,
+     "teks": "depan Eki."
+    },
+    {
+     "start": 50.98,
+     "end": 51.82,
+     "teks": "Aku lagi ngomongin",
+     "siapa": "EKI"
+    },
+    {
+     "start": 51.82,
+     "end": 53.25,
+     "teks": "masa depan kita.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 53.58,
+     "end": 54.64,
+     "teks": "Ini juga.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 54.64,
+     "end": 55.91,
+     "teks": "Besok dikumpulkan.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 56.43,
+     "end": 57.1,
+     "teks": "Ayo,",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 57.1,
+     "end": 57.66,
+     "teks": "calon kepala",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 57.66,
+     "end": 58.82,
+     "teks": "keluarga.",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 58.82,
+     "end": 60.19,
+     "teks": "Cari nilai x.",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 60.24,
+     "end": 61.78,
+     "teks": "Eki membaca soal,"
+    },
+    {
+     "start": 61.78,
+     "end": 62.84,
+     "teks": "lalu melirik buku"
+    },
+    {
+     "start": 62.84,
+     "end": 63.68,
+     "teks": "Lara yang masih"
+    },
+    {
+     "start": 63.68,
+     "end": 64.51,
+     "teks": "kosong."
+    },
+    {
+     "start": 64.54,
+     "end": 65.28,
+     "teks": "Kamu dari tadi",
+     "siapa": "EKI"
+    },
+    {
+     "start": 65.28,
+     "end": 66.61,
+     "teks": "belum ngerjain juga?",
+     "siapa": "EKI"
+    },
+    {
+     "start": 66.84,
+     "end": 68.32,
+     "teks": "Aku nunggu kamu.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 68.32,
+     "end": 69.24,
+     "teks": "Katanya mau susah",
+     "siapa": "LARA"
+    },
+    {
+     "start": 69.24,
+     "end": 70.36,
+     "teks": "senang bersama.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 70.36,
+     "end": 71.98,
+     "teks": "Eki memutar bukunya"
+    },
+    {
+     "start": 71.98,
+     "end": 73.17,
+     "teks": "ke tengah meja."
+    },
+    {
+     "start": 73.96,
+     "end": 75.08,
+     "teks": "Ya sudah.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 75.08,
+     "end": 75.94,
+     "teks": "Kamu nomor satu",
+     "siapa": "EKI"
+    },
+    {
+     "start": 75.94,
+     "end": 77.06,
+     "teks": "sampai lima,",
+     "siapa": "EKI"
+    },
+    {
+     "start": 77.06,
+     "end": 78.04,
+     "teks": "aku enam sampai",
+     "siapa": "EKI"
+    },
+    {
+     "start": 78.04,
+     "end": 78.88,
+     "teks": "sepuluh.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 78.88,
+     "end": 79.82,
+     "teks": "Habis itu saling",
+     "siapa": "EKI"
+    },
+    {
+     "start": 79.82,
+     "end": 80.53,
+     "teks": "jelasin.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 80.7,
+     "end": 81.46,
+     "teks": "Nah,",
+     "siapa": "LARA"
+    },
+    {
+     "start": 81.46,
+     "end": 82.74,
+     "teks": "gitu dong.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 82.74,
+     "end": 83.91,
+     "teks": "Baru serius!",
+     "siapa": "LARA"
+    },
+    {
+     "start": 84.1,
+     "end": 85.06,
+     "teks": "Aku boleh ikut?",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 85.06,
+     "end": 86.35,
+     "teks": "Kerjain dulu!",
+     "siapa": "EKI & LARA"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "SAYANG",
+  "baris2": "TAPI BOKEK",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 86.33,
+  "end": 89.63,
+  "judul": "THE END",
+  "sub": "Janji Setelah Ujian"
+ }
+}

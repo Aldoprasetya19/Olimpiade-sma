@@ -186,12 +186,17 @@ LOKASI.kantinSekolah = { set: 'kantinSekolah', grade: 'pagi', bounds: [-6.6, 6.6
     'cu:justin': { pos: [1.0, 2.5, 2.3], look: [0.45, 1.4, -1.88], fov: 58 }, 'mcu:justin': { pos: [1.0, 2.5, 2.3], look: [0.45, 1.4, -1.88], fov: 58 } } };
 // SALDO | KEBERANIAN (sk1): pagi di kantin sebelum Lara datang
 const KS = LOKASI.kantinSekolah, KSL = { ...KS.slot, ujungMeja: [-1.55, -1.95, Math.PI / 2 + 0.2, false], depanMeja: [-1.9, -2.45, 1.21, false], kursiDepan: [-0.55, 0.0, Math.PI, true], belakangKursi: [-0.55, 0.75, Math.PI, false] };
-const KSK = { ...KS.kam, 'cu:lara': { pos: [0.0, 2.4, 0.3], look: [-1.9, 1.75, -2.45], fov: 46 }, 'mcu:lara': { pos: [0.3, 2.6, 1.0], look: [-1.8, 1.45, -2.4], fov: 54 }, 'cu:laraD': { pos: [0.35, 2.5, -2.6], look: [-0.55, 1.4, 0.0], fov: 46 }, mejaS: { pos: [-2.2, 2.0, -0.3], look: [-0.4, 0.8, -1.0], fov: 50 }, 'cu:laraS': { pos: [2.0, 2.5, -0.9], look: [-0.5, 1.45, 0.0], fov: 50 }, 'cu:ekiD': { pos: [0.9, 2.3, 0.6], look: [-0.55, 1.55, -1.88], fov: 48 }, ekiLara: { pos: [-3.3, 2.6, 1.9], look: [-0.5, 1.1, -0.6], fov: 58 },
+const KSK = { ...KS.kam, 'cu:lara': { pos: [0.0, 2.4, 0.3], look: [-1.9, 1.75, -2.45], fov: 46 }, 'mcu:lara': { pos: [0.3, 2.6, 1.0], look: [-1.8, 1.45, -2.4], fov: 54 }, 'cu:laraD': { pos: [0.35, 2.5, -2.6], look: [-0.55, 1.4, 0.0], fov: 46 }, mejaS: { pos: [-2.2, 2.0, -0.3], look: [-0.4, 0.8, -1.0], fov: 50 }, 'cu:laraT': { pos: [0.55, 2.5, -2.7], look: [-0.55, 1.55, 0.0], fov: 42 }, 'cu:justinT': { pos: [1.9, 2.3, 0.4], look: [1.1, 1.55, -1.88], fov: 46 }, 'cu:laraS': { pos: [2.0, 2.5, -0.9], look: [-0.5, 1.45, 0.0], fov: 50 }, 'cu:ekiD': { pos: [0.9, 2.3, 0.6], look: [-0.55, 1.55, -1.88], fov: 48 }, ekiLara: { pos: [-3.3, 2.6, 1.9], look: [-0.5, 1.1, -0.6], fov: 58 },
   meja: { pos: [-0.2, 1.9, 0.5], look: [-0.15, 0.8, -1.0], fov: 50 }, datangK: { pos: [1.2, 2.8, 3.2], look: [-1.4, 1.2, -1.0], fov: 60 } };
 LOKASI.kantinPagi = { ...KS, slot: KSL, kam: KSK, grade: 'pagi' };
 LOKASI.kantinHp = { ...LOKASI.kantinPagi, setOpts: { hpMeja: 'justin' } };
 LOKASI.kantinHpEki = { ...LOKASI.kantinPagi, setOpts: { hpMeja: true } };
 LOKASI.kantinTebal = { ...LOKASI.kantinPagi, setOpts: { kursiLara: true, amplop: true, uang: true } };
+LOKASI.kantinBalik = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: 'nanti' } };
+LOKASI.kantinStruk = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: true } };
+LOKASI.kantinBukuTaruh = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: true, buku: 'nanti' } };
+LOKASI.kantinBuku = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: true, buku: true } };
+LOKASI.kantinBukuTengah = { ...LOKASI.kantinPagi, kam: { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 } }, setOpts: { kursiLara: true, amplop: true, struk: true, buku: 'tengah' } };
 LOKASI.kantinKursi = { ...LOKASI.kantinPagi, setOpts: { kursiLara: 'tarik' } };
 LOKASI.kantinDuduk = { ...LOKASI.kantinPagi, setOpts: { kursiLara: true } };
 LOKASI.kantinUang = { ...LOKASI.kantinPagi, setOpts: { kursiLara: true, amplop: true } };
@@ -252,7 +257,7 @@ LOKASI.belakangPanggung = { set: 'belakangPanggung', grade: 'panggung', bounds: 
 const blocked = (L, x, z) => (L.blocks || []).some(([a, b, c, d]) => x > a && x < b && z > c && z < d);
 const headY = (sit) => (sit ? 1.73 : 1.98);
 const PEREMPUAN = []; // tokoh tetap ada di TOKOH (cast.js); nama asing dianggap figuran laki-laki
-const SEKOLAH = ['kantinSekolah', 'kantinPagi', 'kantinHp', 'kantinHpEki', 'kantinKursi', 'kantinDuduk', 'kantinUang', 'kantinAmplop', 'kantinTebal', 'luarAula', 'aulaDalam', 'panggungSekolah', 'balkon', 'lorong11', 'terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
+const SEKOLAH = ['kantinSekolah', 'kantinPagi', 'kantinHp', 'kantinHpEki', 'kantinKursi', 'kantinDuduk', 'kantinUang', 'kantinAmplop', 'kantinTebal', 'kantinBalik', 'kantinStruk', 'kantinBukuTaruh', 'kantinBuku', 'kantinBukuTengah', 'luarAula', 'aulaDalam', 'panggungSekolah', 'balkon', 'lorong11', 'terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
 const castMake = (key, loc) => {
   if (/#syal$/.test(key)) { const c = castMake(key.replace(/#syal$/, ''), loc); syal(c); return c; }
   const [k, opt] = key.split('#'); // mis. "dimas#perban"
@@ -713,7 +718,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret|datangTaman|pasangHp|getarSaku|gayaFoto|datangMeja|bukaDompet|tutupDompet|lipatTangan|tatapAmplop|sodorHpMeja|tarikHpBalik|tarikKursi|ambilAmplop|taruhUang|masukDalam|bawaDuaKantong|susunRak|ambilGula|periksaDaftar|angkatKantong|susunBawah|letakHp|simpanHp|tatapPintu|tatapHp)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret|datangTaman|pasangHp|getarSaku|gayaFoto|datangMeja|bukaDompet|tutupDompet|lipatTangan|tatapAmplop|balikAmplop|tunjukStruk|geserMendekat|taruhBuku|putarBuku|sodorBuku|bacaLirik|sodorHpMeja|tarikHpBalik|tarikKursi|ambilAmplop|taruhUang|masukDalam|bawaDuaKantong|susunRak|ambilGula|periksaDaftar|angkatKantong|susunBawah|letakHp|simpanHp|tatapPintu|tatapHp)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
@@ -1059,6 +1064,32 @@ function aksiJanji(name, c, p, t, LT, LD, S, ps) {
     p = campur(p, { shR: [-1.05, 0, 0.25], elR: -1.0, shL: [-0.9, 0, -0.2], elL: -0.9 * buka, headX: 0.3, torsoX: 0.08 }, angkat);
   }
   if (ps === 'lipatTangan') p = campur(p, AKSI_POSE.silang, mulus(0, 0.6, LT));
+  if (ps === 'balikAmplop') { // amplop di meja diangkat → dibalik di atas meja → sepuluh ribu & struk berjatuhan → amplop kosong diletakkan
+    const am = S.scene.getObjectByName('amplopMeja'), st = S.scene.getObjectByName('strukMeja'); if (!U.ah) { U.ah = box(0.36, 0.05, 0.24, '#d9c49a', [0, 0, 0]); c.handOf(1).add(U.ah); U.ah.position.set(0, -0.16, 0.1); }
+    const angkat = mulus(0.2, 0.9, LT), balik = mulus(0.9, 1.4, LT), taruh = mulus(LD - 1.0, LD - 0.4, LT); U.ah.visible = LT > 0.3 && LT < LD - 0.45; if (am) am.visible = !U.ah.visible;
+    U.ah.rotation.z = Math.PI * 0.9 * balik * (1 - taruh); if (st) { st.visible = LT > 1.2; st.position.y = 0.805 + Math.max(0, 0.25 * (1 - mulus(1.2, 1.7, LT))); }
+    p = campur(p, { shL: [-1.15, 0, -0.2], elL: -0.5, torsoX: 0.1, headX: 0.3 }, angkat * (1 - taruh));
+  }
+  if (ps === 'tunjukStruk') { // ambil satu struk dari tumpukan → diangkat, disodorkan ke arah Lara
+    if (!U.sk) { U.sk = box(0.09, 0.2, 0.004, '#fbfbf2', [0, -0.18, 0.08]); for (let i = 0; i < 6; i++) U.sk.add(box(0.06, 0.006, 0.006, '#555', [0, 0.07 - i * 0.025, 0.004])); c.handOf(-1).add(U.sk); }
+    const raih = Math.sin(Math.PI * mulus(0.1, 1.0, LT)), angkat = mulus(0.8, 1.6, LT); U.sk.visible = LT > 0.55;
+    p = campur(p, { shR: [-0.75, 0, 0.1], elR: -0.25, torsoX: 0.15, headX: 0.3 }, raih * (1 - angkat)); p = campur(p, { shR: [-1.45, 0, 0.05], elR: -0.35, headX: 0.05 }, angkat);
+  }
+  if (ps === 'geserMendekat') { const bz = U.bz ??= c.root.position.z, k = mulus(LD * 0.4, LD * 0.4 + 0.8, LT), dor = Math.sin(Math.PI * k); c.root.position.z = bz + 0.12 * k;
+    p = tambah(p, { torsoX: 0.22 * k + 0.08 * dor, headX: 0.1 * k }, 1); }
+  if (ps === 'taruhBuku') { // buku dari tas → disodorkan → diletakkan tepat di depan Eki
+    const bk = S.scene.getObjectByName('bukuEki'); if (!U.bh) { U.bh = box(0.55, 0.035, 0.36, '#c0392b', [0, 0, 0]); c.handOf(-1).add(U.bh); U.bh.position.set(0, -0.15, 0.12); }
+    const ambil = mulus(0.1, 0.7, LT), maju = mulus(0.7, 1.5, LT), lepas = LT > 1.55; U.bh.visible = LT > 0.45 && !lepas; if (bk) bk.visible = lepas;
+    p = campur(p, { shR: [0.15, 0, 0.35], elR: -0.3, headY: -0.3 }, ambil * (1 - maju)); p = campur(p, { shR: [-1.15, 0, 0.1], elR: -0.2, torsoX: 0.25, headX: 0.3 }, maju * (1 - mulus(1.9, 2.5, LT)));
+  }
+  if (ps === 'putarBuku') { // dua tangan memutar buku → digeser ke tengah meja
+    const bk = S.scene.getObjectByName('bukuEki'), k = mulus(0.4, 1.6, LT); if (bk) { bk.visible = true; bk.position.x = -0.55 + 0.5 * k; bk.position.z = -1.42 + 0.27 * k; bk.rotation.y = Math.PI - Math.PI / 2 * k; }
+    p = campur(p, { shR: [-1.0, 0, 0.1], elR: -0.3, shL: [-1.0, 0, -0.1], elL: -0.3, torsoX: 0.25, headX: 0.35 }, Math.sin(Math.PI * mulus(0.1, 2.0, LT)));
+  }
+  if (ps === 'sodorBuku') { const bj = S.scene.getObjectByName('bukuJustin'), k = mulus(0.3, 1.1, LT); if (bj) { bj.position.x = 1.0 - 0.6 * k; bj.position.z = -1.5 + 0.25 * k; }
+    p = campur(p, { shL: [-1.1, 0, -0.1], elL: -0.25, torsoX: 0.2, headX: 0.2 }, Math.sin(Math.PI * mulus(0.1, 1.9, LT)) * 0.5 + 0.5 * k * (1 - mulus(1.8, 2.4, LT))); }
+  if (ps === 'bacaLirik') { const ke = mulus(LD * 0.5, LD * 0.5 + 0.4, LT); p = campur(p, { headX: 0.4, torsoX: 0.1 }, mulus(0, 0.5, LT)); p = campur(p, { headY: -0.35, headX: 0.25 }, ke); }
+
   if (ps === 'tatapAmplop') { // mata ke amplop di depan Lara → ditahan → turun ke uang jajan di dekat tangan
     const ke = mulus(0.2, 0.7, LT), turun = mulus(LD * 0.5, LD * 0.5 + 0.5, LT);
     p = campur(p, { headX: 0.3, headY: 0.35 * (1 - turun) - 0.15 * turun, torsoX: 0.06 }, ke); p.headX = (p.headX || 0) + 0.15 * turun;

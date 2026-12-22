@@ -421,3 +421,9 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
   Layar vertikal sempit (±18° ke kiri/kanan): two-shot hanya bila kedua tokoh segaris dari kamera.
 - Pose `aksiIbu`: `masukDalam`, `bawaDuaKantong`, `susunRak`, `ambilGula`, `periksaDaftar`, `angkatKantong` (jongkok → angkat → jalan lp ke rak), `susunBawah`, `letakHp`, `simpanHp`, `tatapHp`.
 - Layar ponsel `hp-storyIbu`: judul berisi "Draf" = layar edit (tulisan bergeser ke tengah, tombol Bagikan); lainnya = unggah (tombol → Terunggah ✓). Opsi ke-2: `senja` (foto lain) / `berdua` (Aldo + Ibu).
+
+### SAYANG | TAPI BOKEK (stb1)
+- Kantin varian `kantinBalik`, `kantinStruk`, `kantinBukuTaruh`, `kantinBuku`, `kantinBukuTengah` (opsi set `struk` = 10 ribu + tumpukan struk, `buku` = buku matematika Eki/Lara/Justin; 'tengah' = buku Eki di tengah meja). Semua masuk `SEKOLAH`.
+- Justin di `kananJauh` agar kamera `cu:laraT` (Lara di kursi depan) lewat celah antara kepala Eki dan Justin; `cu:justinT`; `dua` khusus varian ini dari depan-kanan.
+- Pose: `balikAmplop`, `tunjukStruk`, `geserMendekat`, `taruhBuku`, `putarBuku`, `sodorBuku`, `bacaLirik`.
+- **Bicara serempak**: tulis `EKI DAN LARA (kompak): ...` → mulut keduanya bergerak, chip subtitle "EKI & LARA".

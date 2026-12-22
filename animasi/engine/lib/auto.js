@@ -201,6 +201,17 @@ LOKASI.dalamToko = { set: 'toko', setOpts: { nama: 'TOKO SEMBAKO BAROKAH', buku:
   kam: { lebar: { pos: [1.6, 2.6, 3.4], look: [-0.3, 1.2, -1.0], fov: 56 }, 'cu:aldo': { pos: [0.5, 2.45, 1.7], look: [-0.35, 1.45, -1.0], fov: 50 }, 'mcu:aldo': { pos: [0.7, 2.6, 2.4], look: [-0.35, 1.25, -0.8], fov: 54 },
     buku: { pos: [0.4, 2.3, 0.6], look: [-0.35, 1.05, -0.5], fov: 52 } } };
 LOKASI.dalamTokoCari = { ...LOKASI.dalamToko, setOpts: { nama: 'TOKO SEMBAKO BAROKAH', buku: 'nanti' } };
+// MASUK KE | DALAM FOTO (mdf1): taman kota, foto berempat dengan pengatur waktu
+const kamTaman = (h, dekat) => ({ pos: [h.x * 0.55, h.y + 0.55, h.z + (dekat ? 2.7 : 3.4)], look: [h.x, h.y - (dekat ? 0.1 : 0.35), h.z], fov: dekat ? 46 : 54 });
+LOKASI.tamanKota = { set: 'taman', setOpts: { tripod: true }, grade: 'sore', bounds: [-12, 12, -8, 10], tanpaTatap: true,
+  slot: { stefan: [-1.5, 0.1, 0.12, false], aldo: [-0.45, 0.15, 0.04, false], aldoRapat: [-0.62, 0.12, 0.06, false], nava: [0.55, 0.15, -0.04, false], gabriel: [1.6, 0.1, -0.12, false],
+    tungguS: [-1.1, -0.4, -0.5, false], tungguN: [0.4, -0.7, -0.15, false], tungguG: [1.4, -0.3, -1.13, false], datang: [-0.35, 1.7, 0.6, false], telepon: [1.8, 0.4, -0.35, false] },
+  lebarCam: { pos: [0.3, 2.3, 5.6], look: [0.0, 1.3, 0.0], fov: 56 },
+  kam: { lebar: { pos: [0.3, 2.3, 5.6], look: [0.0, 1.3, 0.0], fov: 56 }, kamTripod: { pos: [0.05, 1.75, 4.4], look: [0.05, 1.45, 0.1], fov: 52 }, datang: { pos: [-0.3, 3.9, -3.6], look: [0.2, 1.0, 2.6], fov: 60 }, 'cu:gabrielT': { pos: [0.2, 2.4, 2.4], look: [1.4, 1.75, -0.3], fov: 48 },
+    dua: H => { const xs = Object.values(H).map(h => h.x), cx = (Math.min(...xs) + Math.max(...xs)) / 2; return { pos: [cx, 2.4, 4.4], look: [cx, 1.4, 0], fov: 56 }; },
+    'cu:aldo': H => kamTaman(H.aldo, 1), 'mcu:aldo': H => kamTaman(H.aldo, 0), 'cu:stefan': H => kamTaman(H.stefan, 1), 'mcu:stefan': H => kamTaman(H.stefan, 0),
+    'cu:nava': H => kamTaman(H.nava, 1), 'mcu:nava': H => kamTaman(H.nava, 0), 'cu:gabriel': H => kamTaman(H.gabriel, 1), 'mcu:gabriel': H => kamTaman(H.gabriel, 0) } };
+LOKASI.tamanKotaFoto = { ...LOKASI.tamanKota, setOpts: { tripod: 'pasang' } };
 LOKASI.depanTokoTeh = { ...LOKASI.depanToko, setOpts: { kursiTeh: true, teh: 2 } };
 LOKASI.panggungGelap = { ...LOKASI.panggung, setOpts: { sorot: true, senter: 0.04 }, grade: 'sorot' };
 LOKASI.panggungSenter = { ...LOKASI.panggung, setOpts: { sorot: true, senter: 0.85 }, grade: 'sorot' };
@@ -671,7 +682,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret|datangTaman|pasangHp|getarSaku|gayaFoto)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
@@ -697,6 +708,7 @@ export function autoShot(d) {
           c.root.position.x = px; c.root.position.z = pz; c.root.rotation.y = rot;
           if (d.loc === 'kamarKembali') p = aksiKembali(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'kelas') p = aksiTiga(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
+          if (/^tamanKota/.test(d.loc)) p = aksiTaman(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^(kantinSekolah|kamarLara|kamarEki)/.test(d.loc)) p = aksiJanji(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^(depanToko|dalamToko)/.test(d.loc)) p = aksiToko(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'rumahGelly') p = aksiRumah(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
@@ -926,6 +938,34 @@ function aksiToko(name, c, p, t, LT, LD, S, ps) {
     const turun = mulus(0.3, 1.0, LT) * (1 - mulus(LD * 0.55, LD * 0.55 + 0.5, LT)), getar = LT > LD * 0.5 && LT < LD * 0.5 + 0.5 ? Math.sin(LT * 90) * 0.02 : 0;
     p = campur(p, POSES.hp, 1); p = campur(p, { shR: [-0.15, 0, 0.25], elR: -0.5, headX: 0.15 }, turun); p = tambah(p, { elR: getar }, 1);
   }
+  return p;
+}
+function aksiTaman(name, c, p, t, LT, LD, S, ps) {
+  const U = c.userData || (c.userData = {});
+  if (ps === 'datangTaman') { // datang dari jalan setapak (kanan depan), berhenti di depan teman-teman
+    const ex = U.ex ??= c.root.position.x, ez = U.ez ??= c.root.position.z, r1 = U.r1 ??= c.root.rotation.y;
+    const J = U.J ??= jalur([{ x: 1.8, z: 5.5 }, { x: 1.4, z: 2.4 }, { x: ex, z: ez }]), q = (LT - 0.2) / Math.max(1.6, LD - 0.7);
+    const sj = trap(Math.max(0, Math.min(1, q))) * J.L, ps2 = diJalur(J, sj); c.root.position.x = ps2.x; c.root.position.z = ps2.z; c.root.rotation.y = q >= 1 ? r1 : arahJalur(J, Math.max(0.01, sj), r1);
+    if (q < 1) p = q > 0 ? lp(c, sj, J.L) : POSES.berdiri;
+  }
+  if (ps === 'pasangHp') { // berjalan ke tripod, memasang ponsel (atur waktu), kembali ke barisan
+    const ex = U.ex ??= c.root.position.x, ez = U.ez ??= c.root.position.z, r1 = U.r1 ??= c.root.rotation.y;
+    if (!U.J) { U.J = jalur([{ x: ex, z: ez }, { x: 0.3, z: 1.4 }, { x: 0.1, z: 2.15 }]); U.ph = phone(); c.handOf(-1).add(U.ph); U.ph.position.set(0, -0.12, 0.1); }
+    const pergi = (LT - 0.1) / 1.4, pulang = (LT - 2.6) / 1.4, J = U.J, hpT = S.scene.getObjectByName('hpTripod');
+    let sj, mundur = false; if (pergi < 1) sj = trap(Math.max(0, pergi)) * J.L; else if (pulang <= 0) sj = J.L; else { sj = (1 - trap(Math.min(1, pulang))) * J.L; mundur = true; }
+    const ps2 = diJalur(J, sj); c.root.position.x = ps2.x; c.root.position.z = ps2.z;
+    const atTripod = pergi >= 1 && pulang <= 0; c.root.rotation.y = atTripod ? 0 : pulang >= 1 ? r1 : mundur ? arahJalur(J, Math.max(0.01, sj), r1) + Math.PI : arahJalur(J, Math.max(0.01, sj), 0);
+    p = (pergi > 0 && pergi < 1) || (pulang > 0 && pulang < 1) ? lp(c, mundur ? J.L - sj : sj, J.L) : POSES.berdiri;
+    const pasang = mulus(1.5, 2.1, LT); if (atTripod) p = campur(p, { shR: [-1.35, 0, 0.1], elR: -0.35, shL: [-1.2, 0, -0.1], elL: -0.4, headX: 0.1 }, Math.sin(Math.PI * mulus(1.4, 2.6, LT)));
+    U.ph.visible = LT < 2.1; if (hpT) hpT.visible = LT >= 2.1;
+  }
+  if (ps === 'getarSaku') { // ponsel di saku bergetar → tangan menyentuh saku → dibiarkan → bergeser merapat ke Stefan
+    const sentuh = Math.sin(Math.PI * mulus(0.5, 1.9, LT)), geser = mulus(LD * 0.55, LD * 0.55 + 0.6, LT), bx = U.bx ??= c.root.position.x;
+    p = campur(p, { shR: [0.12, 0, 0.18], elR: -0.5, headX: 0.25, headY: -0.15 }, sentuh); c.root.position.x = bx - 0.17 * geser;
+    if (LT > 0.3 && LT < 1.0) c.root.position.z += Math.sin(LT * 80) * 0.004;
+  }
+  if (ps === 'gayaFoto') { const k = mulus(0.1, 0.6, LT); p = campur(p, { shR: [-2.2, 0, 0.35], elR: -1.3, gripR: 0.4 }, k); } // tangan V ke atas saat hitungan
+  const lmp = S.scene.getObjectByName('lampuTimer'); if (lmp) lmp.visible = Math.floor(t * 3) % 2 === 0;
   return p;
 }
 // JANJI | SETELAH UJIAN (js1)

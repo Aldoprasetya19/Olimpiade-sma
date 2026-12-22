@@ -1,0 +1,429 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 75.99,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "GABRIEL": {
+   "warna": "#8FE3D8"
+  },
+  "NAVA": {
+   "warna": "#C7A4FF"
+  },
+  "STEFAN": {
+   "warna": "#FFB3C7"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 75.99,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.2,
+     "teks": "Aldo membuka grup"
+    },
+    {
+     "start": 1.2,
+     "end": 2.51,
+     "teks": "dan mengetik."
+    },
+    {
+     "start": 2.74,
+     "end": 3.56,
+     "teks": "Maaf.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 3.56,
+     "end": 4.42,
+     "teks": "Kalian tadi nunggu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 4.42,
+     "end": 4.78,
+     "teks": "lama,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 4.78,
+     "end": 5.27,
+     "teks": "ya?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 5.68,
+     "end": 7.25,
+     "teks": "Gabriel menelepon."
+    },
+    {
+     "start": 8.02,
+     "end": 9.11,
+     "teks": "Masih bisa nyusul?",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 9.3,
+     "end": 10.02,
+     "teks": "Sudah telat,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 10.02,
+     "end": 10.78,
+     "teks": "ya?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 10.78,
+     "end": 11.85,
+     "teks": "Kamu mau pergi.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 12.1,
+     "end": 12.96,
+     "teks": "Iya.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 12.96,
+     "end": 13.66,
+     "teks": "Besok aja kita",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 13.66,
+     "end": 14.32,
+     "teks": "ulang.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 14.32,
+     "end": 15.3,
+     "teks": "Tapi kamu yang",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 15.3,
+     "end": 16.23,
+     "teks": "tentuin jamnya.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 16.44,
+     "end": 17.38,
+     "teks": "Jam empat.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 17.38,
+     "end": 18.68,
+     "teks": "Aku pastikan sudah",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.68,
+     "end": 19.17,
+     "teks": "luang.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 19.46,
+     "end": 20.32,
+     "teks": "Sebelum mengakhiri"
+    },
+    {
+     "start": 20.32,
+     "end": 21.3,
+     "teks": "telepon,"
+    },
+    {
+     "start": 21.3,
+     "end": 22.79,
+     "teks": "Aldo kembali bicara."
+    },
+    {
+     "start": 22.96,
+     "end": 23.84,
+     "teks": "Tadi catatannya",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 23.84,
+     "end": 25.08,
+     "teks": "sebenarnya sudah",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 25.08,
+     "end": 26.04,
+     "teks": "selesai kukirim.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 26.04,
+     "end": 26.8,
+     "teks": "Aku yang malah",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 26.8,
+     "end": 27.46,
+     "teks": "nunggu balasan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 27.46,
+     "end": 27.76,
+     "teks": "terus.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 27.76,
+     "end": 29.28,
+     "teks": "Maaf sudah bikin",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 29.28,
+     "end": 30.39,
+     "teks": "kalian nunggu.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.48,
+     "end": 30.95,
+     "teks": "Iya,",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 30.95,
+     "end": 31.26,
+     "teks": "Do.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 31.26,
+     "end": 32.04,
+     "teks": "Besok kalau ada",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 32.04,
+     "end": 32.7,
+     "teks": "urusan,",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 32.7,
+     "end": 33.59,
+     "teks": "bilang aja.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 34.06,
+     "end": 35.5,
+     "teks": "Aldo mengangguk."
+    },
+    {
+     "start": 35.5,
+     "end": 36.44,
+     "teks": "Kali ini ia"
+    },
+    {
+     "start": 36.44,
+     "end": 37.3,
+     "teks": "tidak membalas"
+    },
+    {
+     "start": 37.3,
+     "end": 38.32,
+     "teks": "dengan janji"
+    },
+    {
+     "start": 38.32,
+     "end": 39.17,
+     "teks": "“sebentar”."
+    },
+    {
+     "start": 39.8,
+     "end": 41.1,
+     "teks": "Sore berikutnya,"
+    },
+    {
+     "start": 41.1,
+     "end": 42.34,
+     "teks": "Aldo datang sesuai"
+    },
+    {
+     "start": 42.34,
+     "end": 43.2,
+     "teks": "waktu yang ia"
+    },
+    {
+     "start": 43.2,
+     "end": 43.93,
+     "teks": "tentukan."
+    },
+    {
+     "start": 44.3,
+     "end": 45.24,
+     "teks": "Nah.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 45.24,
+     "end": 46.33,
+     "teks": "Lengkap juga.",
+     "siapa": "GABRIEL"
+    },
+    {
+     "start": 46.58,
+     "end": 47.68,
+     "teks": "Ponsel dipasang"
+    },
+    {
+     "start": 47.68,
+     "end": 48.48,
+     "teks": "untuk memotret"
+    },
+    {
+     "start": 48.48,
+     "end": 49.1,
+     "teks": "dengan pengatur"
+    },
+    {
+     "start": 49.1,
+     "end": 50.06,
+     "teks": "waktu."
+    },
+    {
+     "start": 50.06,
+     "end": 51.0,
+     "teks": "Mereka berdiri"
+    },
+    {
+     "start": 51.0,
+     "end": 51.79,
+     "teks": "berempat."
+    },
+    {
+     "start": 52.54,
+     "end": 53.46,
+     "teks": "Ponsel di saku"
+    },
+    {
+     "start": 53.46,
+     "end": 54.86,
+     "teks": "Aldo bergetar."
+    },
+    {
+     "start": 54.86,
+     "end": 56.54,
+     "teks": "Ia membiarkannya,"
+    },
+    {
+     "start": 56.54,
+     "end": 57.44,
+     "teks": "lalu merapat ke"
+    },
+    {
+     "start": 57.44,
+     "end": 58.33,
+     "teks": "sebelah Stefan."
+    },
+    {
+     "start": 58.96,
+     "end": 59.74,
+     "teks": "Tiga,",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 59.74,
+     "end": 60.52,
+     "teks": "dua,",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 60.52,
+     "end": 60.92,
+     "teks": "satu!",
+     "siapa": "NAVA"
+    },
+    {
+     "start": 61.3,
+     "end": 63.11,
+     "teks": "Foto terambil."
+    },
+    {
+     "start": 63.66,
+     "end": 65.3,
+     "teks": "Kali ini Aldo"
+    },
+    {
+     "start": 65.3,
+     "end": 67.08,
+     "teks": "ada di dalamnya."
+    },
+    {
+     "start": 67.14,
+     "end": 68.16,
+     "teks": "Beres.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 68.16,
+     "end": 69.68,
+     "teks": "Sekarang cari teh?",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 69.68,
+     "end": 70.82,
+     "teks": "Ayo.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 70.82,
+     "end": 72.1,
+     "teks": "Yang ini diminum",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 72.1,
+     "end": 72.81,
+     "teks": "selagi hangat.",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "MASUK KE",
+  "baris2": "DALAM FOTO",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 72.69,
+  "end": 75.99,
+  "judul": "THE END",
+  "sub": "Utang Segelas Teh"
+ }
+}

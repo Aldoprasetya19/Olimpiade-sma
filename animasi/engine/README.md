@@ -388,3 +388,11 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Chat: `!taman` = foto bertiga di taman (Stefan, Nava, Gabriel).
 - Parser: ekspresi yang tidak dikenal mesin (mis. "terburu-buru") kini jadi `netral` (+ alias baru) — sebelumnya bisa membuat tokoh hilang.
   **Pelajaran:** slot baru harus ditambahkan ke entri LOKASI yang benar; slot yang tidak ada membuat tokoh tidak muncul tanpa pesan galat.
+
+### MASUK KE | DALAM FOTO (mdf1)
+- `tamanKota` = set `taman` opsi `tripod` (tripod ponsel di depan barisan; `tripod: 'pasang'` = ponsel sudah terpasang, lampu timer berkedip),
+  `tamanKotaFoto`. Slot barisan foto `stefan`, `aldo` → `aldoRapat`, `nava`, `gabriel`; slot menunggu `tungguS/N/G`, `datang`, `telepon`.
+  Kamera `kamTripod` (sudut pandang ponsel di tripod), `datang` (dari balik teman, Aldo berjalan mendekat), `cu/mcu:<tokoh>` (`kamTaman`), `cu:gabrielT`.
+  **Jangan beri nama kamera `foto`** — kata itu dipakai parser untuk sisipan foto cetak.
+- Pose `aksiTaman`: `datangTaman`, `pasangHp` (jalan ke tripod → pasang ponsel → kembali), `getarSaku` (saku bergetar, dibiarkan, lalu merapat), `gayaFoto` (tangan V).
+- Chat: `!berempat` = foto berempat (Aldo di sebelah Stefan). Telepon: pose `telepon` di dua lokasi bergantian (Aldo di depan toko, Gabriel di taman).

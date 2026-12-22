@@ -1,0 +1,47 @@
+# judul: MASUK KE | DALAM FOTO
+# akhir: THE END | Utang Segelas Teh
+# gaya: 25d
+# jam: 17.08
+
+[depanTokoTeh] pintuLuar=aldo
+NARATOR {aldoPintu} (statis, aldo:hp): Aldo membuka grup dan mengetik.
+ALDO {hp-grup} (menyesal) [Kita Berempat | Stefan: !taman Sudah di taman! | >Maaf. Kalian tadi nunggu lama, ya?]: Maaf. Kalian tadi nunggu lama, ya?
+NARATOR {hp-notif} (statis) [Gabriel | Panggilan suara masuk]: Gabriel menelepon.
+
+[tamanKota] telepon=gabriel
+GABRIEL {mcu:gabriel} (jelas, gabriel:telepon): Masih bisa nyusul?
+
+[depanTokoTeh] pintuLuar=aldo
+ALDO {aldoPintu} (pelan, aldo:telepon): Sudah telat, ya? Kamu mau pergi.
+
+[tamanKota] telepon=gabriel
+GABRIEL {mcu:gabriel} (santai, gabriel:telepon): Iya. Besok aja kita ulang. Tapi kamu yang tentuin jamnya.
+
+[depanTokoTeh] pintuLuar=aldo
+ALDO {aldoPintu} (tegas, aldo:telepon): Jam empat. Aku pastikan sudah luang.
+NARATOR {mcu:aldoPintu} (statis, aldo:telepon): Sebelum mengakhiri telepon, Aldo kembali bicara.
+ALDO {aldoPintu} (tulus, aldo:telepon): Tadi catatannya sebenarnya sudah selesai kukirim. Aku yang malah nunggu balasan terus. Maaf sudah bikin kalian nunggu.
+
+[tamanKota] telepon=gabriel
+GABRIEL {mcu:gabriel} (jelas, gabriel:telepon): Iya, Do. Besok kalau ada urusan, bilang aja.
+
+[depanTokoTeh] pintuLuar=aldo
+NARATOR {aldoPintu} (aldo:telepon): Aldo mengangguk. Kali ini ia tidak membalas dengan janji “sebentar”.
+
+[tamanKota] tungguS=stefan tungguN=nava tungguG=gabriel datang=aldo
+NARATOR {datang} (statis, aldo:datangTaman): Sore berikutnya, Aldo datang sesuai waktu yang ia tentukan.
+GABRIEL {cu:gabrielT} (bercanda): Nah. Lengkap juga.
+
+[tamanKota] stefan=stefan aldo=aldo nava=nava gabriel=gabriel
+NARATOR {lebar} (statis, nava:pasangHp): Ponsel dipasang untuk memotret dengan pengatur waktu. Mereka berdiri berempat.
+
+[tamanKotaFoto] stefan=stefan aldo=aldo nava=nava gabriel=gabriel
+NARATOR {cu:aldo} (statis, aldo:getarSaku, sfx=getar@bergetar): Ponsel di saku Aldo bergetar. Ia membiarkannya, lalu merapat ke sebelah Stefan.
+
+[tamanKotaFoto] stefan=stefan aldoRapat=aldo nava=nava gabriel=gabriel
+NAVA {kamTripod} (ceria, nava:gayaFoto, stefan:gayaFoto, gabriel:gayaFoto): Tiga, dua, satu!
+NARATOR {kamTripod} (statis, flash, stefan:gayaFoto, gabriel:gayaFoto, nava:gayaFoto, aldo=senang, sfx=jepret@terambil): Foto terambil.
+NARATOR {hp-grup} (statis) [Kita Berempat | Nava: !berempat Lengkap berempat!]: Kali ini Aldo ada di dalamnya.
+STEFAN {cu:stefan} (bercanda): Beres. Sekarang cari teh?
+ALDO {cu:aldo} (ramah): Ayo. Yang ini diminum selagi hangat.
+NARATOR {akhir}: Selesai.

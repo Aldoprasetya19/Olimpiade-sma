@@ -1,0 +1,847 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.36,
+  "text": " Aldo membuka grup dan mengetik.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 0.0,
+    "e": 0.42
+   },
+   {
+    "w": " membuka",
+    "s": 0.42,
+    "e": 0.86
+   },
+   {
+    "w": " grup",
+    "s": 0.86,
+    "e": 1.2
+   },
+   {
+    "w": " dan",
+    "s": 1.2,
+    "e": 1.56
+   },
+   {
+    "w": " mengetik.",
+    "s": 1.56,
+    "e": 2.36
+   }
+  ]
+ },
+ {
+  "start": 2.74,
+  "end": 5.12,
+  "text": " Maaf, kalian tadi nunggu lama ya?",
+  "words": [
+   {
+    "w": " Maaf,",
+    "s": 2.74,
+    "e": 3.36
+   },
+   {
+    "w": " kalian",
+    "s": 3.56,
+    "e": 3.8
+   },
+   {
+    "w": " tadi",
+    "s": 3.8,
+    "e": 4.06
+   },
+   {
+    "w": " nunggu",
+    "s": 4.06,
+    "e": 4.42
+   },
+   {
+    "w": " lama",
+    "s": 4.42,
+    "e": 4.78
+   },
+   {
+    "w": " ya?",
+    "s": 4.78,
+    "e": 5.12
+   }
+  ]
+ },
+ {
+  "start": 5.68,
+  "end": 7.1,
+  "text": " Gabriel menelepon.",
+  "words": [
+   {
+    "w": " Gabriel",
+    "s": 5.68,
+    "e": 6.1
+   },
+   {
+    "w": " menelepon.",
+    "s": 6.1,
+    "e": 7.1
+   }
+  ]
+ },
+ {
+  "start": 7.36,
+  "end": 8.96,
+  "text": " Ehem, masih bisa nyusul.",
+  "words": [
+   {
+    "w": " Ehem,",
+    "s": 7.36,
+    "e": 7.82
+   },
+   {
+    "w": " masih",
+    "s": 8.02,
+    "e": 8.24
+   },
+   {
+    "w": " bisa",
+    "s": 8.24,
+    "e": 8.48
+   },
+   {
+    "w": " nyusul.",
+    "s": 8.48,
+    "e": 8.96
+   }
+  ]
+ },
+ {
+  "start": 9.3,
+  "end": 11.7,
+  "text": " Sudah telat ya? Kamu mau pergi?",
+  "words": [
+   {
+    "w": " Sudah",
+    "s": 9.3,
+    "e": 9.6
+   },
+   {
+    "w": " telat",
+    "s": 9.6,
+    "e": 10.02
+   },
+   {
+    "w": " ya?",
+    "s": 10.02,
+    "e": 10.3
+   },
+   {
+    "w": " Kamu",
+    "s": 10.78,
+    "e": 11.06
+   },
+   {
+    "w": " mau",
+    "s": 11.06,
+    "e": 11.24
+   },
+   {
+    "w": " pergi?",
+    "s": 11.24,
+    "e": 11.7
+   }
+  ]
+ },
+ {
+  "start": 12.1,
+  "end": 16.08,
+  "text": " Iya, besok aja kita ulang. Tapi kamu yang tentuin jamnya.",
+  "words": [
+   {
+    "w": " Iya,",
+    "s": 12.1,
+    "e": 12.62
+   },
+   {
+    "w": " besok",
+    "s": 12.96,
+    "e": 13.28
+   },
+   {
+    "w": " aja",
+    "s": 13.28,
+    "e": 13.44
+   },
+   {
+    "w": " kita",
+    "s": 13.44,
+    "e": 13.66
+   },
+   {
+    "w": " ulang.",
+    "s": 13.66,
+    "e": 14.2
+   },
+   {
+    "w": " Tapi",
+    "s": 14.32,
+    "e": 14.64
+   },
+   {
+    "w": " kamu",
+    "s": 14.64,
+    "e": 15.16
+   },
+   {
+    "w": " yang",
+    "s": 15.16,
+    "e": 15.3
+   },
+   {
+    "w": " tentuin",
+    "s": 15.3,
+    "e": 15.6
+   },
+   {
+    "w": " jamnya.",
+    "s": 15.6,
+    "e": 16.08
+   }
+  ]
+ },
+ {
+  "start": 16.44,
+  "end": 19.02,
+  "text": " Jam 4! Aku pastikan sudah luang!",
+  "words": [
+   {
+    "w": " Jam",
+    "s": 16.44,
+    "e": 16.64
+   },
+   {
+    "w": " 4!",
+    "s": 16.64,
+    "e": 17.02
+   },
+   {
+    "w": " Aku",
+    "s": 17.38,
+    "e": 17.68
+   },
+   {
+    "w": " pastikan",
+    "s": 17.68,
+    "e": 18.38
+   },
+   {
+    "w": " sudah",
+    "s": 18.38,
+    "e": 18.68
+   },
+   {
+    "w": " luang!",
+    "s": 18.68,
+    "e": 19.02
+   }
+  ]
+ },
+ {
+  "start": 19.46,
+  "end": 22.64,
+  "text": " Sebelum mengakhiri telepon, Aldo kembali bicara.",
+  "words": [
+   {
+    "w": " Sebelum",
+    "s": 19.46,
+    "e": 19.84
+   },
+   {
+    "w": " mengakhiri",
+    "s": 19.84,
+    "e": 20.32
+   },
+   {
+    "w": " telepon,",
+    "s": 20.32,
+    "e": 21.08
+   },
+   {
+    "w": " Aldo",
+    "s": 21.3,
+    "e": 21.66
+   },
+   {
+    "w": " kembali",
+    "s": 21.66,
+    "e": 22.12
+   },
+   {
+    "w": " bicara.",
+    "s": 22.12,
+    "e": 22.64
+   }
+  ]
+ },
+ {
+  "start": 22.96,
+  "end": 25.88,
+  "text": " Tadi catatannya sebenarnya sudah selesaiku kirim.",
+  "words": [
+   {
+    "w": " Tadi",
+    "s": 22.96,
+    "e": 23.3
+   },
+   {
+    "w": " catatannya",
+    "s": 23.3,
+    "e": 23.84
+   },
+   {
+    "w": " sebenarnya",
+    "s": 23.84,
+    "e": 24.34
+   },
+   {
+    "w": " sudah",
+    "s": 24.34,
+    "e": 24.6
+   },
+   {
+    "w": " selesaiku",
+    "s": 24.6,
+    "e": 25.02
+   },
+   {
+    "w": " kirim.",
+    "s": 25.02,
+    "e": 25.88
+   }
+  ]
+ },
+ {
+  "start": 26.04,
+  "end": 27.76,
+  "text": " Aku yang malah nunggu balesan terus.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 26.04,
+    "e": 26.4
+   },
+   {
+    "w": " yang",
+    "s": 26.4,
+    "e": 26.58
+   },
+   {
+    "w": " malah",
+    "s": 26.58,
+    "e": 26.8
+   },
+   {
+    "w": " nunggu",
+    "s": 26.8,
+    "e": 27.02
+   },
+   {
+    "w": " balesan",
+    "s": 27.02,
+    "e": 27.46
+   },
+   {
+    "w": " terus.",
+    "s": 27.46,
+    "e": 27.76
+   }
+  ]
+ },
+ {
+  "start": 27.76,
+  "end": 30.24,
+  "text": " Maaf sudah bikin kalian nunggu.",
+  "words": [
+   {
+    "w": " Maaf",
+    "s": 27.76,
+    "e": 28.82
+   },
+   {
+    "w": " sudah",
+    "s": 28.82,
+    "e": 29.02
+   },
+   {
+    "w": " bikin",
+    "s": 29.02,
+    "e": 29.28
+   },
+   {
+    "w": " kalian",
+    "s": 29.28,
+    "e": 29.54
+   },
+   {
+    "w": " nunggu.",
+    "s": 29.54,
+    "e": 30.24
+   }
+  ]
+ },
+ {
+  "start": 30.48,
+  "end": 33.44,
+  "text": " Iya, doh. Besok kalau ada urusan, bilang aja.",
+  "words": [
+   {
+    "w": " Iya,",
+    "s": 30.48,
+    "e": 30.64
+   },
+   {
+    "w": " doh.",
+    "s": 30.82,
+    "e": 31.18
+   },
+   {
+    "w": " Besok",
+    "s": 31.26,
+    "e": 31.62
+   },
+   {
+    "w": " kalau",
+    "s": 31.62,
+    "e": 31.84
+   },
+   {
+    "w": " ada",
+    "s": 31.84,
+    "e": 32.04
+   },
+   {
+    "w": " urusan,",
+    "s": 32.04,
+    "e": 32.64
+   },
+   {
+    "w": " bilang",
+    "s": 32.7,
+    "e": 33.02
+   },
+   {
+    "w": " aja.",
+    "s": 33.02,
+    "e": 33.44
+   }
+  ]
+ },
+ {
+  "start": 34.06,
+  "end": 35.12,
+  "text": " Aldo mengangguk.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 34.06,
+    "e": 34.18
+   },
+   {
+    "w": " mengangguk.",
+    "s": 34.18,
+    "e": 35.12
+   }
+  ]
+ },
+ {
+  "start": 35.5,
+  "end": 39.02,
+  "text": " Kali ini, ia tidak membalas dengan janji sebentar.",
+  "words": [
+   {
+    "w": " Kali",
+    "s": 35.5,
+    "e": 35.66
+   },
+   {
+    "w": " ini,",
+    "s": 35.66,
+    "e": 36.14
+   },
+   {
+    "w": " ia",
+    "s": 36.32,
+    "e": 36.44
+   },
+   {
+    "w": " tidak",
+    "s": 36.44,
+    "e": 36.7
+   },
+   {
+    "w": " membalas",
+    "s": 36.7,
+    "e": 37.3
+   },
+   {
+    "w": " dengan",
+    "s": 37.3,
+    "e": 37.64
+   },
+   {
+    "w": " janji",
+    "s": 37.64,
+    "e": 38.32
+   },
+   {
+    "w": " sebentar.",
+    "s": 38.32,
+    "e": 39.02
+   }
+  ]
+ },
+ {
+  "start": 39.8,
+  "end": 43.78,
+  "text": " Sore berikutnya, Aldo datang sesuai waktu yang ia tentukan.",
+  "words": [
+   {
+    "w": " Sore",
+    "s": 39.8,
+    "e": 40.08
+   },
+   {
+    "w": " berikutnya,",
+    "s": 40.08,
+    "e": 40.86
+   },
+   {
+    "w": " Aldo",
+    "s": 41.1,
+    "e": 41.4
+   },
+   {
+    "w": " datang",
+    "s": 41.4,
+    "e": 41.94
+   },
+   {
+    "w": " sesuai",
+    "s": 41.94,
+    "e": 42.34
+   },
+   {
+    "w": " waktu",
+    "s": 42.34,
+    "e": 42.68
+   },
+   {
+    "w": " yang",
+    "s": 42.68,
+    "e": 42.92
+   },
+   {
+    "w": " ia",
+    "s": 42.92,
+    "e": 43.2
+   },
+   {
+    "w": " tentukan.",
+    "s": 43.2,
+    "e": 43.78
+   }
+  ]
+ },
+ {
+  "start": 44.3,
+  "end": 46.18,
+  "text": " Nah, lengkap juga.",
+  "words": [
+   {
+    "w": " Nah,",
+    "s": 44.3,
+    "e": 44.78
+   },
+   {
+    "w": " lengkap",
+    "s": 45.24,
+    "e": 45.62
+   },
+   {
+    "w": " juga.",
+    "s": 45.62,
+    "e": 46.18
+   }
+  ]
+ },
+ {
+  "start": 46.58,
+  "end": 49.52,
+  "text": " Ponsel dipasang untuk memotret dengan pengatur waktu.",
+  "words": [
+   {
+    "w": " Ponsel",
+    "s": 46.58,
+    "e": 47.02
+   },
+   {
+    "w": " dipasang",
+    "s": 47.02,
+    "e": 47.68
+   },
+   {
+    "w": " untuk",
+    "s": 47.68,
+    "e": 47.92
+   },
+   {
+    "w": " memotret",
+    "s": 47.92,
+    "e": 48.48
+   },
+   {
+    "w": " dengan",
+    "s": 48.48,
+    "e": 48.74
+   },
+   {
+    "w": " pengatur",
+    "s": 48.74,
+    "e": 49.1
+   },
+   {
+    "w": " waktu.",
+    "s": 49.1,
+    "e": 49.52
+   }
+  ]
+ },
+ {
+  "start": 50.06,
+  "end": 51.64,
+  "text": " Mereka berdiri berempat.",
+  "words": [
+   {
+    "w": " Mereka",
+    "s": 50.06,
+    "e": 50.44
+   },
+   {
+    "w": " berdiri",
+    "s": 50.44,
+    "e": 51.0
+   },
+   {
+    "w": " berempat.",
+    "s": 51.0,
+    "e": 51.64
+   }
+  ]
+ },
+ {
+  "start": 52.54,
+  "end": 54.86,
+  "text": " Ponsel di saku Aldo bergetar.",
+  "words": [
+   {
+    "w": " Ponsel",
+    "s": 52.54,
+    "e": 53.06
+   },
+   {
+    "w": " di",
+    "s": 53.06,
+    "e": 53.24
+   },
+   {
+    "w": " saku",
+    "s": 53.24,
+    "e": 53.46
+   },
+   {
+    "w": " Aldo",
+    "s": 53.46,
+    "e": 53.9
+   },
+   {
+    "w": " bergetar.",
+    "s": 53.9,
+    "e": 54.86
+   }
+  ]
+ },
+ {
+  "start": 54.86,
+  "end": 58.18,
+  "text": " Ia membiarkannya, lalu merapat ke sebelah Stefan.",
+  "words": [
+   {
+    "w": " Ia",
+    "s": 54.86,
+    "e": 55.24
+   },
+   {
+    "w": " membiarkannya,",
+    "s": 55.24,
+    "e": 56.24
+   },
+   {
+    "w": " lalu",
+    "s": 56.54,
+    "e": 56.7
+   },
+   {
+    "w": " merapat",
+    "s": 56.7,
+    "e": 57.22
+   },
+   {
+    "w": " ke",
+    "s": 57.22,
+    "e": 57.44
+   },
+   {
+    "w": " sebelah",
+    "s": 57.44,
+    "e": 57.76
+   },
+   {
+    "w": " Stefan.",
+    "s": 57.76,
+    "e": 58.18
+   }
+  ]
+ },
+ {
+  "start": 58.58,
+  "end": 60.92,
+  "text": " 3, 2, 1!",
+  "words": [
+   {
+    "w": " 3,",
+    "s": 58.58,
+    "e": 59.0
+   },
+   {
+    "w": " 2,",
+    "s": 59.1,
+    "e": 59.8
+   },
+   {
+    "w": " 1!",
+    "s": 60.22,
+    "e": 60.92
+   }
+  ]
+ },
+ {
+  "start": 61.3,
+  "end": 62.96,
+  "text": " Foto terambil.",
+  "words": [
+   {
+    "w": " Foto",
+    "s": 61.3,
+    "e": 61.5
+   },
+   {
+    "w": " terambil.",
+    "s": 61.5,
+    "e": 62.96
+   }
+  ]
+ },
+ {
+  "start": 63.66,
+  "end": 66.58,
+  "text": " Kali ini, Aldo ada didalamnya.",
+  "words": [
+   {
+    "w": " Kali",
+    "s": 63.66,
+    "e": 63.96
+   },
+   {
+    "w": " ini,",
+    "s": 63.96,
+    "e": 64.58
+   },
+   {
+    "w": " Aldo",
+    "s": 64.98,
+    "e": 65.3
+   },
+   {
+    "w": " ada",
+    "s": 65.3,
+    "e": 65.76
+   },
+   {
+    "w": " didalamnya.",
+    "s": 65.76,
+    "e": 66.58
+   }
+  ]
+ },
+ {
+  "start": 67.14,
+  "end": 69.48,
+  "text": " Beres. Sekarang cari peh.",
+  "words": [
+   {
+    "w": " Beres.",
+    "s": 67.14,
+    "e": 67.76
+   },
+   {
+    "w": " Sekarang",
+    "s": 68.16,
+    "e": 68.7
+   },
+   {
+    "w": " cari",
+    "s": 68.7,
+    "e": 69.02
+   },
+   {
+    "w": " peh.",
+    "s": 69.02,
+    "e": 69.48
+   }
+  ]
+ },
+ {
+  "start": 69.68,
+  "end": 72.66,
+  "text": " Ayo, yang ini diminum selagi hangat.",
+  "words": [
+   {
+    "w": " Ayo,",
+    "s": 69.68,
+    "e": 70.4
+   },
+   {
+    "w": " yang",
+    "s": 70.82,
+    "e": 70.96
+   },
+   {
+    "w": " ini",
+    "s": 70.96,
+    "e": 71.52
+   },
+   {
+    "w": " diminum",
+    "s": 71.52,
+    "e": 72.1
+   },
+   {
+    "w": " selagi",
+    "s": 72.1,
+    "e": 72.42
+   },
+   {
+    "w": " hangat.",
+    "s": 72.42,
+    "e": 72.66
+   }
+  ]
+ }
+]

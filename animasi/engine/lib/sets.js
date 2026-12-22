@@ -408,7 +408,13 @@ export const SETS = {
     const jl = mesh(new THREE.PlaneGeometry(2.4, 30), noOutline(toon('#cdbf9f')), { cast: false }); jl.rotation.x = -Math.PI / 2; jl.position.set(1.8, 0.01, 0); scene.add(jl);
     const kl = mesh(new THREE.CircleGeometry(2.6, 32), noOutline(toon('#5fa8c8')), { cast: false }); kl.rotation.x = -Math.PI / 2; kl.position.set(-4.2, 0.02, 0.6); scene.add(kl);
     const tp = mesh(new THREE.TorusGeometry(2.6, 0.12, 8, 40), toon('#9a948a')); tp.rotation.x = Math.PI / 2; tp.position.set(-4.2, 0.08, 0.6); scene.add(tp);
-    scene.add(box(1.6, 0.42, 0.5, '#a8a29a', [0, 0.21, 1.25], { round: 0.04 })); // bangku batu
+    if (o.tripod) { // tripod ponsel di depan barisan (foto pengatur waktu); bangku batu dipindah ke samping
+      scene.add(box(1.6, 0.42, 0.5, '#a8a29a', [-3.6, 0.21, 3.2], { round: 0.04 }));
+      const tr = new THREE.Group(); tr.name = 'tripod'; for (let i = 0; i < 3; i++) { const a = i * 2.094 + 0.5; tr.add(box(0.03, 1.35, 0.03, '#2b2b2b', [Math.sin(a) * 0.18, 0.65, Math.cos(a) * 0.18], { rot: [Math.cos(a) * 0.14, 0, -Math.sin(a) * 0.14] })); }
+      tr.add(box(0.05, 0.25, 0.05, '#2b2b2b', [0, 1.42, 0])); const hp = new THREE.Group(); hp.name = 'hpTripod'; hp.position.y = 1.6; hp.add(box(0.1, 0.2, 0.015, '#1d1f24', [0, 0, 0])); hp.add(box(0.02, 0.02, 0.006, '#555', [0.025, 0.07, -0.01]));
+      const lmp = mesh(new THREE.SphereGeometry(0.012, 8, 6), new THREE.MeshBasicMaterial({ color: '#ff4040' })); lmp.name = 'lampuTimer'; lmp.position.set(-0.03, 0.08, -0.01); hp.add(lmp); hp.visible = o.tripod === 'pasang'; tr.add(hp);
+      tr.position.set(0.05, 0, 2.7); tr.rotation.y = Math.PI; scene.add(tr);
+    } else scene.add(box(1.6, 0.42, 0.5, '#a8a29a', [0, 0.21, 1.25], { round: 0.04 })); // bangku batu
     for (let i = 0; i < 5; i++) { const x = -2.4 + i * 1.2, z = -3.3; scene.add(box(0.08, 2.4, 0.08, '#2c2c2c', [x, 1.2, z])); const lp = mesh(new THREE.SphereGeometry(0.16, 12, 8), new THREE.MeshBasicMaterial({ color: '#fff2c0' })); lp.position.set(x, 2.5, z); scene.add(lp); }
     const bg = new THREE.Group(); bg.position.set(5.5, 0, -7); bg.add(box(6, 4.4, 2.5, '#e8d8b8', [0, 2.2, 0])); bg.add(box(6.4, 0.4, 2.8, '#b5543c', [0, 4.6, 0])); for (let i = 0; i < 4; i++) { bg.add(box(0.7, 1.4, 0.06, '#5a6a7a', [-2.1 + i * 1.4, 2.6, 1.27])); bg.add(box(0.3, 4.4, 0.3, '#f4ecd8', [-2.6 + i * 1.75, 2.2, 1.3])); } scene.add(bg);
     const jb = new THREE.Group(); jb.position.set(-4.2, 0, -1.8); for (let i = 0; i < 8; i++) jb.add(box(0.24, 0.06, 1.2, '#8b5a3c', [-1.0 + i * 0.28, 0.32 + Math.sin(i / 7 * Math.PI) * 0.18, 0])); for (const z of [-0.58, 0.58]) jb.add(box(2.2, 0.06, 0.06, '#6b4430', [0, 0.85, z])); scene.add(jb);

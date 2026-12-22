@@ -43,7 +43,7 @@ ALIAS = {'menahan kesal': 'serius', 'menantang': 'curiga', 'percaya diri': 'sena
          'mengangguk': 'senyum', 'panik': 'kaget', 'heran': 'curiga', 'sinis': 'curiga', 'datar': 'netral', 'tegang': 'cemas', 'menunduk': 'bersalah',
          'tersenyum': 'senyum', 'tertawa': 'senang', 'ringan': 'senyum', 'kecewa': 'kecewa', 'nyengir': 'senang', 'menolak pelan': 'senyum'}
 key = lambda w: re.sub(r'^(pak|bu|kak) ', '', w.strip().lower()).replace(' ', '')
-ALIAS.update({'terburu-buru': 'cemas', 'buru-buru': 'cemas', 'menjawab': 'netral', 'memanggil': 'senyum', 'memanggil dari luar': 'senyum', 'jelas': 'senyum', 'mengelak': 'menghindar', 'penasaran': 'curiga'})
+ALIAS.update({'tulus': 'senyum', 'ceria': 'senang', 'terburu-buru': 'cemas', 'buru-buru': 'cemas', 'menjawab': 'netral', 'memanggil': 'senyum', 'memanggil dari luar': 'senyum', 'jelas': 'senyum', 'mengelak': 'menghindar', 'penasaran': 'curiga'})
 WAJAH = {'netral', 'senyum', 'senang', 'cemas', 'kaget', 'sedih', 'marah', 'serius', 'curiga', 'merem', 'menghindar', 'bersalah', 'lega', 'paksa', 'kecewa', 'fokus', 'ngantuk', 'malu', 'bingung', 'nangis'}
 def ex(e):  # ekspresi tak dikenal mesin → netral (ekspresi asing membuat tokoh hilang dari render)
     v = ALIAS.get(e.strip().lower(), e.strip()); return v if v in WAJAH else 'netral'

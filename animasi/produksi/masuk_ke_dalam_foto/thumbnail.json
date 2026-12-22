@@ -1,0 +1,10 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": ["MASUK KE", "DALAM FOTO"],
+  "kait": {"jenis": "teks", "teks": "3... 2... 1!", "ukuran": 150, "warna": "#ffd23f", "y": 1290},
+  "kutipan": "\"Nah. Lengkap juga.\"",
+  "inset": {"gambar": "thumb_inset.jpg", "crop": [110, 300, 610, 800]},
+  "kait_bawah": ["KALI INI", "ALDO IKUT FOTO!"],
+  "label": "THE END  •  UTANG SEGELAS TEH",
+  "keluar": "../../output/thumbnail_masuk_ke_dalam_foto.jpg"
+}

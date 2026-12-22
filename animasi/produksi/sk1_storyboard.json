@@ -52,13 +52,13 @@
     {
      "start": 4.18,
      "end": 5.48,
-     "teks": "Pinjam seratus ribu,",
+     "teks": "Pinjam seratus ribu.",
      "siapa": "EKI"
     },
     {
      "start": 5.48,
      "end": 6.16,
-     "teks": "sampai istirahat",
+     "teks": "Sampai istirahat",
      "siapa": "EKI"
     },
     {
@@ -149,7 +149,7 @@
     {
      "start": 22.46,
      "end": 23.3,
-     "teks": "bukti.",
+     "teks": "bukti!",
      "siapa": "EKI"
     },
     {
@@ -239,21 +239,21 @@
     },
     {
      "start": 38.48,
-     "end": 39.39,
+     "end": 39.2,
      "teks": "Mulai dari nggak",
-     "siapa": "JUSTIN"
+     "siapa": "LARA"
     },
     {
-     "start": 39.39,
+     "start": 39.2,
      "end": 40.44,
-     "teks": "ngaku sanggup beli",
-     "siapa": "JUSTIN"
+     "teks": "mengaku sanggup beli",
+     "siapa": "LARA"
     },
     {
      "start": 40.44,
      "end": 41.51,
      "teks": "lima puluh cincin.",
-     "siapa": "JUSTIN"
+     "siapa": "LARA"
     },
     {
      "start": 41.64,
@@ -329,14 +329,8 @@
     },
     {
      "start": 54.64,
-     "end": 56.4,
-     "teks": "Iya,",
-     "siapa": "EKI"
-    },
-    {
-     "start": 56.4,
      "end": 57.12,
-     "teks": "iya.",
+     "teks": "Iya.",
      "siapa": "EKI"
     },
     {
@@ -395,7 +389,7 @@
     {
      "start": 70.38,
      "end": 71.46,
-     "teks": "Dari amplop Lara"
+     "teks": "Dari amplop Lara,"
     },
     {
      "start": 71.46,
@@ -432,6 +426,6 @@
   "start": 75.67,
   "end": 78.97,
   "judul": "BERSAMBUNG",
-  "sub": "Lima Puluh Cincin"
+  "sub": "Isi Amplop Lara"
  }
 }

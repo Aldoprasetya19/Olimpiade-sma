@@ -396,3 +396,12 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
   **Jangan beri nama kamera `foto`** — kata itu dipakai parser untuk sisipan foto cetak.
 - Pose `aksiTaman`: `datangTaman`, `pasangHp` (jalan ke tripod → pasang ponsel → kembali), `getarSaku` (saku bergetar, dibiarkan, lalu merapat), `gayaFoto` (tangan V).
 - Chat: `!berempat` = foto berempat (Aldo di sebelah Stefan). Telepon: pose `telepon` di dua lokasi bergantian (Aldo di depan toko, Gabriel di taman).
+
+### SALDO | KEBERANIAN (sk1)
+- VO tanpa naskah → transkrip Whisper dulu, lalu naskah bertanda ditulis sendiri (`produksi/saldo_keberanian/sk1.txt`).
+- Varian kantin (semua masuk daftar `SEKOLAH` → seragam): `kantinPagi`, `kantinHp` (ponsel Eki di sisi Justin), `kantinHpEki`,
+  `kantinKursi` (kursi Lara masih terselip), `kantinDuduk`, `kantinUang` (amplop di meja), `kantinAmplop` (amplop terbuka + uang 15 ribu).
+  **Varian lokasi sekolah baru wajib ditambahkan ke `SEKOLAH`**, kalau tidak tokoh memakai baju santai.
+- Slot baru: `ujungMeja`, `depanMeja` (di belakang ujung meja, serong ke kamera), `kursiDepan`, `belakangKursi`.
+  Kamera: `datangK`, `meja`, `mejaS` (meja dari samping), `ekiLara`, `cu:laraD`, `cu:ekiD`.
+- Pose `aksiJanji`: `datangMeja`, `sodorHpMeja`, `tarikHpBalik`, `tarikKursi`, `ambilAmplop`, `taruhUang`.

@@ -875,9 +875,16 @@ export const SETS = {
     nm.position.set(0, 3.85, -5.95); scene.add(nm);
     // meja panjang + bangku (meja utama di tengah, dua meja latar)
     const meja = (x, z, isi) => { scene.add(box(2.6, 0.07, 0.9, '#c98b4e', [x, 0.76, z], { round: 0.02 })); for (const dx of [-1.2, 1.2]) for (const dz of [-0.38, 0.38]) scene.add(box(0.06, 0.76, 0.06, '#2b2b2b', [x + dx, 0.38, z + dz]));
-      for (const dz of [-0.68, 0.68]) { scene.add(box(2.6, 0.07, 0.36, '#8b5a3c', [x, 0.44, z + dz], { round: 0.02 })); for (const dx of [-1.15, 1.15]) scene.add(box(0.06, 0.44, 0.3, '#2b2b2b', [x + dx, 0.22, z + dz])); }
+      for (const dz of [-0.68, 0.68]) { if (o.kursiLara && x === 0 && dz > 0) continue; scene.add(box(2.6, 0.07, 0.36, '#8b5a3c', [x, 0.44, z + dz], { round: 0.02 })); for (const dx of [-1.15, 1.15]) scene.add(box(0.06, 0.44, 0.3, '#2b2b2b', [x + dx, 0.22, z + dz])); }
       if (isi) for (const [dx, dz] of isi) { const pl = plate(); pl.position.set(x + dx, 0.8, z + dz); scene.add(pl); const gl = glass('#f5b041'); gl.position.set(x + dx + 0.3, 0.8, z + dz - 0.1); scene.add(gl); } };
     meja(0, -1.2, [[-0.55, -0.15], [0.55, -0.15]]); meja(-4.6, -2.6, [[-0.5, 0], [0.6, 0.1]]); meja(4.6, -2.6, [[0.2, 0]]);
+    if (o.kursiLara) { const ch = chair('#3d7a9a'); ch.name = 'kursiLara'; ch.scale.set(0.8, 1, 0.8); ch.position.set(-0.55, 0, o.kursiLara === 'tarik' ? -0.45 : 0.0); ch.rotation.y = Math.PI; scene.add(ch); }
+    // properti meja (SALDO | KEBERANIAN): ponsel Eki, uang 15 ribu, amplop Lara berisi kertas terlipat
+    const hpM = phone(); hpM.name = 'hpMejaK'; hpM.position.set(o.hpMeja === 'justin' ? 0.3 : -0.35, 0.81, -1.0); hpM.rotation.set(-Math.PI / 2, 0, 0.2); hpM.visible = !!o.hpMeja; scene.add(hpM);
+    const uang = new THREE.Group(); uang.name = 'uangMeja'; uang.add(box(0.3, 0.004, 0.14, '#8e6bbf', [0, 0, 0])); uang.add(box(0.3, 0.004, 0.14, '#b98b4a', [0.06, 0.005, 0.05], { rot: [0, 0.3, 0] }));
+    uang.position.set(-0.4, 0.805, -0.95); uang.visible = !!o.uang; scene.add(uang);
+    const amp = new THREE.Group(); amp.name = 'amplopMeja'; amp.add(box(0.36, 0.06, 0.24, '#d9c49a', [0, 0.03, 0])); if (o.amplop === 'buka') for (let i = 0; i < 5; i++) amp.add(box(0.26, 0.012, 0.16, ['#fdfdf5', '#f3efe2'][i % 2], [0.02 * (i % 2), 0.075 + i * 0.014, 0.04], { rot: [0, (i - 2) * 0.12, 0] }));
+    amp.position.set(-0.6, 0.8, -0.85); amp.rotation.y = Math.PI + 0.15; amp.visible = !!o.amplop; scene.add(amp);
     // murid lain di latar (siluet sederhana, murah)
     [[-5.1, -3.28, '#f4f4f4'], [-4.1, -3.28, '#f4f4f4'], [4.4, -3.28, '#f4f4f4'], [-3.2, -4.4, '#f4f4f4']].forEach(([x, z, c], i) => { const og = orangSederhana(c, ['#c98a52', '#e0b07e', '#b07040', '#d8a06c'][i]); og.position.set(x, 0, z); og.rotation.y = i === 3 ? Math.PI : 0; og.scale.setScalar(0.85); scene.add(og); });
     return {};

@@ -1,0 +1,52 @@
+# judul: SALDO | KEBERANIAN
+# akhir: BERSAMBUNG | Lima Puluh Cincin
+# gaya: 25d
+
+[kantinPagi] ujungMeja=eki dudukKanan=justin
+NARATOR {datangK} (statis, eki:datangMeja): Besok paginya, Eki mendatangi Justin sebelum Lara tiba.
+
+[kantinPagi] dudukKiri=eki dudukKanan=justin
+EKI {cu:eki} (memohon): Pinjam seratus ribu, sampai istirahat kedua aja.
+JUSTIN {cu:justin} (curiga): Buat apa?
+EKI {cu:eki} (menghindar): Pegangan.
+JUSTIN {cu:justin} (bercanda): Pegangan meja aja. Gratis.
+NARATOR {meja} (statis, eki:sodorHpMeja): Eki meletakkan ponselnya di meja
+NARATOR {hp} (statis) [Lara | !cincin Rp2.750.000 | >Segitu? Lima puluh juga bisa. | Besok bawa bukti tabunganmu.]: dan memperlihatkan percakapannya dengan Lara.
+
+[kantinHp] dudukKiri=eki dudukKanan=justin
+JUSTIN {cu:justin} (kaget): Lima puluh cincin? Kamu mau buka toko emas?
+EKI {cu:eki} (bersalah): Aku kira dia nggak bakal nagih bukti.
+JUSTIN {cu:justin} (curiga): Terus uangku mau kamu bilang tabunganmu?
+NARATOR {cu:eki} (statis, eki=bersalah): Eki diam.
+NARATOR {meja} (statis, justin:tarikHpBalik): Justin menarik kembali ponsel yang tadi disodorkan kepadanya.
+
+[kantinHpEki] dudukKiri=eki dudukKanan=justin
+JUSTIN {cu:justin} (serius): Jangan bawa aku ikut bohong.
+EKI {cu:eki} (sedih): Uang jajanku cuma lima belas ribu sehari. Gimana mau kelihatan punya tabungan?
+JUSTIN {cu:justin} (serius): Mulai dari nggak ngaku sanggup beli lima puluh cincin.
+
+[kantinHpEki] dudukKiri=eki dudukKanan=justin depanMeja=lara
+NARATOR {mcu:lara} (statis, lara=marah): Lara sudah berdiri di samping meja.
+LARA {cu:lara} (tegas): Kenapa sekarang mau pinjam seratus ribu ke Justin?
+NARATOR {cu:eki} (statis, eki:tanganSaku): Tangan Eki berhenti di dalam saku.
+NARATOR {mcu:justin} (statis, justin:geserJauh, sfx=kursi@menggeser): Justin menggeser kursinya.
+
+[kantinHpEki] dudukKiri=eki kananJauh=justin depanMeja=lara
+EKI {cu:eki} (gugup): Kamu dengar dari mana?
+LARA {cu:lara} (marah): Jawab dulu. Kamu bohong?
+EKI {cu:eki} (bersalah): Iya, iya. Aku kebanyakan gaya.
+
+[kantinKursi] dudukKiri=eki kananJauh=justin belakangKursi=lara
+NARATOR {ekiLara} (statis, lara:tarikKursi, sfx=kursi@menarik): Lara menarik kursi
+
+[kantinDuduk] dudukKiri=eki kananJauh=justin kursiDepan=lara
+NARATOR {ekiLara} (statis, lara:ambilAmplop): dan mengeluarkan amplop tebal dari tasnya.
+
+[kantinUang] dudukKiri=eki kananJauh=justin kursiDepan=lara
+LARA {cu:laraD} (serius): Taruh uangmu. Kita buka bersamaan.
+NARATOR {mejaS} (statis, eki:taruhUang): Eki meletakkan lima belas ribu di meja.
+
+[kantinAmplop] dudukKiri=eki kananJauh=justin kursiDepan=lara
+NARATOR {mejaS} (statis, sfx=kertas@terlihat): Dari amplop Lara terlihat tumpukan kertas terlipat.
+EKI {cu:ekiD} (kaget): Kamu beneran bawa tabungan?
+NARATOR {akhir}: Bersambung…

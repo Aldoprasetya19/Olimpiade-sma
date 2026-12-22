@@ -1,0 +1,10 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": ["SALDO", "KEBERANIAN"],
+  "kait": {"jenis": "teks", "teks": "Rp15.000 vs ???", "ukuran": 120, "warna": "#ffd23f", "y": 1300},
+  "kutipan": "\"Jangan bawa aku ikut bohong.\"",
+  "inset": {"gambar": "thumb_inset.jpg", "crop": [110, 330, 610, 830]},
+  "kait_bawah": ["TABUNGANNYA", "LIMA BELAS RIBU!"],
+  "label": "BERSAMBUNG  •  LIMA PULUH CINCIN",
+  "keluar": "../../output/thumbnail_saldo_keberanian.jpg"
+}

@@ -1,0 +1,437 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 78.97,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "EKI": {
+   "warna": "#FFD84A"
+  },
+  "JUSTIN": {
+   "warna": "#8FE3D8"
+  },
+  "LARA": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 78.97,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.46,
+     "teks": "Besok paginya,"
+    },
+    {
+     "start": 1.46,
+     "end": 2.16,
+     "teks": "Eki mendatangi"
+    },
+    {
+     "start": 2.16,
+     "end": 3.36,
+     "teks": "Justin sebelum Lara"
+    },
+    {
+     "start": 3.36,
+     "end": 4.18,
+     "teks": "tiba."
+    },
+    {
+     "start": 4.18,
+     "end": 5.48,
+     "teks": "Pinjam seratus ribu,",
+     "siapa": "EKI"
+    },
+    {
+     "start": 5.48,
+     "end": 6.16,
+     "teks": "sampai istirahat",
+     "siapa": "EKI"
+    },
+    {
+     "start": 6.16,
+     "end": 7.05,
+     "teks": "kedua aja.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 7.3,
+     "end": 8.25,
+     "teks": "Buat apa?",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 8.62,
+     "end": 9.31,
+     "teks": "Pegangan.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 9.54,
+     "end": 11.04,
+     "teks": "Pegangan meja aja.",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 11.04,
+     "end": 11.81,
+     "teks": "Gratis.",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 11.98,
+     "end": 12.9,
+     "teks": "Eki meletakkan"
+    },
+    {
+     "start": 12.9,
+     "end": 14.08,
+     "teks": "ponselnya di meja"
+    },
+    {
+     "start": 14.08,
+     "end": 15.18,
+     "teks": "dan memperlihatkan"
+    },
+    {
+     "start": 15.18,
+     "end": 16.22,
+     "teks": "percakapannya dengan"
+    },
+    {
+     "start": 16.22,
+     "end": 16.77,
+     "teks": "Lara."
+    },
+    {
+     "start": 16.99,
+     "end": 19.04,
+     "teks": "Lima puluh cincin?",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 19.04,
+     "end": 19.82,
+     "teks": "Kamu mau buka",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 19.82,
+     "end": 20.77,
+     "teks": "toko emas?",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 21.0,
+     "end": 21.76,
+     "teks": "Aku kira dia",
+     "siapa": "EKI"
+    },
+    {
+     "start": 21.76,
+     "end": 22.46,
+     "teks": "nggak bakal nagih",
+     "siapa": "EKI"
+    },
+    {
+     "start": 22.46,
+     "end": 23.3,
+     "teks": "bukti.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 23.3,
+     "end": 24.76,
+     "teks": "Terus uangku mau",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 24.76,
+     "end": 25.24,
+     "teks": "kamu bilang",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 25.24,
+     "end": 26.13,
+     "teks": "tabunganmu?",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 26.44,
+     "end": 27.24,
+     "teks": "Eki diam."
+    },
+    {
+     "start": 27.24,
+     "end": 28.68,
+     "teks": "Justin menarik"
+    },
+    {
+     "start": 28.68,
+     "end": 29.82,
+     "teks": "kembali ponsel yang"
+    },
+    {
+     "start": 29.82,
+     "end": 30.78,
+     "teks": "tadi disodorkan"
+    },
+    {
+     "start": 30.78,
+     "end": 31.55,
+     "teks": "kepadanya."
+    },
+    {
+     "start": 31.98,
+     "end": 32.68,
+     "teks": "Jangan bawa aku",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 32.68,
+     "end": 33.81,
+     "teks": "ikut bohong.",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 33.96,
+     "end": 34.87,
+     "teks": "Uang jajanku cuma",
+     "siapa": "EKI"
+    },
+    {
+     "start": 34.87,
+     "end": 35.66,
+     "teks": "lima belas ribu",
+     "siapa": "EKI"
+    },
+    {
+     "start": 35.66,
+     "end": 36.56,
+     "teks": "sehari.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 36.56,
+     "end": 37.34,
+     "teks": "Gimana mau kelihatan",
+     "siapa": "EKI"
+    },
+    {
+     "start": 37.34,
+     "end": 38.43,
+     "teks": "punya tabungan?",
+     "siapa": "EKI"
+    },
+    {
+     "start": 38.48,
+     "end": 39.39,
+     "teks": "Mulai dari nggak",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 39.39,
+     "end": 40.44,
+     "teks": "ngaku sanggup beli",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 40.44,
+     "end": 41.51,
+     "teks": "lima puluh cincin.",
+     "siapa": "JUSTIN"
+    },
+    {
+     "start": 41.64,
+     "end": 42.66,
+     "teks": "Lara sudah berdiri"
+    },
+    {
+     "start": 42.66,
+     "end": 43.65,
+     "teks": "di samping meja."
+    },
+    {
+     "start": 43.74,
+     "end": 44.62,
+     "teks": "Kenapa sekarang mau",
+     "siapa": "LARA"
+    },
+    {
+     "start": 44.62,
+     "end": 45.62,
+     "teks": "pinjam seratus ribu",
+     "siapa": "LARA"
+    },
+    {
+     "start": 45.62,
+     "end": 46.29,
+     "teks": "ke Justin?",
+     "siapa": "LARA"
+    },
+    {
+     "start": 46.52,
+     "end": 47.72,
+     "teks": "Tangan Eki berhenti"
+    },
+    {
+     "start": 47.72,
+     "end": 48.63,
+     "teks": "di dalam saku."
+    },
+    {
+     "start": 48.94,
+     "end": 49.92,
+     "teks": "Justin menggeser"
+    },
+    {
+     "start": 49.92,
+     "end": 50.57,
+     "teks": "kursinya."
+    },
+    {
+     "start": 50.7,
+     "end": 51.7,
+     "teks": "Kamu dengar dari",
+     "siapa": "EKI"
+    },
+    {
+     "start": 51.7,
+     "end": 52.21,
+     "teks": "mana?",
+     "siapa": "EKI"
+    },
+    {
+     "start": 52.52,
+     "end": 53.84,
+     "teks": "Jawab dulu.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 53.84,
+     "end": 54.64,
+     "teks": "Kamu bohong?",
+     "siapa": "LARA"
+    },
+    {
+     "start": 54.64,
+     "end": 56.4,
+     "teks": "Iya,",
+     "siapa": "EKI"
+    },
+    {
+     "start": 56.4,
+     "end": 57.12,
+     "teks": "iya.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 57.12,
+     "end": 58.91,
+     "teks": "Aku kebanyakan gaya.",
+     "siapa": "EKI"
+    },
+    {
+     "start": 59.12,
+     "end": 60.38,
+     "teks": "Lara menarik kursi"
+    },
+    {
+     "start": 60.38,
+     "end": 61.2,
+     "teks": "dan mengeluarkan"
+    },
+    {
+     "start": 61.2,
+     "end": 62.44,
+     "teks": "amplop tebal dari"
+    },
+    {
+     "start": 62.44,
+     "end": 63.23,
+     "teks": "tasnya."
+    },
+    {
+     "start": 63.4,
+     "end": 64.52,
+     "teks": "Taruh uangmu.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 64.52,
+     "end": 65.81,
+     "teks": "Kita buka bersamaan.",
+     "siapa": "LARA"
+    },
+    {
+     "start": 67.06,
+     "end": 68.23,
+     "teks": "Eki meletakkan lima"
+    },
+    {
+     "start": 68.23,
+     "end": 69.08,
+     "teks": "belas ribu di"
+    },
+    {
+     "start": 69.08,
+     "end": 70.07,
+     "teks": "meja."
+    },
+    {
+     "start": 70.38,
+     "end": 71.46,
+     "teks": "Dari amplop Lara"
+    },
+    {
+     "start": 71.46,
+     "end": 72.44,
+     "teks": "terlihat tumpukan"
+    },
+    {
+     "start": 72.44,
+     "end": 73.61,
+     "teks": "kertas terlipat."
+    },
+    {
+     "start": 73.72,
+     "end": 75.04,
+     "teks": "Kamu beneran bawa",
+     "siapa": "EKI"
+    },
+    {
+     "start": 75.04,
+     "end": 75.79,
+     "teks": "tabungan?",
+     "siapa": "EKI"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "SALDO",
+  "baris2": "KEBERANIAN",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 75.67,
+  "end": 78.97,
+  "judul": "BERSAMBUNG",
+  "sub": "Lima Puluh Cincin"
+ }
+}

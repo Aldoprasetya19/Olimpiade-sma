@@ -1,0 +1,961 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.06,
+  "text": " Besok paginya, Eki mendatangi Justin sebelum Lara tiba.",
+  "words": [
+   {
+    "w": " Besok",
+    "s": 0.0,
+    "e": 0.36
+   },
+   {
+    "w": " paginya,",
+    "s": 0.36,
+    "e": 1.12
+   },
+   {
+    "w": " Eki",
+    "s": 1.46,
+    "e": 1.6
+   },
+   {
+    "w": " mendatangi",
+    "s": 1.6,
+    "e": 2.16
+   },
+   {
+    "w": " Justin",
+    "s": 2.16,
+    "e": 2.6
+   },
+   {
+    "w": " sebelum",
+    "s": 2.6,
+    "e": 3.16
+   },
+   {
+    "w": " Lara",
+    "s": 3.16,
+    "e": 3.36
+   },
+   {
+    "w": " tiba.",
+    "s": 3.36,
+    "e": 4.06
+   }
+  ]
+ },
+ {
+  "start": 4.18,
+  "end": 6.9,
+  "text": " Pinjam 100 ribu, sampai istirahat kedua aja.",
+  "words": [
+   {
+    "w": " Pinjam",
+    "s": 4.18,
+    "e": 4.44
+   },
+   {
+    "w": " 100",
+    "s": 4.44,
+    "e": 4.72
+   },
+   {
+    "w": " ribu,",
+    "s": 4.72,
+    "e": 5.38
+   },
+   {
+    "w": " sampai",
+    "s": 5.48,
+    "e": 5.74
+   },
+   {
+    "w": " istirahat",
+    "s": 5.74,
+    "e": 6.16
+   },
+   {
+    "w": " kedua",
+    "s": 6.16,
+    "e": 6.44
+   },
+   {
+    "w": " aja.",
+    "s": 6.44,
+    "e": 6.9
+   }
+  ]
+ },
+ {
+  "start": 7.3,
+  "end": 8.1,
+  "text": " Buat apa?",
+  "words": [
+   {
+    "w": " Buat",
+    "s": 7.3,
+    "e": 7.66
+   },
+   {
+    "w": " apa?",
+    "s": 7.66,
+    "e": 8.1
+   }
+  ]
+ },
+ {
+  "start": 8.62,
+  "end": 9.16,
+  "text": " Pegangan.",
+  "words": [
+   {
+    "w": " Pegangan.",
+    "s": 8.62,
+    "e": 9.16
+   }
+  ]
+ },
+ {
+  "start": 9.54,
+  "end": 11.66,
+  "text": " Pegangan meja aja. Gratis.",
+  "words": [
+   {
+    "w": " Pegangan",
+    "s": 9.54,
+    "e": 9.9
+   },
+   {
+    "w": " meja",
+    "s": 9.9,
+    "e": 10.2
+   },
+   {
+    "w": " aja.",
+    "s": 10.2,
+    "e": 10.58
+   },
+   {
+    "w": " Gratis.",
+    "s": 11.04,
+    "e": 11.66
+   }
+  ]
+ },
+ {
+  "start": 11.98,
+  "end": 16.62,
+  "text": " Eki meletakkan ponselnya di meja dan memperlihatkan percakapannya dengan Lara.",
+  "words": [
+   {
+    "w": " Eki",
+    "s": 11.98,
+    "e": 12.28
+   },
+   {
+    "w": " meletakkan",
+    "s": 12.28,
+    "e": 12.9
+   },
+   {
+    "w": " ponselnya",
+    "s": 12.9,
+    "e": 13.4
+   },
+   {
+    "w": " di",
+    "s": 13.4,
+    "e": 13.58
+   },
+   {
+    "w": " meja",
+    "s": 13.58,
+    "e": 14.08
+   },
+   {
+    "w": " dan",
+    "s": 14.08,
+    "e": 14.38
+   },
+   {
+    "w": " memperlihatkan",
+    "s": 14.38,
+    "e": 15.18
+   },
+   {
+    "w": " percakapannya",
+    "s": 15.18,
+    "e": 15.92
+   },
+   {
+    "w": " dengan",
+    "s": 15.92,
+    "e": 16.22
+   },
+   {
+    "w": " Lara.",
+    "s": 16.22,
+    "e": 16.62
+   }
+  ]
+ },
+ {
+  "start": 17.16,
+  "end": 20.62,
+  "text": " 50 cincin? Kamu mau buka toko emas?",
+  "words": [
+   {
+    "w": " 50",
+    "s": 17.16,
+    "e": 17.72
+   },
+   {
+    "w": " cincin?",
+    "s": 17.72,
+    "e": 18.9
+   },
+   {
+    "w": " Kamu",
+    "s": 19.04,
+    "e": 19.38
+   },
+   {
+    "w": " mau",
+    "s": 19.38,
+    "e": 19.56
+   },
+   {
+    "w": " buka",
+    "s": 19.56,
+    "e": 19.82
+   },
+   {
+    "w": " toko",
+    "s": 19.82,
+    "e": 20.04
+   },
+   {
+    "w": " emas?",
+    "s": 20.04,
+    "e": 20.62
+   }
+  ]
+ },
+ {
+  "start": 21.0,
+  "end": 23.16,
+  "text": " Aku kira dia nggak bakal nagi bukti.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 21.0,
+    "e": 21.3
+   },
+   {
+    "w": " kira",
+    "s": 21.3,
+    "e": 21.62
+   },
+   {
+    "w": " dia",
+    "s": 21.62,
+    "e": 21.76
+   },
+   {
+    "w": " nggak",
+    "s": 21.76,
+    "e": 21.96
+   },
+   {
+    "w": " bakal",
+    "s": 21.96,
+    "e": 22.18
+   },
+   {
+    "w": " nagi",
+    "s": 22.18,
+    "e": 22.46
+   },
+   {
+    "w": " bukti.",
+    "s": 22.46,
+    "e": 23.16
+   }
+  ]
+ },
+ {
+  "start": 23.3,
+  "end": 25.98,
+  "text": " Terus uangku mau kamu bilang tabunganmu?",
+  "words": [
+   {
+    "w": " Terus",
+    "s": 23.3,
+    "e": 23.86
+   },
+   {
+    "w": " uangku",
+    "s": 23.86,
+    "e": 24.56
+   },
+   {
+    "w": " mau",
+    "s": 24.56,
+    "e": 24.76
+   },
+   {
+    "w": " kamu",
+    "s": 24.76,
+    "e": 25.06
+   },
+   {
+    "w": " bilang",
+    "s": 25.06,
+    "e": 25.24
+   },
+   {
+    "w": " tabunganmu?",
+    "s": 25.24,
+    "e": 25.98
+   }
+  ]
+ },
+ {
+  "start": 26.44,
+  "end": 27.24,
+  "text": " Eki diam.",
+  "words": [
+   {
+    "w": " Eki",
+    "s": 26.44,
+    "e": 26.88
+   },
+   {
+    "w": " diam.",
+    "s": 26.88,
+    "e": 27.24
+   }
+  ]
+ },
+ {
+  "start": 27.24,
+  "end": 31.4,
+  "text": " Justin menarik kembali ponsel yang tadi disodorkan kepadanya.",
+  "words": [
+   {
+    "w": " Justin",
+    "s": 27.24,
+    "e": 28.24
+   },
+   {
+    "w": " menarik",
+    "s": 28.24,
+    "e": 28.68
+   },
+   {
+    "w": " kembali",
+    "s": 28.68,
+    "e": 29.08
+   },
+   {
+    "w": " ponsel",
+    "s": 29.08,
+    "e": 29.56
+   },
+   {
+    "w": " yang",
+    "s": 29.56,
+    "e": 29.82
+   },
+   {
+    "w": " tadi",
+    "s": 29.82,
+    "e": 30.12
+   },
+   {
+    "w": " disodorkan",
+    "s": 30.12,
+    "e": 30.78
+   },
+   {
+    "w": " kepadanya.",
+    "s": 30.78,
+    "e": 31.4
+   }
+  ]
+ },
+ {
+  "start": 31.98,
+  "end": 33.66,
+  "text": " Jangan bawa aku ikut bohong.",
+  "words": [
+   {
+    "w": " Jangan",
+    "s": 31.98,
+    "e": 32.16
+   },
+   {
+    "w": " bawa",
+    "s": 32.16,
+    "e": 32.46
+   },
+   {
+    "w": " aku",
+    "s": 32.46,
+    "e": 32.68
+   },
+   {
+    "w": " ikut",
+    "s": 32.68,
+    "e": 32.96
+   },
+   {
+    "w": " bohong.",
+    "s": 32.96,
+    "e": 33.66
+   }
+  ]
+ },
+ {
+  "start": 33.96,
+  "end": 36.38,
+  "text": " Uang jajan ku cuma 15 ribu sehari.",
+  "words": [
+   {
+    "w": " Uang",
+    "s": 33.96,
+    "e": 34.08
+   },
+   {
+    "w": " jajan",
+    "s": 34.08,
+    "e": 34.4
+   },
+   {
+    "w": " ku",
+    "s": 34.4,
+    "e": 34.58
+   },
+   {
+    "w": " cuma",
+    "s": 34.58,
+    "e": 34.76
+   },
+   {
+    "w": " 15",
+    "s": 34.76,
+    "e": 35.1
+   },
+   {
+    "w": " ribu",
+    "s": 35.1,
+    "e": 35.66
+   },
+   {
+    "w": " sehari.",
+    "s": 35.66,
+    "e": 36.38
+   }
+  ]
+ },
+ {
+  "start": 36.56,
+  "end": 38.28,
+  "text": " Gimana mau kelihatan punya tabungan?",
+  "words": [
+   {
+    "w": " Gimana",
+    "s": 36.56,
+    "e": 36.8
+   },
+   {
+    "w": " mau",
+    "s": 36.8,
+    "e": 36.96
+   },
+   {
+    "w": " kelihatan",
+    "s": 36.96,
+    "e": 37.34
+   },
+   {
+    "w": " punya",
+    "s": 37.34,
+    "e": 37.52
+   },
+   {
+    "w": " tabungan?",
+    "s": 37.52,
+    "e": 38.28
+   }
+  ]
+ },
+ {
+  "start": 38.48,
+  "end": 41.36,
+  "text": " Mulai dari nggak mengaku sanggup beli 50 cincin.",
+  "words": [
+   {
+    "w": " Mulai",
+    "s": 38.48,
+    "e": 38.8
+   },
+   {
+    "w": " dari",
+    "s": 38.8,
+    "e": 39.0
+   },
+   {
+    "w": " nggak",
+    "s": 39.0,
+    "e": 39.2
+   },
+   {
+    "w": " mengaku",
+    "s": 39.2,
+    "e": 39.58
+   },
+   {
+    "w": " sanggup",
+    "s": 39.58,
+    "e": 40.08
+   },
+   {
+    "w": " beli",
+    "s": 40.08,
+    "e": 40.32
+   },
+   {
+    "w": " 50",
+    "s": 40.32,
+    "e": 40.68
+   },
+   {
+    "w": " cincin.",
+    "s": 40.68,
+    "e": 41.36
+   }
+  ]
+ },
+ {
+  "start": 41.64,
+  "end": 43.5,
+  "text": " Lara sudah berdiri di samping meja.",
+  "words": [
+   {
+    "w": " Lara",
+    "s": 41.64,
+    "e": 41.88
+   },
+   {
+    "w": " sudah",
+    "s": 41.88,
+    "e": 42.12
+   },
+   {
+    "w": " berdiri",
+    "s": 42.12,
+    "e": 42.66
+   },
+   {
+    "w": " di",
+    "s": 42.66,
+    "e": 42.82
+   },
+   {
+    "w": " samping",
+    "s": 42.82,
+    "e": 43.08
+   },
+   {
+    "w": " meja.",
+    "s": 43.08,
+    "e": 43.5
+   }
+  ]
+ },
+ {
+  "start": 43.74,
+  "end": 46.14,
+  "text": " Kenapa sekarang mau pinjam 100 ribu ke Justin?",
+  "words": [
+   {
+    "w": " Kenapa",
+    "s": 43.74,
+    "e": 44.16
+   },
+   {
+    "w": " sekarang",
+    "s": 44.16,
+    "e": 44.44
+   },
+   {
+    "w": " mau",
+    "s": 44.44,
+    "e": 44.62
+   },
+   {
+    "w": " pinjam",
+    "s": 44.62,
+    "e": 44.94
+   },
+   {
+    "w": " 100",
+    "s": 44.94,
+    "e": 45.22
+   },
+   {
+    "w": " ribu",
+    "s": 45.22,
+    "e": 45.62
+   },
+   {
+    "w": " ke",
+    "s": 45.62,
+    "e": 45.76
+   },
+   {
+    "w": " Justin?",
+    "s": 45.76,
+    "e": 46.14
+   }
+  ]
+ },
+ {
+  "start": 46.52,
+  "end": 48.48,
+  "text": " Tangan Eki berhenti di dalam saku.",
+  "words": [
+   {
+    "w": " Tangan",
+    "s": 46.52,
+    "e": 46.84
+   },
+   {
+    "w": " Eki",
+    "s": 46.84,
+    "e": 47.18
+   },
+   {
+    "w": " berhenti",
+    "s": 47.18,
+    "e": 47.72
+   },
+   {
+    "w": " di",
+    "s": 47.72,
+    "e": 47.88
+   },
+   {
+    "w": " dalam",
+    "s": 47.88,
+    "e": 48.1
+   },
+   {
+    "w": " saku.",
+    "s": 48.1,
+    "e": 48.48
+   }
+  ]
+ },
+ {
+  "start": 48.94,
+  "end": 50.42,
+  "text": " Justin menggeser kursinya.",
+  "words": [
+   {
+    "w": " Justin",
+    "s": 48.94,
+    "e": 49.32
+   },
+   {
+    "w": " menggeser",
+    "s": 49.32,
+    "e": 49.92
+   },
+   {
+    "w": " kursinya.",
+    "s": 49.92,
+    "e": 50.42
+   }
+  ]
+ },
+ {
+  "start": 50.7,
+  "end": 52.06,
+  "text": " Kamu dengar dari mana?",
+  "words": [
+   {
+    "w": " Kamu",
+    "s": 50.7,
+    "e": 51.18
+   },
+   {
+    "w": " dengar",
+    "s": 51.18,
+    "e": 51.5
+   },
+   {
+    "w": " dari",
+    "s": 51.5,
+    "e": 51.7
+   },
+   {
+    "w": " mana?",
+    "s": 51.7,
+    "e": 52.06
+   }
+  ]
+ },
+ {
+  "start": 52.52,
+  "end": 54.64,
+  "text": " Jawab dulu. Kamu bohong.",
+  "words": [
+   {
+    "w": " Jawab",
+    "s": 52.52,
+    "e": 52.9
+   },
+   {
+    "w": " dulu.",
+    "s": 52.9,
+    "e": 53.38
+   },
+   {
+    "w": " Kamu",
+    "s": 53.84,
+    "e": 54.14
+   },
+   {
+    "w": " bohong.",
+    "s": 54.14,
+    "e": 54.64
+   }
+  ]
+ },
+ {
+  "start": 54.64,
+  "end": 58.76,
+  "text": " Iya, iya. Aku kebanyakan gaya.",
+  "words": [
+   {
+    "w": " Iya,",
+    "s": 54.64,
+    "e": 55.66
+   },
+   {
+    "w": " iya.",
+    "s": 56.4,
+    "e": 57.0
+   },
+   {
+    "w": " Aku",
+    "s": 57.12,
+    "e": 57.36
+   },
+   {
+    "w": " kebanyakan",
+    "s": 57.36,
+    "e": 57.94
+   },
+   {
+    "w": " gaya.",
+    "s": 57.94,
+    "e": 58.76
+   }
+  ]
+ },
+ {
+  "start": 59.12,
+  "end": 63.08,
+  "text": " Lara menarik kursi dan mengeluarkan amplop tebal dari tasnya.",
+  "words": [
+   {
+    "w": " Lara",
+    "s": 59.12,
+    "e": 59.28
+   },
+   {
+    "w": " menarik",
+    "s": 59.28,
+    "e": 59.74
+   },
+   {
+    "w": " kursi",
+    "s": 59.74,
+    "e": 60.38
+   },
+   {
+    "w": " dan",
+    "s": 60.38,
+    "e": 60.62
+   },
+   {
+    "w": " mengeluarkan",
+    "s": 60.62,
+    "e": 61.2
+   },
+   {
+    "w": " amplop",
+    "s": 61.2,
+    "e": 61.64
+   },
+   {
+    "w": " tebal",
+    "s": 61.64,
+    "e": 62.18
+   },
+   {
+    "w": " dari",
+    "s": 62.18,
+    "e": 62.44
+   },
+   {
+    "w": " tasnya.",
+    "s": 62.44,
+    "e": 63.08
+   }
+  ]
+ },
+ {
+  "start": 63.4,
+  "end": 65.66,
+  "text": " Taruh uangmu. Kita buka bersamaan.",
+  "words": [
+   {
+    "w": " Taruh",
+    "s": 63.4,
+    "e": 63.64
+   },
+   {
+    "w": " uangmu.",
+    "s": 63.64,
+    "e": 64.14
+   },
+   {
+    "w": " Kita",
+    "s": 64.52,
+    "e": 64.74
+   },
+   {
+    "w": " buka",
+    "s": 64.74,
+    "e": 65.06
+   },
+   {
+    "w": " bersamaan.",
+    "s": 65.06,
+    "e": 65.66
+   }
+  ]
+ },
+ {
+  "start": 67.06,
+  "end": 69.92,
+  "text": " Eki meletakkan 15 ribu di meja.",
+  "words": [
+   {
+    "w": " Eki",
+    "s": 67.06,
+    "e": 67.34
+   },
+   {
+    "w": " meletakkan",
+    "s": 67.34,
+    "e": 67.96
+   },
+   {
+    "w": " 15",
+    "s": 67.96,
+    "e": 68.36
+   },
+   {
+    "w": " ribu",
+    "s": 68.36,
+    "e": 68.92
+   },
+   {
+    "w": " di",
+    "s": 68.92,
+    "e": 69.08
+   },
+   {
+    "w": " meja.",
+    "s": 69.08,
+    "e": 69.92
+   }
+  ]
+ },
+ {
+  "start": 70.38,
+  "end": 73.46,
+  "text": " Dari amplop Lara terlihat tumpukan kertas terlipat.",
+  "words": [
+   {
+    "w": " Dari",
+    "s": 70.38,
+    "e": 70.56
+   },
+   {
+    "w": " amplop",
+    "s": 70.56,
+    "e": 70.9
+   },
+   {
+    "w": " Lara",
+    "s": 70.9,
+    "e": 71.46
+   },
+   {
+    "w": " terlihat",
+    "s": 71.46,
+    "e": 72.02
+   },
+   {
+    "w": " tumpukan",
+    "s": 72.02,
+    "e": 72.44
+   },
+   {
+    "w": " kertas",
+    "s": 72.44,
+    "e": 72.8
+   },
+   {
+    "w": " terlipat.",
+    "s": 72.8,
+    "e": 73.46
+   }
+  ]
+ },
+ {
+  "start": 73.72,
+  "end": 75.64,
+  "text": " Kamu beneran bawa tabungan?",
+  "words": [
+   {
+    "w": " Kamu",
+    "s": 73.72,
+    "e": 74.32
+   },
+   {
+    "w": " beneran",
+    "s": 74.32,
+    "e": 74.82
+   },
+   {
+    "w": " bawa",
+    "s": 74.82,
+    "e": 75.04
+   },
+   {
+    "w": " tabungan?",
+    "s": 75.04,
+    "e": 75.64
+   }
+  ]
+ }
+]

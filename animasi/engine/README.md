@@ -429,3 +429,8 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - **Bicara serempak**: tulis `EKI DAN LARA (kompak): ...` → mulut keduanya bergerak, chip subtitle "EKI & LARA".
 - Revisi (arahan pengguna): Eki & Lara berhadapan → `tanpaTatapUntuk: ['eki', 'lara']` (hanya Justin yang menoleh ke pembicara).
   Kamera set `KSB`: `duaSamping` (profil berdua dari samping, jauh, fov 46), `mcu:ekiD`, `mcu:laraT`, `mcu:justinT`; `cu:eki/lara/justin` dialihkan ke versi medium agar siklus shot panjang tidak jadi close-up. Close-up hanya 1× (momen dramatis).
+
+### JANGAN | DIKIRIM (jdk1)
+- Malam, dua kamar bergantian (bicara lewat telepon): `kamarAldoMalam` (Aldo `pinggirKasur`) dan `kamarGelly` (Gelly `pinggirKasur`, pose `telepon`). Kamera utama `mcu:*`, close-up hanya momen kaget/kesal.
+- Chat: pesan suara `~0.23` (tampil 0:23; pakai titik karena ':' memisah nama di grup), `>~0.02` = pesan suara sendiri; stiker `!kucing`; `#Pak Agus sedang mengetik…` = baris sistem.
+- Pose (`aksiIbu`, berlaku juga di kamarGelly): `tegakBadan`, `tahanNapas`, `hembusNapas`, `rekamVn` (ponsel didekatkan ke mulut), `gulirHp`.

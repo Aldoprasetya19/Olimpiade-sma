@@ -228,6 +228,11 @@ LOKASI.dalamTokoCari = { ...LOKASI.dalamToko, setOpts: { nama: 'TOKO SEMBAKO BAR
 LOKASI.kamarAldo = { set: 'kamar', setOpts: { sore: true }, grade: 'sore', bounds: [-4.1, 4.1, -3.6, 3.6], tanpaTatap: true,
   slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] },
   kam: { lebar: { pos: [-1.6, 2.3, 1.8], look: [1.4, 1.1, -1.4], fov: 56 }, 'cu:aldo': { pos: [-1.5, 1.95, -0.9], look: [1.5, 1.45, -1.3], fov: 46 }, 'mcu:aldo': { pos: [-2.0, 2.15, -0.4], look: [1.5, 1.2, -1.3], fov: 52 } } };
+// JANGAN | DIKIRIM (jdk1): malam, Aldo di kamarnya & Gelly di kamarnya sendiri, bicara lewat telepon
+LOKASI.kamarAldoMalam = { ...LOKASI.kamarAldo, grade: 'malam', setOpts: {} };
+LOKASI.kamarGelly = { set: 'kamar', setOpts: { lemari: true }, grade: 'malam', bounds: [-4.1, 4.1, -3.6, 3.6], tanpaTatap: true,
+  slot: { pinggirKasur: [1.5, -1.3, -Math.PI / 2, true, 0.12] },
+  kam: { lebar: { pos: [-1.6, 2.3, 1.8], look: [1.4, 1.1, -1.4], fov: 56 }, 'cu:gelly': { pos: [-1.5, 1.95, -0.9], look: [1.5, 1.45, -1.3], fov: 46 }, 'mcu:gelly': { pos: [-2.0, 2.15, -0.4], look: [1.5, 1.2, -1.3], fov: 52 } } };
 const TI = { set: 'toko', grade: 'senja', bounds: [-5.1, 5.1, -4.6, 4.6], tanpaTatap: true,
   slot: { pintu: [-4.55, -1.6, Math.PI / 2, false], ibuRak: [0.9, -3.75, 1.2, false], aldoTengah: [3.1, -1.6, -2.34, false], aldoRak: [2.2, -3.85, -1.3, false],
     kasir: [-0.35, -1.05, 0, false], ibuDuduk: [-3.0, 0.8, Math.PI / 2, true] },
@@ -724,7 +729,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(L.tanpaTatapUntuk || []).includes(name) && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret|datangTaman|pasangHp|getarSaku|gayaFoto|datangMeja|bukaDompet|tutupDompet|lipatTangan|tatapAmplop|balikAmplop|tunjukStruk|geserMendekat|taruhBuku|putarBuku|sodorBuku|bacaLirik|sodorHpMeja|tarikHpBalik|tarikKursi|ambilAmplop|taruhUang|masukDalam|bawaDuaKantong|susunRak|ambilGula|periksaDaftar|angkatKantong|susunBawah|letakHp|simpanHp|tatapPintu|tatapHp)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatapUntuk || []).includes(name) && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret|datangTaman|pasangHp|getarSaku|gayaFoto|datangMeja|bukaDompet|tutupDompet|lipatTangan|tatapAmplop|balikAmplop|tunjukStruk|geserMendekat|taruhBuku|putarBuku|sodorBuku|bacaLirik|sodorHpMeja|tarikHpBalik|tarikKursi|ambilAmplop|taruhUang|masukDalam|bawaDuaKantong|susunRak|ambilGula|periksaDaftar|angkatKantong|susunBawah|letakHp|simpanHp|tatapPintu|tatapHp|tegakBadan|tahanNapas|hembusNapas|rekamVn|gulirHp)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
@@ -752,7 +757,7 @@ export function autoShot(d) {
           if (d.loc === 'kelas') p = aksiTiga(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^tamanKota/.test(d.loc)) p = aksiTaman(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^(kantin|kamarLara|kamarEki)/.test(d.loc)) p = aksiJanji(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
-          if (/^(tokoIbu|kamarAldo)/.test(d.loc)) p = aksiIbu(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
+          if (/^(tokoIbu|kamarAldo|kamarGelly)/.test(d.loc)) p = aksiIbu(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^(depanToko|dalamToko)/.test(d.loc)) p = aksiToko(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'rumahGelly') p = aksiRumah(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'luarAula' || d.loc === 'aulaDalam' || d.loc === 'aulaKosong') { p = aksiAula(name, c, p, t, LT, LD, S, d.pose?.[name] || ''); if (/^(tepuk|raporSatu|rapor$|sertifikat|beriSert|terimaSert|potretDslr)/.test(d.pose?.[name] || '')) p = aksiTiga(name, c, p, t, LT, LD, S, d.pose[name]); }
@@ -894,7 +899,7 @@ function phoneShot(S, d) {
       drawChat(c, { title: ph.judul || '', subtitle: ph.sub || '', dark: !!ph.gelap, group: !!ph.grup, av, time: ph.jam,
         messages: (ph.pesan || []).map((m, i) => { const [from, text] = m.includes(':') && ph.grup ? m.split(/:(.*)/s) : ['', m];
           if (m.trim().startsWith('#')) return { kind: 'sys', text: m.trim().slice(1).trim(), alpha: pop(lt, (i / Math.max(1, n)) * dur * 0.7) };
-          const tx = text.trim().replace(/^>/, ''); if (tx.startsWith('!')) { const [img, ...rest] = tx.slice(1).split(' '); return { kind: 'foto', img, text: rest.join(' '), me: m.trim().startsWith('>'), alpha: pop(lt, (i / Math.max(1, n)) * dur * 0.7) }; }
+          const tx = text.trim().replace(/^>/, ''); if (tx.startsWith('~')) return { kind: 'vn', dur: tx.slice(1).trim().replace('.', ':'), from: from.trim(), me: m.trim().startsWith('>'), color: ['#d35400', '#8e44ad', '#2980b9', '#16a085'][i % 4], alpha: pop(lt, (i / Math.max(1, n)) * dur * 0.7) }; if (tx.startsWith('!')) { const [img, ...rest] = tx.slice(1).split(' '); return { kind: 'foto', img, text: rest.join(' '), from: from.trim(), color: '#16a085', me: m.trim().startsWith('>'), alpha: pop(lt, (i / Math.max(1, n)) * dur * 0.7) }; }
           return { from: from.trim(), text: text.trim().replace(/^>/, ''), me: m.trim().startsWith('>'), color: ['#d35400', '#8e44ad', '#2980b9', '#16a085'][i % 4], alpha: pop(lt, (i / Math.max(1, n)) * dur * 0.7) }; }) });
       if (ph.banner) drawBanner(c, ease(Math.min(1, lt / 0.5)), { title: ph.banner[0], body: ph.banner[1], av: { unknown: true } });
     }, grade: d.grade || (ph.gelap ? 'ancaman' : L.grade) });
@@ -1050,6 +1055,14 @@ function aksiIbu(name, c, p, t, LT, LD, S, ps) {
     U.ph.visible = !lepas; if (hp) hp.visible = lepas; p = campur(POSES.hp, { shR: [-0.8, 0, 0.2], elR: -0.4, headX: 0.25, torsoX: 0.1 }, mulus(0.2, 1.0, LT) * (1 - mulus(1.3, 1.9, LT))); if (LT > 1.9) p = POSES.berdiri; }
   if (ps === 'simpanHp') { if (!U.ph) { U.ph = phone(); c.handOf(-1).add(U.ph); U.ph.position.set(0, -0.12, 0.1); } U.ph.visible = LT < 1.1;
     p = campur(POSES.hp, { shR: [0.15, 0, 0.2], elR: -0.45 }, mulus(0.3, 1.1, LT)); if (LT > 1.6) p = POSES.berdiri; }
+  if (/^(tegakBadan|tahanNapas|hembusNapas|rekamVn|gulirHp)$/.test(ps)) { if (!U.ph) { U.ph = phone(); c.handOf(-1).add(U.ph); U.ph.position.set(0, -0.12, 0.1); U.ph.rotation.set(0, 0, Math.PI); }
+    let q = POSES.hp;
+    if (ps === 'tegakBadan') q = campur(combine(POSES.hp, { torsoX: 0.28, headX: 0.35 }), { torsoX: -0.08, headX: 0.05, bahu: 0.04 }, mulus(0.3, 0.9, LT)); // membungkuk → tegak kaku
+    if (ps === 'tahanNapas') q = combine(POSES.hp, { bahu: 0.06 * mulus(0.2, 0.6, LT), torsoX: -0.04, headX: 0.25 });
+    if (ps === 'hembusNapas') { const k = mulus(0.2, 1.4, LT); q = combine(POSES.hp, { bahu: 0.05 - 0.09 * k, torsoX: 0.18 * k, headX: 0.15 + 0.2 * k }); }
+    if (ps === 'rekamVn') q = campur(POSES.hp, { shR: [-1.35, 0, 0.35], elR: -1.9, headX: 0.1 }, mulus(0.2, 0.8, LT)); // ponsel didekatkan ke mulut
+    if (ps === 'gulirHp') q = combine(POSES.hp, { gripR: 0.3 + 0.3 * Math.abs(Math.sin(LT * 5)), headX: 0.4 });
+    p = q; }
   if (ps === 'tatapPintu') p = campur(p, { headY: 0.75, torsoY: 0.25, headX: 0.05 }, mulus(0.2, 0.8, LT));
   if (ps === 'tatapHp') { if (!U.ph) { U.ph = phone(); c.handOf(-1).add(U.ph); U.ph.position.set(0, -0.12, 0.1); } p = campur(p, { shR: [-0.55, 0, 0.15], elR: -1.1, headX: 0.45 }, mulus(0.2, 0.9, LT)); }
   return p;

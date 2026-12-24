@@ -123,6 +123,8 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
   if (m.kind === 'video') { w = 330; h = 260 + (showName ? 28 : 0); }
   if (m.kind === 'transfer') { w = 330; h = 170 + (showName ? 28 : 0); }
   if (m.kind === 'foto') { w = 330; h = 300 + (m.text ? 34 : 0) + (showName ? 28 : 0); }
+  if (m.kind === 'vn') { w = 340; h = 96 + (showName ? 28 : 0); }
+  if (m.kind === 'foto' && m.img === 'kucing') { w = 230; h = 220 + (showName ? 28 : 0); }
   const x = m.me ? PW - 20 - w : 20, y = yBottom - h + dy;
   ctx.fillStyle = m.me ? (dark ? '#005c4b' : '#d9fdd3') : (dark ? '#1f2c33' : '#fff'); rr(ctx, x, y, w, h, 18); ctx.fill();
   let cy = y + 12;
@@ -137,6 +139,17 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
     ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.moveTo(x + w / 2 - 12, cy + 84); ctx.lineTo(x + w / 2 + 20, cy + 104); ctx.lineTo(x + w / 2 - 12, cy + 124); ctx.fill();
     ctx.font = `700 20px ${F}`; ctx.fillText('▶ ' + (m.dur || '0:17') + '   🔇', x + 24, cy + 190);
     if (m.text) { ctx.font = `500 23px ${F}`; ctx.fillStyle = dark ? '#e9edef' : '#111'; ctx.fillText(m.text, x + 18, cy + 236); }
+  } else if (m.kind === 'vn') { // pesan suara: tombol putar + gelombang + durasi
+    const cyy = cy + 34; ctx.fillStyle = m.me ? '#1f8f6a' : '#54656f'; ctx.beginPath(); ctx.moveTo(x + 26, cyy - 16); ctx.lineTo(x + 26, cyy + 16); ctx.lineTo(x + 52, cyy); ctx.closePath(); ctx.fill();
+    for (let i = 0; i < 24; i++) { const hh = 6 + Math.abs(Math.sin(i * 1.7) * 22) * (0.5 + 0.5 * Math.abs(Math.cos(i * 0.6))); ctx.fillStyle = i < 3 ? '#34b7f1' : (m.me ? '#7fbfa8' : '#9aa7ae'); ctx.fillRect(x + 70 + i * 9, cyy - hh / 2, 5, hh); }
+    ctx.fillStyle = dark ? '#aab' : '#667781'; ctx.font = `600 20px ${F}`; ctx.textAlign = 'left'; ctx.fillText(m.dur || '0:23', x + 70, cyy + 40);
+    ctx.fillStyle = m.me ? '#1f8f6a' : '#54656f'; ctx.beginPath(); ctx.arc(x + w - 34, cyy, 22, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#fff'; ctx.font = `800 22px ${F}`; ctx.textAlign = 'center'; ctx.fillText('🎤', x + w - 34, cyy + 8);
+  } else if (m.kind === 'foto' && m.img === 'kucing') { // stiker kucing
+    const cx = x + w / 2, cyy = cy + 104; ctx.fillStyle = '#f3a648'; ctx.beginPath(); ctx.arc(cx, cyy, 70, 0, Math.PI * 2); ctx.fill();
+    for (const sd of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx + sd * 62, cyy - 30); ctx.lineTo(cx + sd * 52, cyy - 96); ctx.lineTo(cx + sd * 14, cyy - 62); ctx.closePath(); ctx.fill(); }
+    ctx.fillStyle = '#2b2118'; for (const sd of [-1, 1]) { ctx.beginPath(); ctx.arc(cx + sd * 24, cyy - 8, 8, 0, Math.PI * 2); ctx.fill(); }
+    ctx.strokeStyle = '#2b2118'; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(cx - 9, cyy + 14, 9, 0, Math.PI); ctx.arc(cx + 9, cyy + 14, 9, 0, Math.PI); ctx.stroke();
+    ctx.lineWidth = 3; for (const sd of [-1, 1]) for (const dy of [-6, 6]) { ctx.beginPath(); ctx.moveTo(cx + sd * 34, cyy + 12 + dy); ctx.lineTo(cx + sd * 78, cyy + 8 + dy * 2); ctx.stroke(); }
   } else if (m.kind === 'foto') { // foto terkirim: gambar sederhana (cincin / buku tugas) + keterangan
     const ix = x + 10, iy = cy + 4, iw = w - 20, ihh = 250;
     ctx.save(); rr(ctx, ix, iy, iw, ihh, 12); ctx.clip();

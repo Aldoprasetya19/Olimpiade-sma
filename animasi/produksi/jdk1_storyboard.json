@@ -1,0 +1,547 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 107.97,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "GELLY": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 107.97,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.56,
+     "teks": "Do,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 0.56,
+     "end": 1.34,
+     "teks": "hapus!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 1.34,
+     "end": 2.63,
+     "teks": "Itu grup kelas!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 2.72,
+     "end": 3.9,
+     "teks": "Jempol Aldo langsung"
+    },
+    {
+     "start": 3.9,
+     "end": 4.93,
+     "teks": "berhenti."
+    },
+    {
+     "start": 5.02,
+     "end": 5.94,
+     "teks": "Di layar,"
+    },
+    {
+     "start": 5.94,
+     "end": 7.02,
+     "teks": "pesan suaranya sudah"
+    },
+    {
+     "start": 7.02,
+     "end": 8.0,
+     "teks": "terkirim."
+    },
+    {
+     "start": 8.0,
+     "end": 9.35,
+     "teks": "Durasinya dua puluh"
+    },
+    {
+     "start": 9.35,
+     "end": 10.29,
+     "teks": "tiga detik."
+    },
+    {
+     "start": 10.4,
+     "end": 11.08,
+     "teks": "Hah?!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 11.08,
+     "end": 12.9,
+     "teks": "Padahal tadi Aldo"
+    },
+    {
+     "start": 12.9,
+     "end": 13.82,
+     "teks": "cuma mau curhat"
+    },
+    {
+     "start": 13.82,
+     "end": 14.74,
+     "teks": "ke Gelly."
+    },
+    {
+     "start": 14.74,
+     "end": 15.38,
+     "teks": "“Pak Agus tuh",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 15.38,
+     "end": 16.08,
+     "teks": "kalau bilang tugas",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.08,
+     "end": 16.84,
+     "teks": "sedikit,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.84,
+     "end": 18.16,
+     "teks": "jangan percaya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.16,
+     "end": 18.78,
+     "teks": "Sedikit halaman",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 18.78,
+     "end": 19.6,
+     "teks": "bukunya yang nggak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 19.6,
+     "end": 20.25,
+     "teks": "dikerjain.”",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 20.52,
+     "end": 21.52,
+     "teks": "Aldo buru-buru"
+    },
+    {
+     "start": 21.52,
+     "end": 23.02,
+     "teks": "menekan pesan itu."
+    },
+    {
+     "start": 23.02,
+     "end": 24.06,
+     "teks": "Sebuah balasan"
+    },
+    {
+     "start": 24.06,
+     "end": 25.05,
+     "teks": "keburu muncul."
+    },
+    {
+     "start": 25.24,
+     "end": 26.2,
+     "teks": "Aldo menegakkan"
+    },
+    {
+     "start": 26.2,
+     "end": 27.03,
+     "teks": "badan,"
+    },
+    {
+     "start": 27.08,
+     "end": 27.94,
+     "teks": "seolah Pak Agus"
+    },
+    {
+     "start": 27.94,
+     "end": 29.2,
+     "teks": "bisa melihatnya dari"
+    },
+    {
+     "start": 29.2,
+     "end": 29.75,
+     "teks": "layar."
+    },
+    {
+     "start": 30.15,
+     "end": 30.7,
+     "teks": "Gel.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.7,
+     "end": 31.93,
+     "teks": "Beliau udah baca.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 32.04,
+     "end": 33.13,
+     "teks": "Ya jawab!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 33.24,
+     "end": 34.19,
+     "teks": "Jawab apa?!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 34.42,
+     "end": 35.42,
+     "teks": "Masa aku!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 35.42,
+     "end": 37.07,
+     "teks": "Yang kirim kamu!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 37.32,
+     "end": 38.48,
+     "teks": "Aldo mengetik,"
+    },
+    {
+     "start": 38.48,
+     "end": 39.5,
+     "teks": "menghapus,"
+    },
+    {
+     "start": 39.5,
+     "end": 41.07,
+     "teks": "lalu mengetik lagi."
+    },
+    {
+     "start": 41.88,
+     "end": 43.45,
+     "teks": "Pesan itu terkirim."
+    },
+    {
+     "start": 43.62,
+     "end": 44.58,
+     "teks": "Kenapa nama aku",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 44.58,
+     "end": 45.33,
+     "teks": "ikut?!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 45.62,
+     "end": 47.01,
+     "teks": "Biar jujur!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 47.18,
+     "end": 48.1,
+     "teks": "Jujur nggak harus",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 48.1,
+     "end": 49.53,
+     "teks": "bawa alamat tujuan!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 49.8,
+     "end": 51.16,
+     "teks": "Tulisan “Pak Agus"
+    },
+    {
+     "start": 51.16,
+     "end": 52.38,
+     "teks": "sedang mengetik”"
+    },
+    {
+     "start": 52.38,
+     "end": 53.15,
+     "teks": "muncul."
+    },
+    {
+     "start": 53.4,
+     "end": 55.12,
+     "teks": "Aldo menahan napas."
+    },
+    {
+     "start": 55.22,
+     "end": 56.06,
+     "teks": "Aldo langsung"
+    },
+    {
+     "start": 56.06,
+     "end": 57.2,
+     "teks": "menggulir percakapan"
+    },
+    {
+     "start": 57.2,
+     "end": 57.92,
+     "teks": "ke atas."
+    },
+    {
+     "start": 57.92,
+     "end": 59.5,
+     "teks": "Benar."
+    },
+    {
+     "start": 59.5,
+     "end": 60.38,
+     "teks": "Ada pesan koreksi"
+    },
+    {
+     "start": 60.38,
+     "end": 61.48,
+     "teks": "dari Pak Agus,"
+    },
+    {
+     "start": 61.48,
+     "end": 62.36,
+     "teks": "tepat di atas"
+    },
+    {
+     "start": 62.36,
+     "end": 63.32,
+     "teks": "stiker kucing yang"
+    },
+    {
+     "start": 63.32,
+     "end": 64.57,
+     "teks": "dikirim Gelly."
+    },
+    {
+     "start": 64.72,
+     "end": 65.5,
+     "teks": "Aku udah ngerjain",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 65.5,
+     "end": 67.0,
+     "teks": "sampai nomor dua",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 67.0,
+     "end": 67.4,
+     "teks": "puluh.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 67.44,
+     "end": 68.3,
+     "teks": "Kamu nggak baca",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 68.3,
+     "end": 68.93,
+     "teks": "grup?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 69.1,
+     "end": 70.53,
+     "teks": "Ketutup stiker kamu!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 70.76,
+     "end": 72.26,
+     "teks": "Stikernya satu.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 72.26,
+     "end": 73.41,
+     "teks": "Bukan tembok.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 73.66,
+     "end": 74.96,
+     "teks": "Ponsel Aldo kembali"
+    },
+    {
+     "start": 74.96,
+     "end": 75.95,
+     "teks": "bergetar."
+    },
+    {
+     "start": 76.0,
+     "end": 77.23,
+     "teks": "Aldo mengembuskan"
+    },
+    {
+     "start": 77.23,
+     "end": 78.51,
+     "teks": "napas panjang."
+    },
+    {
+     "start": 79.18,
+     "end": 80.08,
+     "teks": "Syukurlah.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 80.08,
+     "end": 80.82,
+     "teks": "Besok aku minta",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 80.82,
+     "end": 81.95,
+     "teks": "maaf langsung.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 82.04,
+     "end": 83.56,
+     "teks": "Terus nomor enam",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 83.56,
+     "end": 84.78,
+     "teks": "sampai dua puluh?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 84.78,
+     "end": 85.91,
+     "teks": "Anggap latihan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 85.92,
+     "end": 86.68,
+     "teks": "Foto nomor delapan,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 86.68,
+     "end": 86.9,
+     "teks": "dong.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 86.9,
+     "end": 89.37,
+     "teks": "Aldo menatap layar."
+    },
+    {
+     "start": 89.42,
+     "end": 90.56,
+     "teks": "Katanya cuma sampai",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 90.56,
+     "end": 91.72,
+     "teks": "nomor lima?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 91.76,
+     "end": 92.58,
+     "teks": "Iya.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 92.58,
+     "end": 94.19,
+     "teks": "Aku penasaran aja.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 95.18,
+     "end": 96.64,
+     "teks": "Aldo menekan tombol"
+    },
+    {
+     "start": 96.64,
+     "end": 97.36,
+     "teks": "rekam."
+    },
+    {
+     "start": 97.36,
+     "end": 98.39,
+     "teks": "Kerjain sendiri.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 98.96,
+     "end": 100.24,
+     "teks": "Sebelum mengirim,"
+    },
+    {
+     "start": 100.24,
+     "end": 101.24,
+     "teks": "ia memeriksa nama"
+    },
+    {
+     "start": 101.24,
+     "end": 102.02,
+     "teks": "di bagian atas"
+    },
+    {
+     "start": 102.02,
+     "end": 103.16,
+     "teks": "layar."
+    },
+    {
+     "start": 103.16,
+     "end": 104.45,
+     "teks": "Kali ini benar:"
+    },
+    {
+     "start": 104.45,
+     "end": 104.85,
+     "teks": "Gelly."
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "JANGAN",
+  "baris2": "DIKIRIM",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 104.67,
+  "end": 107.97,
+  "judul": "THE END",
+  "sub": "Salah Grup"
+ }
+}

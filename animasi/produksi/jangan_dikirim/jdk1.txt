@@ -1,0 +1,82 @@
+# judul: JANGAN | DIKIRIM
+# akhir: THE END | Salah Grup
+# gaya: 25d
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {mcu:gelly} (panik, gelly:telepon): Do, hapus! Itu grup kelas!
+
+[kamarAldoMalam] pinggirKasur=aldo
+NARATOR {mcu:aldo} (statis, aldo:hp): Jempol Aldo langsung berhenti.
+NARATOR {hp-grup} [Kelas 11 | >~0.23]: Di layar, pesan suaranya sudah terkirim. Durasinya dua puluh tiga detik.
+ALDO {cu:aldo} (kaget, aldo:hp): Hah?!
+NARATOR {lebar} (statis, aldo:hp): Padahal tadi Aldo cuma mau curhat ke Gelly.
+ALDO {mcu:aldo} (menirukan rekaman, aldo:rekamVn): “Pak Agus tuh kalau bilang tugas sedikit, jangan percaya. Sedikit halaman bukunya yang nggak dikerjain.”
+NARATOR {mcu:aldo} (statis, aldo:gulirHp): Aldo buru-buru menekan pesan itu. Sebuah balasan keburu muncul.
+NARATOR {hp-grup} [Kelas 11 | >~0.23 | Pak Agus: Aldo.]: Aldo menegakkan badan,
+NARATOR {mcu:aldo} (statis, aldo:tegakBadan): seolah Pak Agus bisa melihatnya dari layar.
+ALDO {mcu:aldo} (panik, aldo:hp): Gel. Beliau udah baca.
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {mcu:gelly} (cepat, gelly:telepon): Ya jawab!
+
+[kamarAldoMalam] pinggirKasur=aldo
+ALDO {mcu:aldo} (bingung, aldo:hp): Jawab apa?!
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {cu:gelly} (kesal, gelly:telepon): Masa aku! Yang kirim kamu!
+
+[kamarAldoMalam] pinggirKasur=aldo
+NARATOR {mcu:aldo} (statis, aldo:mengetik): Aldo mengetik, menghapus, lalu mengetik lagi.
+NARATOR {hp-grup} [Kelas 11 | >~0.23 | Pak Agus: Aldo. | >Maaf, Pak. Tadi saya bermaksud mengirim ke Gelly.]: Pesan itu terkirim.
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {mcu:gelly} (tak percaya, gelly:telepon): Kenapa nama aku ikut?!
+
+[kamarAldoMalam] pinggirKasur=aldo
+ALDO {mcu:aldo} (gugup, aldo:hp): Biar jujur!
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {mcu:gelly} (protes, gelly:telepon): Jujur nggak harus bawa alamat tujuan!
+
+[kamarAldoMalam] pinggirKasur=aldo
+NARATOR {hp-grup} [Kelas 11 | >Maaf, Pak. Tadi saya bermaksud mengirim ke Gelly. | #Pak Agus sedang mengetik…]: Tulisan “Pak Agus sedang mengetik” muncul.
+NARATOR {mcu:aldo} (statis, aldo:tahanNapas): Aldo menahan napas.
+NARATOR {hp-grup} [Kelas 11 | >Maaf, Pak. Tadi saya bermaksud mengirim ke Gelly. | Pak Agus: Tugasnya hanya nomor 1–5. Bapak sudah koreksi pengumumannya tadi sore.]: Aldo langsung menggulir percakapan ke atas.
+NARATOR {hp-grup} [Kelas 11 | Pak Agus: Koreksi: tugas matematika hanya nomor 1–5. | Gelly: !kucing]: Benar. Ada pesan koreksi dari Pak Agus, tepat di atas stiker kucing yang dikirim Gelly.
+ALDO {mcu:aldo} (lemas, aldo:hp): Aku udah ngerjain sampai nomor dua puluh.
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {mcu:gelly} (heran, gelly:telepon): Kamu nggak baca grup?
+
+[kamarAldoMalam] pinggirKasur=aldo
+ALDO {mcu:aldo} (kesal, aldo:hp): Ketutup stiker kamu!
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {mcu:gelly} (membela diri, gelly:telepon): Stikernya satu. Bukan tembok.
+
+[kamarAldoMalam] pinggirKasur=aldo
+NARATOR {lebar} (statis, aldo:hp, sfx=getar@bergetar): Ponsel Aldo kembali bergetar.
+NARATOR {hp-grup} [Kelas 11 | Pak Agus: Terima kasih sudah mengingatkan, Aldo. Besok Bapak tulis jumlah soalnya dengan lebih jelas.]: Aldo mengembuskan napas panjang.
+ALDO {mcu:aldo} (lega, aldo:hembusNapas): Syukurlah. Besok aku minta maaf langsung.
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {mcu:gelly} (penasaran, gelly:telepon): Terus nomor enam sampai dua puluh?
+
+[kamarAldoMalam] pinggirKasur=aldo
+ALDO {mcu:aldo} (mantap, aldo:hp): Anggap latihan.
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {mcu:gelly} (cepat, gelly:telepon): Foto nomor delapan, dong.
+
+[kamarAldoMalam] pinggirKasur=aldo
+NARATOR {cu:aldo} (statis, aldo:hp): Aldo menatap layar.
+ALDO {mcu:aldo} (curiga, aldo:hp): Katanya cuma sampai nomor lima?
+
+[kamarGelly] pinggirKasur=gelly
+GELLY {mcu:gelly} (santai, gelly:telepon): Iya. Aku penasaran aja.
+
+[kamarAldoMalam] pinggirKasur=aldo
+NARATOR {mcu:aldo} (statis, aldo:rekamVn): Aldo menekan tombol rekam.
+ALDO {mcu:aldo} (tegas, aldo:rekamVn): Kerjain sendiri.
+NARATOR {hp} [Gelly | Foto nomor delapan, dong. | >~0.02]: Sebelum mengirim, ia memeriksa nama di bagian atas layar. Kali ini benar: Gelly.
+NARATOR {akhir}: Selesai.

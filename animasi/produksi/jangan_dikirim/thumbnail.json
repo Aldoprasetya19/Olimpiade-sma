@@ -1,0 +1,31 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": [
+    "JANGAN",
+    "DIKIRIM"
+  ],
+  "kait": {
+    "jenis": "notif",
+    "pengirim": "Kelas 11",
+    "ikon": "11",
+    "isi": "Pak Agus: Aldo.",
+    "waktu": "baru saja",
+    "y": 1180
+  },
+  "kutipan": "\"Do, hapus! Itu grup kelas!\"",
+  "inset": {
+    "gambar": "thumb_inset.jpg",
+    "crop": [
+      110,
+      300,
+      610,
+      800
+    ]
+  },
+  "kait_bawah": [
+    "CURHATAN ALDO",
+    "MASUK GRUP KELAS!"
+  ],
+  "label": "THE END  •  SALAH GRUP",
+  "keluar": "../../output/thumbnail_jangan_dikirim.jpg"
+}

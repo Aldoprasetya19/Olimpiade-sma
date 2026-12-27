@@ -1,0 +1,772 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 134.67,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "GELLY": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "STEFAN": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 134.67,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.56,
+     "teks": "Do,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 0.56,
+     "end": 1.44,
+     "teks": "kok kameranya malah",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 1.44,
+     "end": 2.84,
+     "teks": "dikasih ke Stefan?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 2.84,
+     "end": 3.52,
+     "teks": "Aku yang nanya",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 3.52,
+     "end": 4.23,
+     "teks": "duluan!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 4.54,
+     "end": 5.86,
+     "teks": "Kamu nanya duluan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 5.86,
+     "end": 7.41,
+     "teks": "Stefan bayar duluan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 7.49,
+     "end": 8.18,
+     "teks": "Gelly menatap"
+    },
+    {
+     "start": 8.18,
+     "end": 8.96,
+     "teks": "kantong di tangan"
+    },
+    {
+     "start": 8.96,
+     "end": 9.79,
+     "teks": "Stefan."
+    },
+    {
+     "start": 9.86,
+     "end": 10.92,
+     "teks": "Isinya kamera lama"
+    },
+    {
+     "start": 10.92,
+     "end": 11.8,
+     "teks": "yang seminggu ini"
+    },
+    {
+     "start": 11.8,
+     "end": 12.84,
+     "teks": "dipajang Aldo di"
+    },
+    {
+     "start": 12.84,
+     "end": 13.41,
+     "teks": "status."
+    },
+    {
+     "start": 13.96,
+     "end": 14.84,
+     "teks": "Waktu pertama lihat"
+    },
+    {
+     "start": 14.84,
+     "end": 15.99,
+     "teks": "unggahannya,"
+    },
+    {
+     "start": 15.99,
+     "end": 16.62,
+     "teks": "Gelly langsung"
+    },
+    {
+     "start": 16.62,
+     "end": 17.42,
+     "teks": "gercep."
+    },
+    {
+     "start": 17.42,
+     "end": 18.72,
+     "teks": "Aldo membalas belum"
+    },
+    {
+     "start": 18.72,
+     "end": 19.75,
+     "teks": "sampai semenit."
+    },
+    {
+     "start": 20.02,
+     "end": 20.82,
+     "teks": "Masih.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 20.82,
+     "end": 21.63,
+     "teks": "Mau coba dulu?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 21.72,
+     "end": 22.6,
+     "teks": "Boleh.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 22.6,
+     "end": 23.26,
+     "teks": "Simpan buat aku,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 23.26,
+     "end": 23.65,
+     "teks": "ya.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 24.3,
+     "end": 25.1,
+     "teks": "Besoknya,"
+    },
+    {
+     "start": 25.1,
+     "end": 25.86,
+     "teks": "Gelly datang."
+    },
+    {
+     "start": 25.86,
+     "end": 26.6,
+     "teks": "Dia mencoba"
+    },
+    {
+     "start": 26.6,
+     "end": 27.62,
+     "teks": "kameranya,"
+    },
+    {
+     "start": 27.62,
+     "end": 28.88,
+     "teks": "memotret etalase,"
+    },
+    {
+     "start": 28.88,
+     "end": 29.62,
+     "teks": "lalu mengecek"
+    },
+    {
+     "start": 29.62,
+     "end": 30.42,
+     "teks": "hasilnya."
+    },
+    {
+     "start": 30.42,
+     "end": 31.76,
+     "teks": "Bagus juga.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 31.76,
+     "end": 32.93,
+     "teks": "Harga teman berapa?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 33.04,
+     "end": 33.72,
+     "teks": "Yang di status",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 33.72,
+     "end": 35.14,
+     "teks": "itu udah harga",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 35.14,
+     "end": 35.81,
+     "teks": "teman.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 35.9,
+     "end": 36.7,
+     "teks": "Kurangin lagi,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 36.7,
+     "end": 37.56,
+     "teks": "dong.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 37.56,
+     "end": 38.56,
+     "teks": "Masa persahabatan",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 38.56,
+     "end": 39.1,
+     "teks": "kita nggak ada",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 39.1,
+     "end": 39.95,
+     "teks": "nilainya?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 40.08,
+     "end": 41.06,
+     "teks": "Ada.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 41.06,
+     "end": 42.1,
+     "teks": "Makanya kamu boleh",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 42.1,
+     "end": 43.1,
+     "teks": "coba.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 43.1,
+     "end": 44.14,
+     "teks": "Kalau orang lain,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 44.14,
+     "end": 44.96,
+     "teks": "aku nggak izinin",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 44.96,
+     "end": 45.76,
+     "teks": "motret dagu aku",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 45.76,
+     "end": 46.77,
+     "teks": "dari bawah.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 46.85,
+     "end": 47.66,
+     "teks": "Gelly menurunkan"
+    },
+    {
+     "start": 47.66,
+     "end": 48.33,
+     "teks": "kamera."
+    },
+    {
+     "start": 48.91,
+     "end": 50.38,
+     "teks": "Ya udah.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 50.38,
+     "end": 51.47,
+     "teks": "Besok aku kabarin.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 52.16,
+     "end": 53.7,
+     "teks": "Besok lewat."
+    },
+    {
+     "start": 53.7,
+     "end": 54.54,
+     "teks": "Lusa juga."
+    },
+    {
+     "start": 54.54,
+     "end": 56.0,
+     "teks": "Tiap Aldo menanyakan"
+    },
+    {
+     "start": 56.0,
+     "end": 56.97,
+     "teks": "kepastian,"
+    },
+    {
+     "start": 57.08,
+     "end": 58.16,
+     "teks": "jawabannya tetap"
+    },
+    {
+     "start": 58.16,
+     "end": 58.71,
+     "teks": "sama."
+    },
+    {
+     "start": 58.9,
+     "end": 60.5,
+     "teks": "Sementara itu,"
+    },
+    {
+     "start": 60.5,
+     "end": 61.2,
+     "teks": "Stefan sudah dua"
+    },
+    {
+     "start": 61.2,
+     "end": 62.02,
+     "teks": "kali menanyakan"
+    },
+    {
+     "start": 62.02,
+     "end": 63.23,
+     "teks": "kamera tersebut."
+    },
+    {
+     "start": 63.88,
+     "end": 65.55,
+     "teks": "Pesan itu dibaca."
+    },
+    {
+     "start": 65.58,
+     "end": 66.26,
+     "teks": "Iya,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 66.26,
+     "end": 67.29,
+     "teks": "nanti aku kabarin.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 67.52,
+     "end": 69.09,
+     "teks": "Sampai toko tutup,"
+    },
+    {
+     "start": 69.09,
+     "end": 69.7,
+     "teks": "nggak ada kabar"
+    },
+    {
+     "start": 69.7,
+     "end": 70.29,
+     "teks": "lagi."
+    },
+    {
+     "start": 70.98,
+     "end": 71.9,
+     "teks": "Sekarang,"
+    },
+    {
+     "start": 71.9,
+     "end": 72.86,
+     "teks": "kamera itu sudah"
+    },
+    {
+     "start": 72.86,
+     "end": 73.83,
+     "teks": "di tangan Stefan."
+    },
+    {
+     "start": 74.0,
+     "end": 74.76,
+     "teks": "Kan aku bilang",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 74.76,
+     "end": 75.55,
+     "teks": "mau!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 75.82,
+     "end": 76.9,
+     "teks": "Aku nanya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 76.9,
+     "end": 78.34,
+     "teks": "“Jadi beli?” Kamu",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 78.34,
+     "end": 79.04,
+     "teks": "jawab,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 79.04,
+     "end": 80.42,
+     "teks": "“Nanti.” Aku juga",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 80.42,
+     "end": 81.3,
+     "teks": "udah kasih batas",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 81.3,
+     "end": 81.87,
+     "teks": "waktunya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 82.06,
+     "end": 83.3,
+     "teks": "Aku masih mikir.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 83.3,
+     "end": 84.68,
+     "teks": "Boleh.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 84.68,
+     "end": 85.34,
+     "teks": "Tapi aku nggak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 85.34,
+     "end": 86.32,
+     "teks": "bisa nyimpen terus",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 86.32,
+     "end": 86.96,
+     "teks": "kalau kamu belum",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 86.96,
+     "end": 87.65,
+     "teks": "pasti.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 87.86,
+     "end": 88.66,
+     "teks": "Gelly membuka"
+    },
+    {
+     "start": 88.66,
+     "end": 89.93,
+     "teks": "percakapan mereka."
+    },
+    {
+     "start": 90.02,
+     "end": 90.9,
+     "teks": "Ia membaca pesan"
+    },
+    {
+     "start": 90.9,
+     "end": 92.22,
+     "teks": "terakhirnya sendiri,"
+    },
+    {
+     "start": 92.22,
+     "end": 93.76,
+     "teks": "lalu mengunci layar."
+    },
+    {
+     "start": 93.76,
+     "end": 95.62,
+     "teks": "Iya juga.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 95.62,
+     "end": 96.58,
+     "teks": "Aku kira kamu",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 96.58,
+     "end": 97.79,
+     "teks": "bakal nunggu.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 97.96,
+     "end": 99.0,
+     "teks": "Makanya kemarin aku",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 99.0,
+     "end": 99.81,
+     "teks": "kabarin.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 100.18,
+     "end": 101.18,
+     "teks": "Iya.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 101.18,
+     "end": 102.18,
+     "teks": "Maaf,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 102.18,
+     "end": 102.58,
+     "teks": "Do.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 102.72,
+     "end": 103.6,
+     "teks": "Stefan mengeluarkan"
+    },
+    {
+     "start": 103.6,
+     "end": 105.04,
+     "teks": "kamera dan memasang"
+    },
+    {
+     "start": 105.04,
+     "end": 105.65,
+     "teks": "talinya."
+    },
+    {
+     "start": 105.84,
+     "end": 106.96,
+     "teks": "Emang kamu mau",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 106.96,
+     "end": 108.08,
+     "teks": "pakai buat apa,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 108.08,
+     "end": 108.38,
+     "teks": "Fan?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 108.38,
+     "end": 109.68,
+     "teks": "Belajar foto.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 109.68,
+     "end": 110.52,
+     "teks": "Kamu berdiri dekat",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 110.52,
+     "end": 110.96,
+     "teks": "pintu,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 110.96,
+     "end": 111.33,
+     "teks": "dong.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 111.61,
+     "end": 112.44,
+     "teks": "Gelly langsung"
+    },
+    {
+     "start": 112.44,
+     "end": 113.48,
+     "teks": "merapikan rambut"
+    },
+    {
+     "start": 113.48,
+     "end": 114.3,
+     "teks": "dan mengambil"
+    },
+    {
+     "start": 114.3,
+     "end": 115.07,
+     "teks": "posisi."
+    },
+    {
+     "start": 115.18,
+     "end": 116.52,
+     "teks": "Jangan dari bawah.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 116.52,
+     "end": 117.34,
+     "teks": "Aku udah tahu",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 117.34,
+     "end": 118.41,
+     "teks": "hasilnya jelek.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 118.66,
+     "end": 119.42,
+     "teks": "Stefan memotret"
+    },
+    {
+     "start": 119.42,
+     "end": 120.05,
+     "teks": "sekali,"
+    },
+    {
+     "start": 120.34,
+     "end": 121.3,
+     "teks": "lalu memperlihatkan"
+    },
+    {
+     "start": 121.3,
+     "end": 122.09,
+     "teks": "hasilnya."
+    },
+    {
+     "start": 122.28,
+     "end": 122.9,
+     "teks": "Nah,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 122.9,
+     "end": 124.08,
+     "teks": "ini bagus!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 124.08,
+     "end": 124.8,
+     "teks": "Kirim ke aku,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 124.8,
+     "end": 125.11,
+     "teks": "ya.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 125.3,
+     "end": 126.67,
+     "teks": "Lima ribu.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 126.7,
+     "end": 127.28,
+     "teks": "Lah,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 127.28,
+     "end": 128.31,
+     "teks": "harga teman?!",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 129.14,
+     "end": 130.22,
+     "teks": "Jangan ditawar",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 130.22,
+     "end": 131.18,
+     "teks": "seminggu lagi,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 131.18,
+     "end": 131.58,
+     "teks": "Gel.",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "MASIH",
+  "baris2": "DIJUAL?",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 131.37,
+  "end": 134.67,
+  "judul": "THE END",
+  "sub": "Harga Teman"
+ }
+}

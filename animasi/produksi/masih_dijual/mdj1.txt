@@ -1,0 +1,56 @@
+# judul: MASIH | DIJUAL?
+# akhir: THE END | Harga Teman
+# gaya: 25d
+
+[tokoDijual] kasirAldo=aldo depanMeja=gelly stefanDepan=stefan
+GELLY {dua} (protes): Do, kok kameranya malah dikasih ke Stefan? Aku yang nanya duluan!
+ALDO {mcu:aldo} (tegas): Kamu nanya duluan. Stefan bayar duluan.
+NARATOR {kantong} (statis, stefan:angkatKantong): Gelly menatap kantong di tangan Stefan.
+NARATOR {hp} [Status Aldo | !kamera Kamera lama, mulus. Minat? Chat aja.]: Isinya kamera lama yang seminggu ini dipajang Aldo di status.
+NARATOR {hp} [Aldo | !kamera Kamera lama, mulus. Minat? Chat aja. | >Masih dijual?]: Waktu pertama lihat unggahannya, Gelly langsung gercep. Aldo membalas belum sampai semenit.
+ALDO {hp} [Aldo | >Masih dijual? | Masih. Mau coba dulu?]: Masih. Mau coba dulu?
+GELLY {hp} [Aldo | >Masih dijual? | Masih. Mau coba dulu? | >Boleh. Simpan buat aku, ya.]: Boleh. Simpan buat aku, ya.
+
+[tokoDijualKemarin] kasirAldo=aldo depanMeja=gelly
+NARATOR {dua} (statis, gelly:cobaKamera): Besoknya, Gelly datang. Dia mencoba kameranya, memotret etalase, lalu mengecek hasilnya.
+GELLY {mcu:gelly} (tertarik, gelly:pegangKamera): Bagus juga. Harga teman berapa?
+ALDO {mcu:aldo} (santai): Yang di status itu udah harga teman.
+GELLY {dua} (menawar, gelly:pegangKamera): Kurangin lagi, dong. Masa persahabatan kita nggak ada nilainya?
+ALDO {mcu:aldo} (datar): Ada. Makanya kamu boleh coba. Kalau orang lain, aku nggak izinin motret dagu aku dari bawah.
+NARATOR {mcu:gelly} (statis, gelly:turunKamera): Gelly menurunkan kamera.
+GELLY {dua} (tertawa, gelly:pegangKamera): Ya udah. Besok aku kabarin.
+
+[tokoDijualMalam] kasirAldo=aldo
+NARATOR {mcu:aldo} (statis, aldo:hp): Besok lewat. Lusa juga. Tiap Aldo menanyakan kepastian,
+NARATOR {hp} [Gelly | >Jadi beli? | Tunggu dulu. Jangan dilepas, ya.]: jawabannya tetap sama.
+NARATOR {hp} [Stefan | Do, kamera yang di status masih ada? | Do? Kameranya masih?]: Sementara itu, Stefan sudah dua kali menanyakan kamera tersebut.
+NARATOR {hp} [Gelly | Tunggu dulu. Jangan dilepas, ya. | >Gel, aku tunggu sampai jam delapan malam ini. Kalau belum pasti, aku tawarkan ke Stefan.]: Pesan itu dibaca.
+GELLY {hp} [Gelly | >Gel, aku tunggu sampai jam delapan malam ini. Kalau belum pasti, aku tawarkan ke Stefan. | Iya, nanti aku kabarin.]: Iya, nanti aku kabarin.
+NARATOR {lebar} (statis, aldo:hp): Sampai toko tutup, nggak ada kabar lagi.
+
+[tokoDijual] kasirAldo=aldo depanMeja=gelly stefanDepan=stefan
+NARATOR {lebar} (statis, stefan:bawaKantong): Sekarang, kamera itu sudah di tangan Stefan.
+GELLY {dua} (kesal, stefan:bawaKantong): Kan aku bilang mau!
+ALDO {mcu:aldo} (tegas, stefan:bawaKantong): Aku nanya, “Jadi beli?” Kamu jawab, “Nanti.” Aku juga udah kasih batas waktunya.
+GELLY {mcu:gelly} (membela diri, stefan:bawaKantong): Aku masih mikir.
+ALDO {dua} (tenang, stefan:bawaKantong): Boleh. Tapi aku nggak bisa nyimpen terus kalau kamu belum pasti.
+NARATOR {cu:gelly} (statis, gelly:hp, stefan:bawaKantong): Gelly membuka percakapan mereka.
+NARATOR {hp} [Aldo | >Iya, nanti aku kabarin.]: Ia membaca pesan terakhirnya sendiri, lalu mengunci layar.
+GELLY {mcu:gelly} (mengalah, stefan:bawaKantong): Iya juga. Aku kira kamu bakal nunggu.
+ALDO {mcu:aldo} (jujur, stefan:bawaKantong): Makanya kemarin aku kabarin.
+GELLY {dua} (menyesal, stefan:bawaKantong): Iya. Maaf, Do.
+NARATOR {mcu:stefan} (statis, stefan:keluarkanKamera): Stefan mengeluarkan kamera dan memasang talinya.
+GELLY {dua} (penasaran, stefan:pegangKamera): Emang kamu mau pakai buat apa, Fan?
+STEFAN {mcu:stefan} (santai, stefan:pegangKamera): Belajar foto. Kamu berdiri dekat pintu, dong.
+NARATOR {mcu:gelly} (statis, gelly:rapikanRambut, stefan:pegangKamera): Gelly langsung merapikan rambut
+
+[tokoDijualPintu] kasirAldo=aldo dekatPintu=gelly stefanPintu=stefan
+NARATOR {pintu} (statis, gelly:jalanPintu, stefan:pegangKamera): dan mengambil posisi.
+GELLY {mcu:gellyP} (percaya diri, gelly:gayaFoto, stefan:pegangKamera): Jangan dari bawah. Aku udah tahu hasilnya jelek.
+NARATOR {mcu:stefanP} (statis, stefan:potretKamera, gelly:gayaFoto): Stefan memotret sekali,
+NARATOR {dua} (statis, stefan:tunjukHasil, gelly:lihatHasil): lalu memperlihatkan hasilnya.
+GELLY {dua} (senang, stefan:tunjukHasil): Nah, ini bagus! Kirim ke aku, ya.
+STEFAN {mcu:stefanP} (iseng, stefan:pegangKamera): Lima ribu.
+GELLY {mcu:gellyP} (protes, stefan:pegangKamera): Lah, harga teman?!
+ALDO {lebar} (tertawa, stefan:pegangKamera): Jangan ditawar seminggu lagi, Gel.
+NARATOR {akhir}: Selesai.

@@ -434,3 +434,8 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Malam, dua kamar bergantian (bicara lewat telepon): `kamarAldoMalam` (Aldo `pinggirKasur`) dan `kamarGelly` (Gelly `pinggirKasur`, pose `telepon`). Kamera utama `mcu:*`, close-up hanya momen kaget/kesal.
 - Chat: pesan suara `~0.23` (tampil 0:23; pakai titik karena ':' memisah nama di grup), `>~0.02` = pesan suara sendiri; stiker `!kucing`; `#Pak Agus sedang mengetik…` = baris sistem.
 - Pose (`aksiIbu`, berlaku juga di kamarGelly): `tegakBadan`, `tahanNapas`, `hembusNapas`, `rekamVn` (ponsel didekatkan ke mulut), `gulirHp`.
+
+### MASIH | DIJUAL? (mdj1)
+- Lokasi `tokoDijual*` (toko sembako, sore/pagi/malam/pintu): Aldo `kasirAldo` (kursi di balik meja kasir), Gelly `depanMeja`, Stefan `stefanDepan`; adegan foto: Gelly `dekatPintu`, Stefan `stefanPintu`. Kamera disetel manual (sudut otomatis tertabrak kepala/meja): `dua` = samping meja, `mcu:*`, `kantong`, `pintu`, `mcu:gellyP`, `mcu:stefanP`.
+- Pose `aksiDijual`: `bawaKantong`, `angkatKantong`, `keluarkanKamera` (kamera keluar dari kantong + tali), `pegangKamera`, `cobaKamera`/`potretKamera` (kilat), `turunKamera`, `tunjukHasil`, `lihatHasil`, `rapikanRambut`, `jalanPintu` (langkah berbasis jarak), `gayaFoto`.
+- Chat: foto `!kamera` = unggahan status kamera dijual.

@@ -1,0 +1,10 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": ["MASIH", "DIJUAL?"],
+  "kait": {"jenis": "notif", "pengirim": "Gelly", "ikon": "G", "isi": "Tunggu dulu. Jangan dilepas, ya.", "waktu": "kemarin", "y": 1180},
+  "kutipan": "\"Kan aku bilang mau!\"",
+  "inset": {"gambar": "thumb_inset.jpg", "crop": [110, 60, 610, 560]},
+  "kait_bawah": ["NANYA DULUAN,", "KALAH SAMA YANG BAYAR!"],
+  "label": "THE END  •  HARGA TEMAN",
+  "keluar": "../../output/thumbnail_masih_dijual.jpg"
+}

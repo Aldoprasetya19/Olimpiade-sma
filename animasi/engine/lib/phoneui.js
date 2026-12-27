@@ -144,6 +144,12 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
     for (let i = 0; i < 24; i++) { const hh = 6 + Math.abs(Math.sin(i * 1.7) * 22) * (0.5 + 0.5 * Math.abs(Math.cos(i * 0.6))); ctx.fillStyle = i < 3 ? '#34b7f1' : (m.me ? '#7fbfa8' : '#9aa7ae'); ctx.fillRect(x + 70 + i * 9, cyy - hh / 2, 5, hh); }
     ctx.fillStyle = dark ? '#aab' : '#667781'; ctx.font = `600 20px ${F}`; ctx.textAlign = 'left'; ctx.fillText(m.dur || '0:23', x + 70, cyy + 40);
     ctx.fillStyle = m.me ? '#1f8f6a' : '#54656f'; ctx.beginPath(); ctx.arc(x + w - 34, cyy, 22, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#fff'; ctx.font = `800 22px ${F}`; ctx.textAlign = 'center'; ctx.fillText('🎤', x + w - 34, cyy + 8);
+  } else if (m.kind === 'foto' && m.img === 'kamera') { // status: kamera lama dijual
+    const ix = x + 10, iy = cy + 4, iw = w - 20, ihh = 250; ctx.fillStyle = '#e9dcc6'; rr(ctx, ix, iy, iw, ihh, 12); ctx.fill();
+    ctx.fillStyle = '#1d1d1f'; rr(ctx, ix + iw / 2 - 95, iy + 70, 190, 120, 18); ctx.fill(); rr(ctx, ix + iw / 2 - 20, iy + 50, 70, 30, 6); ctx.fill();
+    ctx.fillStyle = '#333'; ctx.beginPath(); ctx.arc(ix + iw / 2, iy + 130, 48, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#4a6a8a'; ctx.beginPath(); ctx.arc(ix + iw / 2, iy + 130, 30, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#c0392b'; ctx.fillRect(ix + iw / 2 - 95, iy + 90, 14, 12); ctx.fillStyle = '#fff'; rr(ctx, ix + 14, iy + 14, 130, 34, 8); ctx.fill(); ctx.fillStyle = '#c0392b'; ctx.font = `800 20px ${F}`; ctx.textAlign = 'left'; ctx.fillText('DIJUAL', ix + 40, iy + 38);
+    if (m.text) { ctx.fillStyle = dark ? '#e9edef' : '#111'; ctx.font = `500 23px ${F}`; ctx.fillText(m.text, x + 18, iy + ihh + 30); }
   } else if (m.kind === 'foto' && m.img === 'kucing') { // stiker kucing
     const cx = x + w / 2, cyy = cy + 104; ctx.fillStyle = '#f3a648'; ctx.beginPath(); ctx.arc(cx, cyy, 70, 0, Math.PI * 2); ctx.fill();
     for (const sd of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx + sd * 62, cyy - 30); ctx.lineTo(cx + sd * 52, cyy - 96); ctx.lineTo(cx + sd * 14, cyy - 62); ctx.closePath(); ctx.fill(); }

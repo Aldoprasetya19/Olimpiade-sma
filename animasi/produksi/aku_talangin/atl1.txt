@@ -1,21 +1,22 @@
 # judul: AKU | TALANGIN
 # akhir: THE END | Dua Belas Ribu
 # gaya: 25d
+# jam: 14.43
 
-[kantinTalang] aldoB=aldo stefanB=stefan gellyBerdiri=gelly
+[angkringan] aldoB=aldo stefanB=stefan gellyBerdiri=gelly penjualA=penjual
 STEFAN {dua} (heran, stefan:hp, gelly:pegangGelas): Katanya nggak punya uang. Itu minuman siapa?
 GELLY {mcu:gelly} (santai, gelly:pegangGelas, stefan:hp): Punyaku. Kenapa?
 NARATOR {mcu:stefan} (statis, stefan:hp, gelly:pegangGelas): Stefan menatap gelas besar di tangan Gelly, lalu mengunci layar ponselnya.
 STEFAN {mcu:stefan} (tegas, gelly:pegangGelas): Berarti dua belas ribu aku bisa kamu balikin sekarang?
 
-[kantinTalangDulu] aldoB=aldo stefanB=stefan gellyUjung=gelly
+[angkringanDulu] aldoB=aldo stefanB=stefan gellyUjung=gelly penjualA=penjual
 NARATOR {dua} (statis, gelly:cariDompet): Tiga hari sebelumnya, Gelly lupa membawa dompet waktu mereka makan di kantin.
 GELLY {mcu:gelly} (meminta): Fan, talangin dulu, ya. Besok aku ganti.
 STEFAN {mcu:stefan} (santai, stefan:sodorUang): Iya. Dua belas ribu.
 NARATOR {hp} [Gelly | Fan, besok ya. Dompetku ketinggalan lagi. | Belum ada uang kecil, Fan.]: Besoknya, Gelly lupa lagi. Lusa, katanya belum ada uang kecil.
 NARATOR {hp} [Gelly | Belum ada uang kecil, Fan. | %Gel, yang dua belas ribu kemarin jangan lupa, ya]: Stefan sempat mau mengingatkan, tapi pesan yang sudah diketik malah dihapus.
 
-[kantinTalang] aldoB=aldo stefanB=stefan gellyBerdiri=gelly
+[angkringan] aldoB=aldo stefanB=stefan gellyBerdiri=gelly penjualA=penjual
 GELLY {mcu:gelly} (meremehkan, gelly:pegangGelas): Ya ampun, Fan. Dua belas ribu doang. Nggak bakal aku bawa kabur.
 STEFAN {mcu:stefan} (menahan kesal, gelly:pegangGelas): Kalau cuma dua belas ribu, kenapa susah dibalikin?
 NARATOR {cu:gelly} (statis, gelly:adukGelas): Gelly berhenti mengaduk minumannya.
@@ -24,7 +25,7 @@ STEFAN {dua} (tegas, gelly:pegangGelas): Aku juga nggak enak nagih terus. Tapi w
 NARATOR {tas} (statis, aldo:geserTas, gelly:pegangGelas): Aldo menggeser tasnya dari kursi kosong.
 NARATOR {dua} (statis, gelly:dudukUjung): Gelly duduk,
 
-[kantinTalangDuduk] aldoB=aldo stefanB=stefan gellyUjung=gelly
+[angkringanDuduk] aldoB=aldo stefanB=stefan gellyUjung=gelly penjualA=penjual
 NARATOR {mcu:gelly} (statis, gelly:hp): lalu mengeluarkan ponsel.
 GELLY {mcu:gelly} (mengalah, gelly:hp): Ya udah. Sini nomor kamu. Aku transfer.
 STEFAN {mcu:stefan} (datar): Chat kita ada.
@@ -46,7 +47,7 @@ NARATOR {mcu:gelly} (statis, gelly:hp): Gelly tertawa kecil sambil membuka aplik
 GELLY {hp-pengingat} [Pengingat | Uang Stefan, jangan dipakai]: Oke. Ini aku tulis.
 NARATOR {pergi} (statis, stefan:pergiPenjual): Stefan berdiri menuju penjual makanan.
 
-[kantinTalangDuduk] aldoB=aldo gellyUjung=gelly
+[angkringanDuduk] aldoB=aldo gellyUjung=gelly penjualA=penjual
 NARATOR {mcu:gelly} (statis, gelly:angkatGelas): Gelly mengangkat gelasnya, lalu melirik Aldo.
 GELLY {dua} (menawarkan, gelly:pegangGelas): Kamu mau pesan juga?
 ALDO {mcu:aldo} (santai): Nggak. Uangku pas buat makan.

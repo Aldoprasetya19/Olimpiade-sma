@@ -192,17 +192,17 @@ LOKASI.kantinPagi = { ...KS, slot: KSL, kam: KSK, grade: 'pagi' };
 LOKASI.kantinHp = { ...LOKASI.kantinPagi, setOpts: { hpMeja: 'justin' } };
 LOKASI.kantinHpEki = { ...LOKASI.kantinPagi, setOpts: { hpMeja: true } };
 // AKU | TALANGIN (atl1): Aldo & Stefan di bangku, Gelly datang membawa es; kursi kosong di ujung meja berisi tas Aldo
-const KTL = { ...KS, grade: 'pagi', slot: { ...KS.slot, aldoB: [-0.75, -1.88, 0, true], stefanB: [0.3, -1.88, 0, true], gellyBerdiri: [-1.95, -0.3, 2.34, false], gellyUjung: [-1.95, -1.2, Math.PI / 2, true] },
+const KTL = { ...KS, set: 'angkringan', grade: 'pagi', bounds: [-6.6, 6.6, -5.4, 5.6], slot: { penjualA: [1.9, -5.15, 0, false],  aldoB: [-0.75, -1.88, 0, true], stefanB: [0.3, -1.88, 0, true], gellyBerdiri: [-1.95, -0.3, 2.34, false], gellyUjung: [-1.95, -1.2, Math.PI / 2, true] },
   kam: { lebar: { pos: [0.6, 2.9, 4.4], look: [-0.6, 1.1, -1.4], fov: 56 }, dua: { pos: [1.6, 2.6, 3.0], look: [-1.25, 1.3, -0.9], fov: 60 },
     'mcu:aldo': { pos: [-1.2, 2.4, 1.4], look: [-0.75, 1.3, -1.88], fov: 50 }, 'cu:aldo': { pos: [-1.1, 2.2, 0.8], look: [-0.75, 1.5, -1.88], fov: 46 },
     'mcu:stefan': { pos: [0.8, 2.4, 1.4], look: [0.3, 1.3, -1.88], fov: 50 }, 'cu:stefan': { pos: [0.7, 2.2, 0.8], look: [0.3, 1.5, -1.88], fov: 46 },
     'mcu:gelly': { pos: [0.9, 2.4, -0.6], look: [-1.95, 1.45, -0.3], fov: 48 }, 'cu:gelly': { pos: [0.4, 2.2, -0.5], look: [-1.95, 1.7, -0.3], fov: 44 },
     tas: { pos: [-0.6, 2.3, 1.6], look: [-1.4, 0.8, -1.5], fov: 54 } } };
 const KTD = { ...KTL.kam, dua: { pos: [1.6, 2.6, 2.6], look: [-0.8, 1.2, -1.4], fov: 56 }, 'mcu:gelly': { pos: [0.6, 2.3, -0.6], look: [-1.95, 1.25, -1.2], fov: 50 }, 'cu:gelly': { pos: [0.1, 2.1, -0.8], look: [-1.95, 1.5, -1.2], fov: 44 },
-  pergi: { pos: [3.6, 2.6, 1.8], look: [0.9, 1.2, -3.0], fov: 60 } };
-LOKASI.kantinTalang = { ...KTL, setOpts: { kursiUjung: true, tas: 'kursi' } };
-LOKASI.kantinTalangDuduk = { ...KTL, kam: KTD, setOpts: { kursiUjung: true, tas: 'bangku', gelasMeja: true } };
-LOKASI.kantinTalangDulu = { ...KTL, kam: KTD, grade: 'sore', setOpts: { kursiUjung: true, tas: 'bangku' } };
+  pergi: { pos: [2.3, 2.5, 2.4], look: [1.3, 1.2, -3.6], fov: 58 } };
+LOKASI.angkringan = { ...KTL, setOpts: { kursiUjung: true, tas: 'kursi' } };
+LOKASI.angkringanDuduk = { ...KTL, kam: KTD, setOpts: { kursiUjung: true, tas: 'bangku', gelasMeja: true } };
+LOKASI.angkringanDulu = { ...KTL, kam: KTD, grade: 'kenangan', setOpts: { kursiUjung: true, tas: 'bangku' } };
 LOKASI.kantinTebal = { ...LOKASI.kantinPagi, setOpts: { kursiLara: true, amplop: true, uang: true } };
 // stb1: Eki & Lara berhadapan (tidak menoleh ke Justin); kamera lebih banyak two-shot & medium, sedikit close-up
 const KSB = { ...KSK, dua: { pos: [1.6, 2.6, 0.8], look: [-0.4, 1.3, -1.2], fov: 56 },
@@ -294,7 +294,7 @@ LOKASI.belakangPanggung = { set: 'belakangPanggung', grade: 'panggung', bounds: 
 const blocked = (L, x, z) => (L.blocks || []).some(([a, b, c, d]) => x > a && x < b && z > c && z < d);
 const headY = (sit) => (sit ? 1.73 : 1.98);
 const PEREMPUAN = []; // tokoh tetap ada di TOKOH (cast.js); nama asing dianggap figuran laki-laki
-const SEKOLAH = ['kantinTalang', 'kantinTalangDuduk', 'kantinTalangDulu', 'kantinSekolah', 'kantinPagi', 'kantinHp', 'kantinHpEki', 'kantinKursi', 'kantinDuduk', 'kantinUang', 'kantinAmplop', 'kantinTebal', 'kantinBalik', 'kantinStruk', 'kantinBukuTaruh', 'kantinBuku', 'kantinBukuTengah', 'luarAula', 'aulaDalam', 'panggungSekolah', 'balkon', 'lorong11', 'terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
+const SEKOLAH = ['kantinSekolah', 'kantinPagi', 'kantinHp', 'kantinHpEki', 'kantinKursi', 'kantinDuduk', 'kantinUang', 'kantinAmplop', 'kantinTebal', 'kantinBalik', 'kantinStruk', 'kantinBukuTaruh', 'kantinBuku', 'kantinBukuTengah', 'luarAula', 'aulaDalam', 'panggungSekolah', 'balkon', 'lorong11', 'terasLab', 'lorong10', 'tangga', 'ruangBK', 'studio', 'panggung', 'panggungSore', 'panggungSorot', 'panggungGelap', 'panggungSenter', 'belakangPanggung', 'bazar', 'bazarSepi', 'bazarGabung', 'bazarMotor', 'bazarPanggung', 'parkiran12', 'kelas', 'koridor', 'kantin', 'lobi', 'lobiPiala', 'gudang', 'gudangKejutan', 'gerbang', 'gerbangSore', 'lapangan', 'ruangGuru'];
 const castMake = (key, loc) => {
   if (/#syal$/.test(key)) { const c = castMake(key.replace(/#syal$/, ''), loc); syal(c); return c; }
   const [k, opt] = key.split('#'); // mis. "dimas#perban"
@@ -784,7 +784,7 @@ export function autoShot(d) {
           if (/^tamanKota/.test(d.loc)) p = aksiTaman(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^(kantin|kamarLara|kamarEki)/.test(d.loc)) p = aksiJanji(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^(tokoIbu|kamarAldo|kamarGelly)/.test(d.loc)) p = aksiIbu(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
-          if (/^kantinTalang/.test(d.loc)) p = aksiTalang(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
+          if (/^angkringan/.test(d.loc)) p = aksiTalang(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^tokoDijual/.test(d.loc)) p = aksiDijual(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^(depanToko|dalamToko)/.test(d.loc)) p = aksiToko(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'rumahGelly') p = aksiRumah(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
@@ -1073,7 +1073,7 @@ function aksiTalang(name, c, p, t, LT, LD, S, ps) {
   if (ps === 'angguk') p = campur(p, { headX: 0.22 * Math.max(0, Math.sin(Math.PI * Math.min(1, Math.max(0, LT - LD * 0.55) / 0.5))) }, 1);
   if (ps === 'pergiPenjual') { // berdiri dari bangku → mundur keluar bangku → berjalan ke kios
     const bx = U.bx ??= c.root.position.x, bz = U.bz ??= c.root.position.z, bangun = mulus(0.1, 0.9, LT);
-    const J = U.J ??= jalur([{ x: bx, z: bz - 0.4 }, { x: bx + 1.3, z: bz - 1.0 }, { x: bx + 1.6, z: -4.2 }]), q = (LT - 1.1) / Math.max(1.8, LD - 1.4), sj = trap(Math.max(0, Math.min(1, q))) * J.L, pp = diJalur(J, sj);
+    const J = U.J ??= jalur([{ x: bx, z: bz - 0.4 }, { x: bx + 1.3, z: bz - 1.0 }, { x: bx + 0.6, z: -3.45 }]), q = (LT - 1.1) / Math.max(1.8, LD - 1.4), sj = trap(Math.max(0, Math.min(1, q))) * J.L, pp = diJalur(J, sj);
     if (LT < 1.1) { c.root.position.z = bz - 0.4 * mulus(0.5, 1.0, LT); p = campur(POSES.duduk, combine(POSES.berdiri, { torsoX: 0.2 * (1 - mulus(0.6, 1.0, LT)) }), bangun); }
     else { c.root.position.x = pp.x; c.root.position.z = pp.z; c.root.rotation.y = arahJalur(J, Math.max(0.01, sj), Math.PI); p = q < 1 ? lp(c, sj, J.L) : POSES.berdiri; } }
   if (ps === 'bangkit') { const k = mulus(0.3, 1.2, LT); p = campur(POSES.duduk, combine(POSES.berdiri, { torsoX: 0.25 * (1 - mulus(0.8, 1.2, LT)) }), k);

@@ -1,0 +1,55 @@
+# judul: AKU | TALANGIN
+# akhir: THE END | Dua Belas Ribu
+# gaya: 25d
+
+[kantinTalang] aldoB=aldo stefanB=stefan gellyBerdiri=gelly
+STEFAN {dua} (heran, stefan:hp, gelly:pegangGelas): Katanya nggak punya uang. Itu minuman siapa?
+GELLY {mcu:gelly} (santai, gelly:pegangGelas, stefan:hp): Punyaku. Kenapa?
+NARATOR {mcu:stefan} (statis, stefan:hp, gelly:pegangGelas): Stefan menatap gelas besar di tangan Gelly, lalu mengunci layar ponselnya.
+STEFAN {mcu:stefan} (tegas, gelly:pegangGelas): Berarti dua belas ribu aku bisa kamu balikin sekarang?
+
+[kantinTalangDulu] aldoB=aldo stefanB=stefan gellyUjung=gelly
+NARATOR {dua} (statis, gelly:cariDompet): Tiga hari sebelumnya, Gelly lupa membawa dompet waktu mereka makan di kantin.
+GELLY {mcu:gelly} (meminta): Fan, talangin dulu, ya. Besok aku ganti.
+STEFAN {mcu:stefan} (santai, stefan:sodorUang): Iya. Dua belas ribu.
+NARATOR {hp} [Gelly | Fan, besok ya. Dompetku ketinggalan lagi. | Belum ada uang kecil, Fan.]: Besoknya, Gelly lupa lagi. Lusa, katanya belum ada uang kecil.
+NARATOR {hp} [Gelly | Belum ada uang kecil, Fan. | %Gel, yang dua belas ribu kemarin jangan lupa, ya]: Stefan sempat mau mengingatkan, tapi pesan yang sudah diketik malah dihapus.
+
+[kantinTalang] aldoB=aldo stefanB=stefan gellyBerdiri=gelly
+GELLY {mcu:gelly} (meremehkan, gelly:pegangGelas): Ya ampun, Fan. Dua belas ribu doang. Nggak bakal aku bawa kabur.
+STEFAN {mcu:stefan} (menahan kesal, gelly:pegangGelas): Kalau cuma dua belas ribu, kenapa susah dibalikin?
+NARATOR {cu:gelly} (statis, gelly:adukGelas): Gelly berhenti mengaduk minumannya.
+GELLY {mcu:gelly} (membela diri, gelly:pegangGelas): Aku kan cuma belum sempat.
+STEFAN {dua} (tegas, gelly:pegangGelas): Aku juga nggak enak nagih terus. Tapi waktu kamu butuh, aku langsung bantu.
+NARATOR {tas} (statis, aldo:geserTas, gelly:pegangGelas): Aldo menggeser tasnya dari kursi kosong.
+NARATOR {dua} (statis, gelly:dudukUjung): Gelly duduk,
+
+[kantinTalangDuduk] aldoB=aldo stefanB=stefan gellyUjung=gelly
+NARATOR {mcu:gelly} (statis, gelly:hp): lalu mengeluarkan ponsel.
+GELLY {mcu:gelly} (mengalah, gelly:hp): Ya udah. Sini nomor kamu. Aku transfer.
+STEFAN {mcu:stefan} (datar): Chat kita ada.
+NARATOR {mcu:gelly} (statis, gelly:hp): Gelly membuka percakapan mereka. Pesan terakhir dari Stefan masih terlihat.
+NARATOR {hp} [Stefan | Gel, titip balikin yang kemarin, ya. Aku mau pakai buat beli makan. | >!jempol]: Di bawahnya ada balasan Gelly: stiker jempol.
+NARATOR {cu:gelly} (statis, gelly:hp): Gelly membaca pesan itu sekali lagi.
+GELLY {mcu:gelly} (menyesal, gelly:hp): Aku kira kamu belum butuh.
+STEFAN {mcu:stefan} (tegas): Harus butuh dulu baru kamu balikin?
+NARATOR {mcu:gelly} (statis, gelly:hp): Gelly menunduk sebentar,
+NARATOR {hp-transfer} [Transfer | Stefan | 12.000]: lalu mengetik nominal transfer.
+GELLY {dua} (sungguh-sungguh, gelly:hp): Iya. Salah aku. Maaf, Fan.
+NARATOR {mcu:stefan} (statis, stefan:hp, sfx=ding@berbunyi): Ponsel Stefan berbunyi.
+NARATOR {hp-notif} [m-Banking | Transfer masuk Rp12.000 dari Gelly]: Dua belas ribu sudah masuk.
+STEFAN {mcu:stefan} (lebih tenang, stefan:hp): Makasih.
+GELLY {mcu:gelly} (canggung): Makasih juga udah bantu kemarin. Besok-besok kalau aku lupa, tagih aja.
+STEFAN {dua} (cepat): Besok-besok kamu pasang pengingat.
+ALDO {mcu:aldo} (menimpali): Judulnya jangan “bayar utang”. Tulis “uang Stefan, jangan dipakai”.
+NARATOR {mcu:gelly} (statis, gelly:hp): Gelly tertawa kecil sambil membuka aplikasi pengingat.
+GELLY {hp-pengingat} [Pengingat | Uang Stefan, jangan dipakai]: Oke. Ini aku tulis.
+NARATOR {pergi} (statis, stefan:pergiPenjual): Stefan berdiri menuju penjual makanan.
+
+[kantinTalangDuduk] aldoB=aldo gellyUjung=gelly
+NARATOR {mcu:gelly} (statis, gelly:angkatGelas): Gelly mengangkat gelasnya, lalu melirik Aldo.
+GELLY {dua} (menawarkan, gelly:pegangGelas): Kamu mau pesan juga?
+ALDO {mcu:aldo} (santai): Nggak. Uangku pas buat makan.
+NARATOR {cu:gelly} (statis, gelly:angguk): Gelly membuka mulut, hampir menawarkan talangan. Lalu dia mengangguk.
+GELLY {dua} (biasa, gelly:bangkit, aldo:bangkit): Oke. Aku temenin ke sana.
+NARATOR {akhir}: Selesai.

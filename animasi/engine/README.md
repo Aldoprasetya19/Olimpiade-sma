@@ -439,3 +439,9 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Lokasi `tokoDijual*` (toko sembako, sore/pagi/malam/pintu): Aldo `kasirAldo` (kursi di balik meja kasir), Gelly `depanMeja`, Stefan `stefanDepan`; adegan foto: Gelly `dekatPintu`, Stefan `stefanPintu`. Kamera disetel manual (sudut otomatis tertabrak kepala/meja): `dua` = samping meja, `mcu:*`, `kantong`, `pintu`, `mcu:gellyP`, `mcu:stefanP`.
 - Pose `aksiDijual`: `bawaKantong`, `angkatKantong`, `keluarkanKamera` (kamera keluar dari kantong + tali), `pegangKamera`, `cobaKamera`/`potretKamera` (kilat), `turunKamera`, `tunjukHasil`, `lihatHasil`, `rapikanRambut`, `jalanPintu` (langkah berbasis jarak), `gayaFoto`.
 - Chat: foto `!kamera` = unggahan status kamera dijual.
+
+### AKU | TALANGIN (atl1)
+- Lokasi `kantinTalang*` (Talang / TalangDuduk / TalangDulu): Aldo `aldoB` & Stefan `stefanB` di bangku, Gelly `gellyBerdiri` lalu `gellyUjung` (kursi kosong di ujung meja, `setOpts.kursiUjung`, tas Aldo `tas: 'kursi'|'bangku'`, `gelasMeja`).
+- Pose `aksiTalang`: `pegangGelas`, `adukGelas`, `angkatGelas`, `geserTas`, `dudukUjung` (jalan → berbalik → duduk), `cariDompet`, `sodorUang`, `angguk`, `pergiPenjual` (berdiri → jalan ke kios), `bangkit`.
+- Layar baru: `{hp-transfer} [Transfer | Penerima | 12.000]`, `{hp-pengingat} [Pengingat | judul]`; chat: `%teks` = draf diketik lalu dihapus, stiker `!jempol`.
+- Catatan parser: jenis layar baru harus ditambahkan ke DUA daftar di baris `d['phone']` (next(...) dan any(...)).

@@ -101,6 +101,9 @@ export function camilan() { // bungkus keripik
   const t = canvasTex(128, 160, (x) => { x.fillStyle = '#e67e22'; x.fillRect(0, 0, 128, 160); x.fillStyle = '#c0392b'; x.fillRect(0, 50, 128, 50); x.fillStyle = '#fff'; x.font = 'bold 30px Oswald'; x.textAlign = 'center'; x.fillText('KRIPIK', 64, 86); });
   g.add(mesh(rbox(0.2, 0.26, 0.07, 0.03), toon('#ffffff', { map: t }))); return g;
 }
+export function esGelas() { const g = new THREE.Group(); const m = mesh(new THREE.CylinderGeometry(0.085, 0.07, 0.28, 16), toon('#e8a24a', { transparent: true, opacity: 0.88 })); m.position.y = 0.14; g.add(m);
+  const tutup = mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.02, 16), toon('#f4f4f4', { transparent: true, opacity: 0.7 })); tutup.position.y = 0.29; g.add(tutup);
+  const sd = mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.22, 8), toon('#e74c3c')); sd.position.set(0.02, 0.38, 0); sd.rotation.z = 0.15; sd.name = 'sedotan'; g.add(sd); return g; }
 export function glass(color = '#d9eef7') { const m = mesh(new THREE.CylinderGeometry(0.08, 0.07, 0.24, 16), toon(color, { transparent: true, opacity: 0.8 })); m.position.y = 0.12; const g = new THREE.Group(); g.add(m); return g; }
 export function plant() {
   const g = new THREE.Group(); g.add(box(0.4, 0.4, 0.4, '#a0522d', [0, 0.2, 0], { round: 0.05 }));
@@ -894,6 +897,11 @@ export const SETS = {
       if (isi) for (const [dx, dz] of isi) { const pl = plate(); pl.position.set(x + dx, 0.8, z + dz); scene.add(pl); const gl = glass('#f5b041'); gl.position.set(x + dx + 0.3, 0.8, z + dz - 0.1); scene.add(gl); } };
     meja(0, -1.2, [[-0.55, -0.15], [0.55, -0.15]]); meja(-4.6, -2.6, [[-0.5, 0], [0.6, 0.1]]); meja(4.6, -2.6, [[0.2, 0]]);
     if (o.kursiLara) { const ch = chair('#3d7a9a'); ch.name = 'kursiLara'; ch.scale.set(0.8, 1, 0.8); ch.position.set(-0.55, 0, o.kursiLara === 'tarik' ? -0.45 : 0.0); ch.rotation.y = Math.PI; scene.add(ch); }
+    if (o.kursiUjung) { // AKU | TALANGIN: kursi kosong di ujung meja (menghadap +x), tas Aldo di kursi / di bangku, gelas es Gelly di meja
+      const ch = chair('#3d7a9a'); ch.name = 'kursiUjung'; ch.scale.set(0.8, 1, 0.8); ch.position.set(-1.95, 0, -1.2); ch.rotation.y = Math.PI / 2; scene.add(ch);
+      const tas = new THREE.Group(); tas.name = 'tasAldo'; tas.add(box(0.42, 0.34, 0.2, '#2c3e66', [0, 0.17, 0], { round: 0.05 })); tas.add(box(0.3, 0.12, 0.03, '#1d2a48', [0, 0.12, 0.11])); tas.add(box(0.2, 0.04, 0.04, '#1d2a48', [0, 0.37, 0]));
+      if (o.tas === 'bangku') tas.position.set(-1.2, 0.48, -1.95); else { tas.position.set(-1.95, 0.5, -1.2); tas.rotation.y = Math.PI / 2; } scene.add(tas);
+      const gl = esGelas(); gl.name = 'gelasMeja'; gl.position.set(-1.15, 0.8, -1.05); gl.visible = !!o.gelasMeja; scene.add(gl); }
     // properti meja (SALDO | KEBERANIAN): ponsel Eki, uang 15 ribu, amplop Lara berisi kertas terlipat
     const hpM = phone(); hpM.name = 'hpMejaK'; hpM.position.set(o.hpMeja === 'justin' ? 0.3 : -0.35, 0.81, -1.0); hpM.rotation.set(-Math.PI / 2, 0, 0.2); hpM.visible = !!o.hpMeja; scene.add(hpM);
     const uang = new THREE.Group(); uang.name = 'uangMeja'; uang.add(box(0.3, 0.004, 0.14, '#8e6bbf', [0, 0, 0])); uang.add(box(0.3, 0.004, 0.14, '#b98b4a', [0.06, 0.005, 0.05], { rot: [0, 0.3, 0] }));

@@ -1,0 +1,31 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": [
+    "AKU",
+    "TALANGIN"
+  ],
+  "kait": {
+    "jenis": "notif",
+    "pengirim": "Stefan",
+    "ikon": "S",
+    "isi": "Gel, titip balikin yang kemarin, ya.",
+    "waktu": "3 hari lalu",
+    "y": 1180
+  },
+  "kutipan": "\"Dua belas ribu doang.\"",
+  "inset": {
+    "gambar": "thumb_inset.jpg",
+    "crop": [
+      60,
+      120,
+      660,
+      720
+    ]
+  },
+  "kait_bawah": [
+    "KATANYA BOKEK,",
+    "KOK BELI ES GEDE?"
+  ],
+  "label": "THE END  •  DUA BELAS RIBU",
+  "keluar": "../../output/thumbnail_aku_talangin.jpg"
+}

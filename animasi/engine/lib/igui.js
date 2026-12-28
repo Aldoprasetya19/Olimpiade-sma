@@ -109,7 +109,7 @@ function comments(c, list, y0, lt, dur, opt = {}) {
 }
 
 export function drawIG(c, ph, lt, dur) {
-  if (['unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akun', 'akunDaftar'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
+  if (['transfer', 'pengingat', 'unggah', 'storyLagu', 'penonton', 'kunci', 'kalkulator', 'transaksi', 'riwayat', 'kamera', 'galeri', 'fotoKirim', 'akun', 'akunDaftar'].includes(ph.jenis)) return drawIG2(c, ph, lt, dur);
   const jepret = (ph.pesan || []).includes('#jepret'), kirim = (ph.pesan || []).includes('#kirim'); const P = (ph.pesan || []).filter(m => !/^#(jepret|kirim)$/.test(m));
   if (ph.jenis === 'storyIbu') { // SEBENTAR | BU: story Hari Ibu — foto Ibu di depan toko (celemek) + tulisan; 'Draf' = layar edit, selain itu = unggah
     const draf = /draf/i.test(ph.judul || ''); c.fillStyle = '#000'; c.fillRect(0, 0, 540, 1080);
@@ -276,6 +276,30 @@ export function drawIG2(c, ph, lt, dur) {
     c.fillStyle = '#efe7dc'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam); c.fillStyle = '#075e54'; c.fillRect(0, 70, 540, 100); avatar(c, 60, 120, 30, AV.nava || avOf('nava', 0)); c.fillStyle = '#fff'; c.font = '800 28px Nunito'; c.textAlign = 'left'; c.fillText(ph.judul || 'Nava', 104, 130);
     const k = clamp((lt - 0.3) / 0.5); c.globalAlpha = k; c.fillStyle = '#fff'; c.beginPath(); c.roundRect(40, 230, 380, 470, 18); c.fill(); fotoTeman(52, 242, 356, 400, ['aldo'], { senja: true });
     c.fillStyle = '#111'; c.font = '600 22px Nunito'; c.fillText(P[0] || 'Cakep banget! 📸', 56, 680); c.globalAlpha = 1; return;
+  }
+  if (ph.jenis === 'transfer') { // m-banking: penerima, nominal diketik, tombol Kirim -> Transfer Berhasil
+    const [ke, nominal] = [P[0] || 'Stefan', P[1] || '12.000']; c.fillStyle = '#f4f6fa'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam);
+    c.fillStyle = '#1f5fae'; c.fillRect(0, 70, 540, 100); c.fillStyle = '#fff'; c.font = '900 32px Nunito'; c.textAlign = 'left'; c.fillText('Transfer', 26, 132);
+    c.fillStyle = '#555'; c.font = '700 22px Nunito'; c.fillText('Penerima', 30, 222); c.fillStyle = '#fff'; c.beginPath(); c.roundRect(26, 236, 488, 90, 14); c.fill();
+    c.fillStyle = '#2f4b7c'; c.beginPath(); c.arc(76, 281, 28, 0, Math.PI * 2); c.fill(); c.fillStyle = '#fff'; c.font = '900 26px Nunito'; c.textAlign = 'center'; c.fillText(ke[0], 76, 290); c.textAlign = 'left'; c.fillStyle = '#111'; c.font = '800 28px Nunito'; c.fillText(ke, 120, 291);
+    c.fillStyle = '#555'; c.font = '700 22px Nunito'; c.fillText('Nominal', 30, 380); c.fillStyle = '#fff'; c.beginPath(); c.roundRect(26, 394, 488, 100, 14); c.fill(); c.strokeStyle = '#1f5fae'; c.lineWidth = 3; c.stroke();
+    const n = Math.round(nominal.length * clamp(lt / Math.max(0.6, dur * 0.45))), shown = nominal.slice(0, n); c.fillStyle = '#111'; c.font = '900 46px Nunito'; c.fillText('Rp ' + shown, 50, 462);
+    if (n < nominal.length && Math.floor(lt * 3) % 2) { c.fillRect(56 + c.measureText('Rp ' + shown).width, 422, 3, 50); }
+    const tekan = clamp((lt - dur * 0.6) / 0.25), ok = clamp((lt - dur * 0.72) / 0.3);
+    c.fillStyle = tekan > 0 ? '#16477f' : '#1f5fae'; c.beginPath(); c.roundRect(26, 860, 488, 90, 18); c.fill(); c.fillStyle = '#fff'; c.font = '900 34px Nunito'; c.textAlign = 'center'; c.fillText('Kirim', 270, 918);
+    if (ok > 0) { c.globalAlpha = ok; c.fillStyle = 'rgba(255,255,255,0.97)'; c.beginPath(); c.roundRect(60, 520, 420, 250, 26); c.fill(); c.fillStyle = '#27ae60'; c.beginPath(); c.arc(270, 600, 44, 0, Math.PI * 2); c.fill();
+      c.strokeStyle = '#fff'; c.lineWidth = 8; c.beginPath(); c.moveTo(250, 600); c.lineTo(266, 616); c.lineTo(292, 586); c.stroke(); c.fillStyle = '#111'; c.font = '800 30px Nunito'; c.fillText('Transfer Berhasil', 270, 690); c.fillStyle = '#555'; c.font = '700 24px Nunito'; c.fillText('Rp ' + nominal + ' ke ' + ke, 270, 732); c.globalAlpha = 1; }
+    c.textAlign = 'left'; return;
+  }
+  if (ph.jenis === 'pengingat') { // aplikasi pengingat: judul diketik, tanggal besok, tombol Simpan
+    const judul = P[0] || 'Uang Stefan, jangan dipakai'; c.fillStyle = '#fffaf0'; c.fillRect(0, 0, 540, 1080); statusBar(c, false, ph.jam);
+    c.fillStyle = '#e67e22'; c.fillRect(0, 70, 540, 100); c.fillStyle = '#fff'; c.font = '900 32px Nunito'; c.textAlign = 'left'; c.fillText('Pengingat Baru', 26, 132);
+    c.fillStyle = '#555'; c.font = '700 22px Nunito'; c.fillText('Judul', 30, 222); c.fillStyle = '#fff'; c.beginPath(); c.roundRect(26, 236, 488, 120, 14); c.fill(); c.strokeStyle = '#e67e22'; c.lineWidth = 3; c.stroke();
+    const n = Math.round(judul.length * clamp(lt / Math.max(0.6, dur * 0.7))), shown = judul.slice(0, n); c.fillStyle = '#111'; c.font = '800 28px Nunito';
+    const ws = shown.length > 22 ? [shown.slice(0, shown.lastIndexOf(' ', 22) + 1 || 22), shown.slice(shown.lastIndexOf(' ', 22) + 1 || 22)] : [shown]; ws.forEach((l, i) => c.fillText(l, 46, 285 + i * 38));
+    if (n < judul.length && Math.floor(lt * 3) % 2) c.fillRect(50 + c.measureText(ws[ws.length - 1]).width, 258 + (ws.length - 1) * 38, 3, 36);
+    c.fillStyle = '#555'; c.font = '700 22px Nunito'; c.fillText('Waktu', 30, 410); c.fillStyle = '#fff'; c.beginPath(); c.roundRect(26, 424, 488, 80, 14); c.fill(); c.fillStyle = '#111'; c.font = '700 26px Nunito'; c.fillText('⏰  Besok, 06.30', 46, 474);
+    c.fillStyle = '#e67e22'; c.beginPath(); c.roundRect(26, 860, 488, 90, 18); c.fill(); c.fillStyle = '#fff'; c.font = '900 34px Nunito'; c.textAlign = 'center'; c.fillText('Simpan', 270, 918); c.textAlign = 'left'; return;
   }
   if (ph.jenis === 'transaksi') { // aplikasi transaksi konter: nomor tujuan diketik, produk, tombol kirim → sukses; mode 'salah' = digit akhir 8 tertekan jadi 9
     const [nomor, produk, mode] = [P[0] || '0812 3456 7898', P[1] || 'Paket Data 10 GB', P[2] || 'ketik'];

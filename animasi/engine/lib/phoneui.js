@@ -124,7 +124,7 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
   if (m.kind === 'transfer') { w = 330; h = 170 + (showName ? 28 : 0); }
   if (m.kind === 'foto') { w = 330; h = 300 + (m.text ? 34 : 0) + (showName ? 28 : 0); }
   if (m.kind === 'vn') { w = 340; h = 96 + (showName ? 28 : 0); }
-  if (m.kind === 'foto' && m.img === 'kucing') { w = 230; h = 220 + (showName ? 28 : 0); }
+  if (m.kind === 'foto' && (m.img === 'kucing' || m.img === 'jempol')) { w = 230; h = 220 + (showName ? 28 : 0); }
   const x = m.me ? PW - 20 - w : 20, y = yBottom - h + dy;
   ctx.fillStyle = m.me ? (dark ? '#005c4b' : '#d9fdd3') : (dark ? '#1f2c33' : '#fff'); rr(ctx, x, y, w, h, 18); ctx.fill();
   let cy = y + 12;
@@ -150,6 +150,9 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
     ctx.fillStyle = '#333'; ctx.beginPath(); ctx.arc(ix + iw / 2, iy + 130, 48, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#4a6a8a'; ctx.beginPath(); ctx.arc(ix + iw / 2, iy + 130, 30, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = '#c0392b'; ctx.fillRect(ix + iw / 2 - 95, iy + 90, 14, 12); ctx.fillStyle = '#fff'; rr(ctx, ix + 14, iy + 14, 130, 34, 8); ctx.fill(); ctx.fillStyle = '#c0392b'; ctx.font = `800 20px ${F}`; ctx.textAlign = 'left'; ctx.fillText('DIJUAL', ix + 40, iy + 38);
     if (m.text) { ctx.fillStyle = dark ? '#e9edef' : '#111'; ctx.font = `500 23px ${F}`; ctx.fillText(m.text, x + 18, iy + ihh + 30); }
+  } else if (m.kind === 'foto' && m.img === 'jempol') { // stiker jempol kuning
+    const cx = x + w / 2, cyy = cy + 104; ctx.fillStyle = '#f7c948'; rr(ctx, cx - 40, cyy - 20, 95, 95, 20); ctx.fill(); rr(ctx, cx - 25, cyy - 95, 40, 90, 18); ctx.fill();
+    ctx.fillStyle = '#e0a82e'; for (let i = 0; i < 3; i++) ctx.fillRect(cx + 5, cyy + 4 + i * 22, 46, 4); ctx.fillStyle = '#4a7fc1'; rr(ctx, cx - 80, cyy - 25, 40, 105, 10); ctx.fill();
   } else if (m.kind === 'foto' && m.img === 'kucing') { // stiker kucing
     const cx = x + w / 2, cyy = cy + 104; ctx.fillStyle = '#f3a648'; ctx.beginPath(); ctx.arc(cx, cyy, 70, 0, Math.PI * 2); ctx.fill();
     for (const sd of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx + sd * 62, cyy - 30); ctx.lineTo(cx + sd * 52, cyy - 96); ctx.lineTo(cx + sd * 14, cyy - 62); ctx.closePath(); ctx.fill(); }

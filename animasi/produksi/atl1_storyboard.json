@@ -1,0 +1,738 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 130.57,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "STEFAN": {
+   "warna": "#FFD84A"
+  },
+  "GELLY": {
+   "warna": "#8FE3D8"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 130.57,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.98,
+     "teks": "Katanya nggak punya",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 0.98,
+     "end": 1.94,
+     "teks": "uang.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 1.94,
+     "end": 3.07,
+     "teks": "Itu minuman siapa?",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 3.48,
+     "end": 4.28,
+     "teks": "Punyaku.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 4.28,
+     "end": 5.01,
+     "teks": "Kenapa?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 5.2,
+     "end": 6.34,
+     "teks": "Stefan menatap gelas"
+    },
+    {
+     "start": 6.34,
+     "end": 7.56,
+     "teks": "besar di tangan"
+    },
+    {
+     "start": 7.56,
+     "end": 7.96,
+     "teks": "Gelly,"
+    },
+    {
+     "start": 7.96,
+     "end": 9.2,
+     "teks": "lalu mengunci layar"
+    },
+    {
+     "start": 9.2,
+     "end": 9.99,
+     "teks": "ponselnya."
+    },
+    {
+     "start": 10.2,
+     "end": 10.98,
+     "teks": "Berarti dua belas",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 10.98,
+     "end": 12.14,
+     "teks": "ribu aku bisa",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 12.14,
+     "end": 12.76,
+     "teks": "kamu balikin",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 12.76,
+     "end": 13.27,
+     "teks": "sekarang?",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 13.78,
+     "end": 14.22,
+     "teks": "Tiga hari"
+    },
+    {
+     "start": 14.22,
+     "end": 15.26,
+     "teks": "sebelumnya,"
+    },
+    {
+     "start": 15.26,
+     "end": 16.28,
+     "teks": "Gelly lupa membawa"
+    },
+    {
+     "start": 16.28,
+     "end": 17.3,
+     "teks": "dompet waktu mereka"
+    },
+    {
+     "start": 17.3,
+     "end": 18.45,
+     "teks": "makan di kantin."
+    },
+    {
+     "start": 18.6,
+     "end": 19.12,
+     "teks": "Fan,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 19.12,
+     "end": 19.66,
+     "teks": "talangin dulu,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 19.66,
+     "end": 20.1,
+     "teks": "ya.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 20.1,
+     "end": 21.11,
+     "teks": "Besok aku ganti.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 21.4,
+     "end": 22.0,
+     "teks": "Iya.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 22.0,
+     "end": 23.57,
+     "teks": "Dua belas ribu.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 23.74,
+     "end": 24.66,
+     "teks": "Besoknya,"
+    },
+    {
+     "start": 24.66,
+     "end": 26.14,
+     "teks": "Gelly lupa lagi."
+    },
+    {
+     "start": 26.14,
+     "end": 26.8,
+     "teks": "Lusa,"
+    },
+    {
+     "start": 26.8,
+     "end": 27.42,
+     "teks": "katanya belum ada"
+    },
+    {
+     "start": 27.42,
+     "end": 28.1,
+     "teks": "uang kecil."
+    },
+    {
+     "start": 28.1,
+     "end": 29.32,
+     "teks": "Stefan sempat mau"
+    },
+    {
+     "start": 29.32,
+     "end": 30.46,
+     "teks": "mengingatkan,"
+    },
+    {
+     "start": 30.46,
+     "end": 31.26,
+     "teks": "tapi pesan yang"
+    },
+    {
+     "start": 31.26,
+     "end": 32.26,
+     "teks": "sudah diketik malah"
+    },
+    {
+     "start": 32.26,
+     "end": 33.77,
+     "teks": "dihapus."
+    },
+    {
+     "start": 33.78,
+     "end": 34.56,
+     "teks": "Ya ampun,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 34.56,
+     "end": 35.09,
+     "teks": "Fan.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 35.09,
+     "end": 35.88,
+     "teks": "Dua belas ribu",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 35.88,
+     "end": 36.74,
+     "teks": "doang.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 36.74,
+     "end": 37.54,
+     "teks": "Nggak bakal aku",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 37.54,
+     "end": 38.53,
+     "teks": "bawa kabur.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 38.64,
+     "end": 39.43,
+     "teks": "Kalau cuma dua",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 39.43,
+     "end": 40.4,
+     "teks": "belas ribu,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 40.4,
+     "end": 41.0,
+     "teks": "kenapa susah",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 41.0,
+     "end": 41.87,
+     "teks": "dibalikin?",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 42.1,
+     "end": 43.04,
+     "teks": "Gelly berhenti"
+    },
+    {
+     "start": 43.04,
+     "end": 44.21,
+     "teks": "mengaduk minumannya."
+    },
+    {
+     "start": 44.52,
+     "end": 45.08,
+     "teks": "Aku kan cuma",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 45.08,
+     "end": 46.37,
+     "teks": "belum sempat.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 46.5,
+     "end": 47.28,
+     "teks": "Aku juga nggak",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 47.28,
+     "end": 48.68,
+     "teks": "enak nagih terus.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 48.68,
+     "end": 49.56,
+     "teks": "Tapi waktu kamu",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 49.56,
+     "end": 50.22,
+     "teks": "butuh,",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 50.22,
+     "end": 51.27,
+     "teks": "aku langsung bantu.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 51.62,
+     "end": 52.4,
+     "teks": "Aldo menggeser"
+    },
+    {
+     "start": 52.4,
+     "end": 53.36,
+     "teks": "tasnya dari kursi"
+    },
+    {
+     "start": 53.36,
+     "end": 54.19,
+     "teks": "kosong."
+    },
+    {
+     "start": 54.28,
+     "end": 55.24,
+     "teks": "Gelly duduk,"
+    },
+    {
+     "start": 55.24,
+     "end": 56.12,
+     "teks": "lalu mengeluarkan"
+    },
+    {
+     "start": 56.12,
+     "end": 56.73,
+     "teks": "ponsel."
+    },
+    {
+     "start": 57.12,
+     "end": 58.76,
+     "teks": "Ya udah.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 58.76,
+     "end": 59.96,
+     "teks": "Sini nomor kamu.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 59.96,
+     "end": 60.73,
+     "teks": "Aku transfer.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 60.96,
+     "end": 62.31,
+     "teks": "Chat kita ada.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 62.52,
+     "end": 63.32,
+     "teks": "Gelly membuka"
+    },
+    {
+     "start": 63.32,
+     "end": 64.76,
+     "teks": "percakapan mereka."
+    },
+    {
+     "start": 64.76,
+     "end": 65.66,
+     "teks": "Pesan terakhir dari"
+    },
+    {
+     "start": 65.66,
+     "end": 66.4,
+     "teks": "Stefan masih"
+    },
+    {
+     "start": 66.4,
+     "end": 67.17,
+     "teks": "terlihat."
+    },
+    {
+     "start": 67.38,
+     "end": 68.26,
+     "teks": "Di bawahnya ada"
+    },
+    {
+     "start": 68.26,
+     "end": 69.54,
+     "teks": "balasan Gelly:"
+    },
+    {
+     "start": 69.54,
+     "end": 70.59,
+     "teks": "stiker jempol."
+    },
+    {
+     "start": 70.86,
+     "end": 72.04,
+     "teks": "Gelly membaca pesan"
+    },
+    {
+     "start": 72.04,
+     "end": 73.41,
+     "teks": "itu sekali lagi."
+    },
+    {
+     "start": 73.76,
+     "end": 75.02,
+     "teks": "Aku kira kamu",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 75.02,
+     "end": 76.21,
+     "teks": "belum butuh.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 76.46,
+     "end": 77.5,
+     "teks": "Harus butuh dulu",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 77.5,
+     "end": 78.69,
+     "teks": "baru kamu balikin?",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 78.87,
+     "end": 80.16,
+     "teks": "Gelly menunduk"
+    },
+    {
+     "start": 80.16,
+     "end": 80.56,
+     "teks": "sebentar,"
+    },
+    {
+     "start": 80.72,
+     "end": 81.36,
+     "teks": "lalu mengetik"
+    },
+    {
+     "start": 81.36,
+     "end": 82.47,
+     "teks": "nominal transfer."
+    },
+    {
+     "start": 82.76,
+     "end": 83.7,
+     "teks": "Iya.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 83.7,
+     "end": 85.04,
+     "teks": "Salah aku.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 85.04,
+     "end": 85.66,
+     "teks": "Maaf,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 85.66,
+     "end": 85.66,
+     "teks": "Fan.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 85.66,
+     "end": 86.94,
+     "teks": "Ponsel Stefan"
+    },
+    {
+     "start": 86.94,
+     "end": 88.0,
+     "teks": "berbunyi."
+    },
+    {
+     "start": 88.0,
+     "end": 88.9,
+     "teks": "Dua belas ribu"
+    },
+    {
+     "start": 88.9,
+     "end": 89.79,
+     "teks": "sudah masuk."
+    },
+    {
+     "start": 90.14,
+     "end": 91.05,
+     "teks": "Makasih.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 91.06,
+     "end": 92.02,
+     "teks": "Makasih juga udah",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 92.02,
+     "end": 93.43,
+     "teks": "bantu kemarin.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 93.43,
+     "end": 93.96,
+     "teks": "Besok-besok kalau",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 93.96,
+     "end": 94.89,
+     "teks": "aku lupa,",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 94.89,
+     "end": 95.71,
+     "teks": "tagih aja.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 96.07,
+     "end": 96.84,
+     "teks": "Besok-besok kamu",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 96.84,
+     "end": 97.97,
+     "teks": "pasang pengingat.",
+     "siapa": "STEFAN"
+    },
+    {
+     "start": 97.98,
+     "end": 98.84,
+     "teks": "Judulnya jangan",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 98.84,
+     "end": 100.3,
+     "teks": "“bayar utang”.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 100.3,
+     "end": 101.98,
+     "teks": "Tulis “uang Stefan,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 101.98,
+     "end": 103.17,
+     "teks": "jangan dipakai”.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 103.23,
+     "end": 104.42,
+     "teks": "Gelly tertawa kecil"
+    },
+    {
+     "start": 104.42,
+     "end": 105.26,
+     "teks": "sambil membuka"
+    },
+    {
+     "start": 105.26,
+     "end": 106.43,
+     "teks": "aplikasi pengingat."
+    },
+    {
+     "start": 107.42,
+     "end": 108.28,
+     "teks": "Oke.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 108.28,
+     "end": 109.49,
+     "teks": "Ini aku tulis.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 109.68,
+     "end": 110.68,
+     "teks": "Stefan berdiri"
+    },
+    {
+     "start": 110.68,
+     "end": 111.4,
+     "teks": "menuju penjual"
+    },
+    {
+     "start": 111.4,
+     "end": 112.09,
+     "teks": "makanan."
+    },
+    {
+     "start": 112.3,
+     "end": 113.08,
+     "teks": "Gelly mengangkat"
+    },
+    {
+     "start": 113.08,
+     "end": 114.0,
+     "teks": "gelasnya,"
+    },
+    {
+     "start": 114.0,
+     "end": 115.18,
+     "teks": "lalu melirik Aldo."
+    },
+    {
+     "start": 115.18,
+     "end": 116.26,
+     "teks": "Kamu mau pesan",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 116.26,
+     "end": 116.77,
+     "teks": "juga?",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 117.23,
+     "end": 117.83,
+     "teks": "Nggak.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 117.83,
+     "end": 118.9,
+     "teks": "Uangku pas buat",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 118.9,
+     "end": 119.57,
+     "teks": "makan.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 119.76,
+     "end": 121.66,
+     "teks": "Gelly membuka mulut,"
+    },
+    {
+     "start": 121.66,
+     "end": 122.46,
+     "teks": "hampir menawarkan"
+    },
+    {
+     "start": 122.46,
+     "end": 123.78,
+     "teks": "talangan."
+    },
+    {
+     "start": 123.78,
+     "end": 125.43,
+     "teks": "Lalu dia mengangguk."
+    },
+    {
+     "start": 125.64,
+     "end": 126.42,
+     "teks": "Oke.",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 126.42,
+     "end": 127.06,
+     "teks": "Aku temenin ke",
+     "siapa": "GELLY"
+    },
+    {
+     "start": 127.06,
+     "end": 127.36,
+     "teks": "sana.",
+     "siapa": "GELLY"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "AKU",
+  "baris2": "TALANGIN",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 127.27,
+  "end": 130.57,
+  "judul": "THE END",
+  "sub": "Dua Belas Ribu"
+ }
+}

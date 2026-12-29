@@ -1,0 +1,32 @@
+# judul: BOLEH | MENOLAK
+# akhir: THE END | Datang Sebagai Pembeli
+# gaya: 25d
+# jam: 20.12
+
+[tokoDspSepi] kasirAldo=aldo depanMeja=dika
+NARATOR {dua} (statis, dika:simpanDompet): Dika memasukkan dompetnya kembali. Kali ini, ia tidak mencari alasan.
+DIKA {mcu:dika} (jujur): Kamu bener. Bohong itu rasanya lebih gampang daripada bilang rencananya apa adanya.
+DIKA {dua} (pelan): Aku takut kamu nolak, terus suasananya jadi canggung. Ternyata malah lebih canggung begini.
+ALDO {mcu:aldo} (pelan): Iya.
+NARATOR {mcu:aldo} (statis, aldo:tarikNapas): Aldo menarik napas. Ia belum tersenyum, tapi bahunya tidak setegang tadi.
+ALDO {mcu:aldo} (tenang): Aku maafin, Kak. Tapi kasih aku waktu, ya.
+DIKA {mcu:dika} (lega): Iya. Makasih, Do.
+
+[tokoDspSepi] kasirAldo=aldo depanMeja=dika pintuAdik=adik
+NARATOR {pintu} (statis, adik:longok): Dari teras, adik Dika melongok ke dalam.
+ADIK {mcu:adikP} (polos, adik:longok): Kak, udah belum? Mi-nya keburu dingin.
+DIKA {dua} (tertawa kecil): Mi-nya belum dimasak, Dek.
+
+[kamarAldo] pinggirKasur=aldo
+NARATOR {mcu:aldo} (statis, aldo:hp, sfx=getar@bergetar): Beberapa hari kemudian, ponsel Aldo bergetar.
+NARATOR {hp} [Dika@16.05 | Do, Sabtu makan bakso Pak Ujang, yuk. Sekitar dua puluh ribuan per orang. Kalau nggak bisa, santai aja.]: Kali ini, tempat dan perkiraan biayanya sudah ada sejak pesan pertama.
+NARATOR {mcu:aldo} (statis, aldo:hp): Aldo menimbang sebentar. Uangnya masih ia sisihkan untuk beli buku.
+NARATOR {hp} [Dika@16.07 | Do, Sabtu makan bakso Pak Ujang, yuk. Sekitar dua puluh ribuan per orang. Kalau nggak bisa, santai aja. | >Aku skip dulu, Kak. Masih ngirit. Titip salam buat yang lain.]: Aldo menekan kirim.
+NARATOR {hp} [Dika@16.08 | >Aku skip dulu, Kak. Masih ngirit. Titip salam buat yang lain. | Oke, Do. Lain kali ya. Nanti aku mampir ke toko.]: Balasannya datang tak lama kemudian.
+
+[tokoDsp] kasirAldo=aldo depanMeja=dika
+NARATOR {pintu} (statis, dika:masukToko): Sabtu malam, sepulang makan, Dika benar-benar mampir. Kali ini ia masuk sambil bercanda.
+DIKA {mcu:dika} (bercanda): Do, ada bakso nggak? Tadi makan, kepikiran kamu.
+ALDO {mcu:aldo} (tertawa): Ini toko sembako, Kak. Adanya mi.
+NARATOR {lebar} (statis): Aldo memang tidak ikut makan malam itu. Tapi tempatnya di antara mereka tetap ada.
+NARATOR {akhir}: Selesai.

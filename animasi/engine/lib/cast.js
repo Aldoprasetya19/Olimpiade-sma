@@ -57,6 +57,7 @@ export const CAST = {
   bagas: (o = {}) => new Char({ ...SERAGAM, skin: '#b97a45', hair: '#2a1c12', hairStyle: 'sidepart', name: 'BAGAS', wristband: '#d63c3c', blinkSeed: 1.7, ...o }),
   ibu: (o = {}) => new Char({ skin: '#c48550', hair: '#2e211a', hairStyle: 'panjang', shirt: '#4f8a7a', skirt: '#3e5d6e', apron: '#f3e2c2', badge: false, collar: false, longSleeve: true, sleeve: '#4f8a7a', blinkSeed: 0.9, ...o }),
   wali: (o = {}) => new Char({ skin: '#b67b48', hair: '#555049', hairStyle: 'teacher', shirt: '#8a4b2a', pants: '#2f2f35', badge: false, mustache: true, glasses: true, blinkSeed: 2.4, ...o }),
+  adik: (o = {}) => new Char({ skin: '#d29a62', hair: '#3b2a1f', hairStyle: 'curly', shirt: '#e8a33d', pants: '#3b4a6b', badge: false, collar: false, scale: 0.8, blinkSeed: 2.7, ...o }), // figuran: adik Dika (SMP, rambut ikal seperti kakaknya)
   penjual: (o = {}) => new Char({ skin: '#a96f3d', hair: '#3a3530', hairStyle: 'teacher', shirt: '#6a8a5a', pants: '#3b3b44', badge: false, collar: false, blinkSeed: 2.3, ...o }), // figuran: bapak penjual angkringan (kaos hijau)
   pekerja: (o = {}) => new Char({ skin: '#a96f3d', hairStyle: 'helmet', shirt: '#3d5a80', vest: '#ff8c1a', pants: '#34495e', badge: false, collar: false, blinkSeed: 0.5, ...o }),
   eko: (o = {}) => new Char({ skin: '#b67b48', hair: '#3a3530', hairStyle: 'teacher', shirt: '#2f5d8a', pants: '#2f2f35', badge: false, mustache: true, blinkSeed: 1.5, ...o }),

@@ -274,6 +274,20 @@ LOKASI.tokoDijual = TD;
 LOKASI.tokoDijualKemarin = { ...TD, grade: 'pagi' };
 LOKASI.tokoDijualMalam = { ...TD, grade: 'malam', kam: { ...TD.kam, dua: TD.kam['mcu:aldo'] } };
 LOKASI.tokoDijualPintu = { ...TD, kam: { ...TD.kam, dua: { pos: [-3.3, 2.3, 4.2], look: [-3.3, 1.35, -0.6], fov: 56 } } };
+// DATANG | SEBAGAI PEMBELI (dsp1-3): toko sembako malam, Aldo di kasir, Dika (+ adiknya) datang sebagai pembeli
+const DSP = { set: 'toko', grade: 'malam', bounds: [-5.1, 5.1, -4.6, 4.6], setOpts: { nama: 'TOKO SEMBAKO BAROKAH', ibu: 'buka', tanpaGanjal: true, luar: '#1b2232', kantong: 0, dsp: {} },
+  slot: { kasirAldo: [0, -1.3, 0, true], depanMeja: [-0.6, 0.85, Math.PI - 0.15, false], adikDepan: [0.4, 1.35, Math.PI + 0.25, false], pintuAdik: [-4.95, -1.1, Math.PI / 2 + 0.3, false] },
+  kam: { lebar: { pos: [3.9, 2.8, 3.4], look: [-0.3, 1.2, -0.3], fov: 60 }, dua: { pos: [5.3, 2.4, -0.2], look: [-0.3, 1.3, -0.2], fov: 56 },
+    'mcu:aldo': { pos: [1.5, 2.3, 1.2], look: [0, 1.3, -1.3], fov: 48 }, 'cu:aldo': { pos: [1.3, 2.15, 1.4], look: [0, 1.45, -1.3], fov: 50 },
+    'mcu:dika': { pos: [2.2, 2.3, -2.0], look: [-0.6, 1.45, 0.85], fov: 46 }, 'mcu:adik': { pos: [2.2, 1.9, -0.6], look: [0.4, 1.15, 1.35], fov: 46 },
+    rak: { pos: [1.6, 2.2, 0.4], look: [-0.7, 1.15, -1.4], fov: 52 }, meja: { pos: [0.7, 1.95, 0.7], look: [0.0, 1.05, -0.3], fov: 48 },
+    pintu: { pos: [-1.2, 2.4, 3.8], look: [-4.0, 1.25, -0.9], fov: 60 }, keluar: { pos: [4.8, 3.0, 3.8], look: [-2.5, 1.0, -0.6], fov: 60 }, 'mcu:adikP': { pos: [-3.0, 1.75, 0.5], look: [-4.95, 1.3, -1.1], fov: 50 } } };
+LOKASI.tokoDsp = DSP;
+LOKASI.tokoDspBarang = { ...DSP, setOpts: { ...DSP.setOpts, dsp: { barang: 1 } } };
+LOKASI.tokoDspKantong = { ...DSP, setOpts: { ...DSP.setOpts, dsp: { kantong: 1 } } };
+LOKASI.tokoDspUang = { ...DSP, setOpts: { ...DSP.setOpts, dsp: { kantong: 1, uang: 1 } } };
+LOKASI.tokoDspKembali = { ...DSP, setOpts: { ...DSP.setOpts, dsp: { kantong: 1, uang: 1, kembali: 1 } } };
+LOKASI.tokoDspSepi = DSP;
 // MASUK KE | DALAM FOTO (mdf1): taman kota, foto berempat dengan pengatur waktu
 const kamTaman = (h, dekat) => ({ pos: [h.x * 0.55, h.y + 0.55, h.z + (dekat ? 2.7 : 3.4)], look: [h.x, h.y - (dekat ? 0.1 : 0.35), h.z], fov: dekat ? 46 : 54 });
 LOKASI.tamanKota = { set: 'taman', setOpts: { tripod: true }, grade: 'sore', bounds: [-12, 12, -8, 10], tanpaTatap: true,
@@ -755,7 +769,7 @@ export function autoShot(d) {
             p = combine(p, mixPose(PA, PB, kk)); if (pa === 'duduk' && pb === 'berdiri') { p = combine(p, { torsoX: Math.sin(kk * Math.PI) * 0.35 }); px += Math.sin(rot) * 0.42 * kk; pz += Math.cos(rot) * 0.42 * kk; } }
           const faceX = {};
           // tokoh yang mendengarkan menoleh ke pembicara; pembicara menoleh ke lawan bicara terakhir (dengan jeda reaksi berbeda tiap tokoh)
-          if (Object.keys(chars).length >= 2 && !(L.tanpaTatapUntuk || []).includes(name) && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret|datangTaman|pasangHp|getarSaku|gayaFoto|datangMeja|bukaDompet|tutupDompet|lipatTangan|tatapAmplop|balikAmplop|tunjukStruk|geserMendekat|taruhBuku|putarBuku|sodorBuku|bacaLirik|sodorHpMeja|tarikHpBalik|tarikKursi|ambilAmplop|taruhUang|masukDalam|bawaDuaKantong|susunRak|ambilGula|periksaDaftar|angkatKantong|susunBawah|letakHp|simpanHp|tatapPintu|tatapHp|tegakBadan|tahanNapas|hembusNapas|rekamVn|gulirHp|bawaKantong|angkatKantong|keluarkanKamera|pegangKamera|potretKamera|cobaKamera|turunKamera|tunjukHasil|rapikanRambut|jalanPintu|gayaFoto|pegangGelas|adukGelas|angkatGelas|geserTas|dudukUjung|cariDompet|sodorUang|pergiPenjual|bangkit)/.test(ps1)) {
+          if (Object.keys(chars).length >= 2 && !(L.tanpaTatapUntuk || []).includes(name) && !(L.tanpaTatap && !(d.lirik && ['aldo', 'gelly'].includes(name))) && !(d.acts || []).some(a => a.who === name && (a.a === 'tatap' || a.a === 'menoleh' || a.a === 'jalan' || a.a === 'pergi' || a.a === 'kedepan') && t >= a.t - 0.1 && t <= a.t + a.dur + 1.5) && !/^(tidur|rebahHp|ketiduran|dongak|tawaTunduk|tunduk|hadapKamera|rapikanKamera|ambilBuku|raihHp|taruhHp|berdiriCepat|terimaSert|beriSert|potretDslr|datangRapor|dorongKursi|ulurTangan|jabatDuduk|keAula|tetapTunggu|tunjukAula|masukDepan|tunjukkanSert|tatapAldo|periksaRapor|ambilTelepon|teleponAgus|antarSert|serahkanSert|terimaSertG|bacaSert|keToko|bawaTeh|datangJalan|hpSimpan|geserJauh|bangkitKasur|ambilCelengan|taruhCamilan|bangkit|masukToko|keluarToko|hpCari|hpPotret|datangTaman|pasangHp|getarSaku|gayaFoto|datangMeja|bukaDompet|tutupDompet|lipatTangan|tatapAmplop|balikAmplop|tunjukStruk|geserMendekat|taruhBuku|putarBuku|sodorBuku|bacaLirik|sodorHpMeja|tarikHpBalik|tarikKursi|ambilAmplop|taruhUang|masukDalam|bawaDuaKantong|susunRak|ambilGula|periksaDaftar|angkatKantong|susunBawah|letakHp|simpanHp|tatapPintu|tatapHp|tegakBadan|tahanNapas|hembusNapas|rekamVn|gulirHp|bawaKantong|angkatKantong|keluarkanKamera|pegangKamera|potretKamera|cobaKamera|turunKamera|tunjukHasil|rapikanRambut|jalanPintu|gayaFoto|pegangGelas|adukGelas|angkatGelas|geserTas|dudukUjung|cariDompet|sodorUang|pergiPenjual|bangkit|keluarToko|hitungUang|hitungKembalian|taruhKembalian|ambilRak|masukKantong|serahKantong|terimaKantong|rogohDompet|simpanDompet|geleng|longok)/.test(ps1)) {
             const TK = d.talk || []; const cur = TK.find(([a, b]) => t >= a - 0.15 && t <= b + 0.35);
             let tgN = null, t0g = 0;
             if (cur && cur[2] !== name && chars[cur[2]]) { tgN = cur[2]; t0g = cur[0]; }
@@ -785,6 +799,7 @@ export function autoShot(d) {
           if (/^(kantin|kamarLara|kamarEki)/.test(d.loc)) p = aksiJanji(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^(tokoIbu|kamarAldo|kamarGelly)/.test(d.loc)) p = aksiIbu(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^angkringan/.test(d.loc)) p = aksiTalang(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
+          if (/^tokoDsp/.test(d.loc)) p = aksiDsp(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^tokoDijual/.test(d.loc)) p = aksiDijual(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (/^(depanToko|dalamToko)/.test(d.loc)) p = aksiToko(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
           if (d.loc === 'rumahGelly') p = aksiRumah(name, c, p, t, LT, LD, S, d.pose?.[name] || '');
@@ -1078,6 +1093,47 @@ function aksiTalang(name, c, p, t, LT, LD, S, ps) {
     else { c.root.position.x = pp.x; c.root.position.z = pp.z; c.root.rotation.y = arahJalur(J, Math.max(0.01, sj), Math.PI); p = q < 1 ? lp(c, sj, J.L) : POSES.berdiri; } }
   if (ps === 'bangkit') { const k = mulus(0.3, 1.2, LT); p = campur(POSES.duduk, combine(POSES.berdiri, { torsoX: 0.25 * (1 - mulus(0.8, 1.2, LT)) }), k);
     if (name === 'gelly') { const bx = U.bx ??= c.root.position.x; c.root.position.x = bx + 0.35 * k; } }
+  return p;
+}
+function aksiDsp(name, c, p, t, LT, LD, S, ps) {
+  const U = c.userData || (c.userData = {}), sc = S.scene, ob = n => sc.getObjectByName(n);
+  const pegang = (key, sd, mk) => { if (!U[key]) { U[key] = mk(); c.handOf(sd).add(U[key]); } U[key].visible = true; return U[key]; };
+  const uangT = (cl, tegak) => () => { const g = new THREE.Group(); for (let i = 0; i < 3; i++) g.add(tegak ? box(0.17, 0.085, 0.006, cl, [0.02 * i, -0.08, 0.1 + i * 0.008]) : box(0.17, 0.006, 0.085, cl, [0, -0.1 + i * 0.008, 0.09 + i * 0.006])); return g; };
+  const kantongT = () => { const g = new THREE.Group(); g.add(box(0.34, 0.34, 0.2, '#f7f7f2', [0, -0.28, 0.02], { round: 0.05 })); g.add(box(0.12, 0.08, 0.1, '#f1c40f', [0.06, -0.08, 0.02])); g.add(box(0.1, 0.1, 0.08, '#e74c3c', [-0.06, -0.09, 0])); return g; };
+  const jalanDari = (pts, tunda, rAkhir) => { const ex = U.ex ??= c.root.position.x, ez = U.ez ??= c.root.position.z, r1 = U.r1 ??= (rAkhir ?? c.root.rotation.y);
+    const J = U.J ??= jalur([...pts, { x: ex, z: ez }]), q = (LT - 0.2 - tunda) / Math.max(2.4, LD * 0.7), sj = trap(Math.max(0, Math.min(1, q))) * J.L, ps2 = diJalur(J, sj);
+    c.root.position.x = ps2.x; c.root.position.z = ps2.z; c.root.rotation.y = q >= 1 ? r1 : arahJalur(J, Math.max(0.01, sj), r1); return q < 1 && q > 0 ? lp(c, sj, J.L) : POSES.berdiri; };
+  const tunda = name === 'adik' ? 0.8 : 0;
+  if (ps === 'masukToko') p = jalanDari([{ x: -6.0, z: -1.6 }, { x: -4.5, z: -1.45 }, { x: -2.6, z: 0.5 }], tunda);
+  if (ps === 'keluarToko') { pegang('kt', 1, kantongT); if (ob('kantongMeja')) ob('kantongMeja').visible = false; const sx = U.sx ??= c.root.position.x, sz = U.sz ??= c.root.position.z;
+    const J = U.J ??= jalur([{ x: sx, z: sz }, { x: -2.6, z: 0.5 }, { x: -4.5, z: -1.45 }, { x: -6.3, z: -1.6 }]), q = (LT - 0.2) / Math.max(2.4, LD * 0.5), sj = trap(Math.max(0, Math.min(1, q))) * J.L, ps2 = diJalur(J, sj);
+    c.root.position.x = ps2.x; c.root.position.z = ps2.z; c.root.rotation.y = arahJalur(J, Math.max(0.01, sj), -Math.PI / 2); c.root.visible = q < 1; p = q < 1 && q > 0 ? lp(c, sj, J.L) : POSES.berdiri; p = campur(p, { shL: [-0.12, 0, -0.14], elL: -0.25 }, 1); }
+  if (ps === 'hitungUang' || ps === 'hitungKembalian') { // memegang lembaran uang di atas meja; hitungUang = jempol menghitung, hitungKembalian = berhenti
+    pegang('ul', 1, uangT(ps === 'hitungUang' ? '#7a5aa8' : '#2e8b57')); const f = ps === 'hitungUang' ? Math.sin(LT * 6) * 0.08 : Math.sin(Math.min(LT, 0.9) * 6) * 0.08 * (1 - mulus(0.5, 0.9, LT));
+    p = campur(p, { shL: [-0.85, 0, -0.08], elL: -1.25, shR: [-0.8 + f, 0, 0.12], elR: -1.2, headX: 0.38, torsoX: 0.08 }, mulus(0, 0.4, LT)); }
+  if (ps === 'taruhKembalian') { const ul = pegang('ul', 1, uangT('#2e8b57')), k = mulus(0.2, 1.0, LT), km = ob('kembaliMeja'); ul.visible = k < 1; if (km) km.visible = k >= 1;
+    const tap = LT > 1.2 ? Math.max(0, Math.sin((LT - 1.2) * 5)) * (LT < LD - 0.4 ? 1 : 0) : 0;
+    p = campur(p, { shL: [-0.85 - 0.25 * k, 0, -0.08], elL: -1.25 + 0.6 * k, shR: [-1.0 - 0.1 * tap, 0, 0.1], elR: -0.75 + 0.15 * tap, headX: 0.42, torsoX: 0.12 }, mulus(0, 0.4, LT)); }
+  if (ps === 'ambilRak') { // menoleh & memutar badan ke rak samping → raih bungkus gula/mi → putar kembali → taruh di meja
+    const r0 = U.r0 ??= c.root.rotation.y, putar = Math.sin(Math.PI * mulus(0.1, LD - 0.3, LT)), raih = Math.sin(Math.PI * mulus(0.5, LD * 0.55, LT)), it = pegang('br', -1, () => box(0.16, 0.2, 0.1, '#fbfbf5', [0, -0.14, 0.08]));
+    it.visible = LT > LD * 0.33 && LT < LD - 0.35; c.root.rotation.y = r0 - 1.35 * putar; const bm = ob('barangMeja'); if (bm) bm.visible = LT >= LD - 0.35;
+    p = campur(p, { shR: [-1.25 - 0.2 * raih, 0, 0.1], elR: -0.35, torsoX: 0.12 * raih, headX: 0.05 }, Math.max(raih, it.visible ? 0.7 : 0)); }
+  if (ps === 'masukKantong') { const kt = ob('kantongMeja'), bm = ob('barangMeja'), k = mulus(0.2, LD - 0.4, LT); if (kt) kt.visible = true; if (bm) bm.visible = k < 0.85;
+    const ayun = Math.sin(LT * 4.2) * 0.12 * (1 - mulus(LD - 0.6, LD - 0.2, LT));
+    p = campur(p, { shR: [-1.0 + ayun, 0, 0.18], elR: -0.7, shL: [-0.95, 0, -0.1], elL: -0.6, headX: 0.42, torsoX: 0.12 }, mulus(0, 0.35, LT)); }
+  if (ps === 'sodorUang') { const ul = pegang('u50', -1, uangT('#2f6fb5', true)), k = mulus(0.2, 0.9, LT), um = ob('uangMeja'); ul.visible = LT < LD * 0.75; if (um) um.visible = LT >= LD * 0.75;
+    p = campur(p, { ...POSES.serahUang, headX: 0.15 }, k * (1 - mulus(LD * 0.75, LD * 0.75 + 0.5, LT))); }
+  if (ps === 'tarikLengan') { const k = mulus(0.2, 0.8, LT), tug = Math.max(0, Math.sin(LT * 7)) * 0.12 * k; p = campur(p, { shR: [-0.95 + tug, 0, 0.55], elR: -0.5, torsoY: -0.2, headX: -0.18 }, k); }
+  if (ps === 'serahKantong') { const kt = pegang('kt', 1, kantongT), km = ob('kantongMeja'), k = mulus(0.3, 1.1, LT), lepas = LT > LD * 0.6; if (km) km.visible = false; kt.visible = !lepas;
+    p = campur(p, { shL: [-1.0, 0, -0.55], elL: -0.35, torsoY: 0.25 }, k * (lepas ? 1 - mulus(LD * 0.6, LD * 0.6 + 0.5, LT) : 1)); }
+  if (ps === 'terimaKantong') { const kt = pegang('kt', 1, kantongT); kt.visible = LT > LD * 0.6; p = campur(p, { shL: [-0.9, 0, 0.3], elL: -0.4 }, mulus(LD * 0.4, LD * 0.6, LT) * (1 - mulus(LD * 0.65, LD * 0.65 + 0.6, LT) * 0.75)); }
+  if (/^(rogohDompet|pegangDompet|simpanDompet)$/.test(ps)) { const dp = pegang('dp', -1, () => { const g = new THREE.Group(); g.add(box(0.16, 0.1, 0.03, '#5a3b25', [0, -0.11, 0.09], { round: 0.01 })); g.add(box(0.15, 0.006, 0.03, '#2f6fb5', [0, -0.055, 0.09])); return g; });
+    if (ps === 'rogohDompet') { const k = mulus(0.2, 0.8, LT), ang = mulus(0.9, 1.6, LT); dp.visible = LT > 0.85; p = campur(p, { shR: [0.35, 0, 0.25], elR: -0.5, torsoY: -0.15 }, k * (1 - ang)); p = campur(p, { ...POSES.uang, headX: 0.3 }, ang); }
+    if (ps === 'pegangDompet') { const sod = mulus(LD * 0.35, LD * 0.35 + 0.7, LT); p = campur(p, { ...POSES.uang, headX: 0.1 }, 1 - sod * 0.6); p = campur(p, { shR: [-1.1, 0, 0.15], elR: -0.55, headX: 0 }, sod * 0.6); }
+    if (ps === 'simpanDompet') { const k = mulus(0.3, 1.2, LT); dp.visible = LT < 1.1; p = campur({ ...p, ...POSES.uang }, { shR: [0.35, 0, 0.25], elR: -0.5, torsoY: -0.12 }, k * (1 - mulus(1.4, 2.0, LT))); } }
+  if (ps === 'geleng') { const k = mulus(0.1, 0.4, LT) * (1 - mulus(1.6, 2.0, LT)); p = campur(p, { headY: Math.sin(LT * 7) * 0.22 * k, headX: 0.1 }, 1); }
+  if (ps === 'tarikNapas') { const k = Math.sin(Math.PI * mulus(0.1, 2.2, LT)); p = campur(p, { bahu: 0.06 * k, torsoX: -0.08 * k, headX: -0.1 * k }, 1); if (LT > 2.2) p = campur(p, { bahu: -0.03, torsoX: 0.05 }, mulus(2.2, 2.8, LT)); }
+  if (ps === 'longok') { const k = mulus(0.1, 0.8, LT); p = campur(p, { torsoZ: -0.22, torsoX: 0.1, headZ: -0.15, shR: [-0.3, 0, 0.35], elR: -0.6 }, k); }
   return p;
 }
 function aksiDijual(name, c, p, t, LT, LD, S, ps) {

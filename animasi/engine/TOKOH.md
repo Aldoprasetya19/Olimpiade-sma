@@ -44,5 +44,6 @@ Di luar sekolah tiap tokoh memakai baju santai dengan warna tetap (`BAJU` di `li
 Tokoh lama di luar daftar (dimas, reno, bagas, ibu, wali, pekerja) tetap ada untuk seri sebelumnya.
 Figuran tetap: `fotografer` = fotografer sekolah (pria dewasa, kemeja gelap + rompi hijau zaitun, membawa kamera DSLR; pose `potretDslr`).
 Figuran tetap: `bapakjillian` = bapak Jillian (pria dewasa, kemeja biru, kumis). `ibuhissari` = ibu Hissari (perempuan dewasa, rambut panjang, baju merah muda). `guru` = Pak Agus (dipakai bila naskah menulis GURU). `ibu` di lokasi sekolah tampil tanpa celemek.
+Figuran tetap: `adik` = adik laki-laki Dika (anak SMP, lebih kecil — skala 0,8, rambut ikal seperti Dika, kaos oranye). Chip nama: ADIK. Dipakai di "Datang Sebagai Pembeli".
 
 Nama yang tidak ada di daftar akan jadi figuran laki-laki generik; tambahkan dulu ke `TOKOH` bila tokoh itu penting.

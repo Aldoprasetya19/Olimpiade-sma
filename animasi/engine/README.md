@@ -445,3 +445,11 @@ Jangan hanya menggeser tokoh / memutar tangan / menggerakkan mulut sementara tub
 - Pose `aksiTalang`: `pegangGelas`, `adukGelas`, `angkatGelas`, `geserTas`, `dudukUjung` (jalan → berbalik → duduk), `cariDompet`, `sodorUang`, `angguk`, `pergiPenjual` (berdiri → jalan ke kios), `bangkit`.
 - Layar baru: `{hp-transfer} [Transfer | Penerima | 12.000]`, `{hp-pengingat} [Pengingat | judul]`; chat: `%teks` = draf diketik lalu dihapus, stiker `!jempol`.
 - Catatan parser: jenis layar baru harus ditambahkan ke DUA daftar di baris `d['phone']` (next(...) dan any(...)).
+
+### DATANG | SEBAGAI PEMBELI (dsp1–dsp3)
+- Ketiga VO dibuat dengan ElevenLabs (`eleven_v4`), satu file per kalimat, lalu digabung (`loudnorm`, jeda 0,45 s). Suaranya: narator *Dito*, Aldo *Yanto*, Dika *HK – Friendly*, adik *Afri* + tag `[childlike voice]`.
+- Lokasi `tokoDsp*` (set `toko`, malam): `setOpts.dsp` menentukan isi meja kasir di awal shot. Ada rak kecil di samping kasir, mesin kasir di ujung kiri, dan pintu terbuka (`tanpaGanjal`, `luar` gelap). Variannya: `tokoDsp` (meja kosong), `tokoDspBarang` (gula + mi), `tokoDspKantong`, `tokoDspUang`, `tokoDspKembali`, dan `tokoDspSepi` (= kosong).
+- Slot: `kasirAldo`, `depanMeja` (Dika), `adikDepan` [0.4, 1.35], `pintuAdik` [-4.95, -1.1] (melongok dari teras).
+- Kamera: `dua` [5.3, 2.4, -0.2] memberi profil Aldo–Dika dari sisi jendela (jarak jauh supaya keduanya masuk bingkai vertikal). Ada juga `mcu:dika`, `mcu:adik` (dari kanan, tidak terhalang kantong), `rak`, `meja`, `pintu`, dan `mcu:adikP`.
+- Pose `aksiDsp`: hitungUang, hitungKembalian (tangan berhenti), taruhKembalian, ambilRak (badan berputar ke rak → raih → taruh), masukKantong, sodorUang (uang tegak), tarikLengan, serahKantong/terimaKantong, masukToko (adik mengekor 0,8 s), keluarToko (menghilang di luar pintu), rogohDompet/pegangDompet/simpanDompet, geleng, tarikNapas, longok.
+- Figuran baru `adik` (cast.js, skala 0,8, rambut ikal seperti Dika). Foto status `!kafe` = empat orang di meja kafe.

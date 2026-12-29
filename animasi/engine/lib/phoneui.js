@@ -162,13 +162,15 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
   } else if (m.kind === 'foto') { // foto terkirim: gambar sederhana (cincin / buku tugas) + keterangan
     const ix = x + 10, iy = cy + 4, iw = w - 20, ihh = 250;
     ctx.save(); rr(ctx, ix, iy, iw, ihh, 12); ctx.clip();
-    if (m.img === 'taman' || m.img === 'berempat') { // foto di taman: bertiga (tanpa Aldo) / berempat (Aldo di sebelah Stefan)
-      const g = ctx.createLinearGradient(0, iy, 0, iy + ihh); g.addColorStop(0, '#f6c07a'); g.addColorStop(1, '#8cc26a'); ctx.fillStyle = g; ctx.fillRect(ix, iy, iw, ihh);
-      ctx.fillStyle = '#5e9a4a'; for (const tx of [ix + 30, ix + iw - 40]) { ctx.beginPath(); ctx.arc(tx, iy + 80, 42, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#6b4a2a'; ctx.fillRect(tx - 6, iy + 110, 12, 60); ctx.fillStyle = '#5e9a4a'; }
-      const org = m.img === 'berempat' ? [['#d9822b', '#e0b07e', '#5a3a22'], ['#2f4b7c', '#c98a52', '#241a14'], ['#1f7a7a', '#a8703f', '#1c1410'], ['#2c3e66', '#d29a62', '#4a3020']] : [['#d9822b', '#e0b07e', '#5a3a22'], ['#1f7a7a', '#a8703f', '#1c1410'], ['#2c3e66', '#d29a62', '#4a3020']];
+    if (m.img === 'taman' || m.img === 'berempat' || m.img === 'kafe') { // foto di taman: bertiga (tanpa Aldo) / berempat (Aldo di sebelah Stefan)
+      const g = ctx.createLinearGradient(0, iy, 0, iy + ihh); g.addColorStop(0, m.img === 'kafe' ? '#6b4a34' : '#f6c07a'); g.addColorStop(1, m.img === 'kafe' ? '#c58a52' : '#8cc26a'); ctx.fillStyle = g; ctx.fillRect(ix, iy, iw, ihh);
+      if (m.img === 'kafe') { ctx.fillStyle = '#ffd98a'; for (const lx of [ix + 60, ix + iw / 2, ix + iw - 60]) { ctx.beginPath(); ctx.arc(lx, iy + 30, 12, 0, Math.PI * 2); ctx.fill(); } }
+      ctx.fillStyle = '#5e9a4a'; if (m.img !== 'kafe') for (const tx of [ix + 30, ix + iw - 40]) { ctx.beginPath(); ctx.arc(tx, iy + 80, 42, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#6b4a2a'; ctx.fillRect(tx - 6, iy + 110, 12, 60); ctx.fillStyle = '#5e9a4a'; }
+      const org = (m.img === 'berempat' || m.img === 'kafe') ? [['#d9822b', '#e0b07e', '#5a3a22'], ['#2f4b7c', '#c98a52', '#241a14'], ['#1f7a7a', '#a8703f', '#1c1410'], ['#2c3e66', '#d29a62', '#4a3020']] : [['#d9822b', '#e0b07e', '#5a3a22'], ['#1f7a7a', '#a8703f', '#1c1410'], ['#2c3e66', '#d29a62', '#4a3020']];
       org.forEach(([baju, kulit, rambut], k) => { const cx = ix + iw / 2 + (k - (org.length - 1) / 2) * (org.length > 3 ? 72 : 85);
         ctx.fillStyle = baju; rr(ctx, cx - 34, iy + 150, 68, 100, 14); ctx.fill(); ctx.fillStyle = kulit; rr(ctx, cx - 30, iy + 92, 60, 58, 12); ctx.fill(); ctx.fillStyle = rambut; rr(ctx, cx - 32, iy + 84, 64, 22, 8); ctx.fill();
         ctx.fillStyle = '#222'; ctx.fillRect(cx - 14, iy + 118, 6, 6); ctx.fillRect(cx + 8, iy + 118, 6, 6); ctx.strokeStyle = '#7a3a2a'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(cx, iy + 130, 9, 0.2, Math.PI - 0.2); ctx.stroke(); });
+      if (m.img === 'kafe') { ctx.fillStyle = '#8a5a36'; ctx.fillRect(ix, iy + 205, iw, 45); ctx.fillStyle = '#fff'; for (const cx2 of [ix + 70, ix + 150, ix + iw - 150, ix + iw - 70]) { rr(ctx, cx2 - 14, iy + 180, 28, 32, 5); ctx.fill(); } ctx.fillStyle = '#7a4a2a'; for (const cx2 of [ix + 70, ix + 150, ix + iw - 150, ix + iw - 70]) ctx.fillRect(cx2 - 11, iy + 184, 22, 7); ctx.fillStyle = '#fff'; }
     } else if (m.img === 'cincin') {
       const g = ctx.createRadialGradient(ix + iw / 2, iy + 120, 20, ix + iw / 2, iy + 120, 200); g.addColorStop(0, '#fff6ea'); g.addColorStop(1, '#e7c9a8');
       ctx.fillStyle = g; ctx.fillRect(ix, iy, iw, ihh);

@@ -1,0 +1,937 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.56,
+  "text": " Dika memasukkan dompetnya kembali.",
+  "words": [
+   {
+    "w": " Dika",
+    "s": 0.0,
+    "e": 0.78
+   },
+   {
+    "w": " memasukkan",
+    "s": 0.78,
+    "e": 1.36
+   },
+   {
+    "w": " dompetnya",
+    "s": 1.36,
+    "e": 1.8
+   },
+   {
+    "w": " kembali.",
+    "s": 1.8,
+    "e": 2.56
+   }
+  ]
+ },
+ {
+  "start": 2.72,
+  "end": 5.1,
+  "text": " Kali ini, ia tidak mencari alasan.",
+  "words": [
+   {
+    "w": " Kali",
+    "s": 2.72,
+    "e": 3.0
+   },
+   {
+    "w": " ini,",
+    "s": 3.0,
+    "e": 3.42
+   },
+   {
+    "w": " ia",
+    "s": 3.7,
+    "e": 3.78
+   },
+   {
+    "w": " tidak",
+    "s": 3.78,
+    "e": 4.18
+   },
+   {
+    "w": " mencari",
+    "s": 4.18,
+    "e": 4.54
+   },
+   {
+    "w": " alasan.",
+    "s": 4.54,
+    "e": 5.1
+   }
+  ]
+ },
+ {
+  "start": 5.72,
+  "end": 11.18,
+  "text": " Kamu benar, bohong itu rasanya lebih gampang daripada bilang rencananya apa adanya.",
+  "words": [
+   {
+    "w": " Kamu",
+    "s": 5.72,
+    "e": 6.04
+   },
+   {
+    "w": " benar,",
+    "s": 6.04,
+    "e": 6.9
+   },
+   {
+    "w": " bohong",
+    "s": 7.1,
+    "e": 7.34
+   },
+   {
+    "w": " itu",
+    "s": 7.34,
+    "e": 7.98
+   },
+   {
+    "w": " rasanya",
+    "s": 7.98,
+    "e": 8.36
+   },
+   {
+    "w": " lebih",
+    "s": 8.36,
+    "e": 8.74
+   },
+   {
+    "w": " gampang",
+    "s": 8.74,
+    "e": 9.2
+   },
+   {
+    "w": " daripada",
+    "s": 9.2,
+    "e": 9.62
+   },
+   {
+    "w": " bilang",
+    "s": 9.62,
+    "e": 9.88
+   },
+   {
+    "w": " rencananya",
+    "s": 9.88,
+    "e": 10.4
+   },
+   {
+    "w": " apa",
+    "s": 10.4,
+    "e": 10.72
+   },
+   {
+    "w": " adanya.",
+    "s": 10.72,
+    "e": 11.18
+   }
+  ]
+ },
+ {
+  "start": 11.7,
+  "end": 15.54,
+  "text": " Aku takut kamu nolak, terus suasananya jadi canggung.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 11.7,
+    "e": 11.86
+   },
+   {
+    "w": " takut",
+    "s": 11.86,
+    "e": 12.18
+   },
+   {
+    "w": " kamu",
+    "s": 12.18,
+    "e": 12.42
+   },
+   {
+    "w": " nolak,",
+    "s": 12.42,
+    "e": 13.34
+   },
+   {
+    "w": " terus",
+    "s": 13.46,
+    "e": 13.94
+   },
+   {
+    "w": " suasananya",
+    "s": 13.94,
+    "e": 14.5
+   },
+   {
+    "w": " jadi",
+    "s": 14.5,
+    "e": 14.78
+   },
+   {
+    "w": " canggung.",
+    "s": 14.78,
+    "e": 15.54
+   }
+  ]
+ },
+ {
+  "start": 15.86,
+  "end": 18.62,
+  "text": " Ternyata malah lebih canggung begini.",
+  "words": [
+   {
+    "w": " Ternyata",
+    "s": 15.86,
+    "e": 16.62
+   },
+   {
+    "w": " malah",
+    "s": 16.62,
+    "e": 16.92
+   },
+   {
+    "w": " lebih",
+    "s": 16.92,
+    "e": 17.16
+   },
+   {
+    "w": " canggung",
+    "s": 17.16,
+    "e": 17.48
+   },
+   {
+    "w": " begini.",
+    "s": 17.48,
+    "e": 18.62
+   }
+  ]
+ },
+ {
+  "start": 18.98,
+  "end": 19.22,
+  "text": " Iya.",
+  "words": [
+   {
+    "w": " Iya.",
+    "s": 18.98,
+    "e": 19.22
+   }
+  ]
+ },
+ {
+  "start": 20.16,
+  "end": 21.62,
+  "text": " Aldo menarik nafas.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 20.16,
+    "e": 20.46
+   },
+   {
+    "w": " menarik",
+    "s": 20.46,
+    "e": 20.82
+   },
+   {
+    "w": " nafas.",
+    "s": 20.82,
+    "e": 21.62
+   }
+  ]
+ },
+ {
+  "start": 21.84,
+  "end": 25.34,
+  "text": " Ia belum tersenyum, tapi bahunya tidak setegang tadi.",
+  "words": [
+   {
+    "w": " Ia",
+    "s": 21.84,
+    "e": 22.04
+   },
+   {
+    "w": " belum",
+    "s": 22.04,
+    "e": 22.28
+   },
+   {
+    "w": " tersenyum,",
+    "s": 22.28,
+    "e": 23.02
+   },
+   {
+    "w": " tapi",
+    "s": 23.22,
+    "e": 23.72
+   },
+   {
+    "w": " bahunya",
+    "s": 23.72,
+    "e": 24.14
+   },
+   {
+    "w": " tidak",
+    "s": 24.14,
+    "e": 24.42
+   },
+   {
+    "w": " setegang",
+    "s": 24.42,
+    "e": 24.88
+   },
+   {
+    "w": " tadi.",
+    "s": 24.88,
+    "e": 25.34
+   }
+  ]
+ },
+ {
+  "start": 25.34,
+  "end": 30.02,
+  "text": " Aku maafin, kak, tapi kasih aku waktu ya.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 25.34,
+    "e": 26.28
+   },
+   {
+    "w": " maafin,",
+    "s": 26.28,
+    "e": 26.86
+   },
+   {
+    "w": " kak,",
+    "s": 26.96,
+    "e": 27.6
+   },
+   {
+    "w": " tapi",
+    "s": 27.72,
+    "e": 28.24
+   },
+   {
+    "w": " kasih",
+    "s": 28.24,
+    "e": 28.74
+   },
+   {
+    "w": " aku",
+    "s": 28.74,
+    "e": 28.96
+   },
+   {
+    "w": " waktu",
+    "s": 28.96,
+    "e": 29.26
+   },
+   {
+    "w": " ya.",
+    "s": 29.26,
+    "e": 30.02
+   }
+  ]
+ },
+ {
+  "start": 30.4,
+  "end": 31.84,
+  "text": " Iya, makasih, Do.",
+  "words": [
+   {
+    "w": " Iya,",
+    "s": 30.4,
+    "e": 30.7
+   },
+   {
+    "w": " makasih,",
+    "s": 31.24,
+    "e": 31.66
+   },
+   {
+    "w": " Do.",
+    "s": 31.82,
+    "e": 31.84
+   }
+  ]
+ },
+ {
+  "start": 32.8,
+  "end": 35.54,
+  "text": " Dari teras, adik Dika melongok ke dalam.",
+  "words": [
+   {
+    "w": " Dari",
+    "s": 32.8,
+    "e": 32.96
+   },
+   {
+    "w": " teras,",
+    "s": 32.96,
+    "e": 33.66
+   },
+   {
+    "w": " adik",
+    "s": 33.84,
+    "e": 34.06
+   },
+   {
+    "w": " Dika",
+    "s": 34.06,
+    "e": 34.4
+   },
+   {
+    "w": " melongok",
+    "s": 34.4,
+    "e": 34.94
+   },
+   {
+    "w": " ke",
+    "s": 34.94,
+    "e": 35.14
+   },
+   {
+    "w": " dalam.",
+    "s": 35.14,
+    "e": 35.54
+   }
+  ]
+ },
+ {
+  "start": 36.14,
+  "end": 39.1,
+  "text": " Kak, udah belum? Minya keburu dingin.",
+  "words": [
+   {
+    "w": " Kak,",
+    "s": 36.14,
+    "e": 36.42
+   },
+   {
+    "w": " udah",
+    "s": 36.6,
+    "e": 36.9
+   },
+   {
+    "w": " belum?",
+    "s": 36.9,
+    "e": 37.38
+   },
+   {
+    "w": " Minya",
+    "s": 37.78,
+    "e": 37.9
+   },
+   {
+    "w": " keburu",
+    "s": 37.9,
+    "e": 38.32
+   },
+   {
+    "w": " dingin.",
+    "s": 38.32,
+    "e": 39.1
+   }
+  ]
+ },
+ {
+  "start": 40.48,
+  "end": 42.74,
+  "text": " Minya belum dimasak, dek.",
+  "words": [
+   {
+    "w": " Minya",
+    "s": 40.48,
+    "e": 41.02
+   },
+   {
+    "w": " belum",
+    "s": 41.02,
+    "e": 41.28
+   },
+   {
+    "w": " dimasak,",
+    "s": 41.28,
+    "e": 41.94
+   },
+   {
+    "w": " dek.",
+    "s": 42.06,
+    "e": 42.74
+   }
+  ]
+ },
+ {
+  "start": 42.98,
+  "end": 45.68,
+  "text": " Beberapa hari kemudian, ponsel Aldo bergetar.",
+  "words": [
+   {
+    "w": " Beberapa",
+    "s": 42.98,
+    "e": 43.38
+   },
+   {
+    "w": " hari",
+    "s": 43.38,
+    "e": 43.48
+   },
+   {
+    "w": " kemudian,",
+    "s": 43.48,
+    "e": 44.2
+   },
+   {
+    "w": " ponsel",
+    "s": 44.42,
+    "e": 44.64
+   },
+   {
+    "w": " Aldo",
+    "s": 44.64,
+    "e": 44.96
+   },
+   {
+    "w": " bergetar.",
+    "s": 44.96,
+    "e": 45.68
+   }
+  ]
+ },
+ {
+  "start": 46.0,
+  "end": 50.32,
+  "text": " Kali ini, tempat dan perkiraan diayanya sudah ada sejak pesan pertama.",
+  "words": [
+   {
+    "w": " Kali",
+    "s": 46.0,
+    "e": 46.26
+   },
+   {
+    "w": " ini,",
+    "s": 46.26,
+    "e": 46.66
+   },
+   {
+    "w": " tempat",
+    "s": 47.04,
+    "e": 47.32
+   },
+   {
+    "w": " dan",
+    "s": 47.32,
+    "e": 47.54
+   },
+   {
+    "w": " perkiraan",
+    "s": 47.54,
+    "e": 48.02
+   },
+   {
+    "w": " diayanya",
+    "s": 48.02,
+    "e": 48.58
+   },
+   {
+    "w": " sudah",
+    "s": 48.58,
+    "e": 48.98
+   },
+   {
+    "w": " ada",
+    "s": 48.98,
+    "e": 49.34
+   },
+   {
+    "w": " sejak",
+    "s": 49.34,
+    "e": 49.62
+   },
+   {
+    "w": " pesan",
+    "s": 49.62,
+    "e": 49.86
+   },
+   {
+    "w": " pertama.",
+    "s": 49.86,
+    "e": 50.32
+   }
+  ]
+ },
+ {
+  "start": 51.5,
+  "end": 52.88,
+  "text": " Aldo menimbang sebentar.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 51.5,
+    "e": 51.88
+   },
+   {
+    "w": " menimbang",
+    "s": 51.88,
+    "e": 52.32
+   },
+   {
+    "w": " sebentar.",
+    "s": 52.32,
+    "e": 52.88
+   }
+  ]
+ },
+ {
+  "start": 52.88,
+  "end": 56.38,
+  "text": " Uangnya masih ia sisihkan untuk beli buku.",
+  "words": [
+   {
+    "w": " Uangnya",
+    "s": 52.88,
+    "e": 53.9
+   },
+   {
+    "w": " masih",
+    "s": 53.9,
+    "e": 54.18
+   },
+   {
+    "w": " ia",
+    "s": 54.18,
+    "e": 54.34
+   },
+   {
+    "w": " sisihkan",
+    "s": 54.34,
+    "e": 54.88
+   },
+   {
+    "w": " untuk",
+    "s": 54.88,
+    "e": 55.08
+   },
+   {
+    "w": " beli",
+    "s": 55.08,
+    "e": 55.3
+   },
+   {
+    "w": " buku.",
+    "s": 55.3,
+    "e": 56.38
+   }
+  ]
+ },
+ {
+  "start": 56.7,
+  "end": 58.72,
+  "text": " Aldo menekan kirim.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 56.7,
+    "e": 56.96
+   },
+   {
+    "w": " menekan",
+    "s": 56.96,
+    "e": 57.44
+   },
+   {
+    "w": " kirim.",
+    "s": 57.44,
+    "e": 58.72
+   }
+  ]
+ },
+ {
+  "start": 58.94,
+  "end": 61.28,
+  "text": " Balasannya datang tak lama kemudian.",
+  "words": [
+   {
+    "w": " Balasannya",
+    "s": 58.94,
+    "e": 59.42
+   },
+   {
+    "w": " datang",
+    "s": 59.42,
+    "e": 59.9
+   },
+   {
+    "w": " tak",
+    "s": 59.9,
+    "e": 60.08
+   },
+   {
+    "w": " lama",
+    "s": 60.08,
+    "e": 60.24
+   },
+   {
+    "w": " kemudian.",
+    "s": 60.24,
+    "e": 61.28
+   }
+  ]
+ },
+ {
+  "start": 61.92,
+  "end": 65.4,
+  "text": " Sabtu malam, sepulang makan, Dika benar-benar mampir.",
+  "words": [
+   {
+    "w": " Sabtu",
+    "s": 61.92,
+    "e": 62.22
+   },
+   {
+    "w": " malam,",
+    "s": 62.22,
+    "e": 62.72
+   },
+   {
+    "w": " sepulang",
+    "s": 62.88,
+    "e": 63.16
+   },
+   {
+    "w": " makan,",
+    "s": 63.16,
+    "e": 63.66
+   },
+   {
+    "w": " Dika",
+    "s": 64.06,
+    "e": 64.2
+   },
+   {
+    "w": " benar",
+    "s": 64.2,
+    "e": 64.56
+   },
+   {
+    "w": "-benar",
+    "s": 64.56,
+    "e": 64.84
+   },
+   {
+    "w": " mampir.",
+    "s": 64.84,
+    "e": 65.4
+   }
+  ]
+ },
+ {
+  "start": 65.76,
+  "end": 67.96,
+  "text": " Kali ini ia masuk sambil bercanda.",
+  "words": [
+   {
+    "w": " Kali",
+    "s": 65.76,
+    "e": 66.04
+   },
+   {
+    "w": " ini",
+    "s": 66.04,
+    "e": 66.3
+   },
+   {
+    "w": " ia",
+    "s": 66.3,
+    "e": 66.54
+   },
+   {
+    "w": " masuk",
+    "s": 66.54,
+    "e": 66.94
+   },
+   {
+    "w": " sambil",
+    "s": 66.94,
+    "e": 67.22
+   },
+   {
+    "w": " bercanda.",
+    "s": 67.22,
+    "e": 67.96
+   }
+  ]
+ },
+ {
+  "start": 68.46,
+  "end": 72.36,
+  "text": " Do, ada bakso nggak? Tadi makan, kepikiran kamu.",
+  "words": [
+   {
+    "w": " Do,",
+    "s": 68.46,
+    "e": 68.74
+   },
+   {
+    "w": " ada",
+    "s": 69.06,
+    "e": 69.32
+   },
+   {
+    "w": " bakso",
+    "s": 69.32,
+    "e": 69.74
+   },
+   {
+    "w": " nggak?",
+    "s": 69.74,
+    "e": 69.96
+   },
+   {
+    "w": " Tadi",
+    "s": 70.3,
+    "e": 70.58
+   },
+   {
+    "w": " makan,",
+    "s": 70.58,
+    "e": 71.2
+   },
+   {
+    "w": " kepikiran",
+    "s": 71.46,
+    "e": 71.86
+   },
+   {
+    "w": " kamu.",
+    "s": 71.86,
+    "e": 72.36
+   }
+  ]
+ },
+ {
+  "start": 73.42,
+  "end": 76.4,
+  "text": " Ini toko sembako, kak. Adanya mie.",
+  "words": [
+   {
+    "w": " Ini",
+    "s": 73.42,
+    "e": 74.1
+   },
+   {
+    "w": " toko",
+    "s": 74.1,
+    "e": 74.38
+   },
+   {
+    "w": " sembako,",
+    "s": 74.38,
+    "e": 74.96
+   },
+   {
+    "w": " kak.",
+    "s": 75.12,
+    "e": 75.38
+   },
+   {
+    "w": " Adanya",
+    "s": 75.72,
+    "e": 75.96
+   },
+   {
+    "w": " mie.",
+    "s": 75.96,
+    "e": 76.4
+   }
+  ]
+ },
+ {
+  "start": 77.14,
+  "end": 79.3,
+  "text": " Aldo memang tidak ikut makan malam itu.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 77.14,
+    "e": 77.56
+   },
+   {
+    "w": " memang",
+    "s": 77.56,
+    "e": 77.84
+   },
+   {
+    "w": " tidak",
+    "s": 77.84,
+    "e": 78.1
+   },
+   {
+    "w": " ikut",
+    "s": 78.1,
+    "e": 78.42
+   },
+   {
+    "w": " makan",
+    "s": 78.42,
+    "e": 78.62
+   },
+   {
+    "w": " malam",
+    "s": 78.62,
+    "e": 78.96
+   },
+   {
+    "w": " itu.",
+    "s": 78.96,
+    "e": 79.3
+   }
+  ]
+ },
+ {
+  "start": 80.46,
+  "end": 83.42,
+  "text": " Tapi, tempatnya di antara mereka tetap ada.",
+  "words": [
+   {
+    "w": " Tapi,",
+    "s": 80.46,
+    "e": 81.14
+   },
+   {
+    "w": " tempatnya",
+    "s": 81.48,
+    "e": 81.82
+   },
+   {
+    "w": " di",
+    "s": 81.82,
+    "e": 81.94
+   },
+   {
+    "w": " antara",
+    "s": 81.94,
+    "e": 82.22
+   },
+   {
+    "w": " mereka",
+    "s": 82.22,
+    "e": 82.72
+   },
+   {
+    "w": " tetap",
+    "s": 82.72,
+    "e": 83.2
+   },
+   {
+    "w": " ada.",
+    "s": 83.2,
+    "e": 83.42
+   }
+  ]
+ }
+]

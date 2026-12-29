@@ -1,0 +1,27 @@
+# judul: BUKAN KARENA | TEMPATNYA PENUH
+# akhir: BERSAMBUNG | Boleh Menolak
+# gaya: 25d
+# jam: 20.08
+
+[tokoDspKembali] kasirAldo=aldo depanMeja=dika adikDepan=adik
+DIKA {mcu:adik} (pelan, dika:serahKantong, adik:terimaKantong): Dek, tunggu di teras dulu, ya. Bawa ini.
+NARATOR {pintu} (statis, adik:keluarToko): Adiknya keluar membawa kantong belanjaan. Dika tetap berdiri di depan meja kasir.
+
+[tokoDspSepi] kasirAldo=aldo depanMeja=dika
+DIKA {mcu:dika} (mengaku): Tempatnya nggak penuh, Do. Aku bohong.
+ALDO {mcu:aldo} (datar): Aku udah nangkep, Kak.
+DIKA {dua} (menyesal): Waktu kita milih kafe, kamu bilang mau yang lebih murah. Katanya lagi ngirit.
+NARATOR {hp-grup} [Grup Nongkrong@16.20 | Dika: Kafe Senja aja, gimana? | >Yang lebih murah ada nggak? Aku lagi ngirit.]: Aldo ingat pesan itu. Ia mengetiknya sambil menghitung sisa uang jajan.
+DIKA {mcu:dika} (jujur): Aku pikir kamu bakal keberatan lagi. Jadi ya udah, nggak usah diajak.
+ALDO {mcu:aldo} (tegas): Kalau aku keberatan, aku bisa nolak sendiri, Kak.
+NARATOR {mcu:dika} (statis): Dika membuka mulut, lalu menutupnya lagi.
+ALDO {dua} (menahan sedih): Yang bikin sakit itu bukan nggak diajaknya. Kakak bilang semuanya batal. Terus malamnya aku lihat ini.
+NARATOR {mcu:aldo} (statis, aldo:hp): Aldo membuka ponselnya.
+NARATOR {hp} [Status Dika@21.40 | !kafe Akhirnya lengkap]: Sebuah foto di meja kafe, dengan tulisan "Akhirnya lengkap."
+ALDO {mcu:aldo} (pelan, aldo:hp): Lengkap. Padahal aku nggak ada.
+DIKA {mcu:dika} (menyesal): Maaf, Do. Serius.
+NARATOR {dua} (statis, dika:rogohDompet): Dika merogoh dompetnya.
+DIKA {mcu:dika} (menawarkan, dika:pegangDompet): Gini aja. Minggu depan aku traktir. Kamu yang pilih tempatnya.
+NARATOR {mcu:aldo} (statis, aldo:geleng): Aldo menggeleng pelan.
+ALDO {dua} (tegas, dika:pegangDompet): Aku nggak minta dibayarin, Kak. Aku cuma pengin dikasih pilihan.
+NARATOR {akhir}: Bersambung.

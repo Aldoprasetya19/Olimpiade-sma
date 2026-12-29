@@ -1,0 +1,452 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 81.55,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "DIKA": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 81.55,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 1.34,
+     "teks": "Dek,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 1.34,
+     "end": 1.88,
+     "teks": "tunggu di teras",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 1.88,
+     "end": 2.16,
+     "teks": "dulu,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 2.16,
+     "end": 2.76,
+     "teks": "ya.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 2.76,
+     "end": 3.55,
+     "teks": "Bawa ini.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 3.86,
+     "end": 4.7,
+     "teks": "Adiknya keluar"
+    },
+    {
+     "start": 4.7,
+     "end": 5.62,
+     "teks": "membawa kantong"
+    },
+    {
+     "start": 5.62,
+     "end": 6.78,
+     "teks": "belanjaan."
+    },
+    {
+     "start": 6.78,
+     "end": 7.92,
+     "teks": "Dika tetap berdiri"
+    },
+    {
+     "start": 7.92,
+     "end": 8.58,
+     "teks": "di depan meja"
+    },
+    {
+     "start": 8.58,
+     "end": 9.83,
+     "teks": "kasir."
+    },
+    {
+     "start": 10.0,
+     "end": 10.68,
+     "teks": "Tempatnya nggak",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 10.68,
+     "end": 11.48,
+     "teks": "penuh,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 11.48,
+     "end": 11.82,
+     "teks": "Do.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 11.82,
+     "end": 12.91,
+     "teks": "Aku bohong.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 13.62,
+     "end": 14.82,
+     "teks": "Aku udah nangkep,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 14.82,
+     "end": 15.15,
+     "teks": "Kak.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.0,
+     "end": 16.92,
+     "teks": "Waktu kita milih",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 16.92,
+     "end": 18.02,
+     "teks": "kafe,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 18.02,
+     "end": 18.7,
+     "teks": "kamu bilang mau",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 18.7,
+     "end": 20.14,
+     "teks": "yang lebih murah.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 20.14,
+     "end": 21.35,
+     "teks": "Katanya lagi ngirit.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 21.98,
+     "end": 23.04,
+     "teks": "Aldo ingat pesan"
+    },
+    {
+     "start": 23.04,
+     "end": 23.78,
+     "teks": "itu."
+    },
+    {
+     "start": 23.78,
+     "end": 24.7,
+     "teks": "Ia mengetiknya"
+    },
+    {
+     "start": 24.7,
+     "end": 25.66,
+     "teks": "sambil menghitung"
+    },
+    {
+     "start": 25.66,
+     "end": 26.72,
+     "teks": "sisa uang jajan."
+    },
+    {
+     "start": 26.72,
+     "end": 28.68,
+     "teks": "Aku pikir kamu",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 28.68,
+     "end": 29.42,
+     "teks": "bakal keberatan",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 29.42,
+     "end": 30.54,
+     "teks": "lagi.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 30.54,
+     "end": 31.62,
+     "teks": "Jadi ya udah,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 31.62,
+     "end": 32.59,
+     "teks": "nggak usah diajak.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 33.08,
+     "end": 34.58,
+     "teks": "Kalau aku keberatan,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 34.58,
+     "end": 35.28,
+     "teks": "aku bisa nolak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 35.28,
+     "end": 36.08,
+     "teks": "sendiri,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 36.08,
+     "end": 36.38,
+     "teks": "Kak.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 36.9,
+     "end": 38.42,
+     "teks": "Dika membuka mulut,"
+    },
+    {
+     "start": 38.42,
+     "end": 39.4,
+     "teks": "lalu menutupnya"
+    },
+    {
+     "start": 39.4,
+     "end": 40.11,
+     "teks": "lagi."
+    },
+    {
+     "start": 41.82,
+     "end": 42.68,
+     "teks": "Yang bikin sakit",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 42.68,
+     "end": 43.78,
+     "teks": "itu bukan nggak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 43.78,
+     "end": 45.56,
+     "teks": "diajaknya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 45.56,
+     "end": 46.12,
+     "teks": "Kakak bilang",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 46.12,
+     "end": 47.78,
+     "teks": "semuanya batal.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 47.78,
+     "end": 49.5,
+     "teks": "Terus malamnya aku",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 49.5,
+     "end": 50.37,
+     "teks": "lihat ini.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 50.9,
+     "end": 51.64,
+     "teks": "Aldo membuka"
+    },
+    {
+     "start": 51.64,
+     "end": 52.61,
+     "teks": "ponselnya."
+    },
+    {
+     "start": 52.76,
+     "end": 53.62,
+     "teks": "Sebuah foto di"
+    },
+    {
+     "start": 53.62,
+     "end": 54.4,
+     "teks": "meja kafe,"
+    },
+    {
+     "start": 54.4,
+     "end": 56.12,
+     "teks": "dengan tulisan"
+    },
+    {
+     "start": 56.12,
+     "end": 58.13,
+     "teks": "\"Akhirnya lengkap.\""
+    },
+    {
+     "start": 58.34,
+     "end": 59.56,
+     "teks": "Lengkap.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 59.56,
+     "end": 60.98,
+     "teks": "Padahal aku nggak",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 60.98,
+     "end": 61.63,
+     "teks": "ada.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 62.4,
+     "end": 62.94,
+     "teks": "Maaf,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 62.94,
+     "end": 63.6,
+     "teks": "Do.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 63.6,
+     "end": 64.41,
+     "teks": "Serius.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 65.04,
+     "end": 66.0,
+     "teks": "Dika merogoh"
+    },
+    {
+     "start": 66.0,
+     "end": 66.89,
+     "teks": "dompetnya."
+    },
+    {
+     "start": 67.38,
+     "end": 68.32,
+     "teks": "Gini aja.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 68.32,
+     "end": 69.28,
+     "teks": "Minggu depan aku",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 69.28,
+     "end": 70.1,
+     "teks": "traktir.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 70.1,
+     "end": 70.68,
+     "teks": "Kamu yang pilih",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 70.68,
+     "end": 71.39,
+     "teks": "tempatnya.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 71.9,
+     "end": 72.82,
+     "teks": "Aldo menggeleng"
+    },
+    {
+     "start": 72.82,
+     "end": 73.45,
+     "teks": "pelan."
+    },
+    {
+     "start": 73.88,
+     "end": 74.44,
+     "teks": "Aku nggak minta",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 74.44,
+     "end": 75.24,
+     "teks": "dibayarin,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 75.24,
+     "end": 76.06,
+     "teks": "Kak.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 76.06,
+     "end": 76.88,
+     "teks": "Aku cuma pengin",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 76.88,
+     "end": 77.99,
+     "teks": "dikasih pilihan.",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "BUKAN KARENA",
+  "baris2": "TEMPATNYA PENUH",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 78.25,
+  "end": 81.55,
+  "judul": "BERSAMBUNG",
+  "sub": "Boleh Menolak"
+ }
+}

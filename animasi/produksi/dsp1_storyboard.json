@@ -1,0 +1,460 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 87.53,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "DIKA": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "ADIK": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 87.53,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 2.1,
+     "teks": "Jam delapan malam,"
+    },
+    {
+     "start": 2.1,
+     "end": 2.94,
+     "teks": "Aldo sudah bersiap"
+    },
+    {
+     "start": 2.94,
+     "end": 4.14,
+     "teks": "menutup toko."
+    },
+    {
+     "start": 4.14,
+     "end": 4.76,
+     "teks": "Tinggal menghitung"
+    },
+    {
+     "start": 4.76,
+     "end": 5.82,
+     "teks": "uang di laci,"
+    },
+    {
+     "start": 5.82,
+     "end": 6.99,
+     "teks": "lalu pulang."
+    },
+    {
+     "start": 7.02,
+     "end": 8.7,
+     "teks": "Pintu toko berderit."
+    },
+    {
+     "start": 8.7,
+     "end": 9.58,
+     "teks": "Dika masuk,"
+    },
+    {
+     "start": 9.58,
+     "end": 10.66,
+     "teks": "adiknya mengekor di"
+    },
+    {
+     "start": 10.66,
+     "end": 11.39,
+     "teks": "belakang."
+    },
+    {
+     "start": 11.84,
+     "end": 13.44,
+     "teks": "Masih buka,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 13.44,
+     "end": 13.84,
+     "teks": "Do?",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 14.14,
+     "end": 15.0,
+     "teks": "Masih.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 15.0,
+     "end": 15.72,
+     "teks": "Cari apa,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 15.72,
+     "end": 16.02,
+     "teks": "Kak?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 16.7,
+     "end": 17.62,
+     "teks": "Biasanya,"
+    },
+    {
+     "start": 17.62,
+     "end": 18.42,
+     "teks": "Dika belum sampai"
+    },
+    {
+     "start": 18.42,
+     "end": 19.74,
+     "teks": "pintu saja Aldo"
+    },
+    {
+     "start": 19.74,
+     "end": 21.12,
+     "teks": "sudah meledeknya."
+    },
+    {
+     "start": 21.12,
+     "end": 22.1,
+     "teks": "Malam ini,"
+    },
+    {
+     "start": 22.1,
+     "end": 23.12,
+     "teks": "Aldo bahkan tidak"
+    },
+    {
+     "start": 23.12,
+     "end": 23.84,
+     "teks": "berdiri dari"
+    },
+    {
+     "start": 23.84,
+     "end": 24.57,
+     "teks": "kursinya."
+    },
+    {
+     "start": 25.22,
+     "end": 26.98,
+     "teks": "Gula sekilo.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 26.98,
+     "end": 28.63,
+     "teks": "Sama mi instan",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 28.63,
+     "end": 29.03,
+     "teks": "lima.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 29.04,
+     "end": 30.52,
+     "teks": "Mi goreng atau",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 30.52,
+     "end": 31.19,
+     "teks": "kuah?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 32.48,
+     "end": 33.31,
+     "teks": "Goreng.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 33.4,
+     "end": 33.94,
+     "teks": "Aldo mengambil"
+    },
+    {
+     "start": 33.94,
+     "end": 35.05,
+     "teks": "barang dari rak,"
+    },
+    {
+     "start": 35.22,
+     "end": 35.94,
+     "teks": "memasukkannya ke"
+    },
+    {
+     "start": 35.94,
+     "end": 36.73,
+     "teks": "kantong,"
+    },
+    {
+     "start": 36.74,
+     "end": 37.76,
+     "teks": "lalu menghitung di"
+    },
+    {
+     "start": 37.76,
+     "end": 38.47,
+     "teks": "kalkulator."
+    },
+    {
+     "start": 38.64,
+     "end": 39.6,
+     "teks": "Tiga puluh dua",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 39.6,
+     "end": 40.44,
+     "teks": "ribu,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 40.44,
+     "end": 40.74,
+     "teks": "Kak.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 41.4,
+     "end": 42.26,
+     "teks": "Dika menyodorkan"
+    },
+    {
+     "start": 42.26,
+     "end": 43.06,
+     "teks": "uang lima puluh"
+    },
+    {
+     "start": 43.06,
+     "end": 44.0,
+     "teks": "ribu."
+    },
+    {
+     "start": 44.0,
+     "end": 44.76,
+     "teks": "Mereka bicara"
+    },
+    {
+     "start": 44.76,
+     "end": 45.82,
+     "teks": "seperti penjual dan"
+    },
+    {
+     "start": 45.82,
+     "end": 46.94,
+     "teks": "pembeli yang baru"
+    },
+    {
+     "start": 46.94,
+     "end": 47.44,
+     "teks": "pertama kali"
+    },
+    {
+     "start": 47.44,
+     "end": 48.09,
+     "teks": "bertemu."
+    },
+    {
+     "start": 48.58,
+     "end": 49.6,
+     "teks": "Adik Dika memandangi"
+    },
+    {
+     "start": 49.6,
+     "end": 50.44,
+     "teks": "Aldo,"
+    },
+    {
+     "start": 50.44,
+     "end": 51.46,
+     "teks": "lalu menarik lengan"
+    },
+    {
+     "start": 51.46,
+     "end": 52.57,
+     "teks": "baju kakaknya."
+    },
+    {
+     "start": 52.86,
+     "end": 53.5,
+     "teks": "Kak,",
+     "siapa": "ADIK"
+    },
+    {
+     "start": 53.5,
+     "end": 54.18,
+     "teks": "ini Aldo yang",
+     "siapa": "ADIK"
+    },
+    {
+     "start": 54.18,
+     "end": 54.92,
+     "teks": "kemarin katanya",
+     "siapa": "ADIK"
+    },
+    {
+     "start": 54.92,
+     "end": 55.64,
+     "teks": "nggak jadi diajak",
+     "siapa": "ADIK"
+    },
+    {
+     "start": 55.64,
+     "end": 56.12,
+     "teks": "itu?",
+     "siapa": "ADIK"
+    },
+    {
+     "start": 56.12,
+     "end": 58.22,
+     "teks": "Tangan Aldo berhenti"
+    },
+    {
+     "start": 58.22,
+     "end": 58.86,
+     "teks": "di atas uang"
+    },
+    {
+     "start": 58.86,
+     "end": 60.25,
+     "teks": "kembalian."
+    },
+    {
+     "start": 61.15,
+     "end": 61.55,
+     "teks": "Dek...",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 62.2,
+     "end": 63.42,
+     "teks": "Sabtu lalu,"
+    },
+    {
+     "start": 63.42,
+     "end": 64.67,
+     "teks": "Dika mengirim pesan."
+    },
+    {
+     "start": 64.84,
+     "end": 66.3,
+     "teks": "Aldo percaya."
+    },
+    {
+     "start": 66.3,
+     "end": 67.04,
+     "teks": "Rencana memang"
+    },
+    {
+     "start": 67.04,
+     "end": 67.68,
+     "teks": "kadang berubah"
+    },
+    {
+     "start": 67.68,
+     "end": 68.43,
+     "teks": "mendadak."
+    },
+    {
+     "start": 69.56,
+     "end": 70.56,
+     "teks": "Ternyata yang"
+    },
+    {
+     "start": 70.56,
+     "end": 71.24,
+     "teks": "berubah bukan"
+    },
+    {
+     "start": 71.24,
+     "end": 72.15,
+     "teks": "rencananya."
+    },
+    {
+     "start": 72.88,
+     "end": 74.13,
+     "teks": "Nggak jadi diajak?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 74.78,
+     "end": 75.7,
+     "teks": "Aldo meletakkan"
+    },
+    {
+     "start": 75.7,
+     "end": 77.15,
+     "teks": "kembalian di meja."
+    },
+    {
+     "start": 77.15,
+     "end": 78.5,
+     "teks": "Delapan belas ribu."
+    },
+    {
+     "start": 78.5,
+     "end": 79.54,
+     "teks": "Ia menghitungnya dua"
+    },
+    {
+     "start": 79.54,
+     "end": 80.24,
+     "teks": "kali,"
+    },
+    {
+     "start": 80.24,
+     "end": 81.44,
+     "teks": "padahal sudah benar"
+    },
+    {
+     "start": 81.44,
+     "end": 82.47,
+     "teks": "sejak awal."
+    },
+    {
+     "start": 82.88,
+     "end": 83.7,
+     "teks": "Kembaliannya,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 83.7,
+     "end": 84.0,
+     "teks": "Kak.",
+     "siapa": "ALDO"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "DATANG",
+  "baris2": "SEBAGAI PEMBELI",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 84.23,
+  "end": 87.53,
+  "judul": "BERSAMBUNG",
+  "sub": "Bukan Karena Tempatnya Penuh"
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "latar": "thumb1_latar.jpg",
+  "judul": [
+    "DATANG",
+    "SEBAGAI PEMBELI"
+  ],
+  "kait": {
+    "jenis": "notif",
+    "pengirim": "Dika",
+    "ikon": "D",
+    "isi": "Do, besok batal ya. Tempatnya penuh.",
+    "waktu": "Sabtu lalu",
+    "y": 1180
+  },
+  "kutipan": "\"Ini Aldo yang nggak jadi diajak?\"",
+  "inset": {
+    "gambar": "thumb1_inset.jpg",
+    "crop": [
+      60,
+      120,
+      660,
+      720
+    ]
+  },
+  "kait_bawah": [
+    "KATANYA BATAL,",
+    "TERNYATA NGGAK DIAJAK"
+  ],
+  "label": "BERSAMBUNG  •  BAGIAN 1",
+  "keluar": "../../output/thumbnail_datang_sebagai_pembeli_1.jpg",
+  "ukuran_judul": [
+    130,
+    125
+  ],
+  "ukuran_kutipan": 62
+}

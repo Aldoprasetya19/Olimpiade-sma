@@ -1,0 +1,36 @@
+{
+  "latar": "thumb2_latar.jpg",
+  "judul": [
+    "BUKAN KARENA",
+    "TEMPATNYA PENUH"
+  ],
+  "kait": {
+    "jenis": "notif",
+    "pengirim": "Status Dika",
+    "ikon": "D",
+    "isi": "Akhirnya lengkap",
+    "waktu": "21.40",
+    "y": 1180
+  },
+  "kutipan": "\"Aku cuma pengin dikasih pilihan.\"",
+  "inset": {
+    "gambar": "thumb2_inset.jpg",
+    "crop": [
+      60,
+      120,
+      660,
+      720
+    ]
+  },
+  "kait_bawah": [
+    "KATANYA BATAL,",
+    "KOK FOTONYA LENGKAP?"
+  ],
+  "label": "BERSAMBUNG  •  BAGIAN 2",
+  "keluar": "../../output/thumbnail_datang_sebagai_pembeli_2.jpg",
+  "ukuran_judul": [
+    125,
+    125
+  ],
+  "ukuran_kutipan": 62
+}

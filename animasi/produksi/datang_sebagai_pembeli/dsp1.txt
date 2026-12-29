@@ -1,0 +1,40 @@
+# judul: DATANG | SEBAGAI PEMBELI
+# akhir: BERSAMBUNG | Bukan Karena Tempatnya Penuh
+# gaya: 25d
+# jam: 20.02
+
+[tokoDsp] kasirAldo=aldo
+NARATOR {lebar} (statis, aldo:hitungUang): Jam delapan malam, Aldo sudah bersiap menutup toko. Tinggal menghitung uang di laci, lalu pulang.
+
+[tokoDsp] kasirAldo=aldo depanMeja=dika adikDepan=adik
+NARATOR {pintu} (statis, dika:masukToko, adik:masukToko): Pintu toko berderit. Dika masuk, adiknya mengekor di belakang.
+DIKA {dua} (canggung): Masih buka, Do?
+ALDO {mcu:aldo} (datar): Masih. Cari apa, Kak?
+NARATOR {dua} (statis): Biasanya, Dika belum sampai pintu saja Aldo sudah meledeknya. Malam ini, Aldo bahkan tidak berdiri dari kursinya.
+DIKA {mcu:dika} (ragu): Gula sekilo. Sama mi instan lima.
+ALDO {mcu:aldo} (datar): Mi goreng atau kuah?
+DIKA {mcu:dika} (pelan): Goreng.
+NARATOR {rak} (statis, aldo:ambilRak): Aldo mengambil barang dari rak,
+
+[tokoDspBarang] kasirAldo=aldo depanMeja=dika adikDepan=adik
+NARATOR {mcu:aldo} (statis, aldo:masukKantong): memasukkannya ke kantong,
+
+[tokoDspKantong] kasirAldo=aldo depanMeja=dika adikDepan=adik
+NARATOR {hp-kalkulator} [Kalkulator | 15.000 + 17.000 | = 32.000]: lalu menghitung di kalkulator.
+ALDO {mcu:aldo} (datar): Tiga puluh dua ribu, Kak.
+NARATOR {dua} (statis, dika:sodorUang): Dika menyodorkan uang lima puluh ribu. Mereka bicara seperti penjual dan pembeli yang baru pertama kali bertemu.
+
+[tokoDspUang] kasirAldo=aldo depanMeja=dika adikDepan=adik
+NARATOR {mcu:adik} (statis, adik:tarikLengan): Adik Dika memandangi Aldo, lalu menarik lengan baju kakaknya.
+ADIK {mcu:adik} (polos, adik:tarikLengan): Kak, ini Aldo yang kemarin katanya nggak jadi diajak itu?
+NARATOR {cu:aldo} (statis, aldo:hitungKembalian): Tangan Aldo berhenti di atas uang kembalian.
+DIKA {mcu:dika} (panik): Dek...
+NARATOR {mcu:aldo} (statis, aldo:hitungKembalian): Sabtu lalu, Dika mengirim pesan.
+NARATOR {hp} [Dika@19.12 | Do, nongkrong besok batal ya. Tempatnya penuh.]: Aldo percaya. Rencana memang kadang berubah mendadak.
+NARATOR {cu:aldo} (statis, aldo:hitungKembalian): Ternyata yang berubah bukan rencananya.
+ALDO {mcu:aldo} (pelan, aldo:hitungKembalian): Nggak jadi diajak?
+NARATOR {meja} (statis, aldo:taruhKembalian): Aldo meletakkan kembalian di meja. Delapan belas ribu. Ia menghitungnya dua kali, padahal sudah benar sejak awal.
+
+[tokoDspKembali] kasirAldo=aldo depanMeja=dika adikDepan=adik
+ALDO {dua} (datar): Kembaliannya, Kak.
+NARATOR {akhir}: Bersambung.

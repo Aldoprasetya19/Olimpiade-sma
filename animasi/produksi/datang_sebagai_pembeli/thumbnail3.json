@@ -1,0 +1,36 @@
+{
+  "latar": "thumb3_latar.jpg",
+  "judul": [
+    "BOLEH",
+    "MENOLAK"
+  ],
+  "kait": {
+    "jenis": "notif",
+    "pengirim": "Aldo",
+    "ikon": "A",
+    "isi": "Aku skip dulu, Kak. Masih ngirit.",
+    "waktu": "16.07",
+    "y": 1180
+  },
+  "kutipan": "\"Ini toko sembako, Kak. Adanya mi.\"",
+  "inset": {
+    "gambar": "thumb3_inset.jpg",
+    "crop": [
+      60,
+      120,
+      660,
+      720
+    ]
+  },
+  "kait_bawah": [
+    "NOLAK AJAKAN,",
+    "TAPI TETAP DIANGGAP"
+  ],
+  "label": "TAMAT  •  DATANG SEBAGAI PEMBELI",
+  "keluar": "../../output/thumbnail_datang_sebagai_pembeli_3.jpg",
+  "ukuran_judul": [
+    130,
+    170
+  ],
+  "ukuran_kutipan": 62
+}

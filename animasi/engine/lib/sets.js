@@ -702,7 +702,7 @@ export const SETS = {
     room(scene, { w: 11, d: 10, h: 4.4, wall: '#f0dfc0', floorMat: toon('#fff', { map: tiles('#cbbfa8', '#ab9f88', 8) }) });
     lights(scene, { sky: '#ffe7c4', ground: '#7a6450', hemi: 1.5, sun: '#ffc98a', sunI: 1.5, sunPos: [-6, 6, 6] });
     scene.add(box(3.2, 1.0, 0.8, '#8b5a3c', [0, 0.5, -0.3], { round: 0.03 })); scene.add(box(3.3, 0.08, 0.9, '#6b4430', [0, 1.02, -0.3]));
-    const kasir = box(0.5, 0.3, 0.4, '#d9d9d9', [0.9, 1.21, -0.3], { round: 0.04 }); scene.add(kasir);
+    const kasir = box(0.5, 0.3, 0.4, '#d9d9d9', [o.dsp ? -1.35 : 0.9, 1.21, -0.3], { round: 0.04 }); scene.add(kasir);
     for (let r = 0; r < 4; r++) { scene.add(box(4.6, 0.08, 0.8, '#9c6b45', [0, 0.6 + r * 0.8, -4.5])); for (let i = 0; i < 9; i++) scene.add(box(0.35, 0.45, 0.4, ['#e74c3c', '#f1c40f', '#3498db', '#2ecc71', '#e67e22', '#9b59b6'][(i + r) % 6], [-2.0 + i * 0.5, 0.88 + r * 0.8, -4.45], { round: 0.04 })); }
     for (let i = 0; i < 4; i++) scene.add(box(0.5, 0.7, 0.5, ['#f39c12', '#16a085', '#c0392b', '#2980b9'][i], [-3.5 + (i % 2) * 0.6, 0.35 + Math.floor(i / 2) * 0.7, -2.5], { round: 0.05 }));
     const st = chair('#555'); st.position.set(0, 0, -1.3); scene.add(st);
@@ -713,10 +713,10 @@ export const SETS = {
     const win = windowPane(2, 1.4, '#ffd9a0'); win.position.set(5.45, 2.3, -1); win.rotation.y = -Math.PI / 2; scene.add(win);
     if (o.ibu) { // SEBENTAR | BU: pintu depan (dinding kiri) diganjal kursi, kantong belanja di lantai, gula, kursi Ibu, gelas air
       const pz = -1.6; scene.add(box(0.12, 2.5, 0.14, '#6b4430', [-5.42, 1.25, pz - 0.65])); scene.add(box(0.12, 2.5, 0.14, '#6b4430', [-5.42, 1.25, pz + 0.65])); scene.add(box(0.12, 0.14, 1.44, '#6b4430', [-5.42, 2.5, pz]));
-      scene.add(box(0.04, 2.36, 1.2, '#cfe3ee', [-5.47, 1.18, pz])); // cahaya luar
+      scene.add(box(0.04, 2.36, 1.2, o.luar || '#cfe3ee', [-5.47, 1.18, pz])); // cahaya luar
       const daun = new THREE.Group(); daun.name = 'daunPintuToko'; daun.add(box(0.06, 2.36, 1.2, '#8b5a3c', [0, 1.18, 0.6])); daun.add(box(0.07, 0.06, 0.16, '#d4af37', [0.05, 1.1, 1.05]));
       daun.position.set(-5.4, 0, pz - 0.6); daun.rotation.y = o.ibu === 'tutup' ? 0 : 1.15; scene.add(daun);
-      if (o.ibu !== 'tutup') { const kg = chair('#7a5a3a'); kg.name = 'kursiGanjal'; kg.position.set(-4.75, 0, pz + 0.55); kg.rotation.y = 0.9; kg.scale.setScalar(0.85); scene.add(kg); }
+      if (o.ibu !== 'tutup' && !o.tanpaGanjal) { const kg = chair('#7a5a3a'); kg.name = 'kursiGanjal'; kg.position.set(-4.75, 0, pz + 0.55); kg.rotation.y = 0.9; kg.scale.setScalar(0.85); scene.add(kg); }
       const kantong = (nm, x, z, r) => { const g = new THREE.Group(); g.name = nm; g.add(box(0.42, 0.42, 0.26, '#f7f7f2', [0, 0.21, 0], { round: 0.06 }));
         for (const sd of [-1, 1]) g.add(box(0.03, 0.14, 0.03, '#f7f7f2', [sd * 0.1, 0.48, 0]));
         [['#f9f9f9', -0.1], ['#f1c40f', 0.05], ['#e74c3c', 0.13]].forEach(([cl, dx], i) => g.add(box(0.12, 0.14, 0.1, cl, [dx, 0.42 + i * 0.01, (i - 1) * 0.04])));
@@ -724,7 +724,20 @@ export const SETS = {
       if (o.kantong !== 0) { kantong('kantong1', 1.5, -3.5, 0.3); if (o.kantong !== 1) kantong('kantong2', 2.6, -2.15, -0.4); }
       if (o.kursiIbu) { const ki = chair('#3d6b5a'); ki.name = 'kursiIbu'; ki.position.set(-3.0, 0, 0.8); ki.rotation.y = Math.PI / 2; scene.add(ki); }
       const hpK = phone(); hpK.name = 'hpKasir'; hpK.position.set(-0.6, 1.075, -0.15); hpK.rotation.set(-Math.PI / 2, 0, 0.3); hpK.visible = false; scene.add(hpK);
-      const gl = glass('#cfe8f5'); gl.name = 'gelasAir'; gl.position.set(1.3, 1.07, -0.35); scene.add(gl);
+      const gl = glass('#cfe8f5'); gl.name = 'gelasAir'; gl.position.set(1.3, 1.07, -0.35); gl.visible = !o.dsp; scene.add(gl);
+    }
+    if (o.dsp) { // DATANG SEBAGAI PEMBELI: rak kecil di samping kasir, barang belanjaan, kantong, uang di meja, lampu malam
+      const rk = new THREE.Group(); rk.add(box(0.5, 1.3, 0.9, '#9c6b45', [0, 0.65, 0])); for (let r = 0; r < 3; r++) { rk.add(box(0.52, 0.04, 0.92, '#7a5236', [0.02, 0.4 + r * 0.4, 0]));
+        for (let i = 0; i < 4; i++) rk.add(box(0.2, 0.24, 0.16, r === 1 ? '#fbfbf5' : ['#f1c40f', '#e74c3c', '#e67e22'][(i + r) % 3], [0.1, 0.54 + r * 0.4, -0.32 + i * 0.21])); }
+      rk.position.set(-1.35, 0, -1.4); scene.add(rk);
+      const bm = new THREE.Group(); bm.name = 'barangMeja'; bm.add(box(0.18, 0.12, 0.26, '#fbfbf5', [-0.25, 0.06, 0])); bm.add(box(0.12, 0.05, 0.1, '#2d7dd2', [-0.25, 0.125, 0]));
+      for (let i = 0; i < 5; i++) bm.add(box(0.2, 0.04, 0.14, '#e74c3c', [0.08, 0.02 + i * 0.042, (i % 2) * 0.02])); bm.position.set(-0.2, 1.06, -0.1); bm.visible = !!o.dsp.barang; scene.add(bm);
+      const kt = new THREE.Group(); kt.name = 'kantongMeja'; kt.add(box(0.5, 0.3, 0.3, '#f2f2ec', [0, 0.15, 0], { round: 0.08 })); for (const sd of [-1, 1]) kt.add(box(0.04, 0.16, 0.16, '#f2f2ec', [sd * 0.16, 0.36, 0], { round: 0.02 }));
+      kt.add(box(0.2, 0.06, 0.14, '#e74c3c', [0.06, 0.31, 0.02])); kt.add(box(0.14, 0.1, 0.12, '#fbfbf5', [-0.1, 0.33, -0.02])); kt.add(box(0.2, 0.05, 0.14, '#e74c3c', [0.06, 0.36, -0.03])); kt.position.set(-0.75, 1.06, -0.2); kt.visible = !!o.dsp.kantong; scene.add(kt);
+      const um = box(0.17, 0.006, 0.085, '#2f6fb5', [0.35, 1.067, 0.0]); um.name = 'uangMeja'; um.visible = !!o.dsp.uang; scene.add(um);
+      const km = new THREE.Group(); km.name = 'kembaliMeja'; km.add(box(0.17, 0.006, 0.085, '#2e8b57', [0, 0, 0])); km.add(box(0.17, 0.006, 0.085, '#8b6f47', [0.02, 0.007, 0.01])); km.add(box(0.17, 0.006, 0.085, '#7a5aa8', [-0.01, 0.014, -0.01]));
+      km.position.set(-0.15, 1.067, 0.0); km.visible = !!o.dsp.kembali; scene.add(km);
+      const lmp = new THREE.PointLight('#fff1d0', 3.2, 9, 1.4); lmp.position.set(0, 3.6, 0.2); scene.add(lmp); scene.add(box(0.9, 0.06, 0.14, '#fdfdf5', [0, 4.3, 0.2]));
     }
     return {};
   },

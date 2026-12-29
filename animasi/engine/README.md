@@ -180,6 +180,24 @@ Dipakai jika pengguna memberi **lagu + panduan bagian (timestamp)**, bukan VO ce
   `kertas` (memegang berkas). Kamera `{bel}` = bel sekolah merah di dinding kelas bergetar. Kelas: `laptop=nama` = laptop di meja tokoh.
 - Ruang guru: slot `pintuKetuk`, `dekatPintu1..3` untuk adegan mengetuk pintu.
 
+## Arahan visual Harita (arahan pengguna, berlaku untuk semua video cerita)
+Tujuannya: penonton paham **apa yang terjadi** dan **apa yang dirasakan tokoh** dari gambarnya, bukan hanya dari narasi.
+1. **Pembuka (0–3 dtk) menampilkan masalah.** Shot pertama = bukti konflik yang terlihat: layar HP (pesan "batal", centang dua tanpa balasan,
+   foto "Akhirnya lengkap"), daftar dengan nama dicoret, kursi kosong, dsb. Wide pengenal tempat menyusul sesudahnya. Bila naskah dimulai
+   dengan narasi suasana, sisipkan insert masalah di baris pertama (`{hp}`, `{kertas}`, `{meja}`) lalu baru `{lebar}`.
+2. **Konsistensi dunia.** Tokoh memakai kunci `TOKOH`/`CAST` (wajah, rambut, pakaian santai/seragam per lokasi, skala); gaya 2,5D; lokasi
+   tetap (Toko Sembako Barokah, SMAN 1 NYUATAN, kamar Aldo, angkringan) memakai set yang sama dengan grade/suasana berbeda.
+3. **Gerak mengikuti tindakan.** Perpindahan selalu lewat `jalur` + `lp()` (kaki menapak, berhenti jelas); meraih benda = lihat → raih →
+   genggam → badan ikut (benda muncul di tangan saat genggam); tolehan hanya bila ada pemicu (dipanggil, suara, giliran bicara).
+4. **Jeda reaksi.** Momen penting diberi 0,6–1,5 dtk tanpa ucapan (atur jeda di VO / baris narasi pendek dengan `(statis)`):
+   baca pesan → tahan pada layar → potong ke wajah yang berubah (`expr` berganti); sebelum menjawab, tatapan dua arah (`duaSamping`/`dua`)
+   lalu baru dialog. Ganti sudut/jarak (wide → medium → close-up singkat) untuk menekankan, bukan zoom berkelanjutan.
+5. **Akhir bagian.** Bagian 1 & 2: shot terakhir menunjukkan perubahan situasi (mis. kembalian diletakkan, pintu tertutup, pesan terkirim),
+   ditahan, lalu `# akhir_setelah: 1.5` agar kartu "BERSAMBUNG" muncul setelah jeda. Bagian terakhir: penutup visual yang selesai
+   (wide tenang, tokoh tersenyum/bersama, lampu toko dimatikan, dsb.) sebelum "THE END".
+6. **Cek di lembar cuplikan**: frame 1–3 dtk memperlihatkan masalah? tiap reaksi penting punya jeda? frame terakhir sebelum kartu akhir
+   memperlihatkan perubahan/penutup?
+
 ## Standar kualitas animasi cerita (arahan pengguna, berlaku untuk semua video)
 Dengarkan VO sampai selesai sebelum menyusun adegan, lalu periksa hasil render sebelum diserahkan.
 1. **Naskah & VO**: urutan, dialog dan VO asli dipertahankan; waktu tindakan mengikuti ucapan/jeda; narasi diterjemahkan jadi tindakan

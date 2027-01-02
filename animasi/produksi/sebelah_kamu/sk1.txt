@@ -1,0 +1,27 @@
+# judul: SEBELAH | KAMU
+# akhir: BERSAMBUNG | Jangan Cuma ke Aku
+# gaya: 25d
+# jam: 21.40
+
+[kamarSk] pinggirKasur=aldo
+NARATOR {hp} [Rifky@21.40 | %%Rif, kayaknya besok aku nggak jadi ikut, ya. Maaf.]: Aldo sudah mengetik pesan untuk membatalkan jalan-jalan besok. Jempolnya tinggal menekan kirim.
+NARATOR {hp} [Rifky@21.40 | Jadi ikut, kan? Zahra juga ikut, lho. | %-Rif, kayaknya besok aku nggak jadi ikut, ya. Maaf.]: Aldo menghapus pesannya sendiri.
+NARATOR {mcu:aldo} (aldo=bingung, aldo:hp): Lima menit kemudian, ia mengirim pesan baru.
+NARATOR {hp} [Rifky@21.45 | Jadi ikut, kan? Zahra juga ikut, lho. | >Aku jadi. | ^]: Balasannya cuma stiker tertawa dari Rifky.
+
+[danau] tikarAldo=aldo rifky=rifky
+NARATOR {lebar} (aldo:tataTikar): Di tepi danau, Aldo sibuk menata tikar. Meluruskan ujungnya, menindih sudutnya dengan tas, lalu meluruskannya lagi.
+RIFKY (heran, aldo:tataTikar2): Do, tikarnya udah rapi dari tadi.
+ALDO (gugup, aldo:tataTikar2): Biar nggak kena angin.
+NARATOR {lebar} (aldo:dudukTikar, zahra:datangZahra): Begitu Aldo akhirnya duduk, Zahra datang dan mengambil tempat tepat di sebelahnya.
+ZAHRA (ramah, aldo:lesehan, zahra:dudukZahra): Sini kosong, kan?
+ALDO (kaget, aldo:lesehan, zahra:lesehan): Eh, iya. Kosong.
+NARATOR {lebar} (aldo:geserJauh, aldo=kaget, zahra:lesehan): Aldo spontan bergeser. Terlalu jauh. Celah di antara mereka cukup untuk dua orang lagi.
+NARATOR {cu:zahra} (aldo:jauh, zahra:tatapCelah, zahra=curiga): Zahra menatap celah itu, lalu menatap Aldo.
+ZAHRA (menggoda, aldo:jauh, zahra:tepukTikar): Aku nggak bawa satu keluarga, Do. Segini juga cukup.
+ALDO (malu, aldo:jauh, zahra:lesehan): Oh. Iya. Maaf.
+NARATOR {dua} (aldo:geserBalik, zahra:lesehan, aldo=malu, zahra=senyum): Aldo bergeser kembali. Pelan-pelan, obrolan mereka mulai cair. Dari tugas sekolah, sampai jajanan yang dijual di dekat parkiran.
+RIFKY (memanggil, aldo:lesehan, zahra:lesehan, rifky:panggilHp): Do! Bantuin motret, dong!
+NARATOR {dua} (aldo:mauBerdiri, zahra:tahanLengan): Aldo hendak berdiri. Tapi ujung lengan bajunya tertahan.
+ZAHRA (tenang tapi jelas, aldo:tertahan, zahra:tahanLengan2): Nanti dulu. Aku belum selesai ngobrol sama kamu.
+NARATOR {akhir}: Bersambung.

@@ -1073,6 +1073,37 @@ export const SETS = {
     if (o.spandukTim) { const sp = textPlane(3.6, 0.9, (c, w, h) => { c.fillStyle = '#8e44ad'; c.fillRect(0, 0, w, h); c.fillStyle = '#ffe066'; c.font = `bold ${h * 0.42}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('TEAM ES TEH BOBA SULTAN', w / 2, h / 2 + 3); }); sp.position.set(0, 1.5, -1.45); scene.add(sp); }
     return {};
   },
+  danau(scene, o = {}) { // SEBELAH | KAMU: tepi danau siang, tikar piknik bergaris, tas, jajanan; parkiran + gerobak jajanan di kanan
+    scene.userData.clear = 0x222222; sky(scene, '#79bdf0', '#e9f6ff');
+    lights(scene, { sky: '#ffffff', ground: '#7a9a5a', hemi: 1.7, sun: '#fff2d8', sunI: 1.7, sunPos: [5, 10, 7], shadowSize: 12 });
+    const rumput = mesh(new THREE.PlaneGeometry(80, 60), noOutline(toon('#8cc063')), { cast: false }); rumput.rotation.x = -Math.PI / 2; rumput.position.z = 10; scene.add(rumput);
+    const pasir = mesh(new THREE.PlaneGeometry(80, 1.6), noOutline(toon('#dcc89a')), { cast: false }); pasir.rotation.x = -Math.PI / 2; pasir.position.set(0, 0.008, -2.9); scene.add(pasir);
+    const air = mesh(new THREE.PlaneGeometry(90, 40), noOutline(toon('#4aa6d8')), { cast: false }); air.rotation.x = -Math.PI / 2; air.position.set(0, 0.015, -23.6); scene.add(air);
+    const kilau = new THREE.Group(); kilau.name = 'kilauAir'; scene.add(kilau); for (let i = 0; i < 26; i++) kilau.add(box(0.9 + (i % 3) * 0.5, 0.01, 0.06, noOutline(flat('#d9f1ff')), [-14 + (i * 7.3) % 28, 0.03, -4.4 - (i * 2.7) % 12], { cast: false }));
+    for (let i = 0; i < 5; i++) { const b = mesh(new THREE.SphereGeometry(9 + i * 2, 20, 10), noOutline(toon(['#6fa86a', '#5e9a62', '#7bb06e'][i % 3])), { cast: false }); b.scale.y = 0.35; b.position.set(-30 + i * 15, 0, -46 - (i % 2) * 5); scene.add(b); }
+    for (let i = 0; i < 12; i++) { const t = tree(3 + (i % 3) * 0.7); t.position.set(-24 + i * 4.3, 0, -40 + (i % 2) * 1.5); t.scale.setScalar(1.4); scene.add(t); }
+    for (const [x, z, h] of [[-5.5, -1.2, 3.6], [-7.5, 2.5, 4], [5.2, -1.8, 3.4], [-4.2, 5.5, 3.2], [9.5, -2, 3.8]]) { const t = tree(h); t.position.set(x, 0, z); scene.add(t); }
+    // tikar bergaris (ujung depan-kiri bisa terangkat angin: 'ujungTikar')
+    const motif = canvasTex(256, 192, (c) => { for (let i = 0; i < 8; i++) { c.fillStyle = ['#d8433a', '#f4efe2', '#2f6fb3', '#f4efe2'][i % 4]; c.fillRect(i * 32, 0, 32, 192); } c.fillStyle = 'rgba(0,0,0,0.06)'; for (let y = 0; y < 192; y += 8) c.fillRect(0, y, 256, 2); });
+    const tk = mesh(new THREE.PlaneGeometry(4.2, 2.4), noOutline(toon('#ffffff', { map: motif })), { cast: false }); tk.rotation.x = -Math.PI / 2; tk.position.set(0, 0.012, 0.3); tk.name = 'tikar'; scene.add(tk);
+    const uj = new THREE.Group(); uj.name = 'ujungTikar'; uj.position.set(-1.8, 0.014, 1.1); const ujm = mesh(new THREE.PlaneGeometry(0.6, 0.4), noOutline(toon('#ffffff', { map: motif })), { cast: false }); ujm.material = ujm.material.clone(); ujm.material.side = THREE.DoubleSide; ujm.rotation.x = -Math.PI / 2; ujm.position.set(0, 0, 0.2); uj.add(ujm); scene.add(uj);
+    tk.scale.set(1, 1, 1);
+    // tas ransel Aldo (dipindah ke sudut tikar), tas jinjing Zahra, buku tugas, jajanan, botol
+    const tas = new THREE.Group(); tas.name = 'tasAldo'; tas.add(box(0.56, 0.62, 0.32, '#c0392b', [0, 0.31, 0], { round: 0.09 })); tas.add(box(0.42, 0.24, 0.08, '#e74c3c', [0, 0.2, 0.18], { round: 0.04 })); tas.add(box(0.3, 0.06, 0.06, '#7a1f16', [0, 0.66, 0])); tas.position.set(-1.85, 0, 1.3); tas.rotation.y = 0.3; scene.add(tas);
+    const bk = new THREE.Group(); bk.name = 'bukuTugas'; bk.add(box(0.3, 0.03, 0.22, '#e8c15a', [0, 0.015, 0])); bk.add(box(0.28, 0.005, 0.2, '#fffaf0', [0, 0.033, 0])); bk.position.set(0.1, 0.012, 1.2); bk.rotation.y = -0.2; scene.add(bk);
+    for (const [x, z, c] of [[1.25, 1.1, '#e74c3c'], [1.5, 1.25, '#f1c40f']]) { const k = box(0.2, 0.06, 0.28, c, [x, 0.04, z], { round: 0.03 }); k.rotation.y = x; scene.add(k); }
+    const bt = mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.24, 12), toon('#8fd3f4')); bt.position.set(1.75, 0.13, 0.75); scene.add(bt);
+    // parkiran + gerobak jajanan
+    for (let i = 0; i < 4; i++) { const m = motor(['#c0392b', '#2980b9', '#2c3e50', '#27ae60'][i]); m.position.set(7.2 + i * 0.05, 0, -1.2 + i * 1.1); m.rotation.y = Math.PI / 2 + 0.2; scene.add(m); }
+    const pk = textPlane(1.6, 0.5, (c, w, h) => { c.fillStyle = '#1f5fa8'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.font = `900 ${h * 0.55}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('P  PARKIR', w / 2, h / 2 + 2); }); pk.position.set(6.4, 2.1, -2.2); pk.rotation.y = -0.5; scene.add(pk); scene.add(box(0.07, 2.0, 0.07, '#555', [6.4, 1.0, -2.25]));
+    const gr = new THREE.Group(); gr.name = 'gerobak'; gr.add(box(1.5, 0.8, 0.7, '#d35400', [0, 0.75, 0], { round: 0.03 })); gr.add(box(1.5, 0.5, 0.7, '#fdf2e0', [0, 1.4, 0])); gr.add(box(1.8, 0.08, 1.0, '#c0392b', [0, 2.1, 0]));
+    for (const x of [-0.7, 0.7]) gr.add(box(0.05, 0.6, 0.05, '#7a5236', [x, 1.8, 0.3]));
+    for (const x of [-0.5, 0.5]) { const r = mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.06, 16), toon('#333')); r.rotation.x = Math.PI / 2; r.position.set(x, 0.22, 0.38); gr.add(r); }
+    const pg = textPlane(1.5, 0.36, (c, w, h) => { c.fillStyle = '#c0392b'; c.fillRect(0, 0, w, h); c.fillStyle = '#ffe066'; c.font = `900 ${h * 0.6}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('CILOK • CIRENG • ES', w / 2, h / 2 + 2); }); pg.position.set(0, 2.3, 0.36); gr.add(pg);
+    gr.position.set(5.6, 0, 1.6); gr.rotation.y = -1.2; scene.add(gr);
+    const pp = textPlane(1.5, 0.45, (c, w, h) => { c.fillStyle = '#6b4a2e'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff5d6'; c.font = `900 ${h * 0.5}px Oswald`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('TELAGA BIRU', w / 2, h / 2 + 2); }); pp.position.set(-3.6, 1.5, -2.0); pp.rotation.y = 0.3; scene.add(pp); scene.add(box(0.08, 1.3, 0.08, '#6b4a2e', [-3.6, 0.65, -2.05]));
+    return {};
+  },
   kemah(scene, o = {}) { // senja dekat air terjun
     scene.userData.clear = 0x222222; sky(scene, '#f2905a', '#ffe0b0');
     lights(scene, { sky: '#ffc98a', ground: '#6a4a3a', hemi: 1.5, sun: '#ff9f55', sunI: 2.0, sunPos: [-10, 4, 4], shadowSize: 16 });

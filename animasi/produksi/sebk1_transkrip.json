@@ -1,0 +1,937 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.42,
+  "text": " Aldo sudah mengetik pesan untuk membatalkan jalan-jalan besok.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 0.0,
+    "e": 0.36
+   },
+   {
+    "w": " sudah",
+    "s": 0.36,
+    "e": 0.58
+   },
+   {
+    "w": " mengetik",
+    "s": 0.58,
+    "e": 0.98
+   },
+   {
+    "w": " pesan",
+    "s": 0.98,
+    "e": 1.38
+   },
+   {
+    "w": " untuk",
+    "s": 1.38,
+    "e": 1.62
+   },
+   {
+    "w": " membatalkan",
+    "s": 1.62,
+    "e": 2.24
+   },
+   {
+    "w": " jalan",
+    "s": 2.24,
+    "e": 2.52
+   },
+   {
+    "w": "-jalan",
+    "s": 2.52,
+    "e": 2.7
+   },
+   {
+    "w": " besok.",
+    "s": 2.7,
+    "e": 3.42
+   }
+  ]
+ },
+ {
+  "start": 3.58,
+  "end": 5.56,
+  "text": " Jempolnya tinggal menekan kirim.",
+  "words": [
+   {
+    "w": " Jempolnya",
+    "s": 3.58,
+    "e": 4.2
+   },
+   {
+    "w": " tinggal",
+    "s": 4.2,
+    "e": 4.7
+   },
+   {
+    "w": " menekan",
+    "s": 4.7,
+    "e": 5.12
+   },
+   {
+    "w": " kirim.",
+    "s": 5.12,
+    "e": 5.56
+   }
+  ]
+ },
+ {
+  "start": 5.86,
+  "end": 7.88,
+  "text": " Aldo menghapus pesannya sendiri.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 5.86,
+    "e": 6.3
+   },
+   {
+    "w": " menghapus",
+    "s": 6.3,
+    "e": 6.82
+   },
+   {
+    "w": " pesannya",
+    "s": 6.82,
+    "e": 7.2
+   },
+   {
+    "w": " sendiri.",
+    "s": 7.2,
+    "e": 7.88
+   }
+  ]
+ },
+ {
+  "start": 8.28,
+  "end": 10.96,
+  "text": " Lima menit kemudian, ia mengirim pesan baru.",
+  "words": [
+   {
+    "w": " Lima",
+    "s": 8.28,
+    "e": 8.52
+   },
+   {
+    "w": " menit",
+    "s": 8.52,
+    "e": 8.76
+   },
+   {
+    "w": " kemudian,",
+    "s": 8.76,
+    "e": 9.54
+   },
+   {
+    "w": " ia",
+    "s": 9.74,
+    "e": 9.86
+   },
+   {
+    "w": " mengirim",
+    "s": 9.86,
+    "e": 10.2
+   },
+   {
+    "w": " pesan",
+    "s": 10.2,
+    "e": 10.5
+   },
+   {
+    "w": " baru.",
+    "s": 10.5,
+    "e": 10.96
+   }
+  ]
+ },
+ {
+  "start": 11.34,
+  "end": 14.02,
+  "text": " Balasannya cuma stiker tertawa dari Rivki.",
+  "words": [
+   {
+    "w": " Balasannya",
+    "s": 11.34,
+    "e": 11.88
+   },
+   {
+    "w": " cuma",
+    "s": 11.88,
+    "e": 12.18
+   },
+   {
+    "w": " stiker",
+    "s": 12.18,
+    "e": 12.54
+   },
+   {
+    "w": " tertawa",
+    "s": 12.54,
+    "e": 13.22
+   },
+   {
+    "w": " dari",
+    "s": 13.22,
+    "e": 13.5
+   },
+   {
+    "w": " Rivki.",
+    "s": 13.5,
+    "e": 14.02
+   }
+  ]
+ },
+ {
+  "start": 14.72,
+  "end": 17.64,
+  "text": " Di tepi danau, Aldo sibuk menata tikar.",
+  "words": [
+   {
+    "w": " Di",
+    "s": 14.72,
+    "e": 14.84
+   },
+   {
+    "w": " tepi",
+    "s": 14.84,
+    "e": 15.1
+   },
+   {
+    "w": " danau,",
+    "s": 15.1,
+    "e": 15.72
+   },
+   {
+    "w": " Aldo",
+    "s": 15.94,
+    "e": 16.32
+   },
+   {
+    "w": " sibuk",
+    "s": 16.32,
+    "e": 16.72
+   },
+   {
+    "w": " menata",
+    "s": 16.72,
+    "e": 17.08
+   },
+   {
+    "w": " tikar.",
+    "s": 17.08,
+    "e": 17.64
+   }
+  ]
+ },
+ {
+  "start": 17.86,
+  "end": 20.74,
+  "text": " Meluruskan ujungnya, menindih sudutnya dengan tas,",
+  "words": [
+   {
+    "w": " Meluruskan",
+    "s": 17.86,
+    "e": 18.32
+   },
+   {
+    "w": " ujungnya,",
+    "s": 18.32,
+    "e": 19.1
+   },
+   {
+    "w": " menindih",
+    "s": 19.36,
+    "e": 19.7
+   },
+   {
+    "w": " sudutnya",
+    "s": 19.7,
+    "e": 20.14
+   },
+   {
+    "w": " dengan",
+    "s": 20.14,
+    "e": 20.5
+   },
+   {
+    "w": " tas,",
+    "s": 20.5,
+    "e": 20.74
+   }
+  ]
+ },
+ {
+  "start": 21.02,
+  "end": 22.58,
+  "text": " lalu meluruskannya lagi.",
+  "words": [
+   {
+    "w": " lalu",
+    "s": 21.02,
+    "e": 21.48
+   },
+   {
+    "w": " meluruskannya",
+    "s": 21.48,
+    "e": 22.1
+   },
+   {
+    "w": " lagi.",
+    "s": 22.1,
+    "e": 22.58
+   }
+  ]
+ },
+ {
+  "start": 23.1,
+  "end": 25.6,
+  "text": " Do, tikarnya udah rapi dari tadi.",
+  "words": [
+   {
+    "w": " Do,",
+    "s": 23.1,
+    "e": 23.26
+   },
+   {
+    "w": " tikarnya",
+    "s": 23.62,
+    "e": 24.12
+   },
+   {
+    "w": " udah",
+    "s": 24.12,
+    "e": 24.4
+   },
+   {
+    "w": " rapi",
+    "s": 24.4,
+    "e": 24.86
+   },
+   {
+    "w": " dari",
+    "s": 24.86,
+    "e": 25.06
+   },
+   {
+    "w": " tadi.",
+    "s": 25.06,
+    "e": 25.6
+   }
+  ]
+ },
+ {
+  "start": 26.06,
+  "end": 27.46,
+  "text": " Biar gak kena angin.",
+  "words": [
+   {
+    "w": " Biar",
+    "s": 26.06,
+    "e": 26.24
+   },
+   {
+    "w": " gak",
+    "s": 26.24,
+    "e": 26.44
+   },
+   {
+    "w": " kena",
+    "s": 26.44,
+    "e": 26.64
+   },
+   {
+    "w": " angin.",
+    "s": 26.64,
+    "e": 27.46
+   }
+  ]
+ },
+ {
+  "start": 27.7,
+  "end": 29.46,
+  "text": " Begitu Aldo akhirnya duduk,",
+  "words": [
+   {
+    "w": " Begitu",
+    "s": 27.7,
+    "e": 28.02
+   },
+   {
+    "w": " Aldo",
+    "s": 28.02,
+    "e": 28.4
+   },
+   {
+    "w": " akhirnya",
+    "s": 28.4,
+    "e": 28.82
+   },
+   {
+    "w": " duduk,",
+    "s": 28.82,
+    "e": 29.46
+   }
+  ]
+ },
+ {
+  "start": 29.46,
+  "end": 32.94,
+  "text": " Zahra datang dan mengambil tempat tepat di sebelahnya.",
+  "words": [
+   {
+    "w": " Zahra",
+    "s": 29.46,
+    "e": 29.92
+   },
+   {
+    "w": " datang",
+    "s": 29.92,
+    "e": 30.46
+   },
+   {
+    "w": " dan",
+    "s": 30.46,
+    "e": 30.72
+   },
+   {
+    "w": " mengambil",
+    "s": 30.72,
+    "e": 31.08
+   },
+   {
+    "w": " tempat",
+    "s": 31.08,
+    "e": 31.58
+   },
+   {
+    "w": " tepat",
+    "s": 31.58,
+    "e": 32.08
+   },
+   {
+    "w": " di",
+    "s": 32.08,
+    "e": 32.3
+   },
+   {
+    "w": " sebelahnya.",
+    "s": 32.3,
+    "e": 32.94
+   }
+  ]
+ },
+ {
+  "start": 33.16,
+  "end": 34.48,
+  "text": " Sini kosong, kan?",
+  "words": [
+   {
+    "w": " Sini",
+    "s": 33.16,
+    "e": 33.4
+   },
+   {
+    "w": " kosong,",
+    "s": 33.4,
+    "e": 34.12
+   },
+   {
+    "w": " kan?",
+    "s": 34.28,
+    "e": 34.48
+   }
+  ]
+ },
+ {
+  "start": 34.96,
+  "end": 36.76,
+  "text": " Eh, iya, kosong.",
+  "words": [
+   {
+    "w": " Eh,",
+    "s": 34.96,
+    "e": 35.02
+   },
+   {
+    "w": " iya,",
+    "s": 35.24,
+    "e": 36.0
+   },
+   {
+    "w": " kosong.",
+    "s": 36.22,
+    "e": 36.76
+   }
+  ]
+ },
+ {
+  "start": 37.26,
+  "end": 39.16,
+  "text": " Aldo spontan bergeser.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 37.26,
+    "e": 37.62
+   },
+   {
+    "w": " spontan",
+    "s": 37.62,
+    "e": 38.16
+   },
+   {
+    "w": " bergeser.",
+    "s": 38.16,
+    "e": 39.16
+   }
+  ]
+ },
+ {
+  "start": 39.28,
+  "end": 40.5,
+  "text": " Terlalu jauh.",
+  "words": [
+   {
+    "w": " Terlalu",
+    "s": 39.28,
+    "e": 39.72
+   },
+   {
+    "w": " jauh.",
+    "s": 39.72,
+    "e": 40.5
+   }
+  ]
+ },
+ {
+  "start": 40.64,
+  "end": 43.34,
+  "text": " Celah diantara mereka cukup untuk dua orang lagi.",
+  "words": [
+   {
+    "w": " Celah",
+    "s": 40.64,
+    "e": 40.9
+   },
+   {
+    "w": " diantara",
+    "s": 40.9,
+    "e": 41.34
+   },
+   {
+    "w": " mereka",
+    "s": 41.34,
+    "e": 41.78
+   },
+   {
+    "w": " cukup",
+    "s": 41.78,
+    "e": 42.32
+   },
+   {
+    "w": " untuk",
+    "s": 42.32,
+    "e": 42.56
+   },
+   {
+    "w": " dua",
+    "s": 42.56,
+    "e": 42.76
+   },
+   {
+    "w": " orang",
+    "s": 42.76,
+    "e": 42.96
+   },
+   {
+    "w": " lagi.",
+    "s": 42.96,
+    "e": 43.34
+   }
+  ]
+ },
+ {
+  "start": 43.76,
+  "end": 45.48,
+  "text": " Zahra menatap celah itu,",
+  "words": [
+   {
+    "w": " Zahra",
+    "s": 43.76,
+    "e": 44.24
+   },
+   {
+    "w": " menatap",
+    "s": 44.24,
+    "e": 44.66
+   },
+   {
+    "w": " celah",
+    "s": 44.66,
+    "e": 45.04
+   },
+   {
+    "w": " itu,",
+    "s": 45.04,
+    "e": 45.48
+   }
+  ]
+ },
+ {
+  "start": 45.8,
+  "end": 47.52,
+  "text": " lalu menatap Aldo.",
+  "words": [
+   {
+    "w": " lalu",
+    "s": 45.8,
+    "e": 46.32
+   },
+   {
+    "w": " menatap",
+    "s": 46.32,
+    "e": 46.8
+   },
+   {
+    "w": " Aldo.",
+    "s": 46.8,
+    "e": 47.52
+   }
+  ]
+ },
+ {
+  "start": 47.68,
+  "end": 49.94,
+  "text": " Aku gak bawa satu keluarga, Do.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 47.68,
+    "e": 48.04
+   },
+   {
+    "w": " gak",
+    "s": 48.04,
+    "e": 48.28
+   },
+   {
+    "w": " bawa",
+    "s": 48.28,
+    "e": 48.52
+   },
+   {
+    "w": " satu",
+    "s": 48.52,
+    "e": 48.8
+   },
+   {
+    "w": " keluarga,",
+    "s": 48.8,
+    "e": 49.54
+   },
+   {
+    "w": " Do.",
+    "s": 49.72,
+    "e": 49.94
+   }
+  ]
+ },
+ {
+  "start": 50.3,
+  "end": 51.74,
+  "text": " Segini juga cukup.",
+  "words": [
+   {
+    "w": " Segini",
+    "s": 50.3,
+    "e": 50.68
+   },
+   {
+    "w": " juga",
+    "s": 50.68,
+    "e": 50.94
+   },
+   {
+    "w": " cukup.",
+    "s": 50.94,
+    "e": 51.74
+   }
+  ]
+ },
+ {
+  "start": 51.92,
+  "end": 54.26,
+  "text": " Oh, iya, maaf.",
+  "words": [
+   {
+    "w": " Oh,",
+    "s": 51.92,
+    "e": 52.42
+   },
+   {
+    "w": " iya,",
+    "s": 52.8,
+    "e": 53.42
+   },
+   {
+    "w": " maaf.",
+    "s": 53.82,
+    "e": 54.26
+   }
+  ]
+ },
+ {
+  "start": 54.64,
+  "end": 56.22,
+  "text": " Aldo bergeser kembali.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 54.64,
+    "e": 55.02
+   },
+   {
+    "w": " bergeser",
+    "s": 55.02,
+    "e": 55.5
+   },
+   {
+    "w": " kembali.",
+    "s": 55.5,
+    "e": 56.22
+   }
+  ]
+ },
+ {
+  "start": 56.22,
+  "end": 59.24,
+  "text": " Pelan-pelan, obrolan mereka mulai cair.",
+  "words": [
+   {
+    "w": " Pelan",
+    "s": 56.22,
+    "e": 56.68
+   },
+   {
+    "w": "-pelan,",
+    "s": 56.68,
+    "e": 57.5
+   },
+   {
+    "w": " obrolan",
+    "s": 57.64,
+    "e": 58.06
+   },
+   {
+    "w": " mereka",
+    "s": 58.06,
+    "e": 58.46
+   },
+   {
+    "w": " mulai",
+    "s": 58.46,
+    "e": 58.9
+   },
+   {
+    "w": " cair.",
+    "s": 58.9,
+    "e": 59.24
+   }
+  ]
+ },
+ {
+  "start": 59.7,
+  "end": 63.28,
+  "text": " Dari tugas sekolah sampai jajanan yang dijual di dekat parkiran.",
+  "words": [
+   {
+    "w": " Dari",
+    "s": 59.7,
+    "e": 59.88
+   },
+   {
+    "w": " tugas",
+    "s": 59.88,
+    "e": 60.18
+   },
+   {
+    "w": " sekolah",
+    "s": 60.18,
+    "e": 60.86
+   },
+   {
+    "w": " sampai",
+    "s": 60.86,
+    "e": 61.3
+   },
+   {
+    "w": " jajanan",
+    "s": 61.3,
+    "e": 61.82
+   },
+   {
+    "w": " yang",
+    "s": 61.82,
+    "e": 62.04
+   },
+   {
+    "w": " dijual",
+    "s": 62.04,
+    "e": 62.36
+   },
+   {
+    "w": " di",
+    "s": 62.36,
+    "e": 62.52
+   },
+   {
+    "w": " dekat",
+    "s": 62.52,
+    "e": 62.7
+   },
+   {
+    "w": " parkiran.",
+    "s": 62.7,
+    "e": 63.28
+   }
+  ]
+ },
+ {
+  "start": 63.74,
+  "end": 65.48,
+  "text": " Do, bantuin motret dong!",
+  "words": [
+   {
+    "w": " Do,",
+    "s": 63.74,
+    "e": 63.94
+   },
+   {
+    "w": " bantuin",
+    "s": 64.36,
+    "e": 64.74
+   },
+   {
+    "w": " motret",
+    "s": 64.74,
+    "e": 65.14
+   },
+   {
+    "w": " dong!",
+    "s": 65.14,
+    "e": 65.48
+   }
+  ]
+ },
+ {
+  "start": 66.0,
+  "end": 67.28,
+  "text": " Aldo hendak berdiri.",
+  "words": [
+   {
+    "w": " Aldo",
+    "s": 66.0,
+    "e": 66.32
+   },
+   {
+    "w": " hendak",
+    "s": 66.32,
+    "e": 66.66
+   },
+   {
+    "w": " berdiri.",
+    "s": 66.66,
+    "e": 67.28
+   }
+  ]
+ },
+ {
+  "start": 67.74,
+  "end": 69.74,
+  "text": " Tapi ujung melenggan bajunya tertahan.",
+  "words": [
+   {
+    "w": " Tapi",
+    "s": 67.74,
+    "e": 68.12
+   },
+   {
+    "w": " ujung",
+    "s": 68.12,
+    "e": 68.46
+   },
+   {
+    "w": " melenggan",
+    "s": 68.46,
+    "e": 68.72
+   },
+   {
+    "w": " bajunya",
+    "s": 68.72,
+    "e": 69.1
+   },
+   {
+    "w": " tertahan.",
+    "s": 69.1,
+    "e": 69.74
+   }
+  ]
+ },
+ {
+  "start": 70.1,
+  "end": 70.76,
+  "text": " Nanti dulu.",
+  "words": [
+   {
+    "w": " Nanti",
+    "s": 70.1,
+    "e": 70.34
+   },
+   {
+    "w": " dulu.",
+    "s": 70.34,
+    "e": 70.76
+   }
+  ]
+ },
+ {
+  "start": 71.28,
+  "end": 73.12,
+  "text": " Aku belum selesai ngobrol sama kamu.",
+  "words": [
+   {
+    "w": " Aku",
+    "s": 71.28,
+    "e": 71.5
+   },
+   {
+    "w": " belum",
+    "s": 71.5,
+    "e": 71.74
+   },
+   {
+    "w": " selesai",
+    "s": 71.74,
+    "e": 72.06
+   },
+   {
+    "w": " ngobrol",
+    "s": 72.06,
+    "e": 72.54
+   },
+   {
+    "w": " sama",
+    "s": 72.54,
+    "e": 72.82
+   },
+   {
+    "w": " kamu.",
+    "s": 72.82,
+    "e": 73.12
+   }
+  ]
+ }
+]

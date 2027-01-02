@@ -33,6 +33,8 @@ Di luar sekolah tiap tokoh memakai baju santai dengan warna tetap (`BAJU` di `li
 | lara | Lara | P | 10 | rambut panjang cokelat, baju santai merah muda (pacar Eki) |
 | mila | Mila | P | 12 | rambut panjang, kacamata |
 | sera | Sera | P | 12 | rambut bob hitam |
+| rifky | Rifky | L | 11 | kulit sawo gelap, rambut belah samping hitam, baju santai kuning mustard (Sebelah Kamu: teman Aldo, suka memotret) |
+| zahra | Zahra | P | 11 | rambut panjang hitam, kulit terang hangat, baju santai ungu muda (Sebelah Kamu) |
 | eko | Pak Eko (guru) | L | – | kemeja biru, kumis |
 | agus | Pak Agus (guru) | L | – | kemeja ungu, kacamata |
 | almis | Pak Almis (guru Matematika) | L | – | kemeja merah marun, kacamata, kumis |

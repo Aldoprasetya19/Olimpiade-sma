@@ -1,0 +1,10 @@
+{
+  "latar": "thumb_latar.jpg",
+  "judul": ["SEBELAH", "KAMU"],
+  "kait": { "jenis": "notif", "pengirim": "Rifky", "ikon": "R", "isi": "Jadi ikut, kan? Zahra juga ikut, lho.", "waktu": "21.40", "y": 1180 },
+  "kutipan": "\"Aku belum selesai ngobrol sama kamu.\"",
+  "inset": { "gambar": "thumb_inset.jpg", "crop": [60, 120, 660, 720] },
+  "kait_bawah": ["HAMPIR BATAL IKUT,", "MALAH DITAHAN ZAHRA"],
+  "label": "BERSAMBUNG  •  BAGIAN 1",
+  "keluar": "../../output/thumbnail_sebelah_kamu_1.jpg"
+}

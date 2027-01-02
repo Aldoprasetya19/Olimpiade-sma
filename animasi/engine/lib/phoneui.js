@@ -114,6 +114,14 @@ function drawMsg(ctx, m, yBottom, group, dark, dy) {
     ctx.fillStyle = dark ? '#1f2c33' : '#d8eef9'; rr(ctx, PW / 2 - w / 2, yBottom - 40 + dy, w, 40, 14); ctx.fill();
     ctx.fillStyle = dark ? '#ccc' : '#45606e'; ctx.textAlign = 'center'; ctx.fillText(m.text, PW / 2, yBottom - 13 + dy); return 40;
   }
+  if (m.kind === 'stiker') { // stiker wajah tertawa (digambar, tanpa emoji font)
+    const r = 78, x = m.me ? PW - 40 - r : 40 + r, y = yBottom - r - 6 + dy;
+    ctx.fillStyle = '#ffcf3a'; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); ctx.strokeStyle = '#e0a400'; ctx.lineWidth = 4; ctx.stroke();
+    ctx.strokeStyle = '#5a3a10'; ctx.lineWidth = 9; ctx.lineCap = 'round'; for (const s of [-1, 1]) { ctx.beginPath(); ctx.moveTo(x + s * 42, y - 18); ctx.lineTo(x + s * 18, y - 30); ctx.lineTo(x + s * 42, y - 38); ctx.stroke(); }
+    ctx.fillStyle = '#5a2a10'; ctx.beginPath(); ctx.moveTo(x - 44, y + 4); ctx.quadraticCurveTo(x, y + 80, x + 44, y + 4); ctx.closePath(); ctx.fill(); ctx.fillStyle = '#e8777a'; ctx.beginPath(); ctx.ellipse(x, y + 36, 20, 10, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#5cc8ff'; for (const s of [-1, 1]) { ctx.beginPath(); ctx.ellipse(x + s * 66, y - 4, 12, 22, s * 0.4, 0, Math.PI * 2); ctx.fill(); }
+    return r * 2 + 12;
+  }
   const maxW = 360; ctx.font = `500 25px ${F}`;
   let lines = m.kind === 'text' || !m.kind ? wrap(ctx, m.text, maxW - 36) : [];
   let w = Math.max(160, ...lines.map(l => ctx.measureText(l).width + 40));

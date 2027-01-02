@@ -1,0 +1,81 @@
+BAGIAN 1
+
+# judul: SEBELAH | KAMU
+# akhir: BERSAMBUNG | Jangan Cuma ke Aku
+
+[kamar] dudukKiri=aldo
+NARATOR: Aldo sudah mengetik pesan untuk membatalkan jalan-jalan besok. Jempolnya tinggal menekan kirim.
+NARATOR {hp} [Rifky | Jadi ikut, kan? Zahra juga ikut, lho.]: Aldo menghapus pesannya sendiri.
+NARATOR: Lima menit kemudian, ia mengirim pesan baru.
+NARATOR {hp} [Aldo | Aku jadi.]: Balasannya cuma stiker tertawa dari Rifky.
+
+[danau] dudukKiri=aldo
+NARATOR: Di tepi danau, Aldo sibuk menata tikar. Meluruskan ujungnya, menindih sudutnya dengan tas, lalu meluruskannya lagi.
+RIFKY (heran): Do, tikarnya udah rapi dari tadi.
+ALDO (gugup): Biar nggak kena angin.
+NARATOR: Begitu Aldo akhirnya duduk, Zahra datang dan mengambil tempat tepat di sebelahnya.
+ZAHRA (ramah): Sini kosong, kan?
+ALDO (kaget): Eh, iya. Kosong.
+NARATOR: Aldo spontan bergeser. Terlalu jauh. Celah di antara mereka cukup untuk dua orang lagi.
+NARATOR {cu:zahra}: Zahra menatap celah itu, lalu menatap Aldo.
+ZAHRA (menggoda): Aku nggak bawa satu keluarga, Do. Segini juga cukup.
+ALDO (malu): Oh. Iya. Maaf.
+NARATOR: Aldo bergeser kembali. Pelan-pelan, obrolan mereka mulai cair. Dari tugas sekolah, sampai jajanan yang dijual di dekat parkiran.
+RIFKY (memanggil): Do! Bantuin motret, dong!
+NARATOR: Aldo hendak berdiri. Tapi ujung lengan bajunya tertahan.
+ZAHRA (tenang tapi jelas): Nanti dulu. Aku belum selesai ngobrol sama kamu.
+NARATOR {akhir}: Bersambung.
+
+
+BAGIAN 2
+
+# judul: JANGAN | CUMA KE AKU
+# akhir: BERSAMBUNG | Aku Sengaja Nunggu
+
+[danau] dudukKiri=aldo
+NARATOR: Sejak itu, Aldo mulai berani membalas candaan Zahra.
+ZAHRA (bercanda): Kamu tadi nata tikar kayak mau lomba kebersihan.
+ALDO (membalas): Jurinya kamu, ya? Nilaiku berapa?
+ZAHRA (tertawa): Tujuh. Kebanyakan diluruskan.
+NARATOR: Setelah makan, rombongan berjalan menyusuri tepi danau. Di tengah jalan, Zahra berhenti untuk mengikat tali sepatunya.
+NARATOR: Aldo ikut berhenti. Teman-teman yang lain terus berjalan.
+NARATOR: Saat Zahra berdiri, rombongan sudah cukup jauh di depan.
+ZAHRA (heran): Kok kamu ikut nunggu?
+ALDO (santai): Masa kamu ditinggal sendirian.
+NARATOR: Mereka berjalan berdua, lebih pelan dari tadi.
+ZAHRA (penasaran): Do, kenapa sih kamu selalu gugup kalau aku ajak ngobrol?
+ALDO (mengelak): Siapa yang gugup? Aku biasa aja.
+ZAHRA (datar): Tadi kamu geser sejauh dua orang.
+ALDO (keceplosan): Aku takut salah ngomong. Nanti kamu malah nggak nyaman.
+NARATOR {cu:zahra}: Zahra berhenti berjalan.
+ZAHRA (jujur): Aku malah kira kamu nggak suka diajak ngobrol. Soalnya kamu selalu cari kesibukan.
+ALDO (pelan tapi jelas): Bukan gitu. Aku justru senang dekat kamu. Cuma…
+ZAHRA (serius): Kamu memang begini ke semua orang, atau cuma ke aku?
+NARATOR {akhir}: Bersambung.
+
+
+BAGIAN 3
+
+# judul: AKU | SENGAJA NUNGGU
+# akhir: THE END | Sebelah Kamu
+
+[danau] dudukKiri=aldo
+NARATOR: Aldo hampir menjawab dengan bercanda. Tapi Zahra tidak tersenyum. Ia benar-benar menunggu.
+ALDO (jujur): Kalau ke semua orang, aku nggak bakal mikirin jawabannya selama ini.
+NARATOR: Zahra menunduk dan merapikan tali tasnya. Kali ini, dia yang kehilangan kata-kata.
+ZAHRA (malu): Sebenarnya… aku sengaja duduk di sebelah kamu.
+ALDO (kaget): Sengaja?
+ZAHRA (jujur): Dari tadi kamu nggak nyamperin. Jadi aku yang duluan.
+NARATOR: Aldo tertawa kecil. Untuk pertama kalinya hari itu, ia tidak mencari kesibukan.
+RIFKY (berteriak): Semuanya! Foto bareng dulu!
+NARATOR: Mereka kembali ke tikar. Kali ini, Aldo berdiri di samping Zahra tanpa menunggu disuruh.
+NARATOR: Rifky menyetel timer di ponsel Aldo, lalu berlari masuk barisan.
+RIFKY (semangat): Sepuluh detik! Senyum!
+NARATOR {cu:aldo}: Tepat saat foto diambil, Aldo menoleh ke Zahra.
+NARATOR: Saat melihat hasilnya, Aldo buru-buru hendak menghapus foto itu.
+ZAHRA (cepat): Jangan. Kirim yang itu juga.
+ALDO (malu): Tapi aku nggak lihat kamera.
+ZAHRA (tersenyum): Iya. Aku tahu kamu lihat siapa.
+NARATOR: Dalam perjalanan pulang, ponsel Aldo bergetar. Zahra mengirim foto yang sama, tapi sudah dipotong. Hanya tersisa mereka berdua, berdampingan.
+NARATOR {hp} [Zahra | Lain kali kita foto berdua aja. Biar nggak perlu dipotong.]: Aldo membaca pesan itu sambil tersenyum ke arah jendela.
+NARATOR {akhir}: Selesai.

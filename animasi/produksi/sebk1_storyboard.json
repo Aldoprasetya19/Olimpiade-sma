@@ -1,0 +1,425 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 76.5,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "RIFKY": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  },
+  "ZAHRA": {
+   "warna": "#C7A4FF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 76.5,
+   "subtitle": [
+    {
+     "start": 0.7,
+     "end": 0.98,
+     "teks": "Aldo sudah mengetik"
+    },
+    {
+     "start": 0.98,
+     "end": 1.62,
+     "teks": "pesan untuk"
+    },
+    {
+     "start": 1.62,
+     "end": 2.47,
+     "teks": "membatalkan"
+    },
+    {
+     "start": 2.47,
+     "end": 3.58,
+     "teks": "jalan-jalan besok."
+    },
+    {
+     "start": 3.58,
+     "end": 4.7,
+     "teks": "Jempolnya tinggal"
+    },
+    {
+     "start": 4.7,
+     "end": 5.71,
+     "teks": "menekan kirim."
+    },
+    {
+     "start": 5.86,
+     "end": 6.82,
+     "teks": "Aldo menghapus"
+    },
+    {
+     "start": 6.82,
+     "end": 8.03,
+     "teks": "pesannya sendiri."
+    },
+    {
+     "start": 8.28,
+     "end": 9.74,
+     "teks": "Lima menit kemudian,"
+    },
+    {
+     "start": 9.74,
+     "end": 10.5,
+     "teks": "ia mengirim pesan"
+    },
+    {
+     "start": 10.5,
+     "end": 11.11,
+     "teks": "baru."
+    },
+    {
+     "start": 11.34,
+     "end": 12.18,
+     "teks": "Balasannya cuma"
+    },
+    {
+     "start": 12.18,
+     "end": 14.11,
+     "teks": "stiker tertawa dari"
+    },
+    {
+     "start": 14.11,
+     "end": 14.51,
+     "teks": "Rifky."
+    },
+    {
+     "start": 14.72,
+     "end": 15.94,
+     "teks": "Di tepi danau,"
+    },
+    {
+     "start": 15.94,
+     "end": 17.08,
+     "teks": "Aldo sibuk menata"
+    },
+    {
+     "start": 17.08,
+     "end": 17.86,
+     "teks": "tikar."
+    },
+    {
+     "start": 17.86,
+     "end": 19.36,
+     "teks": "Meluruskan ujungnya,"
+    },
+    {
+     "start": 19.36,
+     "end": 20.14,
+     "teks": "menindih sudutnya"
+    },
+    {
+     "start": 20.14,
+     "end": 21.02,
+     "teks": "dengan tas,"
+    },
+    {
+     "start": 21.02,
+     "end": 22.1,
+     "teks": "lalu meluruskannya"
+    },
+    {
+     "start": 22.1,
+     "end": 22.73,
+     "teks": "lagi."
+    },
+    {
+     "start": 23.1,
+     "end": 23.62,
+     "teks": "Do,",
+     "siapa": "RIFKY"
+    },
+    {
+     "start": 23.62,
+     "end": 24.86,
+     "teks": "tikarnya udah rapi",
+     "siapa": "RIFKY"
+    },
+    {
+     "start": 24.86,
+     "end": 25.75,
+     "teks": "dari tadi.",
+     "siapa": "RIFKY"
+    },
+    {
+     "start": 26.06,
+     "end": 26.64,
+     "teks": "Biar nggak kena",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 26.64,
+     "end": 27.61,
+     "teks": "angin.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 27.7,
+     "end": 28.82,
+     "teks": "Begitu Aldo akhirnya"
+    },
+    {
+     "start": 28.82,
+     "end": 29.46,
+     "teks": "duduk,"
+    },
+    {
+     "start": 29.46,
+     "end": 30.72,
+     "teks": "Zahra datang dan"
+    },
+    {
+     "start": 30.72,
+     "end": 31.58,
+     "teks": "mengambil tempat"
+    },
+    {
+     "start": 31.58,
+     "end": 33.09,
+     "teks": "tepat di sebelahnya."
+    },
+    {
+     "start": 33.16,
+     "end": 34.28,
+     "teks": "Sini kosong,",
+     "siapa": "ZAHRA"
+    },
+    {
+     "start": 34.28,
+     "end": 34.63,
+     "teks": "kan?",
+     "siapa": "ZAHRA"
+    },
+    {
+     "start": 34.96,
+     "end": 35.24,
+     "teks": "Eh,",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 35.24,
+     "end": 36.22,
+     "teks": "iya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 36.22,
+     "end": 36.91,
+     "teks": "Kosong.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 37.26,
+     "end": 38.16,
+     "teks": "Aldo spontan"
+    },
+    {
+     "start": 38.16,
+     "end": 39.28,
+     "teks": "bergeser."
+    },
+    {
+     "start": 39.28,
+     "end": 40.64,
+     "teks": "Terlalu jauh."
+    },
+    {
+     "start": 40.64,
+     "end": 41.34,
+     "teks": "Celah di antara"
+    },
+    {
+     "start": 41.34,
+     "end": 42.56,
+     "teks": "mereka cukup untuk"
+    },
+    {
+     "start": 42.56,
+     "end": 43.49,
+     "teks": "dua orang lagi."
+    },
+    {
+     "start": 43.76,
+     "end": 45.04,
+     "teks": "Zahra menatap celah"
+    },
+    {
+     "start": 45.04,
+     "end": 45.8,
+     "teks": "itu,"
+    },
+    {
+     "start": 45.8,
+     "end": 47.67,
+     "teks": "lalu menatap Aldo."
+    },
+    {
+     "start": 47.68,
+     "end": 48.52,
+     "teks": "Aku nggak bawa",
+     "siapa": "ZAHRA"
+    },
+    {
+     "start": 48.52,
+     "end": 49.72,
+     "teks": "satu keluarga,",
+     "siapa": "ZAHRA"
+    },
+    {
+     "start": 49.72,
+     "end": 50.3,
+     "teks": "Do.",
+     "siapa": "ZAHRA"
+    },
+    {
+     "start": 50.3,
+     "end": 51.89,
+     "teks": "Segini juga cukup.",
+     "siapa": "ZAHRA"
+    },
+    {
+     "start": 51.92,
+     "end": 52.8,
+     "teks": "Oh.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 52.8,
+     "end": 53.82,
+     "teks": "Iya.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 53.82,
+     "end": 54.41,
+     "teks": "Maaf.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 54.64,
+     "end": 55.5,
+     "teks": "Aldo bergeser"
+    },
+    {
+     "start": 55.5,
+     "end": 56.93,
+     "teks": "kembali."
+    },
+    {
+     "start": 56.93,
+     "end": 57.64,
+     "teks": "Pelan-pelan,"
+    },
+    {
+     "start": 57.64,
+     "end": 58.9,
+     "teks": "obrolan mereka mulai"
+    },
+    {
+     "start": 58.9,
+     "end": 59.7,
+     "teks": "cair."
+    },
+    {
+     "start": 59.7,
+     "end": 60.86,
+     "teks": "Dari tugas sekolah,"
+    },
+    {
+     "start": 60.86,
+     "end": 62.04,
+     "teks": "sampai jajanan yang"
+    },
+    {
+     "start": 62.04,
+     "end": 62.7,
+     "teks": "dijual di dekat"
+    },
+    {
+     "start": 62.7,
+     "end": 63.43,
+     "teks": "parkiran."
+    },
+    {
+     "start": 63.74,
+     "end": 64.36,
+     "teks": "Do!",
+     "siapa": "RIFKY"
+    },
+    {
+     "start": 64.36,
+     "end": 65.14,
+     "teks": "Bantuin motret,",
+     "siapa": "RIFKY"
+    },
+    {
+     "start": 65.14,
+     "end": 65.63,
+     "teks": "dong!",
+     "siapa": "RIFKY"
+    },
+    {
+     "start": 66.0,
+     "end": 67.74,
+     "teks": "Aldo hendak berdiri."
+    },
+    {
+     "start": 67.74,
+     "end": 68.72,
+     "teks": "Tapi ujung lengan"
+    },
+    {
+     "start": 68.72,
+     "end": 69.89,
+     "teks": "bajunya tertahan."
+    },
+    {
+     "start": 70.1,
+     "end": 71.28,
+     "teks": "Nanti dulu.",
+     "siapa": "ZAHRA"
+    },
+    {
+     "start": 71.28,
+     "end": 72.06,
+     "teks": "Aku belum selesai",
+     "siapa": "ZAHRA"
+    },
+    {
+     "start": 72.06,
+     "end": 73.27,
+     "teks": "ngobrol sama kamu.",
+     "siapa": "ZAHRA"
+    }
+   ]
+  }
+ ],
+ "judul": {
+  "baris1": "SEBELAH",
+  "baris2": "KAMU",
+  "start": 0,
+  "end": 0.7
+ },
+ "bersambung": {
+  "start": 73.2,
+  "end": 76.5,
+  "judul": "BERSAMBUNG",
+  "sub": "Jangan Cuma ke Aku"
+ }
+}

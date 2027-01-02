@@ -1,0 +1,104 @@
+{
+ "video": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+ },
+ "durasi": 18.32,
+ "gaya": {
+  "font": "Oswald",
+  "warna_aksen": "#FFD84A",
+  "warna_gelap": "#1E1E2A",
+  "posisi_subtitle": 0.7
+ },
+ "narator": "narator",
+ "karakter": {
+  "DIKA": {
+   "warna": "#FFD84A"
+  },
+  "ALDO": {
+   "warna": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "start": 0,
+   "end": 18.32,
+   "subtitle": [
+    {
+     "start": 0.0,
+     "end": 0.86,
+     "teks": "Do,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 0.86,
+     "end": 1.88,
+     "teks": "kamu masih buka,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 1.88,
+     "end": 2.27,
+     "teks": "kan?",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 2.5,
+     "end": 3.32,
+     "teks": "Masih.",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 3.32,
+     "end": 4.23,
+     "teks": "Kamu cari apa?",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 4.46,
+     "end": 5.26,
+     "teks": "Gula sekilo.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 5.26,
+     "end": 6.11,
+     "teks": "Eh,",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 6.11,
+     "end": 7.18,
+     "teks": "HP kamu bunyi",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 7.18,
+     "end": 8.27,
+     "teks": "tuh.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 9.12,
+     "end": 11.23,
+     "teks": "Aku diajak juga!",
+     "siapa": "ALDO"
+    },
+    {
+     "start": 12.0,
+     "end": 13.64,
+     "teks": "Ya iyalah.",
+     "siapa": "DIKA"
+    },
+    {
+     "start": 13.64,
+     "end": 14.39,
+     "teks": "Kamu kan temanku.",
+     "siapa": "DIKA"
+    }
+   ]
+  }
+ ]
+}

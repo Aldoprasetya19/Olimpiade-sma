@@ -1,7 +1,7 @@
 // Lembar tampilan tokoh gaya 2,5D: depan, tiga perempat, samping, belakang + ekspresi & pose. Render: LAND=1 node render.cjs lembar_tokoh --still 0.5,1.5,... dir
 import * as THREE from 'three';
 import { CAST, santai } from '../lib/cast.js';
-import { POSES } from '../lib/char.js';
+import { POSES, GAYA } from '../lib/char.js';
 import { toon } from '../lib/core.js';
 
 const studio = (S) => {
@@ -43,7 +43,7 @@ const pose = (nama, judul, opt = {}) => ({
 });
 
 const L = [
-  putar('aldo', 'ALDO — seragam (gaya 2,5D)'), putar('aldo', 'ALDO — baju santai', santai('aldo')),
+  putar('aldo', GAYA === 'chibi' ? 'ALDO — seragam (gaya chibi 3D)' : 'ALDO — seragam (gaya 2,5D)'), putar('aldo', 'ALDO — baju santai', santai('aldo')),
   putar('gelly', 'GELLY — seragam'), putar('gelly', 'GELLY — baju santai', santai('gelly')),
   putar('hissari', 'HISSARI — seragam (contoh tokoh perempuan)'),
   ekspresi('aldo', 'ALDO — ekspresi wajah'), pose('aldo', 'ALDO — siku & lutut menekuk, tangan memegang barang', santai('aldo')),

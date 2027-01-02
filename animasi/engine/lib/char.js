@@ -6,20 +6,28 @@ import { toon, flat, lerp, clamp, noise1 } from './core.js';
 const HEAD_R = 0.42, HEAD_H = 0.74;
 // Gaya karakter: '25d' (default) = ilustrasi kartun bervolume (cel 2 nada + garis tinta tebal) di lingkungan 3D; ?gaya=blok = gaya bata lama
 export const GAYA = (typeof location !== 'undefined' && new URLSearchParams(location.search).get('gaya')) || '25d';
-const G2D = GAYA === '2d'; // tokoh 2D: warna rata tanpa bayangan + garis tinta tebal, rig & lingkungan tetap sama
-const G25 = GAYA === '25d' || G2D;
-const celGrad = (() => { const d = new Uint8Array([168, 168, 168, 255, 255, 255, 255, 255]); const t = new THREE.DataTexture(d, 2, 1, THREE.RGBAFormat); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+const G2D = GAYA === '2d';
+const GC = GAYA === 'chibi'; // 3D chibi: kepala besar bulat, badan & tungkai pendek, tangan mitten, rambut satu cetakan dengan poni berjumput // tokoh 2D: warna rata tanpa bayangan + garis tinta tebal, rig & lingkungan tetap sama
+const G25 = GAYA === '25d' || G2D || GC;
+// chibi: bayangan lembut, wajah terang merata
+const celGrad = (() => { const v = GAYA === 'chibi' ? 212 : 168, d = new Uint8Array([v, v, v, 255, 255, 255, 255, 255]); const t = new THREE.DataTexture(d, 2, 1, THREE.RGBAFormat); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
 const celCache = new Map();
-function cel(color, opts = {}) { // material tokoh: bayangan sederhana 2 nada, garis tepi tinta lebih tebal dari lingkungan
+function cel(color, opts = {}) {
+  if (GC) { const key = 'c' + color + JSON.stringify(opts); if (!opts.map && celCache.has(key)) return celCache.get(key); const c = new THREE.Color(color);
+    const m = new THREE.MeshStandardMaterial({ color: c, roughness: opts.gloss ? 0.3 : 0.62, metalness: 0, emissive: c.clone().multiplyScalar(0.12), ...(opts.map ? { map: opts.map } : {}) }); m.userData.outlineParameters = { visible: false };
+    if (!opts.map) celCache.set(key, m); return m; } // material tokoh: bayangan sederhana 2 nada, garis tepi tinta lebih tebal dari lingkungan
   if (!G25) return toon(color, opts);
   const key = color + JSON.stringify(opts); if (!opts.map && celCache.has(key)) return celCache.get(key);
   if (G2D) { const m = new THREE.MeshBasicMaterial({ color: new THREE.Color(color), ...opts }); m.userData.outlineParameters = { thickness: 0.0115, color: [0.1, 0.06, 0.05], alpha: 1 }; if (!opts.map) celCache.set(key, m); return m; }
-  const c = new THREE.Color(color); const m = new THREE.MeshToonMaterial({ color: c, gradientMap: celGrad, emissive: c.clone().multiplyScalar(0.16), ...opts });
+  const c = new THREE.Color(color); const m = new THREE.MeshToonMaterial({ color: c, gradientMap: celGrad, emissive: c.clone().multiplyScalar(GAYA === 'chibi' ? 0.2 : 0.16), ...opts });
   m.userData.outlineParameters = { thickness: 0.0085, color: [0.13, 0.08, 0.06], alpha: 1 };
   if (!opts.map) celCache.set(key, m); return m;
 }
 const cap = (r, len, seg = 14) => new THREE.CapsuleGeometry(r, Math.max(0.001, len), 6, seg);
-export const HIP = 0.75;
+export const HIP = GC ? 0.58 : 0.75;
+export const CHIBI = GC;
+// ukuran tubuh chibi (satuan tokoh)
+const CB = { R: 0.6, sx: 1.07, sy: 0.9, sz: 0.97, neck: 0.62, headUp: 0.5 };
 
 function roundedCyl(r, h, rr, seg = 32) {
   const pts = [new THREE.Vector2(0, -h / 2)];
@@ -59,7 +67,63 @@ const PRESETS = {
 };
 
 function drawFace(ctx, f, opt) {
-  ctx.clearRect(0, 0, FACE_W, FACE_H);
+  if (opt.chibi) { ctx.clearRect(0, 0, FACE_W, FACE_H); ctx.save(); ctx.translate(FACE_W / 2, 200); ctx.scale(1, 1.36); ctx.translate(-FACE_W / 2, -200); wajahChibi(ctx, f, opt); ctx.restore(); return; }
+  drawFace0(ctx, f, opt, true);
+}
+// wajah chibi: mata besar (putih mata, iris cokelat, pupil, dua kilau), kelopak atas tebal, alis tebal membulat, mulut kecil.
+// Koordinat sudah dikoreksi agar lingkaran tetap bulat di kepala (skala y 1,36 di pemanggil).
+function wajahChibi(ctx, f, opt) {
+  const cx = 256, ey = 188, dx = 98, ink = '#2a1812', lx = (f.look || 0) * 12, ly = (f.lookY || 0) * 8, e = f.eyes;
+  if (opt.blush !== false) { ctx.fillStyle = 'rgba(236,112,112,0.32)'; for (const s of [-1, 1]) { ctx.beginPath(); ctx.ellipse(cx + s * 142, 246, 30, 15, 0, 0, Math.PI * 2); ctx.fill(); } }
+  for (const s of [-1, 1]) {
+    const x = cx + s * dx; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    if (e === 'closed') { ctx.strokeStyle = ink; ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(x - 30, ey + 4); ctx.quadraticCurveTo(x, ey + 22, x + 30, ey + 4); ctx.stroke(); }
+    else if (e === 'happy') { ctx.strokeStyle = ink; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(x - 30, ey + 14); ctx.quadraticCurveTo(x, ey - 22, x + 30, ey + 14); ctx.stroke(); }
+    else {
+      const wide = e === 'wide', rx = wide ? 50 : 46, ry = wide ? 57 : 52;
+      let ox = lx, oy = ly; if (e === 'side') ox = 12 * (f.sideDir || 1); if (e === 'down') oy = 12;
+      ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.ellipse(x, ey, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.save(); ctx.beginPath(); ctx.ellipse(x, ey, rx, ry, 0, 0, Math.PI * 2); ctx.clip();
+      const ir = wide ? 27 : 35, ix = x + ox * 1.2 + s * -3, iy = ey + 4 + oy;
+      ctx.fillStyle = opt.eyeColor || '#5b3419'; ctx.beginPath(); ctx.ellipse(ix, iy, ir, ir * 1.08, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,0.12)'; ctx.beginPath(); ctx.ellipse(ix, iy + ir * 0.45, ir * 0.7, ir * 0.4, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#140c08'; ctx.beginPath(); ctx.arc(ix, iy, ir * 0.5, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(ix + 10, iy - 12, wide ? 8 : 10, 0, Math.PI * 2); ctx.fill(); ctx.beginPath(); ctx.arc(ix - 9, iy + 11, 4.5, 0, Math.PI * 2); ctx.fill();
+      const lid = e === 'half' ? 0.45 : e === 'down' ? 0.3 : e === 'side' ? 0.18 : 0; // kelopak turun
+      if (lid) { ctx.fillStyle = opt.skin; ctx.fillRect(x - rx - 2, ey - ry - 2, rx * 2 + 4, ry * 2 * lid + 2); }
+      ctx.restore();
+      ctx.strokeStyle = ink; ctx.lineWidth = 3.5; ctx.beginPath(); ctx.ellipse(x, ey, rx, ry, 0, 0, Math.PI * 2); ctx.stroke();
+      const ly2 = ey - ry + ry * 2 * lid; ctx.lineWidth = 9; ctx.beginPath();
+      if (lid) { ctx.moveTo(x - rx * 0.92, ly2 + 2); ctx.lineTo(x + rx * 0.92, ly2 + 2); }
+      else ctx.ellipse(x, ey, rx + 1, ry + 1, 0, Math.PI * 1.12, Math.PI * 1.88);
+      ctx.stroke();
+      ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(x + s * rx * 0.86, ey - ry * 0.55 + ry * 2 * lid * 0.5); ctx.lineTo(x + s * (rx + 9), ey - ry * 0.78 + ry * 2 * lid * 0.5); ctx.stroke(); // bulu mata luar
+    }
+    ctx.strokeStyle = ink; ctx.lineWidth = 13; ctx.lineCap = 'round';
+    const by = ey - 80 - (f.brows === 'raised' ? 14 : 0) + (f.brows === 'angry' ? 6 : 0); ctx.beginPath();
+    if (f.brows === 'worried' || f.brows === 'sad') { ctx.moveTo(x - s * 26, by - 10); ctx.quadraticCurveTo(x, by - 4, x + s * 26, by + 10); }
+    else if (f.brows === 'angry') { ctx.moveTo(x - s * 26, by + 12); ctx.quadraticCurveTo(x, by + 2, x + s * 26, by - 8); }
+    else { ctx.moveTo(x - 27, by + 4); ctx.quadraticCurveTo(x, by - 9, x + 27, by + 4); }
+    ctx.stroke();
+  }
+  if (opt.mustache) { ctx.fillStyle = '#3a2a20'; for (const s of [-1, 1]) { ctx.beginPath(); ctx.ellipse(cx + s * 20, 244, 24, 9, s * 0.25, 0, Math.PI * 2); ctx.fill(); } }
+  ctx.strokeStyle = ink; ctx.fillStyle = '#3b1f1a'; ctx.lineWidth = 7; ctx.lineCap = 'round';
+  const my = 268; let m = f.mouth; ctx.lineWidth = 8; if (f.talk) m = f.talk; ctx.beginPath();
+  switch (m) {
+    case 'smile': ctx.arc(cx, my - 16, 18, 0.22 * Math.PI, 0.78 * Math.PI); ctx.stroke(); break;
+    case 'open_smile': ctx.moveTo(cx - 22, my - 4); ctx.quadraticCurveTo(cx, my + 30, cx + 22, my - 4); ctx.closePath(); ctx.fill(); ctx.fillStyle = '#e8777a'; ctx.beginPath(); ctx.ellipse(cx, my + 10, 9, 5, 0, 0, Math.PI * 2); ctx.fill(); break;
+    case 'o': ctx.ellipse(cx, my + 2, 10, 13, 0, 0, Math.PI * 2); ctx.fill(); break;
+    case 'open': ctx.ellipse(cx, my + 2, 14, 10, 0, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#e8777a'; ctx.beginPath(); ctx.ellipse(cx, my + 7, 7, 3.5, 0, 0, Math.PI * 2); ctx.fill(); break;
+    case 'open_s': ctx.ellipse(cx, my + 1, 10, 5, 0, 0, Math.PI * 2); ctx.fill(); break;
+    case 'frown': ctx.arc(cx, my + 18, 16, 1.22 * Math.PI, 1.78 * Math.PI); ctx.stroke(); break;
+    case 'wavy': ctx.moveTo(cx - 18, my); for (let i = 1; i <= 4; i++) ctx.quadraticCurveTo(cx - 18 + (i - 0.5) * 9, my + (i % 2 ? -6 : 6), cx - 18 + i * 9, my); ctx.stroke(); break;
+    case 'smirk': ctx.moveTo(cx - 14, my + 2); ctx.quadraticCurveTo(cx + 6, my + 5, cx + 18, my - 8); ctx.stroke(); break;
+    default: ctx.moveTo(cx - 12, my); ctx.lineTo(cx + 12, my); ctx.stroke();
+  }
+  if (opt.glasses) { ctx.strokeStyle = '#1b1b1b'; ctx.lineWidth = 7; for (const s of [-1, 1]) { ctx.beginPath(); ctx.ellipse(cx + s * dx, ey, 56, 56, 0, 0, Math.PI * 2); ctx.stroke(); } ctx.beginPath(); ctx.moveTo(cx - dx + 56, ey - 6); ctx.quadraticCurveTo(cx, ey - 16, cx + dx - 56, ey - 6); ctx.stroke(); }
+}
+function drawFace0(ctx, f, opt, clear) {
+  if (clear) ctx.clearRect(0, 0, FACE_W, FACE_H);
   const cx = FACE_W / 2, ey = 190, dx = 78;
   const lx = (f.look || 0) * 14, ly = (f.lookY || 0) * 10;
   const ink = '#2a1a12';
@@ -195,6 +259,53 @@ function buildHair(style, color, head) {
   return g;
 }
 
+// ---------------- rambut chibi: satu cetakan halus mengikuti kepala bulat, tepi poni berjumput; ciri tiap gaya tetap
+const RAMBUT_CHIBI = { // depan/samping/belakang = sudut tepi dari ubun-ubun (rad); jag = tinggi jumput poni, n = jumlah jumput, miring = poni miring
+  spiky: { depan: 0.98, samping: 1.42, belakang: 1.95, jag: 0.22, n: 3.5, miring: 0.14 },
+  bowl: { depan: 1.2, samping: 1.55, belakang: 1.95, jag: 0.05, n: 10 },
+  curly: { depan: 0.9, samping: 1.38, belakang: 1.9, jag: 0.1, n: 4.5 },
+  sidepart: { depan: 0.95, samping: 1.42, belakang: 1.92, jag: 0.06, n: 3, miring: 0.42 },
+  teacher: { depan: 0.78, samping: 1.38, belakang: 1.85, jag: 0.04, n: 6, miring: 0.18 },
+  kuncir: { depan: 1.02, samping: 1.5, belakang: 1.9, jag: 0.12, n: 4, miring: 0.06 },
+  bob: { depan: 1.12, samping: 2.3, belakang: 2.3, jag: 0.07, n: 8 },
+  panjang: { depan: 1.04, samping: 2.15, belakang: 2.35, jag: 0.1, n: 4, miring: 0.08 },
+};
+function rambutChibi(style, color) {
+  const g = new THREE.Group(), m = cel(color, { gloss: true }), P = RAMBUT_CHIBI[style] || RAMBUT_CHIBI.spiky, R = CB.R * 1.05;
+  const tri = x => { const u = 0.5 - 0.5 * Math.cos(2 * Math.PI * x); return u * u * (3 - 2 * u); }; // jumput poni membulat (bukan gigi gergaji)
+  const tepi = a => { // a = sudut dari arah depan (-π..π)
+    const c = Math.cos(a), f = Math.max(0, c) ** 1.6, b = Math.max(0, -c) ** 1.6;
+    let th = P.samping + (P.depan - P.samping) * f + (P.belakang - P.samping) * b;
+    if (Math.abs(a) < Math.PI / 2) th += P.jag * tri(a * P.n / Math.PI + 0.5) * Math.max(0, c) ** 0.7 + (P.miring || 0) * Math.sin(a) * Math.max(0, c);
+    return th;
+  };
+  // thetaLength < π: pita terakhir tetap utuh (tanpa segitiga hilang) → tepi rambut mulus
+  const geo = new THREE.SphereGeometry(R, 120, 30, 0, Math.PI * 2, 0, Math.PI - 1e-3), pos = geo.attributes.position, uv = geo.attributes.uv;
+  for (let i = 0; i < pos.count; i++) { // baris kutub SphereGeometry bergeser setengah segmen → dikoreksi agar tepi rambut mulus
+    const t = 1 - uv.getY(i), phi = (uv.getX(i) + (t < 1e-6 ? -0.5 / 120 : 0)) * Math.PI * 2; let a = phi - Math.PI / 2; a = Math.atan2(Math.sin(a), Math.cos(a));
+    const th = t * tepi(a), tebal = 1 + 0.025 * Math.sin(Math.PI * t); // sedikit menggembung di tengah, menipis di tepi
+    pos.setXYZ(i, -Math.cos(phi) * Math.sin(th) * R * tebal, Math.cos(th) * R * tebal, Math.sin(phi) * Math.sin(th) * R * tebal);
+  }
+  geo.computeVertexNormals();
+  const kulit = mesh(geo, m); kulit.scale.set(CB.sx, CB.sy, CB.sz); g.add(kulit);
+  const titik = (th, ph, r = R) => new THREE.Vector3(-Math.cos(ph) * Math.sin(th) * r * CB.sx, Math.cos(th) * r * CB.sy, Math.sin(ph) * Math.sin(th) * r * CB.sz);
+  if (style === 'spiky') { // jabrik khas Aldo: jumput runcing pendek menyapu ke atas-belakang dari ubun-ubun depan
+    [[0.3, 1.57, 1.0], [0.42, 1.05, 0.9], [0.42, 2.09, 0.9], [0.62, 0.72, 0.75], [0.62, 2.42, 0.75], [0.12, 0.5, 0.8], [0.18, 2.6, 0.8], [0.55, 4.0, 0.7], [0.55, 5.4, 0.7]].forEach(([th, ph, k]) => {
+      const sp = mesh(new THREE.ConeGeometry(0.115 * k, 0.32 * k, 14), m), base = titik(th, ph, R * 0.9), tip = titik(Math.max(0.02, th - 0.55), ph, R * 1.55);
+      sp.position.copy(base.clone().lerp(tip, 0.32)); sp.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), tip.clone().sub(base).normalize()); g.add(sp); });
+  }
+  if (style === 'curly') { // ikal: gumpalan bulat menempel rapat di permukaan rambut
+    let k = 0; for (let th = 0.15; th < 1.75; th += 0.3) { const nn = Math.max(1, Math.round(Math.sin(th) * 11)); for (let j = 0; j < nn; j++) { const ph = (j + (k % 2) * 0.5) / nn * Math.PI * 2; let a = ph - Math.PI / 2; a = Math.atan2(Math.sin(a), Math.cos(a)); if (th > tepi(a) - 0.12) continue; const b = mesh(new THREE.SphereGeometry(0.115, 12, 10), m); b.position.copy(titik(th, ph, R * 1.0)); g.add(b); } k++; }
+  }
+  if (style === 'panjang') { // rambut panjang jatuh ke bahu di belakang + helai samping di depan telinga
+    const dr = mesh(new THREE.CylinderGeometry(R * 0.86, R * 0.78, 0.62, 28, 1, true, Math.PI * 0.55, Math.PI * 0.9), m); dr.position.y = -0.52; dr.scale.set(CB.sx, 1, CB.sz * 0.9); dr.material = m; g.add(dr);
+    for (const sd of [-1, 1]) { const h = mesh(cap(0.085, 0.42, 10), m); h.position.set(sd * R * CB.sx * 0.9, -0.42, 0.16); h.rotation.z = sd * 0.08; g.add(h); }
+  }
+  if (style === 'kuncir') { const tie = mesh(new THREE.TorusGeometry(0.07, 0.03, 8, 14), cel('#e74c3c')); tie.position.copy(titik(1.55, -Math.PI / 2, R * 1.02)); g.add(tie); const tl = mesh(cap(0.12, 0.38, 12), m); tl.position.copy(titik(1.75, -Math.PI / 2, R * 1.12)); tl.position.y -= 0.18; tl.rotation.x = 0.35; g.add(tl); }
+  if (style === 'sidepart' || style === 'teacher') { const sw = mesh(new THREE.SphereGeometry(0.2, 16, 12), m); sw.scale.set(1.5, 0.55, 0.9); sw.position.copy(titik(0.62, Math.PI / 2 + 0.45, R * 0.98)); g.add(sw); }
+  return g;
+}
+
 // kedipan tak beraturan (interval 2–5 dtk, kadang kedip ganda)
 function kedipan(t, seed) {
   let x = -1 + (seed * 0.37) % 1.5, i = 0; const h = (n) => { const v = Math.sin(n * 127.1 + seed * 311.7) * 43758.5453; return v - Math.floor(v); };
@@ -215,64 +326,67 @@ export class Char {
     // kaki
     this.legs = [];
     for (const sd of [-1, 1]) {
-      const leg = new THREE.Group(); leg.position.set(sd * 0.18, 0, 0); hips.add(leg);
-      const th = mesh(G25 ? cap(0.158, 0.3) : rbox(0.32, 0.44, 0.36, 0.06), pants); th.position.y = -0.19; leg.add(th); if (G25) { const hj = mesh(new THREE.SphereGeometry(0.165, 16, 12), pants); hj.position.y = -0.02; leg.add(hj); }
-      const knee = new THREE.Group(); knee.position.y = -0.38; leg.add(knee);
-      const sh = mesh(G25 ? cap(0.148, 0.24) : rbox(0.3, 0.36, 0.34, 0.06), o.shortLeg === sd ? skin : pants); sh.position.y = -0.16; knee.add(sh); if (G25) knee.add(mesh(new THREE.SphereGeometry(0.152, 16, 12), o.shortLeg === sd ? skin : pants)); // lutut membulat
+      const leg = new THREE.Group(); leg.position.set(sd * (GC ? 0.14 : 0.18), 0, 0); hips.add(leg);
+      const th = mesh(GC ? cap(0.13, 0.12) : G25 ? cap(0.158, 0.3) : rbox(0.32, 0.44, 0.36, 0.06), pants); th.position.y = GC ? -0.13 : -0.19; leg.add(th); if (G25) { const hj = mesh(new THREE.SphereGeometry(GC ? 0.14 : 0.165, 16, 12), pants); hj.position.y = -0.02; leg.add(hj); }
+      const knee = new THREE.Group(); knee.position.y = GC ? -0.29 : -0.38; leg.add(knee);
+      const sh = mesh(GC ? cap(0.122, 0.09) : G25 ? cap(0.148, 0.24) : rbox(0.3, 0.36, 0.34, 0.06), o.shortLeg === sd ? skin : pants); sh.position.y = GC ? -0.1 : -0.16; knee.add(sh); if (G25) knee.add(mesh(new THREE.SphereGeometry(GC ? 0.126 : 0.152, 16, 12), o.shortLeg === sd ? skin : pants)); // lutut membulat
       if (o.shortLeg === sd) { const band = mesh(rbox(0.33, 0.14, 0.37, 0.04), cel('#f5f5f0')); band.position.y = -0.04; knee.add(band); }
-      const shoe = mesh(G25 ? new RoundedBoxGeometry(0.31, 0.15, 0.46, 5, 0.07) : rbox(0.32, 0.12, 0.44, 0.05), cel(o.shoes)); shoe.position.set(0, -0.32, 0.05); knee.add(shoe);
+      const shoe = mesh(GC ? new RoundedBoxGeometry(0.27, 0.15, 0.38, 5, 0.07) : G25 ? new RoundedBoxGeometry(0.31, 0.15, 0.46, 5, 0.07) : rbox(0.32, 0.12, 0.44, 0.05), cel(o.shoes)); shoe.position.set(0, GC ? -0.22 : -0.32, 0.05); knee.add(shoe);
       this.legs.push({ leg, knee });
     }
     if (o.skirt) {
-      const sk = mesh(G25 ? new THREE.CylinderGeometry(0.4, 0.54, 0.56, 24) : new THREE.CylinderGeometry(0.42, 0.56, 0.76, 20), cel(o.skirt)); sk.position.y = G25 ? -0.25 : -0.36; hips.add(sk); this.skirtMesh = sk;
+      const sk = mesh(GC ? new THREE.CylinderGeometry(0.34, 0.46, 0.4, 24) : G25 ? new THREE.CylinderGeometry(0.4, 0.54, 0.56, 24) : new THREE.CylinderGeometry(0.42, 0.56, 0.76, 20), cel(o.skirt)); sk.position.y = GC ? -0.16 : G25 ? -0.25 : -0.36; hips.add(sk); this.skirtMesh = sk;
       if (!G25) this.legs.forEach(l => l.leg.visible = false); // 2,5D: rok selutut, betis & sepatu tetap terlihat
     }
     // badan
     const torso = this.torso = new THREE.Group(); hips.add(torso);
-    const body = mesh(G25 ? roundedCyl(0.41, 0.86, 0.17, 28) : rbox(0.82, 0.82, 0.46, 0.1), shirt); body.position.y = 0.42; if (G25) body.scale.z = 0.58; torso.add(body); // badan lonjong membulat
+    const body = mesh(GC ? roundedCyl(0.34, 0.66, 0.16, 28) : G25 ? roundedCyl(0.41, 0.86, 0.17, 28) : rbox(0.82, 0.82, 0.46, 0.1), shirt); body.position.y = GC ? 0.31 : 0.42; if (G25) body.scale.z = GC ? 0.68 : 0.58; torso.add(body); // badan lonjong membulat
     if (o.collar && !o.hijab) {
-      for (const sd of [-1, 1]) { const c = mesh(rbox(0.22, 0.05, 0.16, 0.02), cel(o.collarColor || o.shirt)); c.position.set(sd * 0.11, 0.82, 0.17); c.rotation.set(0.5, 0, sd * 0.5); torso.add(c); }
+      for (const sd of [-1, 1]) { const c = mesh(rbox(0.22, 0.05, 0.16, 0.02), cel(o.collarColor || o.shirt)); c.position.set(sd * 0.11, GC ? 0.6 : 0.82, GC ? 0.15 : 0.17); c.rotation.set(0.5, 0, sd * 0.5); torso.add(c); }
     }
-    if (o.vest) { const v = mesh(rbox(0.86, 0.6, 0.5, 0.1), cel(o.vest)); v.position.y = 0.5; torso.add(v); }
-    if (o.apron) { const a = mesh(rbox(0.6, 0.7, 0.04, 0.02), cel(o.apron)); a.position.set(0, 0.32, 0.24); torso.add(a); }
-    if (o.jacket) { for (const sd of [-1, 1]) { const j = mesh(rbox(0.3, 0.8, 0.5, 0.08), cel(o.jacket)); j.position.set(sd * 0.27, 0.42, 0); torso.add(j); } }
+    if (o.vest) { const v = mesh(GC ? rbox(0.72, 0.46, 0.5, 0.12) : rbox(0.86, 0.6, 0.5, 0.1), cel(o.vest)); v.position.y = GC ? 0.36 : 0.5; torso.add(v); }
+    if (o.apron) { const a = mesh(GC ? rbox(0.5, 0.5, 0.04, 0.02) : rbox(0.6, 0.7, 0.04, 0.02), cel(o.apron)); a.position.set(0, GC ? 0.24 : 0.32, GC ? 0.235 : 0.24); torso.add(a); }
+    if (o.jacket) { for (const sd of [-1, 1]) { const j = mesh(GC ? rbox(0.26, 0.62, 0.5, 0.1) : rbox(0.3, 0.8, 0.5, 0.08), cel(o.jacket)); j.position.set(sd * (GC ? 0.22 : 0.27), GC ? 0.31 : 0.42, 0); torso.add(j); } }
     if (o.name) {
       const c = document.createElement('canvas'); c.width = 256; c.height = 64; const x = c.getContext('2d');
       x.fillStyle = '#1d1d1d'; x.fillRect(0, 0, 256, 64); x.fillStyle = '#fff'; x.font = 'bold 40px Oswald'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(o.name, 128, 34);
       const t = new THREE.CanvasTexture(c);
-      const tag = new THREE.Mesh(new THREE.PlaneGeometry(0.26, 0.065), flat('#fff', { map: t })); tag.position.set(0.2, 0.6, G25 ? 0.212 : 0.232); torso.add(tag);
+      const tag = new THREE.Mesh(new THREE.PlaneGeometry(0.26, 0.065), flat('#fff', { map: t })); tag.position.set(GC ? 0.16 : 0.2, GC ? 0.44 : 0.6, GC ? 0.234 : G25 ? 0.212 : 0.232); if (GC) tag.scale.setScalar(0.8); torso.add(tag);
     }
     if (o.badge) {
-      const b = new THREE.Mesh(new THREE.CircleGeometry(0.055, 5), flat(o.badgeColor || '#2f5fb3')); b.position.set(-0.2, 0.6, G25 ? 0.212 : 0.232); b.rotation.z = Math.PI / 2 / 5 * 0; torso.add(b);
-      const b2 = new THREE.Mesh(new THREE.CircleGeometry(0.025, 5), flat('#f0c419')); b2.position.set(-0.2, 0.6, G25 ? 0.214 : 0.234); torso.add(b2);
+      const b = new THREE.Mesh(new THREE.CircleGeometry(0.055, 5), flat(o.badgeColor || '#2f5fb3')); b.position.set(GC ? -0.16 : -0.2, GC ? 0.44 : 0.6, GC ? 0.234 : G25 ? 0.212 : 0.232); b.rotation.z = Math.PI / 2 / 5 * 0; torso.add(b);
+      const b2 = new THREE.Mesh(new THREE.CircleGeometry(0.025, 5), flat('#f0c419')); b2.position.set(GC ? -0.16 : -0.2, GC ? 0.44 : 0.6, GC ? 0.236 : G25 ? 0.214 : 0.234); torso.add(b2);
     }
     // lengan
     this.arms = [];
     for (const sd of [-1, 1]) {
-      const sh = new THREE.Group(); sh.position.set(sd * 0.5, 0.74, 0); torso.add(sh);
-      const slv = cel(o.sleeve || o.shirt); const up = mesh(G25 ? cap(0.125, 0.22) : new THREE.CylinderGeometry(0.13, 0.12, 0.42, 12), slv); up.position.y = -0.18; sh.add(up); if (G25) { const bh = mesh(new THREE.SphereGeometry(0.128, 16, 12), slv); bh.position.y = -0.03; sh.add(bh); } // bahu membulat
-      const el = new THREE.Group(); el.position.y = -0.38; sh.add(el);
-      const fam = o.longSleeve ? slv : skin; const fa = mesh(G25 ? cap(0.108, 0.22) : new THREE.CylinderGeometry(0.11, 0.105, 0.38, 12), fam); fa.position.y = -0.18; el.add(fa); if (G25) el.add(mesh(new THREE.SphereGeometry(0.116, 14, 10), fam)); // siku menekuk halus
-      const hand = new THREE.Group(); hand.position.y = -0.42; el.add(hand);
+      const sh = new THREE.Group(); sh.position.set(sd * (GC ? 0.4 : 0.5), GC ? 0.53 : 0.74, 0); torso.add(sh);
+      const slv = cel(o.sleeve || o.shirt); const up = mesh(GC ? cap(0.105, 0.1) : G25 ? cap(0.125, 0.22) : new THREE.CylinderGeometry(0.13, 0.12, 0.42, 12), slv); up.position.y = GC ? -0.12 : -0.18; sh.add(up); if (G25) { const bh = mesh(new THREE.SphereGeometry(GC ? 0.112 : 0.128, 16, 12), slv); bh.position.y = -0.03; sh.add(bh); } // bahu membulat
+      const el = new THREE.Group(); el.position.y = GC ? -0.27 : -0.38; sh.add(el);
+      const fam = o.longSleeve ? slv : skin; const fa = mesh(GC ? cap(0.092, 0.08) : G25 ? cap(0.108, 0.22) : new THREE.CylinderGeometry(0.11, 0.105, 0.38, 12), fam); fa.position.y = GC ? -0.11 : -0.18; el.add(fa); if (G25) el.add(mesh(new THREE.SphereGeometry(GC ? 0.098 : 0.116, 14, 10), fam)); // siku menekuk halus
+      const hand = new THREE.Group(); hand.position.y = GC ? -0.28 : -0.42; el.add(hand); if (GC) hand.scale.setScalar(0.92);
       const hm = mesh(new THREE.SphereGeometry(0.14, 16, 12), skin); hm.scale.set(1, 1.1, 0.9); hand.add(hm);
       if (G25) { hm.scale.set(0.92, 1.08, 0.78); const ib = mesh(cap(0.045, 0.08, 10), skin); ib.position.set(-sd * 0.085, 0.02, 0.07); ib.rotation.set(0.5, 0, -sd * 0.6); hand.add(ib);
         const jari = new THREE.Group(); jari.position.set(0, -0.06, 0.06); hand.add(jari); for (let q = -1; q <= 1; q++) { const jf = mesh(cap(0.034, 0.07, 8), skin); jf.position.set(q * 0.055, -0.05, 0); jari.add(jf); } hand.userData.jari = jari; hand.userData.ib = ib; } // telapak + ibu jari + jari yang bisa menggenggam
-      if (o.wristband && sd === -1) { const wb = mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.08, 12), cel(o.wristband)); wb.position.y = -0.34; el.add(wb); }
+      if (o.wristband && sd === -1) { const wb = mesh(new THREE.CylinderGeometry(GC ? 0.1 : 0.12, GC ? 0.1 : 0.12, 0.08, 12), cel(o.wristband)); wb.position.y = GC ? -0.22 : -0.34; el.add(wb); }
       this.arms.push({ sh, el, hand });
     }
     // kepala
-    const neck = this.neck = new THREE.Group(); neck.position.y = 0.84; torso.add(neck);
-    const head = this.head = new THREE.Group(); head.position.y = HEAD_H / 2 + 0.02; neck.add(head);
-    head.add(mesh(roundedCyl(HEAD_R, HEAD_H, G25 ? 0.17 : 0.12), skin));
-    if (G25) for (const sd of [-1, 1]) { const ear = mesh(new THREE.SphereGeometry(0.085, 14, 10), skin); ear.scale.set(0.55, 1, 0.8); ear.position.set(sd * 0.415, -0.03, -0.02); head.add(ear); } // telinga kecil
+    const neck = this.neck = new THREE.Group(); neck.position.y = GC ? CB.neck : 0.84; torso.add(neck);
+    const head = this.head = new THREE.Group(); head.position.y = GC ? CB.headUp : HEAD_H / 2 + 0.02; neck.add(head);
+    if (GC) { const hs = mesh(new THREE.SphereGeometry(CB.R, 48, 32), skin); hs.scale.set(CB.sx, CB.sy, CB.sz); head.add(hs);
+      for (const sd of [-1, 1]) { const ear = mesh(new THREE.SphereGeometry(0.1, 14, 10), skin); ear.scale.set(0.5, 0.9, 0.75); ear.position.set(sd * CB.R * CB.sx * 0.99, -0.06, 0); head.add(ear); }
+      const hd = mesh(new THREE.SphereGeometry(0.062, 16, 12), cel(new THREE.Color(o.skin).multiplyScalar(0.93).getStyle())); hd.scale.set(1.15, 0.9, 0.8); hd.position.set(0, -0.11, CB.R * CB.sz * 0.985); head.add(hd); } // hidung bulat kecil
+    else head.add(mesh(roundedCyl(HEAD_R, HEAD_H, G25 ? 0.17 : 0.12), skin));
+    if (G25 && !GC) for (const sd of [-1, 1]) { const ear = mesh(new THREE.SphereGeometry(0.085, 14, 10), skin); ear.scale.set(0.55, 1, 0.8); ear.position.set(sd * 0.415, -0.03, -0.02); head.add(ear); } // telinga kecil
     // wajah
     this.faceCanvas = document.createElement('canvas'); this.faceCanvas.width = FACE_W; this.faceCanvas.height = FACE_H;
     this.faceCtx = this.faceCanvas.getContext('2d');
     this.faceTex = new THREE.CanvasTexture(this.faceCanvas); this.faceTex.anisotropy = 4;
     const fm = flat('#fff', { map: this.faceTex, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });
-    const fg = new THREE.CylinderGeometry(HEAD_R + 0.003, HEAD_R + 0.003, HEAD_H - 0.18, 32, 1, true, -1.05, 2.1);
-    const face = new THREE.Mesh(fg, fm); face.renderOrder = 2; head.add(face);
-    if (o.hairStyle) head.add(buildHair(o.hairStyle, o.hair, head));
+    const fg = GC ? new THREE.SphereGeometry(CB.R + 0.004, 48, 24, Math.PI / 2 - 0.95, 1.9, 1.02, 1.3) : new THREE.CylinderGeometry(HEAD_R + 0.003, HEAD_R + 0.003, HEAD_H - 0.18, 32, 1, true, -1.05, 2.1);
+    const face = new THREE.Mesh(fg, fm); if (GC) face.scale.set(CB.sx, CB.sy, CB.sz); face.renderOrder = 2; head.add(face);
+    if (o.hairStyle) head.add(GC && !['helmet', 'hijab'].includes(o.hairStyle) ? rambutChibi(o.hairStyle, o.hair) : buildHair(o.hairStyle, o.hair, head));
     this.faceKey = ''; this.expr = 'netral'; this.talking = false; this.lookX = 0;
     this.setFace('netral', 0);
     this.pose = {};
@@ -299,7 +413,7 @@ export class Char {
     const key = JSON.stringify(f);
     if (key === this.faceKey) return;
     this.faceKey = key;
-    drawFace(this.faceCtx, f, { skin: this.o.skin, glasses: this.o.glasses, mustache: this.o.mustache, blush: this.o.blush, g25: G25 });
+    drawFace(this.faceCtx, f, { skin: this.o.skin, glasses: this.o.glasses, mustache: this.o.mustache, blush: this.o.blush, g25: G25, chibi: GC });
     this.faceTex.needsUpdate = true;
   }
 
@@ -431,7 +545,7 @@ export function combine(...ps) { return Object.assign({}, ...ps); }
 // sehingga kaki tumpu diam terhadap lantai, langkah pertama & terakhir setengah langkah dari/ke posisi berdiri,
 // dan siklus berhenti tepat saat tubuh berhenti. s = jarak tempuh (m), D = jarak total (m).
 export function langkahPose(s, D, o = {}) {
-  const L = 0.7, Am = o.A || 0.4, sk = o.skala || 1; s /= sk; D /= sk; // L = pivot pinggul → pergelangan kaki (satuan tokoh)
+  const L = GC ? 0.52 : 0.7, Am = o.A || 0.4, sk = o.skala || 1; s /= sk; D /= sk; // L = pivot pinggul → pergelangan kaki (satuan tokoh)
   if (!(D > 0.05)) return {};
   const n = Math.max(2, Math.round(D / (2 * L * Math.sin(Am))) + 1), sA = Math.min(0.6, D / (2 * L * (n - 1))), A = Math.asin(sA);
   s = Math.max(0, Math.min(D, s));

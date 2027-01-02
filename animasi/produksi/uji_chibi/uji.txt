@@ -1,0 +1,9 @@
+# gaya: chibi
+# jam: 16.05
+
+[tokoDspUji] kasirAldo=aldo depanMeja=dika
+DIKA {masuk} (santai, dika:masukUji): Do, kamu masih buka, kan?
+ALDO {dua} (senyum, dika:masukUji): Masih. Kamu cari apa?
+DIKA {mcu:dika} (santai, dika:tunjukHp): Gula sekilo. Eh, HP kamu bunyi tuh.
+ALDO {cu:aldo} (senang, aldo:pegangHpDsp): Aku diajak juga!
+DIKA {dua} (tertawa, aldo:pegangHpDsp): Ya iyalah. Kamu kan temanku.

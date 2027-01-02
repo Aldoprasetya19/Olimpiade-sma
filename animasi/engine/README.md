@@ -180,6 +180,17 @@ Dipakai jika pengguna memberi **lagu + panduan bagian (timestamp)**, bukan VO ce
   `kertas` (memegang berkas). Kamera `{bel}` = bel sekolah merah di dinding kelas bergetar. Kelas: `laptop=nama` = laptop di meja tokoh.
 - Ruang guru: slot `pintuKetuk`, `dekatPintu1..3` untuk adegan mengetuk pintu.
 
+## Gaya chibi 3D (UJI, header naskah `# gaya: chibi`, menunggu persetujuan pengguna)
+Acuan kualitas: video "Kok Begini" (Martabak 3D, Seblak) — hanya pendekatan visual, desain tokoh tetap Harita.
+- Tubuh (`lib/char.js`, `GC`): kepala bola besar (R 0,6, lebar 1,07), badan & tungkai pendek (`HIP` 0,58, langkah `L` 0,52), tangan mitten,
+  hidung bulat kecil, material halus mengilap (MeshStandard, tanpa garis tinta), rambut satu cetakan mengilap (`rambutChibi`) dengan poni berjumput.
+- Wajah `wajahChibi`: mata besar (putih, iris cokelat, pupil, 2 kilau, kelopak atas tebal), alis tebal, mulut kecil; semua preset ekspresi lama tetap dipakai.
+- Ciri tokoh: Aldo jabrik runcing pendek, Dika/adik ikal bergumpal, Gelly kacamata bulat, Eki belah samping, rambut panjang/bob/kuncir untuk tokoh perempuan.
+- Adegan uji: `episodes/ujichibi.js` (naskah `produksi/uji_chibi/uji.txt`, lokasi `tokoDspUji`, pose `masukUji`, `tunjukHp`, `raihHpDsp`, `pegangHpDsp`);
+  lembar cek: `GAYA=chibi node render.cjs lembar_chibi --still 0.5,1.5,...` → `engine/lembar_chibi.jpg`.
+- Kepala besar → kamera dua tokoh pakai tiga-perempat memihak satu tokoh (`dua`/`duaD`), bukan profil murni; cek framing close-up.
+- Waktu di file .ass wajib 2 digit sentidetik (`0:00:11.90`, bukan `11.9` = 11,09 dtk).
+
 ## Arahan visual Harita (arahan pengguna, berlaku untuk semua video cerita)
 Tujuannya: penonton paham **apa yang terjadi** dan **apa yang dirasakan tokoh** dari gambarnya, bukan hanya dari narasi.
 1. **Pembuka (0–3 dtk) menampilkan masalah.** Shot pertama = bukti konflik yang terlihat: layar HP (pesan "batal", centang dua tanpa balasan,
